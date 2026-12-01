@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Martedì 1 dicembre 2026 · mattino</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Martedì 1 dicembre 2026 · <b>edizione del mattino</b> · ore 14:33</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span>Ciao <b id="who-name"></b> · <button type="button" id="who-change">cambia</button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Borsa Milano · 12:07</b>Borsa: l&#39;Europa resta vivace dopo l&#39;inflazione Ue, Milano +1% e spread a quota 99</div><div class="tick"><b>Gas · 12:05</b>Gas, Ecco: verso l&#39;inverno più caro di sempre, a Milano fino a 210 euro in più al mese</div><div class="tick"><b>Borse europee · 10:46</b>Borsa: l&#39;Europa tonica in attesa dell&#39;inflazione, svetta Milano (+1,1%)</div><div class="tick"><b>Spread · 08:51</b>Lo spread Btp-Bund sotto i 100 punti in avvio di sessione</div><div class="tick"><b>Oro · 08:26</b>L&#39;oro sale a 3.638,63 dollari l&#39;oncia</div><div class="tick"><b>Petrolio · 08:22</b>Il petrolio è in rialzo, Brent sale a 92,28 dollari al barile</div>
+  </nav>
+  
+
+  
+
+  
+
+  
+  <h2 class="sec">In primo piano</h2>
+  
+  <details class="story" data-id="034224442f">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/376a4d4e556ce10c2674a21efff03910d0f4cf7a/skytg24/it/mondo/2026/12/01/cisgiordania-chiese-incendiate-coloni-israeliani/cisgiordania_ipa_1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 14:33 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Cisgiordania, coloni estremisti attaccano tre chiese</h3>
+          <p class="teaser">Colpite due chiese cattoliche e una ortodossa vicino a Ramallah e Gerusalemme. Condanne da Italia, Stati Uniti e governo israeliano.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Nella notte coloni israeliani estremisti hanno attaccato tre chiese in Cisgiordania. A Taybeh, villaggio cristiano vicino a Ramallah, è stata incendiata la chiesa greco-cattolica melchita: danni ingenti ma nessun ferito. Ad Aboud hanno tentato di dare fuoco alla chiesa latina e hanno incendiato l&#39;auto del parroco. Nella chiesa ortodossa russa di San Caritone, del IV secolo, hanno bruciato una panca e imbrattato muri e icone con scritte di odio.</p><p>Le condanne sono arrivate da più parti. Il ministro Tajani parla di persecuzione contro i civili palestinesi e propone di rafforzare le sanzioni Ue contro i coloni violenti. Il presidente israeliano Herzog e Gadi Eisenkot, incaricato di formare il nuovo governo, hanno condannato gli attacchi, e l&#39;ambasciatore Usa Huckabee chiede pene severe. Israele ha stanziato circa 281 mila euro per riparare la chiesa di Taybeh e la polizia ha aperto un&#39;indagine.</p>
+      
+      <div class="box why"><b>Perché conta</b>La violenza dei coloni diventa un tema di sanzioni europee: l&#39;Italia valuta di aderire alle misure sui prodotti degli insediamenti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Le sanzioni Ue sui prodotti degli insediamenti possono cambiare qualcosa sul terreno o restano un segnale politico?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/01/cisgiordania-chiese-incendiate-coloni-israeliani" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/01/cisgiordania-chiese-incendiate-coloni-israeliani" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/01/cisgiordania-attacco-chiese-coloni-israeliani-1144363" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/01/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-01/israele-cisgiordania-coloni-chiese-cristiane-40265215/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/la-corrispondente-rai-sul-luogo-della-devastazione-alla-chiesa-di-san-giorgio-a-taybeh-in-cisgiordania-coloni-estremisti-6b9e7444-786a-4e45-90f0-042872272b56.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/attacco-chiese-cisgiordania-precedenti_6tb7C1JAvRxaRsMcbU9EDL" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/cisgiordania-la-chiesa-di-taybeh-distrutta-dopo-lattacco-di-coloni-estremisti-4948a6cb-5c70-4f8e-8992-76b5b56d66ef.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-01/chiese-cristiane-coloni-cisgiordania-40263929/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/attacco-da-parte-di-coloni-israeliani-a-diverse-chiese-in-cisgiordania--55f20a35-9abe-4797-85cd-69ff0e3cecab.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/01/news/israele_l_attacco_alle_chiese_in_cisgiordania_messaggio_dei_coloni_al_futuro_governo_eisenkot-425763251/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/israele-stanzia-281-mila-euro-per-riparare-la-chiesa-di-taybeh-incendiata_2274ed97-9d0f-4805-9baa-a61ecd80bca8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/01/diretta/guerra_israele_cisgiordania_iran_news_oggi-425762850/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/eisenkot-attacchi-alle-chiese-atti-di-terrorismo-denigrano-valori-di-israele_fceb1b3b-44f9-46ac-82f0-a900a3227dd6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/cisgiordania-una-terza-chiesa-attaccata-da-coloni-israeliani-questa-notte_421619a3-03d6-4c04-9cb9-87c4098c1b4c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/01/news/cisgiordania_coloni_mettono_a_ferro_e_fuoco_villaggi_taybeh_aboud_tre_chiese_incendiate-425762523/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/media-due-chiese-incendiate-in-un-attacco-di-coloni-a-taybeh-e-aboud_4f85182e-81eb-449b-a3c7-6fcba7aeabb6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/video/2026/12/01/tajani-condanna-con-fermezza-attacco-chiese-in-cisgiordania-1144387" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/tajani-condanna-con-fermezza-attacco-a-chiese-in-cisgiordania_0e1c6ba7-cd16-4434-acec-fc1af4fd7cc3.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="66370e5c7a">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/e3a6dfcd8ca4bc2fad8c08f24385f4b64da9335a/skytg24/it/mondo/2026/12/01/kim-jong-un-cina/kim_jong_un_treno_cina_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 14:33 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Kim a Pechino per la prima visita di Stato dal 1982</h3>
+          <p class="teaser">Xi Jinping accoglie il leader nordcoreano con tutti gli onori e promette &#39;sostegno incrollabile&#39;. Sullo sfondo un possibile ruolo di Pechino con Trump.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Kim Jong-un è arrivato a Pechino con il suo treno blindato per la prima visita di Stato in Cina. È la prima di un leader nordcoreano dal 1982, quando il nonno Kim Il Sung incontrò Deng Xiaoping. Le visite precedenti erano state solo visite di lavoro, spesso tenute segrete.</p><p>Xi Jinping lo ha accolto con una cerimonia nella Grande Sala del Popolo e ha ribadito il sostegno della Cina alla Corea del Nord. Kim ha definito i rapporti con Pechino la massima priorità della sua politica estera. Lo accompagnano la moglie Ri Sol-ju e la ministra degli Esteri Choe Son-hui.</p><p>Secondo gli analisti, la Cina potrebbe fare da mediatrice con l&#39;amministrazione Trump, che vorrebbe un nuovo incontro con Kim. Pyongyang chiede di fatto il riconoscimento come potenza nucleare, mentre Pechino da tempo non cita più la denuclearizzazione. La Cina punta anche a bilanciare l&#39;avvicinamento di Pyongyang alla Russia.</p>
+      
+      <div class="box why"><b>Perché conta</b>Pechino si propone come intermediario tra Washington e Pyongyang, e così rafforza il proprio peso negoziale anche sui dossier commerciali con gli Usa.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se la Cina diventa il canale obbligato verso la Corea del Nord, quanto aumenta il suo potere contrattuale con Trump?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/01/kim-jong-un-cina" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/01/kim-jong-un-cina" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/01/kim-jong-un-in-cina-cerimonia-alla-grande-sala-del-popolo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/01/kim-jong-un-cina-xi-cerimonia-1144403" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/01/kim-in-visita-ufficiale-la-prima-volta-dal-1982-1144401" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-01/kim-visita-cina-xi-trump-40262096/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/kim-jong-un-a-pechino-la-visita-di-stato-che-rafforza-lasse-con-xi-jinping-d8131915-b0b4-4046-92c0-d5fb423326de.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/kim-jong-un-da-xi-a-pechino-e-la-prima-visita-di-stato-in-44-anni_5SbPWAqOu68OZDhkIb0zod" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/xi-accoglie-kim-a-pechino-cerimonia-alla-grande-sala-del-popolo_219d4dc8-6c88-4766-9aba-84c0cd783e44.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/01/news/kim_jong_hun_arrivato_treno_pechino_attesa_per_incontro_con_xi_prima_visita_di_stato_cina-425762603/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/media-kim-in-treno-per-la-cina-prima-visita-di-stato-dal-1982_17748e02-0634-4c25-a1e0-3f239a70298c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/video/2026-11-30/podcast-agi-americana-roma-rita-lofano-40257314/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="c8884747dc">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/777b99fec121132012fffa06dd2a09a0a03f4de0/skytg24/it/mondo/video/2026/12/01/1144396_1796123339815_thumb_494.0000001_1796124143003.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 14:33 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Ucraina, il Cremlino apprezza Meloni. L&#39;Estonia chiude il confine</h3>
+          <p class="teaser">Mosca accoglie &#39;con grande favore&#39; la disponibilità italiana a negoziare. Tallinn sbarra per sei mesi la frontiera dopo un sabotaggio.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il portavoce del Cremlino Peskov ha accolto con grande favore le parole di Giorgia Meloni. La premier aveva detto che l&#39;Italia è pronta a sedersi a un tavolo negoziale per vedere le carte, a condizione che la Russia mostri una reale disponibilità. Mosca si dice interessata a leader europei pronti al dialogo.</p><p>Intanto l&#39;Estonia ha chiuso da oggi, per sei mesi, il confine terrestre con la Russia. La decisione segue un sabotaggio contro un&#39;azienda della difesa, attribuito da Tallinn a Mosca. Il ministro degli Esteri Tsahkna ha detto che la misura resterà finché durerà la minaccia.</p><p>Sul terreno, nuovi attacchi con droni hanno colpito Kiev nella notte e Zelensky ha avvertito che la Russia prepara attacchi su larga scala, chiudendo strade e ponti della capitale. Dopo l&#39;incontro con il comandante Nato in Europa, il presidente ucraino ha detto che le garanzie di sicurezza stanno prendendo una forma più concreta.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;apertura di Mosca a Meloni può dividere il fronte europeo, mentre la chiusura dei confini baltici alza la tensione ai bordi della Nato.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>L&#39;apprezzamento del Cremlino rafforza il ruolo dell&#39;Italia come mediatrice o la espone a sospetti tra gli alleati?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/01/ucraina-lestonia-chiude-i-confini-con-al-russia-per-6-mesi-1144396" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/01/ucraina-lestonia-chiude-i-confini-con-al-russia-per-6-mesi-1144396" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/01/guerra-ucraina-russia-ultime-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/russia-il-cremlino-accogliamo-con-grande-favore-le-parole-di-meloni-sulla-disponibilita-ai-negoziati-361d0150-a7f0-43e6-94e9-95bf8715073a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/01/estonia-scattata-la-chiusura-del-confine-terrestre-con-la-russia_a872990d-7562-4ebc-b4ba-b7010d6b2020.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/01/cremlino-accoglie-con-grande-favore-le-dichiarazioni-di-meloni-sui-negoziati_e12145e2-b7d6-479a-959f-392a78064aca.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-01/ucraina-zelensky-garanzie-sicurezza-40261006/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/esteri/2026/12/01/diretta/guerraucrainarussia_news_oggi-425762082/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-01/estonia-chiude-confine-russia-40260993/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="7ad165b83a">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/f2b6b81fba3ed430685ac478f8b2cb2c5c1ac238/skytg24/it/cronaca/2024/02/09/rudy-guede-violenze-ex-sorveglianza-speciale/rudy_guede_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Cronaca · 14:33 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Roma, Rudy Guede denunciato dopo un&#39;aggressione a tre agenti</h3>
+          <p class="teaser">L&#39;unico condannato per l&#39;omicidio di Meredith Kercher si è denudato in strada vicino a Termini e ha colpito i poliziotti intervenuti.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Rudy Guede, 39 anni, è stato denunciato per resistenza e lesioni a pubblico ufficiale dopo un episodio avvenuto domenica sera in via Manin, vicino alla stazione Termini di Roma.</p><p>Secondo la ricostruzione, si è tolto i vestiti durante una lite con un altro uomo e poi ha colpito con calci, pugni e spintoni i tre poliziotti intervenuti per identificarlo. Due agenti sono stati medicati al Policlinico Umberto I per abrasioni e contusioni; la terza ha avuto una prognosi di una settimana. Anche Guede è stato portato in ospedale. È stato denunciato a piede libero.</p><p>Guede è l&#39;unico condannato in via definitiva per l&#39;omicidio di Meredith Kercher a Perugia ed è tornato libero nel 2021 dopo aver scontato la pena. Risulta senza fissa dimora ed è accusato di violenza sessuale dalla ex fidanzata, a Viterbo.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso riapre il dibattito su sicurezza intorno a Termini e sul reinserimento di chi esce dal carcere dopo reati gravi.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Che cosa funziona e che cosa no nei percorsi di reinserimento dopo una lunga detenzione?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/rudy-guede-si-spoglia-si-scaglia-contro-un-uomo-e-scappa-nudo-fermato-aggredisce-gli-agenti-730626e8-36d1-4f6e-bfe2-2cf35238ff75.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/01/rudy-guede-aggressione-polizia-roma" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/01/nudo-in-strada-litiga-con-un-uomo-e-aggredisce-tre-agenti-a-roma-denunciato_c7727d65-15f3-4a2c-974e-9b911b8f83d3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/rudy-guede-si-spoglia-si-scaglia-contro-un-uomo-e-scappa-nudo-fermato-aggredisce-gli-agenti-730626e8-36d1-4f6e-bfe2-2cf35238ff75.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/lazio/notizie/2026/12/01/denunciato-rudy-guede-unico-condannato-per-omicidio-meredith-kercher_de71923f-5929-487d-8264-25b969aeb302.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/lazio/notizie/2026/12/01/litiga-in-strada-e-aggredisce-agenti-denunciato-rudy-guede_ca67c1cb-37c8-46c3-905d-07f550107750.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-01/rudy-guede-lite-roma-40261839/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://roma.repubblica.it/cronaca/2026/12/01/news/rudy_guede_arrestato_termini_nudo_aggredisce_tre_poliziotti_roma-425762588/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="882547aa2b">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/03a8977d150f5563e0786902592ad043f17e6049/social-cards/skytg24/2026/11/12/original-cf95b230-c4d6-4e30-945f-9ddcd18ec2a1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Cronaca · 14:33 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Fondi ad Hamas, Hannoun rinviato a giudizio a Genova</h3>
+          <p class="teaser">Il presidente dell&#39;Associazione palestinesi in Italia va a processo il 25 febbraio. L&#39;accusa: oltre 7 milioni destinati ad Hamas.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La giudice per l&#39;udienza preliminare di Genova, Carla Pastorini, ha rinviato a giudizio Mohammad Hannoun, 64 anni, presidente dell&#39;Associazione palestinesi in Italia, e altri cinque imputati. L&#39;accusa è associazione con finalità di terrorismo per aver finanziato Hamas. Il processo inizierà il 25 febbraio davanti alla Corte d&#39;assise.</p><p>Secondo i pm della Dda di Genova, attraverso l&#39;associazione benefica Abspp e due realtà collegate gli imputati avrebbero raccolto dal 2001 al 2025 oltre 18 milioni di euro. Più di 7 milioni sarebbero arrivati, direttamente o indirettamente, ad Hamas.</p><p>Hannoun, architetto con cittadinanza giordana che vive in Italia da 40 anni, era stato arrestato un anno fa. Ha sempre negato di far parte di Hamas e si dice schierato con il popolo palestinese. Le difese sostengono che non ci sia prova che il denaro sia servito per armi o fini terroristici.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il processo metterà alla prova il confine tra raccolta fondi umanitaria e finanziamento del terrorismo, un tema chiave per banche e controlli antiriciclaggio.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Come si distingue una donazione umanitaria da un finanziamento illecito quando i fondi passano per più associazioni?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/hannoun-rinviato-a-giudizio-per-i-presunti-finanziamenti-ad-hamas-61aeb2e5-cc36-4e2d-83a9-4de78779570d.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/01/hannoun-fondi-hamas-processo-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-01/processo-mohammad-hannoun-hamas-40264832/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/articoli/2026/12/hannoun-rinviato-a-giudizio-per-i-presunti-finanziamenti-ad-hamas-61aeb2e5-cc36-4e2d-83a9-4de78779570d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/01/fondi-ad-hamas-rinviato-a-giudizio-mohammad-hannoun-_a17def66-4069-47ca-b571-916c4c557d7b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://genova.repubblica.it/cronaca/2026/12/01/news/mohammad_hannoun_decisione_rinvio_a_giudizio_hamas_terrorismo_genova-425762746/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="4953c92cfb">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.adnkronos.com/resources/02ac-2233d8b30596-5908290e5943-1000/format/medium/archiva_megamark_us.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:19 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Prada cambia nome: il gruppo diventa 1913 Group</h3>
+            <p class="teaser">Il nuovo nome riunisce Prada, Miu Miu, Versace e gli altri marchi. Il titolo resta quotato a Hong Kong.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Adnkronos</div>
+    <div class="body">
+      
+        <p>Il Gruppo Prada ha cambiato nome in 1913 Group, con effetto immediato. La data richiama l&#39;anno in cui Mario Prada aprì il primo negozio a Milano.</p><p>Sotto il nuovo cappello restano Prada, Miu Miu, Church&#39;s, Car Shoe, Versace, Marchesi 1824 e Luna Rossa, ciascuno con la propria identità. Il titolo di Prada S.p.A. continuerà a essere scambiato alla Borsa di Hong Kong, con il codice 1913 HK.</p><p>Patrizio Bertelli ha spiegato che il nome Prada per l&#39;intero gruppo creava confusione quando si parlava degli altri marchi, e che dopo l&#39;acquisizione di Versace serviva più chiarezza. Nella nota firmata anche da Miuccia Prada e Lorenzo Bertelli, il nome viene presentato come omaggio alle origini della famiglia e impegno verso le generazioni future.</p>
+      
+      <div class="box why"><b>Perché conta</b>Con Versace il gruppo diventa una holding multimarca: il nome separa la casa madre dal suo marchio più noto, come fanno i grandi poli del lusso.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Separare il nome della holding da quello del marchio principale aiuta a crescere per acquisizioni o rischia di diluire il valore di Prada?</div>
+      <a class="readmore" href="https://www.adnkronos.com/economia/gdo-archiva-group-e-il-gruppo-megamark-insieme-per-la-gestione-dei-processi-di-audit_36AFCwSrSEb8zTo3VfvMw1" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.adnkronos.com/economia/gdo-archiva-group-e-il-gruppo-megamark-insieme-per-la-gestione-dei-processi-di-audit_36AFCwSrSEb8zTo3VfvMw1" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/il-gruppo-prada-cambia-nome-nasce-1913-group-la-nuova-casa-di-prada-versace-e-miu-miu-fd94ddd6-bfed-41b2-bcc3-6b66a42ece8f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/economia/news/2026-12-01/gruppo-prada-nuovo-nome-40263958/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/01/il-gruppo-prada-cambia-nome-in-1913-group_282dcb3f-45e8-4335-a779-9910a6f39e98.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9b87920b18">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/11/6/648c07247e01555ee596c7e31b7eaddd.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">09:56 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>La Bce boccia la stretta sulle banche nella manovra</h3>
+            <p class="teaser">Nel parere chiesto dal Tesoro, Francoforte avverte: più tasse sulle banche possono tradursi in credito più caro per famiglie e imprese.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>La Banca centrale europea ha inviato il suo parere sulle misure della manovra che riguardano le banche, richiesto dal Tesoro il 18 novembre e firmato dalla presidente Christine Lagarde.</p><p>Il giudizio è severo. Secondo la Bce, il cumulo dei prelievi delle ultime due leggi di bilancio potrebbe spingere le banche a irrigidire le condizioni del credito o a scaricare parte del costo su famiglie e imprese con tassi e commissioni più alti. Le misure fiscali ad hoc, ripetute nel tempo, aumentano l&#39;incertezza e possono ridurre l&#39;interesse degli investitori per il settore.</p><p>Critiche anche alla norma che spalma in dieci anni 18,5 miliardi di crediti del Superbonus: per la Bce rischia di aprire un ampio contenzioso e di imporre perdite alle banche già quest&#39;anno. La maggioranza ha già trovato un&#39;intesa per stralciarla, e governo e Abi stanno trattando sugli altri capitoli. Giovedì 3 dicembre la manovra arriva in commissione Bilancio.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il parere pesa sul negoziato con l&#39;Abi: se il prelievo resta, il rischio indicato è un credito più caro per imprese e mutui.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Tassare gli extraprofitti delle banche è equo, ma chi paga alla fine: azionisti o clienti attraverso tassi e commissioni?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ilsole24ore.com/art/gioco-pubblico-manovra-chiede-916-milioni-ecco-perche-stato-potrebbe-incassare-meno-AJx2jnXC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-01/manovra-bce-superbonus-condoni-40258202/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/11/30/bce-norma-sul-superbonus-aumenta-lincertezza-giuridica-rischio-contenziosi_9e6097f7-1f51-4e08-b3b4-3d2e718cdeb8.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="ef79c9f1d9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c9083dd6b244ef5ac4267fa81231eb603123b8bc/skytg24/it/economia/video/2026/10/29/1135586_1793280542864_thumb_494.0000001_1793282089214.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:33 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Lagarde verso la presidenza del World Economic Forum</h3>
+            <p class="teaser">Secondo Bloomberg e Reuters il voto è atteso venerdì. Per lei il Wef cambierà il limite di durata dei mandati.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Christine Lagarde potrebbe essere nominata questa settimana presidente del World Economic Forum, l&#39;organizzazione che ogni anno riunisce a Davos leader politici ed economici. Lo riferiscono Bloomberg e Reuters, citando una fonte che ha chiesto l&#39;anonimato.</p><p>Per renderlo possibile il consiglio del Wef modificherà il regolamento: Lagarde ne fa parte dal 2008 e le regole attuali sulla durata dei mandati la escluderebbero. Il voto è previsto venerdì e lei sarebbe l&#39;unica candidata.</p><p>La presidente della Bce aveva annunciato a ottobre che lascerà Francoforte il 7 febbraio, quasi nove mesi prima della scadenza, indicando il Wef come una delle opzioni per il futuro. Oggi il consiglio del Forum è copresieduto da Larry Fink di BlackRock e da André Hoffmann di Roche, dopo le dimissioni del fondatore Klaus Schwab.</p>
+      
+      <div class="box why"><b>Perché conta</b>La successione alla Bce entra nel vivo: chi guiderà la politica monetaria dell&#39;euro dal 2027 conta per tassi, mutui e spread.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Lagarde lascia la Bce in anticipo per Davos: è un segnale sul peso crescente dei forum privati rispetto alle istituzioni pubbliche?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/01/media-lagarde-verso-la-presidenza-del-wef-venerdi-la-nomina_b21e9798-5415-46ea-a124-960e64a59bcd.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/01/lagarde-world-economic-forum-presidenza" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/01/media-lagarde-verso-la-presidenza-del-wef-venerdi-la-nomina_b21e9798-5415-46ea-a124-960e64a59bcd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/11/30/lagarde-saluta-il-pe-pil-sopra-le-stime-e-incognita-rialzo-tassi_bb334552-64a5-4905-a594-1070bbfb950d.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="0fda2f4d9a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/59aa3cc23152e3baad5160544ae530ade47c75c4/skytg24/it/politica/video/2026/12/01/1144384_1796121377372_thumb_494.0000001_1796123004958.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:33 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Consiglio di difesa: allarme sul Mediterraneo e sulle minacce ibride</h3>
+            <p class="teaser">Al Quirinale Mattarella, Meloni e i ministri chiedono risorse contro attacchi informatici e disinformazione e di evitare che la guerra arrivi in Libia.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il Consiglio supremo di difesa, riunito al Quirinale da Sergio Mattarella con la premier Meloni e i ministri competenti, ha esaminato cinque fronti: Ucraina, Libia, Libano, Gaza e minacce ibride.</p><p>Il punto nuovo è il Mediterraneo. Il Consiglio esprime allarme per l&#39;allargamento delle operazioni belliche al Baltico e al Mediterraneo, con riferimento all&#39;attacco ucraino a due navi russe in Libia del 22 novembre, e chiede di scongiurare che il conflitto si estenda alla Libia. Resta fermo il sostegno a Kiev come condizione per una pace giusta.</p><p>Sul fronte interno, le minacce ibride attribuite alla Russia e ad altri attori ostili, cioè attacchi informatici, falsi allarmi bomba e disinformazione amplificata dall&#39;intelligenza artificiale, sono indicate tra le principali sfide alla sicurezza. Servono, si legge, strumenti, competenze e risorse adeguate. Il comunicato cita anche la situazione critica a Gaza, la fragile tregua in Libano e la crisi dello Stretto di Hormuz, con effetti su energia e logistica.</p>
+      
+      <div class="box why"><b>Perché conta</b>La sicurezza delle rotte e la difesa informatica diventano temi di costo per le imprese: energia, logistica e protezione dei dati.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Un&#39;azienda su quattro non ha ancora un piano di gestione delle crisi informatiche: la vostra è pronta a un attacco ibrido?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/01/consiglio-difesa-competenze-e-risorse-contro-minacce-ibride-1144384" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ilsole24ore.com/art/minacce-cyber-un-anno-raddoppiate-imprese-un-piano-difesa-AJM4n8WC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/11/30/consiglio-supremo-difesacontro-minacce-ibride-servono-competenze-e-risorse-adeguate_3705bf23-91c4-4e2e-9b08-8d1e6490521f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/11/30/csd-allarme-per-operazioni-in-mediterraneo-scongiurare-allargamento-conflitto_dd04f446-8f17-47bf-a51f-067720b9c17f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-11-30/mattarella-consiglio-supremo-difesa-40258014/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="99896cc7c7">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a194cae5e8e2c51efa3f741f547caf9e41d24452/skytg24/it/politica/2026/12/01/beppe-grillo-roma-oggi/beppe_grillo_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:33 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Grillo rinvia l&#39;incontro a Roma sul nuovo partito</h3>
+            <p class="teaser">Il fondatore del M5S ha disdetto la camera all&#39;Hotel Forum. Doveva riunire i fedelissimi su un nuovo progetto politico.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Beppe Grillo non è arrivato a Roma. Il fondatore del Movimento 5 Stelle era atteso all&#39;Hotel Forum, suo storico quartier generale nella Capitale, per incontrare i fedelissimi e proseguire sull&#39;idea di un nuovo partito. Il proprietario dell&#39;albergo ha confermato ai cronisti che la camera è stata disdetta.</p><p>Secondo fonti vicine a Grillo gli incontri sono rinviati, forse anche per la pressione mediatica. All&#39;incontro avrebbero dovuto partecipare, secondo la stampa, Marco Bella, Elio Lannutti ed Emanuele Dessì.</p><p>Il progetto, rivolto soprattutto ai giovani sotto i 25 anni, potrebbe coinvolgere Andrea Stroppa, considerato il riferimento di Elon Musk in Italia. Sullo sfondo resta la battaglia giudiziaria sul simbolo del M5S con Giuseppe Conte.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un nuovo partito di Grillo potrebbe sottrarre voti al M5S di Conte e complicare il campo largo in vista delle politiche 2027.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Ha ancora spazio un movimento anti-sistema in un&#39;area politica già occupata dal M5S che lui stesso ha fondato?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/01/beppe-grillo-roma-oggi" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/01/beppe-grillo-roma-oggi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/politica/beppe-grillo-roma_19oH8GPCeTZxFFGobKjCcb" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/politica/2026/12/01/news/grillo_slitta_incontro_roma_fedelissimi_stanza_m5s-425763318/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="4b0f360275">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4e2ab6be34a717175f2b51b0c15d4c7ea104ebea/skytg24/it/cronaca/2026/10/10/papa-leone-xiv-pena-morte/Nidal_Hassan.jfif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:33 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Usa, un giudice sospende la fucilazione del killer di Fort Hood</h3>
+            <p class="teaser">Nidal Hasan potrà far valutare la condanna da un tribunale civile. Il giudice ritiene fondato il sospetto di pressioni di Trump e Hegseth.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il giudice federale Anthony Mattivi ha sospeso l&#39;esecuzione di Nidal Malik Hasan, ex maggiore dell&#39;esercito condannato a morte per aver ucciso 13 persone nella base di Fort Hood, in Texas, nel 2009. La fucilazione era fissata per il 3 dicembre, nella stessa base, con l&#39;approvazione di Donald Trump.</p><p>Il giudice ha accolto la richiesta di Hasan di far riesaminare condanna e sentenza da un tribunale civile, sostenendo che la corte marziale abbia violato i suoi diritti costituzionali. Ha anche ritenuto che abbia una significativa possibilità di successo la tesi di un&#39;influenza illegale di Trump e del segretario alla Difesa Pete Hegseth, accusati di aver fissato tempi e modi dell&#39;esecuzione per odio anti-islamico. Hegseth aveva proposto di trasmetterla in diretta.</p><p>Hasan ha tempo fino al 1° giugno per presentare il ricorso. Il dipartimento di Giustizia farà appello.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso mette sotto esame il rapporto tra potere politico e giustizia militare nell&#39;amministrazione Trump.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Fin dove può spingersi un governo nel decidere tempi e modi di una pena, anche per il peggiore dei crimini?</div>
+      <a class="readmore" href="https://www.adnkronos.com/internazionale/esteri/hasan-esecuzione-stop-fort-hood-accuse-trump_3LYXXS6tqmreF81vX1GtVT" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/01/usa-fucilazione-nidal-hasan-fort-hood" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/internazionale/esteri/hasan-esecuzione-stop-fort-hood-accuse-trump_3LYXXS6tqmreF81vX1GtVT" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/giudice-federale-sospende-la-fucilazione-del-killer-della-strage-di-fort-hood-4c5cb55a-240e-4220-8cca-f2c12de85704.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-11-30/fucilazione-hasan-sospesa-40258958/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/30/giudice-usa-sospende-la-fucilazione-del-killer-di-fort-hood_4dc035fb-e9a1-41db-8325-d642f869ac96.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Scienza e salute</h2>
+  
+  <details class="story" data-id="748801a056">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/1/6904c4e9c3a1cf9c8d5ccbb3d20198b9.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">08:23 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Dicembre in cielo: Geminidi, Superluna di Natale e solstizio</h3>
+            <p class="teaser">Il 13-14 dicembre il picco delle stelle cadenti, fino a 150 l&#39;ora. Il 24 la luna piena sarà una Superluna.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Il calendario astronomico di dicembre, presentato dall&#39;Unione Astrofili Italiani, ha due appuntamenti principali.</p><p>Il primo è nella notte tra il 13 e il 14 dicembre, con il picco delle Geminidi, uno degli sciami di meteore più intensi dell&#39;anno, più delle Perseidi estive. Quest&#39;anno la Luna disturberà poco e in condizioni ideali si potrebbero vedere fino a 150 meteore all&#39;ora.</p><p>Il secondo è la vigilia di Natale: la luna piena del 24 dicembre cadrà a poche ore dal perigeo, il punto dell&#39;orbita più vicino alla Terra, e apparirà come Superluna. Il solstizio d&#39;inverno arriverà alle 21:50 del 21 dicembre, il giorno più corto dell&#39;anno, e non Santa Lucia come vuole la tradizione. In programma anche le congiunzioni della Luna con Venere il 5, Saturno il 18, Marte e Giove il 27.</p>
+      
+      <div class="box why"><b>Perché conta</b>Due occasioni facili da vivere in famiglia: basta un cielo buio, senza strumenti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Sapevi che il giorno più corto dell&#39;anno non è Santa Lucia ma il 21 dicembre?</div>
+      <a class="readmore" href="https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/01/la-superluna-di-natale-e-le-stelle-cadenti-illuminano-il-cielo-di-dicembre_e72ba940-23fe-4419-892a-8f4be8f8e9d4.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/01/la-superluna-di-natale-e-le-stelle-cadenti-illuminano-il-cielo-di-dicembre_e72ba940-23fe-4419-892a-8f4be8f8e9d4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/11/30/salone-del-libro-titolo-della-prossima-edizione-e-ogni-cosa-e-illuminata_052e39ee-e67c-4a96-aa2b-4427f7981bd1.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Tecnologia</h2>
+  
+  <details class="story" data-id="dc45641a6d">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/3972e03fadf63003f29a52b8f1b620288337d8d0/skytg24/it/tecnologia/2025/10/22/intelligenza-artificiale-foto-fake-poverta/01_getty_foto_computer_intelligenza_artificiale.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:33 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Anthropic, Amodei propone cinque regole per un&#39;IA più sicura</h3>
+            <p class="teaser">Valutazione dei rischi, audit, controllori indipendenti: il ceo indica i principi che potrebbero guidare una legge sull&#39;intelligenza artificiale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Dario Amodei, amministratore delegato di Anthropic, ha pubblicato un saggio con cinque principi che potrebbero diventare la base di una legislazione sull&#39;intelligenza artificiale.</p><p>Secondo Amodei, le principali aziende del settore dovrebbero essere obbligate a: adottare standard di valutazione del rischio; sottoporsi a test e audit rigorosi; integrare valutatori indipendenti nelle proprie organizzazioni; gestire con misure specifiche le capacità più avanzate dei modelli; prevenire che i sistemi si migliorino da soli in modo autonomo e ricorsivo.</p><p>Anthropic sostiene di aver già adottato questi principi al proprio interno. Amodei scrive che l&#39;IA può portare abbondanza e progressi medici e scientifici, ma che per arrivarci bisogna costruire con straordinaria cura, e che il pubblico ha diritto di conoscere ragionamenti e raccomandazioni delle aziende.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le regole proposte dalle aziende tendono a orientare le leggi: audit e controlli indipendenti potrebbero diventare obblighi anche per chi usa l&#39;IA.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>È credibile che a proporre le regole sull&#39;IA siano le stesse aziende che dovranno rispettarle?</div>
+      <a class="readmore" href="https://tg24.sky.it/tecnologia/2026/12/01/ai-sicurezza-regole-amodei-anthropic" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/tecnologia/2026/12/01/ai-sicurezza-regole-amodei-anthropic" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cultura</h2>
+  
+  <details class="story" data-id="c9cc28efe1">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/3aeb9799c252294c2ac98c9912380f398e7f498c/skytg24/it/spettacolo/cinema/2026/11/30/film-cinema-dicembre/film-cinema-dicembre-webphoto-warner-bros.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">14:33 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Dicembre al cinema: arriva Dune - Parte tre</h3>
+            <p class="teaser">Il capitolo finale di Villeneuve esce in Italia il 16 dicembre. Nel mese 21 film, da Moretti a Ozpetek.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Dicembre porta in sala 21 film. Il più atteso è Dune - Parte tre, capitolo conclusivo della trilogia di Denis Villeneuve, in uscita in Italia il 16 dicembre. La prima mondiale di Los Angeles è stata rinviata di un giorno, a mercoledì 2 dicembre, per l&#39;allerta maltempo in California del Sud.</p><p>In programma anche una nuova avventura del Marvel Cinematic Universe, film d&#39;animazione, drammi sentimentali, titoli natalizi e le nuove opere di autori italiani come Moretti, Miniero e Ozpetek.</p><p>Rai ricorda intanto i 50 anni di Rocky: girato in 28 giorni, trasformò un attore semisconosciuto in una star mondiale e conquistò 3 Oscar su 10 candidature.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il cinema di Natale è uno dei pochi momenti di alto incasso per le sale italiane.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Andate ancora al cinema per i grandi titoli, o ormai aspettate lo streaming?</div>
+      <a class="readmore" href="https://tg24.sky.it/spettacolo/cinema/2026/11/30/film-cinema-dicembre" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/spettacolo/cinema/2026/11/30/film-cinema-dicembre" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/spettacolo/cinema/2026/11/30/film-natale-sky" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/spettacolo/cinema/2026/12/01/dune-parte-3-premiere" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/rocky-compie-50-anni-nella-leggenda-del-cinema-35c38de9-4c0d-46c2-8459-c685c30cf93a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Sport</h2>
+  
+  <details class="story" data-id="fc39596f85">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/8/13/8afc99bc7df57cbeb1d764600e8978d3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">13:58 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Nuoto, Curtis da record europeo e bronzo per Razzetti</h3>
+            <p class="teaser">Ai Mondiali in vasca corta di Pechino la piemontese scende sotto i 55 secondi nei 100 dorso. Prima medaglia azzurra nei 200 misti.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Ai Mondiali di nuoto in vasca corta di Pechino Sara Curtis ha stabilito il record europeo dei 100 dorso. In semifinale ha nuotato in 54&#34;66, prima volta sotto i 55 secondi, dopo aver già migliorato il primato italiano in batteria con 55&#34;31.</p><p>La prima medaglia azzurra l&#39;ha vinta Alberto Razzetti, bronzo nei 200 misti con il record italiano di 1&#39;50&#34;08. La gara è stata vinta dal francese Léon Marchand con il record del mondo davanti all&#39;ungherese Hubert Kos. Nella prima giornata sono caduti in tutto quattro record mondiali.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il nuoto azzurro conferma una nuova generazione competitiva in vista dei prossimi grandi appuntamenti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Curtis sotto i 55 secondi nei 100 dorso: è il volto nuovo del nuoto italiano?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/mondiali-vasca-corta-record-italiano-per-curtis-nei-100-m-dorso-b7325537-0efd-4605-9e17-dc102b09cf6f.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/sport/vari/2026/12/01/diretta/mondiali_nuoto_sara_curtis_ceccon_razzetti_azzurri_in_gara_oggi-425763469/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/sport/nuoto/2026/12/01/mondiali-nuoto-25m-curtis-in-finale-dei-100-dorso-con-record_1ae9af14-361b-4788-874e-9bd900d66816.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/sport/nuoto/2026/12/01/nouto-mondiali-25-m-razzetti-bronzo-nei-200-misti-con-primato-italiano_5e1afa73-6f65-4692-8723-eb8db3b4079e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/mondiali-vasca-corta-record-italiano-per-curtis-nei-100-m-dorso-b7325537-0efd-4605-9e17-dc102b09cf6f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/sport/nuoto/2026/12/01/nuoto-mondiali-25m-record-italiano-per-curtis-nei-100-dorso_b995c1e3-8098-4843-9051-6b303225b534.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>15 fatti scelti tra 271 · 951 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-01-mattino.html">01/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">Ognuno ha il suo elenco: per questo, dopo la guida, AlbaNews ti chiede chi sei.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Chi sei?</h2>
+    <p id="who-text">Serve per ricordare cosa hai già letto.</p>
+    <div id="who-choices"></div>
+    <button type="button" class="choice add" id="who-add">+ Aggiungi</button>
+    <form id="who-form" hidden>
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Tutto resta sul dispositivo (localStorage). Ogni persona ha il suo elenco di notizie lette.
+  var DEFAULT_USERS = [];  // nessun nome predefinito: ognuno inserisce il suo, che resta salvato su questo dispositivo
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+  var users = get("albanews.users", DEFAULT_USERS);
+  var me = get("albanews.me", null);
+  var dialog = document.getElementById("who-dialog");
+  var choices = document.getElementById("who-choices");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readKey() { return "albanews.read." + me.toLowerCase(); }
+  function readSet() { return get(readKey(), {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-name").textContent = me;
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function choose(name) {
+    me = name; set("albanews.me", me);
+    dialog.classList.remove("show");
+    paint();
+  }
+
+  function openDialog() {
+    choices.innerHTML = "";
+    users.forEach(function (u) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "choice"; b.textContent = u;
+      b.onclick = function () { choose(u); };
+      choices.appendChild(b);
+    });
+    var empty = users.length === 0;
+    // primo accesso su questo dispositivo: direttamente il campo per il nome
+    form.hidden = !empty;
+    document.getElementById("who-add").hidden = empty;
+    document.getElementById("who-text").textContent = empty
+      ? "Inserisci il tuo nome: serve per ricordare cosa hai già letto su questo telefono."
+      : "Scegli il tuo nome oppure aggiungine uno nuovo.";
+    dialog.classList.add("show");
+    if (empty) input.focus();
+  }
+
+  document.getElementById("who-add").onclick = function () { form.hidden = false; document.getElementById("who-add").hidden = true; input.focus(); };
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var name = input.value.trim().replace(/\s+/g, " ");
+    if (!name) return;
+    name = name.charAt(0).toUpperCase() + name.slice(1);
+    if (users.map(function (u) { return u.toLowerCase(); }).indexOf(name.toLowerCase()) < 0) {
+      users.push(name); set("albanews.users", users);
+    }
+    input.value = "";
+    choose(name);
+  };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open || !me) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(readKey(), read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  var start = function () { if (me) paint(); else openDialog(); };
+  if (!get("albanews.tour", 0)) openTour(start); else start();
+})();
+</script>
+</body>
+</html>

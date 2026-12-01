@@ -1,0 +1,38 @@
+name: AlbaNews - pagina
+
+# Quando arrivano i testi scritti (nuovi dati in data/editions) rigenera la pagina in docs/,
+# che GitHub Pages pubblica su https://lucaalbanesi.github.io/albanews/
+on:
+  push:
+    paths:
+      - "data/editions/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: albanews
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m albanews build-site
+      - name: Salva la pagina
+        run: |
+          git config user.name "albanews-bot"
+          git config user.email "albanews-bot@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Pagina aggiornata $(date +'%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push

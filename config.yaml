@@ -1,0 +1,95 @@
+# AlbaNews — configurazione
+# Uso esclusivamente privato (Luca e Alessandra).
+
+timezone: Europe/Rome
+
+editions:
+  mattino:
+    hour: 7            # ora locale di Roma
+    size: 15
+    lookback_hours: 20
+    primo_piano: 5     # notizie in evidenza con foto grande
+  sera:
+    hour: 19
+    size: 5
+    lookback_hours: 12
+
+# Ordine delle sezioni nella pagina.
+# min = notizie garantite per edizione del mattino, max = tetto.
+# weight < 1 abbassa la priorità della sezione nel ranking.
+sections:
+  economia:   {label: "Economia e mercati", min: 3, max: 5}
+  politica:   {label: "Politica",           min: 2, max: 4}
+  esteri:     {label: "Esteri",             min: 3, max: 5}
+  cronaca:    {label: "Cronaca",            min: 2, max: 3}
+  scienza:    {label: "Scienza e salute",   min: 1, max: 2}
+  tecnologia: {label: "Tecnologia",         min: 1, max: 2}
+  cultura:    {label: "Cultura",            min: 1, max: 2}
+  roma:       {label: "Roma e Lazio",       min: 0, max: 1, weight: 0.6}
+  sport:      {label: "Sport",              min: 1, max: 1, weight: 0.7}
+
+# Testate. paywall: true = se ne usano SOLO i titoli per misurare la rilevanza,
+# mai il testo. fulltext: true = si può leggere il testo dell'articolo (fonti gratuite).
+# section vuota = feed generalista, la sezione viene dedotta.
+# verified = URL controllato il 2026-12-01.
+outlets:
+  ansa:       {name: "ANSA",          weight: 1.2, paywall: false, fulltext: true}
+  rainews:    {name: "RaiNews",       weight: 1.1, paywall: false, fulltext: true}
+  agi:        {name: "AGI",           weight: 1.0, paywall: false, fulltext: true}
+  adnkronos:  {name: "Adnkronos",     weight: 0.9, paywall: false, fulltext: true}
+  skytg24:    {name: "Sky TG24",      weight: 1.0, paywall: false, fulltext: true}
+  ilpost:     {name: "Il Post",       weight: 1.0, paywall: false, fulltext: true}
+  bbc:        {name: "BBC",           weight: 1.0, paywall: false, fulltext: true, lang: en}
+  ecb:        {name: "BCE",           weight: 1.3, paywall: false, fulltext: true, institutional: true}
+  repubblica: {name: "la Repubblica", weight: 1.0, paywall: true,  fulltext: false}
+  corriere:   {name: "Corriere della Sera", weight: 1.0, paywall: true, fulltext: false}
+  sole24ore:  {name: "Il Sole 24 Ore", weight: 1.1, paywall: true, fulltext: false}
+
+feeds:
+  - {outlet: ansa, url: "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml", verified: true}
+  - {outlet: ansa, section: economia, url: "https://www.ansa.it/sito/notizie/economia/economia_rss.xml", verified: true}
+  - {outlet: ansa, section: politica, url: "https://www.ansa.it/sito/notizie/politica/politica_rss.xml", verified: true}
+  - {outlet: ansa, section: esteri,   url: "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml", verified: true}
+  - {outlet: ansa, section: cronaca,  url: "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml", verified: true}
+  - {outlet: ansa, section: scienza,  url: "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml"}
+  - {outlet: ansa, section: tecnologia, url: "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml"}
+  - {outlet: ansa, section: cultura,  url: "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml"}
+  - {outlet: ansa, section: sport,    url: "https://www.ansa.it/sito/notizie/sport/sport_rss.xml", verified: true}
+  - {outlet: ansa, section: roma,     url: "https://www.ansa.it/lazio/notizie/lazio_rss.xml", verified: true}
+  - {outlet: rainews,   url: "https://www.rainews.it/rss/tutti", verified: true}
+  - {outlet: agi,       section: cronaca, url: "https://www.agi.it/cronaca/rss", verified: true}
+  - {outlet: agi,       section: economia, url: "https://www.agi.it/economia/rss"}
+  - {outlet: agi,       section: politica, url: "https://www.agi.it/politica/rss"}
+  - {outlet: agi,       section: esteri,  url: "https://www.agi.it/estero/rss"}
+  - {outlet: adnkronos, url: "https://www.adnkronos.com/RSS_Ultimora.xml", verified: true}
+  - {outlet: skytg24,   url: "https://tg24.sky.it/rss/tg24.xml", verified: true}
+  - {outlet: ilpost,    url: "https://www.ilpost.it/feed/"}   # blocca alcuni accessi automatici
+  - {outlet: bbc,       section: esteri, url: "https://feeds.bbci.co.uk/news/world/rss.xml", verified: true}
+  - {outlet: ecb,       section: economia, url: "https://www.ecb.europa.eu/rss/press.html"}
+  - {outlet: repubblica, url: "https://www.repubblica.it/rss/homepage/rss2.0.xml", verified: true}
+  - {outlet: corriere,   url: "https://xml2.corriereobjects.it/rss/homepage.xml", verified: true}
+  - {outlet: sole24ore,  section: economia, url: "https://www.ilsole24ore.com/rss/italia.xml", verified: true}
+
+# Titoli "tick" di mercato: non diventano notizie, finiscono nel riquadro Mercati.
+market_ticks:
+  - "^borsa[: ]"
+  - "\\bspread\\b"
+  - "^(il |lo |l')?(petrolio|oro|euro|gas|prezzo del gas|future|futures)\\b.*\\b(rialzo|ribasso|calo|sale|scende|apre|chiude|risal|a \\d)"
+  - "^wall street (apre|chiude)"
+  - "^(i )?futures? su"
+
+# Contenuti di servizio da scartare.
+skip_patterns:
+  - "previsioni (del tempo|meteo)"
+  - "^oroscopo"
+  - "puntata del \\d"
+  - "fotorassegna"
+  - "prime pagine"
+  - "la sintesi della partita"
+  - "^tg\\d? "
+
+ai:
+  # Le schede le scrive l'attività pianificata su Claude (comandi show-draft / apply-texts).
+  # Se è presente ANTHROPIC_API_KEY si può usare anche l'API (a pagamento): di norma non serve.
+  model: claude-haiku-5-5
+  max_fulltext_chars: 6000
