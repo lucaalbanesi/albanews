@@ -147,12 +147,12 @@ def test_catchup_shows_important_stories_from_last_48h():
     assert catchup_for(evening, [evening, morning, old])[0]["from_edition"] == "mattino del 1/12"
 
 
-def test_page_has_identity_dialog_and_read_tracking(tmp_path, cfg):
+def test_page_tracks_reads_per_device_without_login(tmp_path, cfg):
     data, site = tmp_path / "data", tmp_path / "site"
     run("mattino", cfg, now=NOW, feeds=FEEDS, use_ai=False, fetch_pages=False, data_dir=data)
     run("sera", cfg, now=NOW + timedelta(hours=11), feeds=FEEDS, use_ai=False, fetch_pages=False, data_dir=data)
     html = build_site(cfg, data_dir=data, site_dir=site).read_text(encoding="utf-8")
-    assert "Chi sei?" in html and "albanews.read." in html and "+ Aggiungi" in html
+    assert "Chi sei?" not in html and '"albanews.read"' in html and "aggiungi il tuo nome" in html
     assert 'id="catchup"' in html and "Ti sei perso" in html
 
 

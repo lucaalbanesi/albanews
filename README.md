@@ -40,7 +40,7 @@ La pagina contiene solo le schede scritte da AlbaNews, brevi sommari dei feed, f
 ## App sul telefono
 
 La pagina è una PWA: si installa dalla schermata Home (Safari su iPhone, Chrome su Android) e l'ultima edizione resta leggibile senza rete.
-Alla prima apertura una guida in 4 schermate spiega l'uso e l'installazione, poi l'app chiede "Chi sei?".
+Alla prima apertura una guida in 4 schermate spiega l'uso e l'installazione. Nessun account: notizie lette e "Ti sei perso" sono legati al dispositivo; il nome è facoltativo.
 
 ## Da fare (fasi successive)
 
