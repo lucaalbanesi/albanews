@@ -122,7 +122,7 @@
     <div class="dateline">Martedì 1 dicembre 2026 · <b>edizione del mattino</b> · ore 14:33</div>
   </header>
   <div class="who" id="who" hidden>
-    <span>Ciao <b id="who-name"></b> · <button type="button" id="who-change">cambia</button></span>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
     <span id="who-count"></span>
   </div>
 
@@ -612,7 +612,7 @@
       <h2>Non perdi niente</h2>
       <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
       <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
-      <p class="hint">Ognuno ha il suo elenco: per questo, dopo la guida, AlbaNews ti chiede chi sei.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
     </div>
     <div class="step">
       <div class="ico">📲</div>
@@ -640,34 +640,40 @@
 
 <div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
   <div class="dialog">
-    <h2 id="who-title">Chi sei?</h2>
-    <p id="who-text">Serve per ricordare cosa hai già letto.</p>
-    <div id="who-choices"></div>
-    <button type="button" class="choice add" id="who-add">+ Aggiungi</button>
-    <form id="who-form" hidden>
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
       <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
       <button type="submit" class="choice">Salva</button>
     </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
   </div>
 </div>
 
 <script>
 (function () {
-  // Tutto resta sul dispositivo (localStorage). Ogni persona ha il suo elenco di notizie lette.
-  var DEFAULT_USERS = [];  // nessun nome predefinito: ognuno inserisce il suo, che resta salvato su questo dispositivo
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
   var mem = {};
   function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
   function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
 
-  var users = get("albanews.users", DEFAULT_USERS);
-  var me = get("albanews.me", null);
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
   var dialog = document.getElementById("who-dialog");
-  var choices = document.getElementById("who-choices");
   var form = document.getElementById("who-form");
   var input = document.getElementById("who-input");
 
-  function readKey() { return "albanews.read." + me.toLowerCase(); }
-  function readSet() { return get(readKey(), {}); }
+  function readSet() { return get(READ_KEY, {}); }
 
   function paint() {
     var read = readSet();
@@ -690,54 +696,32 @@
       box.style.display = pending ? "block" : "none";
     }
     document.getElementById("who").hidden = false;
-    document.getElementById("who-name").textContent = me;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
     document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
   }
 
-  function choose(name) {
-    me = name; set("albanews.me", me);
-    dialog.classList.remove("show");
-    paint();
-  }
-
   function openDialog() {
-    choices.innerHTML = "";
-    users.forEach(function (u) {
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "choice"; b.textContent = u;
-      b.onclick = function () { choose(u); };
-      choices.appendChild(b);
-    });
-    var empty = users.length === 0;
-    // primo accesso su questo dispositivo: direttamente il campo per il nome
-    form.hidden = !empty;
-    document.getElementById("who-add").hidden = empty;
-    document.getElementById("who-text").textContent = empty
-      ? "Inserisci il tuo nome: serve per ricordare cosa hai già letto su questo telefono."
-      : "Scegli il tuo nome oppure aggiungine uno nuovo.";
+    input.value = name || "";
     dialog.classList.add("show");
-    if (empty) input.focus();
+    input.focus();
   }
-
-  document.getElementById("who-add").onclick = function () { form.hidden = false; document.getElementById("who-add").hidden = true; input.focus(); };
   form.onsubmit = function (e) {
     e.preventDefault();
-    var name = input.value.trim().replace(/\s+/g, " ");
-    if (!name) return;
-    name = name.charAt(0).toUpperCase() + name.slice(1);
-    if (users.map(function (u) { return u.toLowerCase(); }).indexOf(name.toLowerCase()) < 0) {
-      users.push(name); set("albanews.users", users);
-    }
-    input.value = "";
-    choose(name);
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
   };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
   document.getElementById("who-change").onclick = openDialog;
 
   document.querySelectorAll(".story").forEach(function (c) {
     c.addEventListener("toggle", function () {
-      if (!c.open || !me) return;
+      if (!c.open) return;
       var read = readSet();
-      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(readKey(), read); }
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
       paint();
     });
   });
@@ -788,8 +772,8 @@
     navigator.serviceWorker.register("sw.js").catch(function () {});
   }
 
-  var start = function () { if (me) paint(); else openDialog(); };
-  if (!get("albanews.tour", 0)) openTour(start); else start();
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
 })();
 </script>
 </body>
