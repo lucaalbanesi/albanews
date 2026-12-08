@@ -1,0 +1,1985 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T05:47:09.434245+00:00",
+ "local_time": "06:47",
+ "top": [
+  "cffb63cc7c",
+  "d70547835e",
+  "352f79aae4",
+  "453fea4598",
+  "00cce63c29"
+ ],
+ "sections": {
+  "economia": [
+   "fb31c003ec",
+   "a4f829e930"
+  ],
+  "politica": [
+   "8fc818c7af"
+  ],
+  "esteri": [
+   "25a9389256",
+   "43e5ec54cd"
+  ],
+  "cronaca": [
+   "af1540351c",
+   "a34fd916b0"
+  ],
+  "scienza": [
+   "48983f774d"
+  ],
+  "tecnologia": [
+   "715e6997aa"
+  ],
+  "sport": [
+   "282d8ea659"
+  ]
+ },
+ "stories": [
+  {
+   "id": "cffb63cc7c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra al voto da mercoledì, scontro sul condono. Giorgetti: “Rialzo tassi non indolore”",
+     "summary": "Entra nel vivo l’esame della Legge di Bilancio 2027 . Da mercoledì 9 dicembre riprenderanno i lavori della Commissione Bilancio della Camera , mentre governo e relatori sono chiamati a depositare i propri emendamenti entro giovedì 10 . Tra le questioni ancora irrisolte figura il condono edilizio , sul quale il centrodestra è impegnato nella ricerca di un’intesa. Oggi, intanto, il ministro dell'Economia Giancarlo Giorgetti è stato ospite alla festa di Fratelli d’Italia, Atreju. Il titolare del dicastero di via XX Settembre, analizzando lo stato dell’economia del Paese e la situazione internazionale, ha detto che per paesi come l'Italia con un alto debito \"un aumento dei tassi di interesse non è indolore \", solo da quest'anno al prossimo vale \"14 miliardi in più, li pagheremo tutti\".",
+     "url": "https://tg24.sky.it/economia/2026/12/07/manovra-2027-voto-condono-sanita-caro-bollette",
+     "published": "2026-12-08T05:47:12.283622+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a24313fe8120aa99c1c500c89ffd0adfdfb10364/social-cards/skytg24/2026/10/28/original-15e7257b-dd3b-4e8c-b3fb-54d187684f2d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nEntra nel vivo l’esame della Legge di Bilancio 2027. Da mercoledì 9 dicembre riprenderanno i lavori della Commissione Bilancio della Camera, mentre governo e relatori sono chiamati a depositare i propri emendamenti entro giovedì 10. Tra le questioni ancora irrisolte figura il condono edilizio, sul quale il centrodestra è impegnato nella ricerca di un’intesa.\nOggi, intanto, il…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, Giorgetti: \"Costo energia temporale su economia\"",
+     "summary": "\"Il primo nuvolone che è diventato un acquazzone è il costo dell'energia per un Paese manifatturiero come il nostro\" e poi \"l'inflazione chiama politica monetaria restrittiva\" e il terzo è \"la bolla del tech\". Lo ha detto il ministro Giancarlo Giorgetti ad Atreju.",
+     "url": "https://tg24.sky.it/politica/video/2026/12/07/manovra-giorgetti-costo-energia-temporale-su-economia-1145997",
+     "published": "2026-12-08T05:47:12.283323+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2f08b46f403cd2571d0986ab0a7a8fc563a39f62/skytg24/it/politica/video/2026/12/07/1145997_1796670327179_thumb_494.0000001_1796674486868.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il primo nuvolone che è diventato un acquazzone è il costo dell'energia per un Paese manifatturiero come il nostro\" e poi \"l'inflazione chiama politica monetaria restrittiva\" e il terzo è \"la bolla del tech\". Lo ha detto il ministro Giancarlo Giorgetti ad Atreju."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Giorgetti: aumento dei tassi di interesse non è indolore\", gli italiani pagheranno \"14 miliardi in più\"",
+     "summary": "",
+     "url": "https://tg24.sky.it/economia/video/2026/12/07/giorgetti-aumento-dei-tassi-di-interesse-non-e-indolore-gli-italiani-pagheranno-14-miliardi-in-piu-1145980",
+     "published": "2026-12-08T05:47:12.283268+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d5d700e8c4db1abe2ed5e69e0a67f7881b2e91a7/skytg24/it/economia/video/2026/12/07/1145980_1796666154381_thumb_494.0000001_1796674542092.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Giorgetti: aumento dei tassi di interesse non è indolore\", gli italiani pagheranno \"14 miliardi in più\"\nEconomia"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, Fratoianni: E' Meloni il governo delle tasse",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/07/manovra-2027-fratoianni-e-meloni-il-governo-delle-tasse-1145966",
+     "published": "2026-12-08T05:47:12.283230+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6d7a4cfff8da77025520c16eb8421d7c0ce391d8/skytg24/it/politica/video/2026/12/07/1145966_1796663007348_thumb_494.0000001_1796674631091.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Giorgetti difende la manovra: \"Pesano inflazione, tassi di interesse e bolla IA\"",
+     "summary": "Il ministro dell'Economia parla ad Atreju, mercoledì riprende l'esame in Parlamento, il governo pronto a stralciare la norma spalmacrediti superbonus",
+     "url": "https://www.rainews.it/video/2026/12/giorgetti-difende-manovra-pesano-inflazione-tassi-interesse-bolla-ia-salsano-099bb074-5397-4c42-a51a-77e95ea42fd8.html",
+     "published": "2026-12-08T00:05:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica economica",
+      "sanità",
+      "pensioni",
+      "Condono edilizio",
+      "Atreju",
+      "Manovra",
+      "legge di bilancio",
+      "Italia",
+      "maggioranza",
+      "annalisa salsano",
+      "Governo",
+      "Giancarlo Giorgetti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/08/1796688416153_ranframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Bibi manovra nell’ombra: promesse e lusinghe per riprendersi Israele",
+     "summary": "Netanyahu, all’angolo, vuole convincere gli eletti nello schieramento avversario al cambio di casacca: “Ha chiamato la madre di uno di loro dicendogli di unirsi a lui”",
+     "url": "https://www.repubblica.it/esteri/2026/12/07/news/netanyahu_il_guastatore_ultimo_assalto_per_riprendersi_israele-425779275/",
+     "published": "2026-12-08T00:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Giorgetti: \"14 miliardi in più per gli italiani con l’aumento dei tassi\". Allarme su debito, energia e bolla tech",
+     "summary": "(Adnkronos) - Il ministro dell'economia ad Atreju: \"Per un paese con un debito pubblico alto un aumento dei tassi di interesse non è indolore\"",
+     "url": "https://www.adnkronos.com/economia/giorgetti-conti-pubblici-allarme-debito-energia-tech_4XiyvPHPwhXEwxNF4m6Rle",
+     "published": "2026-12-07T23:08:39+00:00",
+     "section": "economia",
+     "categories": [
+      "economia"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2240bd78e358-17c98c0a6594-1000/format/medium/giorgetti_ipa_3_.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "L’allarme di Giorgetti: “Con la bolla dell’IA rischiamo una crisi. Sul Superbonus paghiamo tutto”",
+     "summary": "Il ministro evoca lo spettro del 2008. “Con il rialzo dei tassi versiamo 14 miliardi in più di interessi”. Il messaggio ai partiti",
+     "url": "https://www.repubblica.it/economia/2026/12/07/news/bolla_ia_giorgetti_superbonus_debito-425779514/",
+     "published": "2026-12-07T20:45:07+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Giorgetti: 'Aumento tassi non è indolore, pagheremo già quest'anno 14 miliardi in più'",
+     "summary": "Intervento del ministro dell'Economia ad Atreju: 'Coraggioso lo stop al Superbonus, amputata una fonte seria di consenso'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_3e716bc9-46f5-4748-8ab8-6c7f11101176.html",
+     "published": "2026-12-07T18:05:39+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Giorgetti: «Il rialzo dei tassi costerà 14 miliardi in più. Coraggioso lo stop al Superbonus»",
+     "summary": "Due mesi dopo l’insediamento sono arrivati sul tavolo i rapporti della Ragioneria, e subito dopo è partita una telefonata a Giorgia Meloni: «Qua bisogna chiudere altrimenti è finita, non ci...",
+     "url": "https://www.ilsole24ore.com/art/giorgetti-rialzo-tassi-costera-14-miliardi-piu-stop-superbonus-coraggioso-AJ9TuleC",
+     "published": "2026-12-07T17:30:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/08/Immagini/Ritagli/93792bbe2507b70c7133da69cb0f25de-U51218862237sKH-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Giorgetti, aumento tassi non è indolore, pagheremo già quest'anno 14 miliardi in più",
+     "summary": "Coraggioso lo stop al Superbonus, amputata fonte seria di consenso",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html",
+     "published": "2026-12-07T17:21:50+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Giorgetti, costo dell'energia e dell' inflazione nuvoloni che sono diventati acquazzoni",
+     "summary": "Così il ministro dell'Economia ospite ad Atreju",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/giorgetti-costo-dellenergia-e-dell-inflazione-nuvoloni-che-sono-diventati-acquazzoni_3d5927d7-7f66-49aa-9ea2-ab6f84f3cc15.html",
+     "published": "2026-12-07T17:09:51+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La transizione energetica aumenta il rischio di blackout in Europa",
+     "summary": "Ma può essere mitigato alzando del 2% la spesa per la rete elettrica",
+     "url": "https://www.ansa.it/canale_scienza/notizie/energia/2026/12/07/la-transizione-energetica-aumenta-il-rischio-di-blackout-in-europa_6524c6e9-ddf0-4c67-a6e6-b8fcd1e20fea.html",
+     "published": "2026-12-07T16:29:20+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 6.8551,
+   "headline": "Giorgetti: aumento dei tassi di interesse non è indolore\", gli italiani pagheranno \"14 miliardi in più\"",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a24313fe8120aa99c1c500c89ffd0adfdfb10364/social-cards/skytg24/2026/10/28/original-15e7257b-dd3b-4e8c-b3fb-54d187684f2d.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "Adnkronos",
+    "ANSA",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "fb31c003ec",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Stellantis, riduzione personale nello stabilimento Mirafiori",
+     "summary": "Da gennaio 2027, le Carrozzerie dello Stabilimento Stellantis di Mirafiori, dove vengono prodotte la Fiat 500 ibrida e la 500 elettrica, ritorneranno a lavorare su un solo turno. Lo ha comunicato l’azienda ai sindacati, specificando inoltre che i 330 contratti interinali in scadenza a dicembre 2026 non saranno rinnovati",
+     "url": "https://tg24.sky.it/economia/video/2026/12/07/stellantis-riduzione-personale-stabilimento-mirafiori-1145874",
+     "published": "2026-12-08T05:47:12.284465+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bc2d4a59f7c1a866e3a15c066f455e3d4aaa9c6d/skytg24/it/economia/video/2026/12/07/1145874_1796647681289_thumb_494.0000001_1796652140128.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Da gennaio 2027, le Carrozzerie dello Stabilimento Stellantis di Mirafiori, dove vengono prodotte la Fiat 500 ibrida e la 500 elettrica, ritorneranno a lavorare su un solo turno. Lo ha comunicato l’azienda ai sindacati, specificando inoltre che i 330 contratti interinali in scadenza a dicembre 2026 non saranno rinnovati"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Mirafiori taglia la produzione, Stellantis non rinnova 330 giovani interinali",
+     "summary": "Si torna a un solo turno, cassa integrazione fino al 18 dicembre, stop ai contratti under 30 da gennaio. Moody's peggiora l'outlook, sindacati e opposizione accusano azienda e governo",
+     "url": "https://www.rainews.it/articoli/2026/12/mirafiori-taglia-la-produzione-stellantis-non-rinnova-330-giovani-interinali-f485f75d-77b2-4c19-a156-1ad223feb520.html",
+     "published": "2026-12-08T00:09:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Industria",
+      "rating",
+      "stellantis",
+      "turno",
+      "Fiat",
+      "Stabilimento",
+      "taglio contratti",
+      "outlook negativo",
+      "cassa integrazione",
+      "Mirafiori",
+      "Torino",
+      "Palazzo Chigi",
+      "Europa",
+      "Mirafiori",
+      "Antonio Filosa",
+      "stellantis",
+      "Adolfo Urso",
+      "Moody's",
+      "Luigi Paone"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/05/19/1779184684967_FCBFDA.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A partire da gennaio, lo stabilimento Stellantis di Mirafiori lavorerà su un solo turno. \nL'azienda ha comunicato che non confermerà i contratti di tutti i 330 lavoratori interinali under 30, assunti dieci mesi fa per la produzione della 500 elettrica e della 500 ibrida, mentre la cassa integrazione è stata prorogata fino al 18 dicembre.\nPer il gruppo si tratta di \"rimodulare la produzione alle…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Stellantis a Mirafiori taglia turni e interinali, gli operai: \"Lasciano a casa il futuro\"",
+     "summary": "Il gruppo comunica che da gennaio si torna a un solo turno nelle carrozzerie dove si produce la 500. Stop ai contratti di 330 giovani. La protesta dei sindacati",
+     "url": "https://www.rainews.it/video/2026/12/stellantis-mirafiori-taglia-turni-e-interinali-operai-lasciano-a-casa-il-futuro-castagneri-b56d9878-11c4-45e1-90df-7fec6db87eda.html",
+     "published": "2026-12-08T00:09:00+00:00",
+     "section": null,
+     "categories": [
+      "Industria",
+      "Metalmeccanici",
+      "turno",
+      "crisi",
+      "cassa integrazione",
+      "Italia",
+      "Torino",
+      "Mirafiori",
+      "Lorenza Castagneri",
+      "stellantis",
+      "sindacati",
+      "lavoratori",
+      "operai",
+      "CGIL"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/Castagneri_su_Stellantis.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Da gennaio nello stabilimento di Mirafiori, dove si producono la 500 elettrica e la 500 ibrida, si lavorerà su un solo turno. I contratti dei 330 lavoratori interinali, tutti under 30, non saranno confermati dopo dieci mesi. Stellantis, che nel frattempo ha prorogato fino al 18 dicembre la cassa integrazione, spiega di dover \"rimodulare la produzione alle esigenze di mercato\" e fa sapere di…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati",
+     "summary": "I sindacati, 'la notizia peggiore'. Alla Mercedes più ore di lavoro per non chiudere siti",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
+     "published": "2026-12-07T21:26:56+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Nuova frenata a Mirafiori: 330 contratti non rinnovati, la protesta dei sindacati",
+     "summary": "L'azienda motiva la scelta con la debolezza del mercato e la gestione dei componenti. Insorgono Fim, Fiom e Uilm: \"Silenzio imbarazzante delle istituzioni\"",
+     "url": "https://www.rainews.it/video/2026/12/nuova-frenata-a-mirafiori-330-contratti-non-rinnovati-la-protesta-dei-sindacati-406e11cd-0745-46a2-a426-0b3a0f5e963f.html",
+     "published": "2026-12-07T20:16:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Lavoro",
+      "Mirafiori",
+      "Torino",
+      "FIOM",
+      "stellantis"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796667630529_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Accordo Mercedes-sindacati, più ore lavoro per non chiudere stabilimenti",
+     "summary": "Intesa con IG Metall e Südwestmetall, senza retribuzione aggiuntiva",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/accordo-mercedes-sindacati-piu-ore-lavoro-per-non-chiudere-stabilimenti_34cb8e0b-45d4-4cae-bdf0-06aba8ccd765.html",
+     "published": "2026-12-07T19:38:19+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 3.6877,
+   "headline": "Mirafiori taglia la produzione, Stellantis non rinnova 330 giovani interinali",
+   "teaser": "Si torna a un solo turno, cassa integrazione fino al 18 dicembre, stop ai contratti under 30 da gennaio. Moody's peggiora l'outlook, sindacati e opposizione accusano azienda e governo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/bc2d4a59f7c1a866e3a15c066f455e3d4aaa9c6d/skytg24/it/economia/video/2026/12/07/1145874_1796647681289_thumb_494.0000001_1796652140128.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "a4f829e930",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bce, de Cos: \"Pronto ad agire per stabilità dei prezzi\"",
+     "summary": "\"Sono pronto ad agire con decisione per la stabilità dei prezzi e difenderò l'indipendenza della Bce\". Così lo spagnolo Pablo Hernandez de Cos, candidato alla presidenza della Banca Centrale Europea in audizione alla commissione Affari economici e monetari dell'Eurocamera",
+     "url": "https://tg24.sky.it/economia/video/2026/12/07/bce-de-cos-1145934",
+     "published": "2026-12-08T05:47:12.284167+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/90b684d38a1aed5fcd8c66d3becf89ad27cfd3ef/skytg24/it/economia/video/2026/12/07/1145934_1796657218857_thumb_494.0000001_1796657426633.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Sono pronto ad agire con decisione per la stabilità dei prezzi e difenderò l'indipendenza della Bce\". Così lo spagnolo Pablo Hernandez de Cos, candidato alla presidenza della Banca Centrale Europea in audizione alla commissione Affari economici e monetari dell'Eurocamera"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "De Cos: 'Difenderò l'indipendenza della Bce, pronto ad agire sui prezzi'",
+     "summary": "La prima volta al Pe del futuro presidente: 'Condivido la linea sui tassi'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/de-cos-pronto-ad-agire-per-la-stabilita-dei-prezzi_2fe3930e-4dc8-4d25-807a-a8dbdc0783dd.html",
+     "published": "2026-12-07T18:40:13+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2016/7/21/dca536699ecd4f8a04ed6e6648729a26.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Difendere l'indipendenza della Bce, mantenere la barra dritta sulla stabilità dei prezzi ed esser pronti ad agire con decisione quando le circostanze lo richiedono. Alla sua prima audizione all'Eurocamera da presidente designato dell'Eurotower, Pablo Hernandez de Cos traccia le coordinate del futuro mandato, nel segno della continuità con Christine Lagarde sul fronte della politica monetaria, ma…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "De Cos: “L'Europa deve attrarre capitali e finanziare beni comuni”",
+     "summary": "Il presidente designato della Bce difende la linea di aumento dei tassi e sostiene il finanziamento comune dei beni pubblici europei",
+     "url": "https://www.rainews.it/articoli/2026/12/de-cos-leuropa-deve-attrarre-capitali-e-finanziare-beni-comuni-d3ecaff0-4e4a-4874-a171-2e06c9f1bb13.html",
+     "published": "2026-12-07T16:39:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia e finanza",
+      "Bce",
+      "Parlamento Europeo",
+      "rialzo tassi d'interesse",
+      "risparmio",
+      "debito comune",
+      "Pablo Hernández de Cos"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/26/1795705242738_rainewsbcbeecacdedfa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'Europa non ha un problema di risparmio, ma di capacità di trasformarlo in investimenti. Una parte consistente dei capitali accumulati dai cittadini e dagli investitori europei finisce infatti per finanziare altre economie, soprattutto quella statunitense. Il motivo, secondo Pablo Hernández de Cos, presidente designato della Banca centrale europea, è che gli investitori ritengono di poter…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "De Cos, 'condivido pienamente l'approccio sui rialzi dei tassi Bce'",
+     "summary": "'Con shock persistenti la risposta ottimale è una stretta monetaria'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/de-cos-condivido-pienamente-lapproccio-sui-rialzi-dei-tassi-bce_45387785-d5fe-4448-812f-2aa84eb76d95.html",
+     "published": "2026-12-07T15:07:27+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 3.6,
+   "headline": "Bce, de Cos: \"Pronto ad agire per stabilità dei prezzi\"",
+   "teaser": "\"Sono pronto ad agire con decisione per la stabilità dei prezzi e difenderò l'indipendenza della Bce\". Così lo spagnolo Pablo Hernandez de Cos, candidato alla presidenza della Banca Centrale Europea in audizione alla commissione Affari economici e monetari dell'Eurocamera",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/90b684d38a1aed5fcd8c66d3becf89ad27cfd3ef/skytg24/it/economia/video/2026/12/07/1145934_1796657218857_thumb_494.0000001_1796657426633.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "352f79aae4",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Timeline, ad Atreju Le Pen divide il centrodestra",
+     "summary": "Asse Meloni-Le Pen ad Atreju. \"Cambieremo la storia dell'Europa\" - dice la leader di Rassemblement National. Tajani si smarca: \"Non è la mia candidata, se vince, Unione a rischio\". A Timeline ne abbiamo parlato con Roberto Sommella, Direttore MF-Milano Finanza e Aldo Torchiaro, direttore Il Riformista",
+     "url": "https://tg24.sky.it/politica/video/2026/12/07/timeline-atreju-le-pen-divide-il-centrodestra-1145931",
+     "published": "2026-12-08T05:47:12.284136+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6cc781ad880e526c36914c526c38bc9cbc6117c4/skytg24/it/politica/video/2026/12/07/1145931_1796657889134_thumb_494.0000001_1796658304772.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Asse Meloni-Le Pen ad Atreju. \"Cambieremo la storia dell'Europa\" - dice la leader di Rassemblement National. Tajani si smarca: \"Non è la mia candidata, se vince, Unione a rischio\". A Timeline ne abbiamo parlato con Roberto Sommella, Direttore MF-Milano Finanza e Aldo Torchiaro, direttore Il Riformista"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Timeline, il nuovo governo di Eisenkot in Israele",
+     "summary": "Israele, Eisenkot annuncia la formazione del nuovo governo di emergenza e minoranza. Fuori Netanyahu, si tratta ancora con gli ultraortodossi. Nei prossimi giorni il voto alla Knesset. A Timeline ne abbiamo parlato con l'Ambasciatore Ettore Sequi, Direttore Atlante geopolitico Treccani, e con Lucio Caracciolo, Direttore Limes",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/timeline-israele-nuovo-governo-eisenkot-1145935",
+     "published": "2026-12-08T05:47:12.284091+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/df1a1ac8e34614ea7e1f5e95a37d683d1cc44951/skytg24/it/mondo/video/2026/12/07/1145935_1796657873751_thumb_494.0000001_1796658565151.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Israele, Eisenkot annuncia la formazione del nuovo governo di emergenza e minoranza. Fuori Netanyahu, si tratta ancora con gli ultraortodossi. Nei prossimi giorni il voto alla Knesset. A Timeline ne abbiamo parlato con l'Ambasciatore Ettore Sequi, Direttore Atlante geopolitico Treccani, e con Lucio Caracciolo, Direttore Limes"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Atreju, incontro Meloni-Le Pen: cosa potrebbe cambiare per l'UE? Sky Cube 7/12",
+     "summary": "Ad Atreju, Marine Le Pen e Giorgia Meloni hanno rilanciato l’idea di un nuovo asse di destra per cambiare l’Europa. All’indomani della kermesse di Fratelli d’Italia, però, il ministro degli Esteri Antonio Tajani frena: “Se Le Pen vincesse le elezioni, sarei preoccupato per la tenuta dell’Ue”. Cosa rimane dopo Atreju? E in quale direzione si sta muovendo la politica europea? Ne parlano nello Sky Cube Stefania Pinna, con Massimo Leoni, della nostra redazione politica, e Renato Coen, corrispondente da Bruxelles",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/atreju-le-pen-meloni-incontro-1145948",
+     "published": "2026-12-08T05:47:12.283799+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/22350ae5016d24d5d183a2a1469c0a0a24e12931/skytg24/it/mondo/video/2026/12/07/1145948_1796661558899_thumb_494_1796661927510.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ad Atreju, Marine Le Pen e Giorgia Meloni hanno rilanciato l’idea di un nuovo asse di destra per cambiare l’Europa. All’indomani della kermesse di Fratelli d’Italia, però, il ministro degli Esteri Antonio Tajani frena: “Se Le Pen vincesse le elezioni, sarei preoccupato per la tenuta dell’Ue”. Cosa rimane dopo Atreju? E in quale direzione si sta muovendo la politica europea? Ne parlano nello Sky…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Meloni ignora Tajani: asse con Le Pen su clima e migranti",
+     "summary": "Sul Green deal intende consolidare una minoranza di blocco per influenzare von der Leyen",
+     "url": "https://www.repubblica.it/politica/2026/12/08/news/meloni_ignora_tajani_le_pen_clima_migranti-425779453/",
+     "published": "2026-12-08T00:00:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Atreju, Darnis: \"Meloni-Le Pen? L'arco mediterraneo non sarà mai progetto concreto, Italia e Spagna più vicine\"",
+     "summary": "(Adnkronos) - Dopo il discorso della leader del Rassemblement National, Marine Le Pen, il professore analizza il futuro dell’alleanza latina proposta dalla francese sul palco di Atreju",
+     "url": "https://www.adnkronos.com/internazionale/esteri/meloni-le-pen-analista-atreju_6soUqpjWYaaukKqZwX73DD",
+     "published": "2026-12-07T16:25:42+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22402d5db94b-ca173c569397-1000/format/medium/meloni_lepen_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Marine Le Pen spacca centrodestra. Tajani: Ue a rischio",
+     "summary": "Sta provocando profonde fibrillazioni nella coalizione di governo la proposta di Marine Le Pen di un rinascimento europeo che passi da una profonda inclinazione a destra del piano politico a Bruxelles. Per Antonio Tajani, se la leader del Rassemblent National dovesse vincere in Francia, a rischio sarebbe la tenuta stessa dell'Europa",
+     "url": "https://tg24.sky.it/politica/video/2026/12/07/marine-le-pen-spacca-il-centrodestra-tajani-se-vince-lei-a-rischio-leuropa-1146000",
+     "published": "2026-12-08T05:47:12.283341+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/adc2596496f213bda1acb17d1fab621108e2a929/skytg24/it/politica/video/2026/12/07/1146000_1796671313007_thumb_494.0000001_1796674466306.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Marine Le Pen divide il centrodestra in Italia",
+     "summary": "Tajani paventa rischi per la tenuta Ue. Salvini vede una nuova maggioranza a Bruxelles",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/marine-le-pen-divide-il-centrodestra-in-italia_e21fd89c-ac80-47d6-b7b1-e245460a970a.html",
+     "published": "2026-12-07T22:25:39+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Le Pen spacca la maggioranza, Tajani: “Se vince lei è a rischio la tenuta dell'Europa\"",
+     "summary": "Dopo la passerella sovranista ad Atreju, Tajani contro Meloni e Salvini: “Non ci si può alleare con l'estrema destra nel Parlamento europeo”",
+     "url": "https://www.rainews.it/articoli/2026/12/marine-le-pen-ad-atreju-il-freno-di-tajani-se-vince-lei-e-a-rischio-la-tenuta-delleuropa-11b2c7d3-d6f7-4591-93e7-03e29c103901.html",
+     "published": "2026-12-07T16:17:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "destre europee",
+      "Germania",
+      "Italia",
+      "Spagna",
+      "Atreju",
+      "Francia",
+      "Europa",
+      "Abascal",
+      "Marine Le Pen",
+      "Giorgia Meloni"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/28/1795845912745_rainewsaafffabdabebfa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "\"Preoccupazione per l'Ue se vince Marine Le Pen\", Tajani avverte gli alleati",
+     "summary": "AGI – Il giorno dopo l’ abbraccio di Atreju tra Giorgia Meloni (in veste di leader di Fratelli d’Italia ) e Marine Le Pen di Rassemblement National , uno dei principali alleati di governo, Antonio Tajani , leader di Forza Italia , lancia un allarme in chiave europea: \"Se vince Marine Le Pen in Francia la preoccupazione è per la tenuta dell' Europa \", ha dichiarato il ministro degli Esteri e vicepremier intervistato ad Agorà su Rai3 . \"Noi senza Europa non andiamo da nessuna parte\", ha detto il titolare della Farnesina , \"la grandeur della Francia ? Napoleone non c'è più\". Tajani ha poi precisato che \" Le Pen non è il mio candidato ma certo rispettiamo la scelta del popolo\". Ciononostante, ha aggiunto, è “un errore” la proposta della candidata di Rassemblement National alle presidenziali francesi di un'alleanza tra Italia , Francia e Spagna per cambiare gli equilibri politici dell' Unione europea . Perché Tajani critica l'alleanza tra Italia Francia e Spagna \"Credo che sia un errore organizzare una coalizione contro la Germania – ha detto il titolare della Farnesina - la Germania è un Paese amico, è il primo Paese industriale dell' Unione europea , noi siamo il secondo. Non è che dobbiamo fare la guerra alla Germania per far comandare la Francia \". \"Serve un' Europa equilibrata, dove Italia , Francia , Germania , Polonia e Spagna possano, essendo grandi Paesi, dare un contributo costruttivo\", ha proseguito Tajani, \"ma fare la guerra alla Germania per sostituirla con la Francia non ha veramente alcun senso. Questa è l' Europa che non mi piace\". Qual è la visione europea di Forza Italia \"Noi di Forza Italia , del Partito popolare europeo , crediamo in un' Europa federale , dove tutti i Paesi sono parte di una strategia complessiva, non nazionalismi che si combattono l'uno con l'altro. È una visione diversa dell' Europa \", ha concluso il ministro sottolineando che in Europa , crede \"sempre che si debba dar vita ad una coalizione composta da Popolari , Liberali e Conservatori \". \"Io - ha sottolineato Tajani - i socialisti li ho sconfitti quando mi sono candidato a presidente del Parlamento europeo con questa coalizione di Popolari , liberali e conservatori . Certamente non si possono fare alleanze con l' estrema destra dentro il Parlamento europeo . Poi è ovvio che noi rispettiamo sempre il verdetto del popolo\".",
+     "url": "https://www.agi.it/politica/news/2026-12-07/tajani-le-pen-ue-40332767/",
+     "published": "2026-12-07T10:08:36+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 6.6755,
+   "headline": "Marine Le Pen spacca centrodestra. Tajani: Ue a rischio",
+   "teaser": "Sta provocando profonde fibrillazioni nella coalizione di governo la proposta di Marine Le Pen di un rinascimento europeo che passi da una profonda inclinazione a destra del piano politico a Bruxelles. Per Antonio Tajani, se la leader del Rassemblent National dovesse vincere in Francia, a rischio sarebbe la tenuta stessa dell'Europa",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/6cc781ad880e526c36914c526c38bc9cbc6117c4/skytg24/it/politica/video/2026/12/07/1145931_1796657889134_thumb_494.0000001_1796658304772.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "Adnkronos",
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  },
+  {
+   "id": "8fc818c7af",
+   "articles": [
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Conte: “Sulle primarie a Milano ci andrei cauto”",
+     "summary": "Il leader 5S: “Faremo quelle per Palazzo Chigi, Schlein ci tiene. Di Battista lo stimo”",
+     "url": "https://www.repubblica.it/politica/2026/12/07/news/giuseppe_conte_primarie_milano_cauto-425779630/",
+     "published": "2026-12-07T21:42:49+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Conte, 'ci andrei cauto con le primarie a Milano'",
+     "summary": "'Pensiamo a come individuare un sindaco che sia garante di tutti'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/conte-ci-andrei-cauto-con-le-primarie-a-milano_292c362a-e64c-4c56-bdad-bc5af7788f88.html",
+     "published": "2026-12-07T21:03:58+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/a547995fa120d5c3d1778e74e0302a15.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sulle primarie a Milano \"io ci\nandrei cauto, visto che lo stiamo passando anche a livello\nnazionale e vedete che, nonostante il Pd abbia una tradizione\ncon le primarie, poi stanno emergendo dei dubbi anche in alcuni\nsettori del Pd\": così il leader del M5s Giuseppe Conte a\nTelelombardia. Qualche giorno fa, la segretaria del Pd Elly\nSchlein aveva sottolineato che le primarie in città 'si\nfaranno'.\n…"
+    }
+   ],
+   "section": "politica",
+   "score": 2.0103,
+   "headline": "Conte, 'ci andrei cauto con le primarie a Milano'",
+   "teaser": "'Pensiamo a come individuare un sindaco che sia garante di tutti'",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/a547995fa120d5c3d1778e74e0302a15.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "00cce63c29",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Mattarella ad Amman: \"Pieno sostegno a corti internazionali\"",
+     "summary": "Ad Amman, per partecipare alla conferenza sull'umanità in guerra il capo dello Stato Mattarella invoca sanzioni contro chi non rispetta il diritto internazionale e ribadisce il pieno sostegno alle corti internazionali",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/mattarella-sostegno-a-corti-internazionali-1145882",
+     "published": "2026-12-08T05:47:12.284512+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/394b1c5e6dc5cce33f63f7fb3158feb4b20807fd/skytg24/it/mondo/video/2026/12/07/1145882_1796649811254_thumb_494.0000001_1796652138645.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ad Amman, per partecipare alla conferenza sull'umanità in guerra il capo dello Stato Mattarella invoca sanzioni contro chi non rispetta il diritto internazionale e ribadisce il pieno sostegno alle corti internazionali"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Mattarella ad Amman: \"A Gaza e in Ucraina aggrediti popoli\"",
+     "summary": "Ad Amman, per partecipare alla conferenza di alto livello sul diritto internazionale umanitario sull'umanità in guerra, il capo dello Stato Mattarella dice: a Gaza come in Ucraina non si aggrediscono eserciti ma popoli",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/mattarella-gaza-ucraina-aggrediti-popoli-1145883",
+     "published": "2026-12-08T05:47:12.284446+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/92a5811ec0ed816dee93a0efbf5c2f5ae3ec49d0/skytg24/it/mondo/video/2026/12/07/1145883_1796649851604_thumb_494.0000001_1796652150233.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ad Amman, per partecipare alla conferenza di alto livello sul diritto internazionale umanitario sull'umanità in guerra, il capo dello Stato Mattarella dice: a Gaza come in Ucraina non si aggrediscono eserciti ma popoli"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'",
+     "summary": "Conferenza 'Humanit in war'. Anche il papa interviene: 'Tutti fratelli sia la regola'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
+     "published": "2026-12-07T22:20:37+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/273ab0613f40199ed17af08c197cb0d2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Civili colpiti nelle case, passanti attaccati dai droni nelle strade, ospedali e ambulanze bombardati, chiese in fiamme e giornalisti ridotti al silenzio per nascondere le \"nefandezze\" delle guerre: si sta superando pericolosamente \"la linea rossa\". Rompere la censura su tutto ciò, non arrendersi all'idea che un \"nuovo ordine mondiale\" gestito da poche superpotenze agisca nell'impunità: ecco il…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Mattarella in Giordania: \"Il nostro dovere è riaffermare il diritto internazionale\"",
+     "summary": "AGI – Il rispetto del diritto internazionale umanitario non è una scelta, ma \"un dovere\". E le violazioni commesse nei teatri di guerra \"devono essere sanzionate, con piena autorevolezza delle corti internazionali \". È il messaggio lanciato dalla sponda giordana del Mar Morto , dal presidente della Repubblica Sergio Mattarella durante la conferenza di alto livello \"Humanity in War\", organizzata su iniziativa di re Abdullah II e che ha riunito i Paesi impegnati in un percorso internazionale per rafforzare il rispetto del diritto umanitario . Un richiamo, quello del Capo dello Stato, che guarda innanzitutto ai conflitti in Ucraina e a Gaza , dove le conseguenze delle violazioni del diritto umanitario ricadono direttamente sulle popolazioni civili. \"Dalla feroce aggressione all' Ucraina all'intollerabile dramma che si sta consumando a Gaza , al devastante conflitto in Sudan , le attuali violazioni del diritto internazionale umanitario vanno oltre lo scontro tra forze armate: aggrediscono i popoli\", ha scandito Mattarella . \"Attentano alle infrastrutture civili, mirano ai beni di prima necessità, sottraggono le risorse di sopravvivenza\". Perché Mattarella chiede il rispetto del diritto internazionale umanitario Da qui la necessità di riaffermare immediatamente l'obbligo di applicare le norme che regolano la condotta delle guerre e tutelano chi non vi prende parte. \"La nostra presenza qui risponde all'urgenza di ribadire l'impegno nei confronti del diritto internazionale umanitario e il nostro dovere di applicarlo in conformità con la sua finalità e con buona fede\", ha sottolineato. Il Presidente della Repubblica ha insistito in particolare sul ruolo della giustizia internazionale . La partecipazione così ampia alla conferenza (133 Paesi), ha osservato, testimonia quanto il rispetto del diritto umanitario rappresenti un'\"imprescindibile misura di civiltà\". Ma alla denuncia delle violazioni deve seguire la possibilità di sanzionarle. Da qui l'appello a riaffermare \"pieno sostegno\" alle corti internazionali , alle quali deve essere garantita \"piena autorevolezza\". Qual è il ruolo delle corti internazionali nei conflitti Un passaggio centrale dell'intervento, nel quale il Capo dello Stato ha richiamato la necessità di non lasciare senza conseguenze le violazioni delle regole che proteggono i civili, compresi i giornalisti . Per Mattarella , infatti, gli attacchi contro i media impediscono \"la testimonianza delle nefandezze\", ostacolando la possibilità di documentare quanto avviene nei conflitti. Come già fatto nel corso del ventesimo summit dei premi Nobel per la pace , l'inquilino del Colle ha poi acceso un faro sull'impatto delle nuove tecnologie sulla conduzione delle guerre. \"Le nuove tecnologie alzano il pericolo di ulteriore disumanità dei conflitti, sottraendo responsabilità alla ragione e alla coscienza\", ha avvertito, richiamando indirettamente la necessità che anche l'innovazione tecnologica rimanga sottoposta a principi, più volte ribaditi, di responsabilità e umanità. Perché Mattarella richiama la battaglia di Solferino Promotrice della conferenza in Giordania è stata anche la Croce Rossa Internazionale , e proprio per questo non è casuale che Mattarella abbia scelto di aprire e chiudere il suo intervento richiamando le origini della moderna azione umanitaria, tornando alla battaglia di Solferino del 24 giugno 1859, quando la sorte dei feriti spinse il filantropo svizzero Henry Dunant a promuovere il principio secondo cui ogni persona deve essere soccorsa in quanto essere umano, senza distinzioni di nazionalità. Un'intuizione che contribuì proprio alla nascita della Croce Rossa . Mattarella ha ricordato in particolare le donne di Castiglione delle Stiviere , che prestarono assistenza ai feriti senza distinzione tra le parti in conflitto. \"L'umanità delle donne di un piccolo centro italiano che, nella battaglia del 1859, prestarono soccorso alle vittime senza distinzione di nazione, suona nella sua attualità: 'Tutti fratelli'. Sia questa oggi la nostra regola\", ha concluso il Capo dello Stato. Cosa hanno detto Abu Mazen e il papa alla conferenza Alla conferenza, sono intervenuti anche il presidente dell' Autorità nazionale palestinese , Abu Mazen , che ha denunciato la situazione del suo popolo, \"davanti a una guerra di sterminio\", accusando Israele di \"violare il diritto internazionale\" e chiedendo sanzioni nei confronti dello Stato ebraico, e il cardinale Pietro Parolin , segretario di Stato Vaticano, che ha dato lettura del messaggio del papa: \"Troppo spesso siamo costretti ad assistere alla violazione della dignità umana in nome di presunte esigenze militari o politiche. È con il cuore colmo di dolore che osserviamo i conflitti colpire la popolazione civile: famiglie, bambini e anziani. Persone che non hanno alcun ruolo nella guerra pagano il prezzo più alto\". ( Articolo aggiornato alle ore 13:55 )",
+     "url": "https://www.agi.it/politica/news/2026-12-07/mattarella-giordania-diritto-internazionale-40333910/",
+     "published": "2026-12-07T12:55:45+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/07/121912431-11779760-4e9f-4f0c-98a9-c60beb68938d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Mattarella: tra Gaza e Ucraina ormai si aggrediscono i popoli",
+     "summary": "«Dalla feroce aggressione all’ Ucraina all’intollerabile dramma che si sta consumando a Gaza , al devastante conflitto in Sudan , le attuali violazioni del Diritto internazionale umanitario vanno oltre...",
+     "url": "https://www.ilsole24ore.com/art/mattarella-gaza-e-ucraina-ormai-si-aggrediscono-popoli-AJRvfLeC",
+     "published": "2026-12-07T10:51:19+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/08/Immagini/Ritagli/mxczh99sb390sw6sbpr(1)-U45453837322oZL-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mattarella, tra Gaza, Ucraina e Sudan ormai si aggrediscono i popoli",
+     "summary": "Servono sanzioni, sostegno a Corti internazionali. Attaccano media per coprire nefandezze",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-ucraina-e-sudan-ormai-si-aggrediscono-i-popoli_a958ee96-c3cf-4008-bbd8-f4799aa1e801.html",
+     "published": "2026-12-07T10:28:13+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Mattarella e Parolin a conferenza \"On Humanity in war\"",
+     "summary": "Il capo dello Stato Mattarella ad Amman per la conferenza per rilanciare il diritto umanitario nei conflitti, avverte: certe guerre non sono fra eserciti, aggrediscono popoli. Le violazioni del diritto internazionale meritano sanzioni. Presente anche il cardinale Parolin che porta un messaggio del Papa",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/amman-mattarella-parolin-1145880",
+     "published": "2026-12-08T05:47:12.284497+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9a8e1dfb9a6340a4cbb3bbc6a3a1195a199244a8/skytg24/it/mondo/video/2026/12/07/1145880_1796649755575_thumb_494.0000001_1796652140604.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.7211,
+   "headline": "Mattarella ad Amman: \"A Gaza e in Ucraina aggrediti popoli\"",
+   "teaser": "Ad Amman, per partecipare alla conferenza di alto livello sul diritto internazionale umanitario sull'umanità in guerra, il capo dello Stato Mattarella dice: a Gaza come in Ucraina non si aggrediscono eserciti ma popoli",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/394b1c5e6dc5cce33f63f7fb3158feb4b20807fd/skytg24/it/mondo/video/2026/12/07/1145882_1796649811254_thumb_494.0000001_1796652138645.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "25a9389256",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Usa, Trump: \"Se i democratici causano shutdown, ritireremo le truppe dall'Europa\"",
+     "summary": "Il presidente americano avverte che, in caso di shutdown, gli Stati Uniti saranno costretti \"a ritirare le truppe dall'Asia, dall'Europa (inclusi l'Ucraina e la Nato), dall'Africa e da altre parti del mondo\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/07/usa-trump-shutdown-ritrito-truppe-europa",
+     "published": "2026-12-08T05:47:12.283395+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b5cee2d761d52b8a8ba130bb6790fcf239f3b3a9/skytg24/it/mondo/2026/10/08/trump-accounts-cosa-sono/trump_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Donald Trump attacca i democratici e minaccia: \"Se dovessero causare uno shutdown, saremo costretti a ritirare le nostre truppe dall'Asia, dall'Europa (inclusi l'Ucraina e la Nato), dall'Africa e da altre parti del mondo\". Dal suo social, Truth, il presidente americano ha poi sottolineato che in caso di shutdown - ossia il blocco delle attività federali - \"non saremo più in grado di fornire alcun…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Trump minaccia ritiro truppe da Asia, Africa e Europa",
+     "summary": "Gli Stati Uniti rischiano lo shutdown, il blocco delle attività federali non essenziali che scatta se il Congresso non raggiunge un accordo sui finanziamenti. Frustrato, il Presidente Trump minaccia i democratici tirando in ballo anche l'Europa...",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/08/trump-minaccia-ritiro-truppe-da-asia-africa-e-europa-1146015",
+     "published": "2026-12-08T05:47:12.282964+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/dab524555f5ab91e09b68d20cdcd79e96400272d/skytg24/it/mondo/video/2026/12/08/1146015_1796682927498_thumb_494.0000001_1796684568165.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Gli Stati Uniti rischiano lo shutdown, il blocco delle attività federali non essenziali che scatta se il Congresso non raggiunge un accordo sui finanziamenti. Frustrato, il Presidente Trump minaccia i democratici tirando in ballo anche l'Europa..."
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "'Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown'",
+     "summary": "Wsj: l'amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html",
+     "published": "2026-12-08T05:29:15+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/10/17/6e93328f4750c2e517714a08c4b2802e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il segretario alla Difesa\namericano Pete Hegseth prepara lo stop al sostegno all'Ucraina e\nil ritiro di migliaia di soldati Usa dall'Europa se il Congresso\nnon raggiungerà un accordo sulla spesa pubblica: è quanto emerge\nda una bozza visionata dal Wall Street Journal, nell'ambito\ndella mossa dell'amministrazione Trump per aumentare la\npressione su Capitol Hill affinché trovi l'intesa sul…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Usa, Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown",
+     "summary": "Wsj, amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio",
+     "url": "https://www.rainews.it/articoli/2026/12/usa-hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown-washington-9c9449aa-f50e-46b4-a6f1-8cc85f8652fc.html",
+     "published": "2026-12-08T04:31:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Guerra in Ucraina",
+      "USA",
+      "Hegseth"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/06/06/1780765382256_large.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il ricatto di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo",
+     "summary": "La minaccia del presidente usa per evitare che l’opposizione gli neghi i finanziamenti",
+     "url": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/",
+     "published": "2026-12-07T19:26:24+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6483,
+   "headline": "Usa, Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown",
+   "teaser": "Wsj, amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b5cee2d761d52b8a8ba130bb6790fcf239f3b3a9/skytg24/it/mondo/2026/10/08/trump-accounts-cosa-sono/trump_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "43e5ec54cd",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Zelensky e Burnham giocano a ping pong a Downing Street",
+     "summary": "Durante il loro incontro a Londra, il presidente ucraino Volodymyr Zelensky e il primo ministro britannico Andy Burnham hanno giocato a ping pong con alcune persone che utilizzano protesi per gli arti superiori. Le protesi sono progettate e realizzate nel Regno Unito dalla startup Koalaa, uno dei principali fornitori dei centri di riabilitazione in Ucraina.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/zelensky-burnham-ping-pong-londra-persone-protesi-1145942",
+     "published": "2026-12-08T05:47:12.284058+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3954044358a79f3ab661daf09ae79c9b8308c34a/skytg24/it/mondo/video/2026/12/07/1145942_1796658775828_thumb_494.0000001_1796658906178.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Durante il loro incontro a Londra, il presidente ucraino Volodymyr Zelensky e il primo ministro britannico Andy Burnham hanno giocato a ping pong con alcune persone che utilizzano protesi per gli arti superiori. Le protesi sono progettate e realizzate nel Regno Unito dalla startup Koalaa, uno dei principali fornitori dei centri di riabilitazione in Ucraina."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Zelensky incontra Burnham a Downing Street",
+     "summary": "Il primo ministro britannico Andy Burnham ha accolto il presidente ucraino Volodymyr Zelensky a Downing Street, a Londra. Zelensky, nella capitale britannica per una riunione parlamentare sulla Crimea, ha sollecitato i partner occidentali a fornire ulteriori sistemi di difesa aerea per proteggere la popolazione dagli attacchi russi. In un'intervista al Telegraph ha inoltre messo in guardia il Regno Unito dal rischio di nuovi attacchi ibridi di Mosca.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/incontro-zelensky-burnham-londra-1145945",
+     "published": "2026-12-08T05:47:12.283926+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/24822fd637408845891316689cc4dcb195a463d1/skytg24/it/mondo/video/2026/12/07/1145945_1796659223411_thumb_494.0000001_1796659635118.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il primo ministro britannico Andy Burnham ha accolto il presidente ucraino Volodymyr Zelensky a Downing Street, a Londra. Zelensky, nella capitale britannica per una riunione parlamentare sulla Crimea, ha sollecitato i partner occidentali a fornire ulteriori sistemi di difesa aerea per proteggere la popolazione dagli attacchi russi. In un'intervista al Telegraph ha inoltre messo in guardia il…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Zelensky: la City rischia attacchi, colpiremo flotta russa",
+     "summary": "Ad una settimana dal G20 di Miami, vertice al quale non è stato invitato - come da lui stesso confermato - Zelensky è in visita a Londra\" La Gran Bretagna potrebbe essere bersaglio di massicci attacchi ibridi russi, soprattutto al suo sistema finanziario\" è l'allarme lanciato dal presidente ucraino...",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/07/zelensky-la-city-rischia-attacchi-colpiremo-flotta-russa-1145961",
+     "published": "2026-12-08T05:47:12.283188+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ec0191b5155c249b3cf6486f59fb21f65411a7ac/skytg24/it/mondo/video/2026/12/07/1145961_1796661635201_thumb_494.0000001_1796674677471.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ad una settimana dal G20 di Miami, vertice al quale non è stato invitato - come da lui stesso confermato - Zelensky è in visita a Londra\" La Gran Bretagna potrebbe essere bersaglio di massicci attacchi ibridi russi, soprattutto al suo sistema finanziario\" è l'allarme lanciato dal presidente ucraino..."
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Zelensky in Finlandia, vertice internazionale sulla difesa civile",
+     "summary": "Trump: \"In caso di shutdown via le truppe dall'Europa e stop aiuti a Kiev\". Rutte (Nato): \"Nessun negoziato, la Russia non risponde al telefono\"",
+     "url": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-meloni-e-amica-ma-colpiremo-ancora-navi-russe-incontro-putin-mosca-ci-odia-fe60bdb5-387f-4bc5-9285-ca8c219238af.html",
+     "published": "2026-12-08T04:40:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "aiuti",
+      "Patriot",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Sanzioni",
+      "trilaterale",
+      "Mosca",
+      "Italia",
+      "Stati Uniti",
+      "Oleshky",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Polonia",
+      "Kiev",
+      "Dmitry Peskov",
+      "Ucraina",
+      "coalizione dei volenterosi",
+      "NATO",
+      "Volodymyr Zelensky",
+      "Donald Trump",
+      "Paul Richard Gallagher",
+      "Russia",
+      "Unione Europea",
+      "g20",
+      "CIA",
+      "Vladimir Putin",
+      "onu"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796631469895_IPA.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, 'la Russia mai così debole sul campo di battaglia da anni'",
+     "summary": "Il presidente a Londra, 'la nostra forza al fronte dà peso a diplomazia'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/zelensky-la-russia-mai-cosi-debole-sul-campo-di-battaglia-da-anni_4cdc4ce9-03b3-4f7f-98d5-9b858a479f3a.html",
+     "published": "2026-12-07T11:40:17+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.6483,
+   "headline": "Zelensky e Burnham giocano a ping pong a Downing Street",
+   "teaser": "Durante il loro incontro a Londra, il presidente ucraino Volodymyr Zelensky e il primo ministro britannico Andy Burnham hanno giocato a ping pong con alcune persone che utilizzano protesi per gli arti superiori. Le protesi sono progettate e realizzate nel Regno Unito dalla startup Koalaa, uno dei principali fornitori dei centri di riabilitazione in Ucraina.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/3954044358a79f3ab661daf09ae79c9b8308c34a/skytg24/it/mondo/video/2026/12/07/1145942_1796658775828_thumb_494.0000001_1796658906178.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "453fea4598",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Morto a 85 anni Franco Freda, il suo nome legato alla strage di Piazza Fontana",
+     "summary": "Figura centrale del neofascismo italiano, fu editore e fondatore di gruppi di estrema destra come il Gruppo di Ar e il Fronte Nazionale. Legato alle inchieste sulla strage di Piazza Fontana, fu assolto in via definitiva dall'accusa; tuttavia, nel giugno 2005 la Corte di Cassazione indicò lui e Giovanni Ventura come i responsabili dell'organizzazione dell'attentato",
+     "url": "https://tg24.sky.it/cronaca/2026/12/07/franco-freda-morto",
+     "published": "2026-12-08T05:47:12.284774+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cde2504f1ed57cba46ee27c0bd42357219d829d8/skytg24/it/cronaca/2026/12/07/franco-freda-morto/SKYPAOLINI_20261207135846410_TECNAVIA_PHOTO_GENERALE_249191.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Franco Freda è morto questa mattina nella casa di famiglia ad Avellino. Nome di primo piano del neofascismo italiano, editore, fondatore di movimenti di estrema destra come il Gruppo di Ar e Fronte Nazionale, aveva 85 anni. Fu protagonista di una lunga stagione giudiziaria, il cui nome è rimasto legato soprattutto alla strage di Piazza Fontana del 12 dicembre 1969. Una vicenda dalla quale è stato…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "È morto Franco Freda, l'ideologo nero della strage di Piazza Fontana",
+     "summary": "Condannato e poi assolto. Ma per la Cassazione era il responsabile dell'organizzazione dell'eccidio",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html",
+     "published": "2026-12-07T22:27:24+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/bb313fb22b8b30a8710fcbb46be41704.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Quando il 28 maggio 1974 una bomba esplose in piazza della Loggia, a Brescia, Franco Giorgio Freda era rinchiuso in una cella del carcere di San Vittore, a Milano. Da alcuni anni era detenuto con l'accusa di aver organizzato, insieme a Giovanni Ventura, la strage di piazza Fontana. Un'altra città, un'altra bomba, otto anni dopo, ma dentro la stessa stagione di violenza eversiva che avrebbe…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Muore a 85 anni Franco Freda, l'ideologo \"nero\" della strategia della tensione",
+     "summary": "Assolto definitivamente dall'accusa di strage per insufficienza di prove, fu comunque indicato dalla Cassazione nel 2005 tra gli organizzatori storici dell'attentato a Piazza Fontana",
+     "url": "https://www.rainews.it/video/2026/12/muore-a-85-anni-franco-freda-lideologo-nero-della-strategia-della-tensione-f401f56f-3e98-4585-917d-e309a4b34580.html",
+     "published": "2026-12-07T18:42:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Strage Piazza Fontana",
+      "Milano",
+      "Franco Giorgio Freda"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796667756722_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È morto all’età di 85 anni Franco Giorgio Freda, storico ideologo dell'estrema destra italiana e fondatore delle Edizioni di Ar. Il decesso è avvenuto nella sua abitazione nel capoluogo irpino, città in cui si era trasferito da tempo dirigendo la sua casa editrice. Nato a Padova nel 1941 e noto negli ambienti neofascisti come \"l'Editore\", Freda è stato una figura centrale negli anni della…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Morto l'estremista nero Franco Freda, accusato e assolto per la strage di Piazza Fontana",
+     "summary": "AGI - È morto a 85 anni Franco Freda , saggista ed editore italiano, appartenente all'area dell' estrema destra neofascista . Freda era stato condannato nel processo di primo grado per la strage di piazza Fontana del 1969 e assolto nei due successivi processi d'appello. Freda negli ambienti di estrema destra Il nome di Franco Freda, noto negli ambienti di estrema destra anche con lo pseudonimo di L'Editore, è legato agli eventi degli anni '60-80 e d alla sua attività di leader di organizzazioni di estrema destra, in particolare di \"Costruiamo l'azione\", \"Ordine Nuovo\", \"Terza Posizione (erede di Avanguardia Nazionale)\" e in particolare del \"Fronte Nazionale\". Ma soprattutto ai processi per la strage di Piazza Fontana a Milano avvenuta il 12 dicembre 1969. Quel giorno, in seguito all'esplosione di una bomba collocata alla Banca Nazionale dell'Agricoltura, si ebbero 16 morti e oltre 100 feriti. Piazza Fontana Freda, dopo essere stato estradato dal Costarica , dove era fuggito nel 1977, venne condannato all'ergastolo dalla Corte di Assise di Catanzaro il 23 febbraio 1979 assieme a Giovanni Ventura ed a Guido Giannettini. Il 20 marzo 1981 la Corte di Assise di Appello di Catanzaro li aveva però assolti insufficienza di prove riguardo alla strage, condannando Freda e Ventura a 15 anni per associazione sovversiva, per gli attentati del 25 aprile 1969 a Milano e quelli sui treni del 9 agosto dello stesso anno. Il 10 giugno 1982 la Corte di Cassazione affidò un secondo appello a Bari, escludendo dal processo il giornalista Giannettini. Il 1 agosto 1985 la Corte di Assise di Appello di Bari mandò assolti per insufficienza di prove dal reato di strage Freda e Ventura confermando per entrambi le condanne a 15 anni per associazione sovversiva e gli attentati. Il 27 gennaio 1987 infine la Prima Sezione della Corte di Cassazione presieduta da Corrado Carnevale, respinse tutti i ricorsi, confermando quindi la sentenza della Corte di Bari del 1 agosto 1985. Freda e Ventura, e con loro anche Pietro Valpreda e Mario Merlino uscirono definitivamente dalla scena processuale. Una successiva sentenza della Cassazione nel 2005 ha affermato che la strage di piazza Fontana fu realizzata da \"un gruppo eversivo costituito a Padova nell'alveo di Ordine Nuovo\" e \"capitanato da Franco Freda e Giovanni Ventura\", dichiarandoli però non più processabili in quanto \"irrevocabilmente assolti dalla Corte d'assise d'appello di Bari\". Autodefinitosi politicamente \"nazi-maoista\", per le sue teorie a metà strada tra nazismo e maoismo e apertamente ispirato al pensiero e alle teorie di Julius Evola, Freda è rimasto fino all'ultimo attivo politicamente, collaborando con diverse testate giornalistiche e gestendo le Edizioni di Ar.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-07/destra-neofascista-freda-fontana-40336681/",
+     "published": "2026-12-07T14:58:53+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/07/141052004-629921c4-f3e6-4fa7-8404-fcfc73e445aa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Morto l’ideologo nero Franco Freda, processato e assolto per la strage di piazza Fontana",
+     "summary": "E’ morto questa mattina nella casa di famiglia ad Avellino a 85 anni Franco Freda, nome di primo piano del neofascismo italiano, editore, fondatore di movimenti di estrema destra come...",
+     "url": "https://www.ilsole24ore.com/art/morto-l-ideologo-nero-franco-freda-processato-e-assolto-la-strage-piazza-fontana-AJefZUeC",
+     "published": "2026-12-07T13:42:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/08/Immagini/Ritagli/b14c3c195e5823555402a3037032dfe2(1)-U45156420162ajD-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Morto Franco Freda, l'estremista nero di piazza Fontana",
+     "summary": "Condannato e poi assolto per la strage del 1969",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/morto-franco-freda-lestremista-nero-di-piazza-fontana_4a7c65ff-4aa6-4d6b-b247-98ef7d814c31.html",
+     "published": "2026-12-07T13:38:04+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.7877,
+   "headline": "Morto l’ideologo nero Franco Freda, processato e assolto per la strage di piazza Fontana",
+   "teaser": "E’ morto questa mattina nella casa di famiglia ad Avellino a 85 anni Franco Freda, nome di primo piano del neofascismo italiano, editore, fondatore di movimenti di estrema destra come...",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/cde2504f1ed57cba46ee27c0bd42357219d829d8/skytg24/it/cronaca/2026/12/07/franco-freda-morto/SKYPAOLINI_20261207135846410_TECNAVIA_PHOTO_GENERALE_249191.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "af1540351c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Napoli, due colpi di pistola al petto durante una rapina: muore 61enne",
+     "summary": "Da una prima ricostruzione, la vittima, che era a bordo della sua auto accompagnato da una donna, si sarebbe opposta al tentativo di furto e il malvivente, un individuo a volto coperto, gli avrebbe sparato ammazzandolo sul colpo",
+     "url": "https://tg24.sky.it/cronaca/2026/12/07/rapina-napoli-marigliano-morto",
+     "published": "2026-12-08T05:47:12.283991+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ca80830f5ed6636feb3d16e214f9d16094e2c6b3/skytg24/it/cronaca/2026/12/07/rapina-napoli-marigliano-morto/rapina_napoli.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tragedia a Marigliano, nel Napoletano. Questo pomeriggio, intorno alle 15.45, un uomo di 61 anni è stato ucciso a colpi d'arma da fuoco mentre stava subendo una rapina in Strada del Lagnuolo. Il fatto si è verificato in una area appartata frequentata da coppiette a ridosso dell'autostrada A30, luogo in aperta campagna. Secondo quanto ricostruito dagli inquirenti, un malvivente con il volto…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Reagisce ad una rapina, 61enne ucciso con due colpi di pistola",
+     "summary": "L'uomo si trovava a bordo della sua auto in compagnia di una donna. E' caccia al killer",
+     "url": "https://www.rainews.it/video/2026/12/reagisce-ad-una-rapina-61enne-ucciso-con-due-colpi-di-pistola-e40b6c2e-c422-420c-951c-adc1d320b8f9.html",
+     "published": "2026-12-07T22:20:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "omicidio",
+      "Napoli"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796675624407_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La tragedia si è consumata nel giro di pochi minuti. Un bandito con il volto coperto si è palesato dinanzi alla macchina ed ha intimato alle due persone che erano a bordo - un uomo ed una donna - di consegnare il portafogli. Alla reazione della vittima, il malvivente ha fatto fuoco centrandolo con due colpi di pistola al petto. E' stato ucciso così Andrea Salvatore Menna, 61 anni, originario di…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Rapina finisce in tragedia nel Napoletano, 61enne ucciso con due colpi al petto",
+     "summary": "AGI - Rapina con un morto a Marigliano, nel Napoletano , questo pomeriggio intorno alle 15.45. I carabinieri della locale Stazione sono intervenuti in Strada del Lagnuolo in aperta campagna dove poco prima un uomo di 61 anni era stato ucciso da colpi d'armata fuoco . Secondo quanto ricostruito dagli inquirenti, un uomo con il volto coperto ha tentato di rapinare la vittima che era a bordo della propria auto in compagnia di una donna, ma questa si è opposta e il rapinatore ha sparato, colpendo due volte al petto il 61enne . Il rapinatore è poi fuggito con l'auto della vittima. Sul posto ci sono anche i carabinieri del nucleo investigativo di Castello di Cisterna che stanno ascoltando la donna, testimone di quanto accaduto. Il fatto si è verificato in una area appartata frequentata da coppiette a ridosso dell'autostrada A30 . A dare l'allarme, secondo quanto si apprende, la donna che era in compagnia della vittima, ascoltata dagli inquirenti per ricostruire la dinamica dell'accaduto L'uomo ucciso in una rapina si chiamava Andrea Salvatore Menna ed era un collaboratore scolastico a Palma Campania . Era separato. L'uomo era arrivato nel luogo in cui è morto a bordo di una Fiat Grande Punto, utilizzata per la fuga da chi gli ha sparato e che è stata trovata bruciata a Marigliano in via Sentino. I carabinieri della compagnia di Castello di cisterna insieme ai militari del Nucleo investigativo del gruppo di Castello indagano, coordinati dalla procura di Nola.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-07/rapina-napoli-ucciso-61enne-40340524/",
+     "published": "2026-12-07T19:27:28+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2025/04/28/050749109-546f092a-cb8e-4dac-b052-28dff5ea23f6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Reagisce a una rapina, 61enne ucciso con due colpi di pistola",
+     "summary": "Era in macchina con una donna in campagna. Il bandito fugge con l'auto della vittima ed è ricercato",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/reagisce-a-una-rapina-61enne-ucciso-con-due-colpi-di-pistola_57f4277c-f80d-4c02-889a-b282161019ac.html",
+     "published": "2026-12-07T19:25:45+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ucciso a colpi di pistola in auto: caccia al killer, l'ipotesi è rapina",
+     "summary": "I carabinieri stanno interrogando la donna che si trovava a bordo del veicolo con la vittima",
+     "url": "https://www.rainews.it/articoli/2026/12/ucciso-a-colpi-di-pistola-in-auto-caccia-al-killer-lipotesi-e-rapina-41746c1f-3428-44ba-b9bf-28071ca307c4.html",
+     "published": "2026-12-07T17:39:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Tentata rapina",
+      "Vittima",
+      "Napoli",
+      "Marigliano"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/10/13/1791876657796_eddfeeaadefbc.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Reagisce a rapina e viene ucciso nelle campagne del Napoletano",
+     "summary": "L'uomo, 61 anni, era in auto con una donna",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/reagisce-a-rapina-e-viene-ucciso-nelle-campagne-del-napoletano_532eb441-26f7-4a30-847f-d6b008ea0498.html",
+     "published": "2026-12-07T17:29:05+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6877,
+   "headline": "Reagisce ad una rapina, 61enne ucciso con due colpi di pistola",
+   "teaser": "L'uomo si trovava a bordo della sua auto in compagnia di una donna. E' caccia al killer",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ca80830f5ed6636feb3d16e214f9d16094e2c6b3/skytg24/it/cronaca/2026/12/07/rapina-napoli-marigliano-morto/rapina_napoli.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "48983f774d",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Dalla scienza allo spazio, i nomi dei 10 protagonisti del 2026 secondo la rivista Nature",
+     "summary": "Protagonisti del mondo della medicina ma anche matematici, biologi, esperte sul clima e scienziate della Nasa. Come ogni anno, la rivista scientifica Nature ha stilato la sua lista dei dieci protagonisti dell’anno: persone provenienti da istituzioni diverse che si sono distinte per lavori e scoperte importanti. La lista celebra il coraggio umano e la determinazione nel risolvere problemi complessi in situazioni ad alto rischio. Ecco i nomi",
+     "url": "https://tg24.sky.it/scienze/2026/12/07/scienza-nature-nomi-2026",
+     "published": "2026-12-08T05:47:12.284016+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2ad524d60ef6e8749462ae49ce3d51a90acdc607/skytg24/it/scienze/2026/12/07/scienza-nature-nomi-2026/collage_2.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Protagonisti del mondo della medicina ma anche matematici, biologi, esperte sul clima e scienziate della Nasa. Come ogni anno, la rivista scientifica Nature ha stilato la sua lista dei dieci protagonisti dell’anno: persone provenienti da istituzioni diverse che si sono distinte per lavori e scoperte importanti. La lista celebra il coraggio umano e la determinazione nel risolvere problemi…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "I \"dieci nomi\" della scienza 2006 per Nature: c'è il matematico che ha sfidato l'IA",
+     "summary": "I ricercatori che si sono distinti per coraggio, innovazione e impatto, dai disastri del clima agli avanzamenti della medicina: \"Non una classifica ma un riconoscimento\"",
+     "url": "https://www.rainews.it/articoli/2026/12/i-dieci-nomi-della-scienza-2006-per-nature-ce-il-matematico-che-ha-sfidato-lia-ff46e7a2-bcb6-43c7-8b38-3921004cb1c3.html",
+     "published": "2026-12-07T15:40:00+00:00",
+     "section": "scienza",
+     "categories": [
+      "Scienza e tecnologia",
+      "Nature",
+      "scienza",
+      "Brian Wolpin",
+      "Michael Osterholm",
+      "Sholto David",
+      "Tristan Buckmaster"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796658692967_YCXB.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "C'è il matematico che ha sfidato l'intelligenza artificiale di OpenAI nella soluzione di uno dei 'problemi del millennio', fra i dieci protagonisti della scienza del 2026 indicati dalla rivista Nature, accanto all'oncologo che ha contribuito alla scoperta del farmaco contro una forma di tumore del pancreas recentemente approvato in Italia.\n\"Non è una classifica\", precisa la rivista, ma un…"
+    }
+   ],
+   "section": "scienza",
+   "score": 2.25,
+   "headline": "Dalla scienza allo spazio, i nomi dei 10 protagonisti del 2026 secondo la rivista Nature",
+   "teaser": "Protagonisti del mondo della medicina ma anche matematici, biologi, esperte sul clima e scienziate della Nasa. Come ogni anno, la rivista scientifica Nature ha stilato la sua lista dei dieci protagonisti dell’anno: persone provenienti da istituzioni diverse che si sono distinte per lavori e scoperte importanti. La lista celebra il coraggio umano e la determinazione nel risolvere problemi complessi in situazioni ad alto rischio. Ecco i nomi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2ad524d60ef6e8749462ae49ce3d51a90acdc607/skytg24/it/scienze/2026/12/07/scienza-nature-nomi-2026/collage_2.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "715e6997aa",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Muse, l'IA di Meta arriva in Italia: cosa può fare e come funziona",
+     "summary": "Dall’occuparsi dello shopping natalizio a cercare un’offerta più conveniente per l’energia, passando per l'organizzazione del calendario scolastico o la trasformazione dei reel di viaggio salvati in un itinerario per le vacanze: sono solo alcune delle azioni per le quali basterà parlare con Muse nell’app o direttamente su WhatsApp. Ecco come funziona",
+     "url": "https://tg24.sky.it/tecnologia/2026/12/07/muse-meta-agente-come-funziona",
+     "published": "2026-12-08T05:47:12.283557+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/41501af9de3b5d742a44574d20cb8c21e38c8dab/skytg24/it/tecnologia/2026/12/07/muse-meta-agente-intelligenza-artificiale-personale/Muse.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Evitare la calca dello shopping natalizio, prenotare un viaggio, controllare le offerte delle bollette, mandare un'e-mail, aggiornare il calendario degli appuntamenti. Sono alcuni tra i compiti di cui potrà occuparsi Muse, l'agente di intelligenza artificiale personale di Meta, che sbarca in Italia e in tutti i Paesi dell'Ue dopo il lancio di settembre negli Stati Uniti. Muse si aggiunge ai…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.0,
+   "headline": "Muse, l'IA di Meta arriva in Italia: cosa può fare e come funziona",
+   "teaser": "Dall’occuparsi dello shopping natalizio a cercare un’offerta più conveniente per l’energia, passando per l'organizzazione del calendario scolastico o la trasformazione dei reel di viaggio salvati in un itinerario per le vacanze: sono solo alcune delle azioni per le quali basterà parlare con Muse nell’app o direttamente su WhatsApp. Ecco come funziona",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/41501af9de3b5d742a44574d20cb8c21e38c8dab/skytg24/it/tecnologia/2026/12/07/muse-meta-agente-intelligenza-artificiale-personale/Muse.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "d70547835e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala con l'Otello di Verdi firmato da Chung e Michieletto",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/07/prima-alla-scala-con-lotello-di-verdi-firmato-da-chung-e-michieletto-1145943",
+     "published": "2026-12-08T05:47:12.283906+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f2aba8e712e6ae4eb7654e94fc92338fc6388cde/skytg24/it/spettacolo/video/2026/12/07/1145943_1796658808907_thumb_494.0000001_1796660169911.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Prima alla Scala con l'Otello di Verdi firmato da Chung e Michieletto\nSpettacolo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala, Barbara Berlusconi a Teatro per l'Otello di Verdi",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/07/prima-alla-scala-barbara-berlusconi-a-teatro-per-lotello-di-verdi-1145954",
+     "published": "2026-12-08T05:47:12.283774+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d01685087fc642c790b96ab51cda73be32af6055/skytg24/it/spettacolo/video/2026/12/07/1145954_1796660198008_thumb_494.0000001_1796662050025.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Prima alla Scala, Barbara Berlusconi a Teatro per l'Otello di Verdi\nSpettacolo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala, il Sindaco di Milano Sala a Teatro per \"Otello\"",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/07/prima-alla-scala-il-sindaco-di-milano-sala-a-teatro-per-otello-1145968",
+     "published": "2026-12-08T05:47:12.283688+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2c742f433703c17f75266afbf89436b2e1dbd66d/skytg24/it/spettacolo/video/2026/12/07/1145968_1796663209639_thumb_494.0000001_1796664633275.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Prima alla Scala, il Sindaco di Milano Sala a Teatro per \"Otello\"\nSpettacolo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala, Piefrancesco Favino a Teatro per l'Otello di Verdi",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/07/prima-alla-scala-piefrancesco-favino-a-teatro-per-lotello-di-verdi-1145973",
+     "published": "2026-12-08T05:47:12.283676+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ae8a91a375fc326cd1005e1bf68da0d1623ed876/skytg24/it/spettacolo/video/2026/12/07/1145973_1796664456763_thumb_494.0000001_1796664664054.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima della Scala di Milano, i vip presenti: da Patti Smith a Favino. FOTO",
+     "summary": "Il Direttore musicale Myung-Whun Chung ha riportato al Teatro alla Scala l'opera lirica “Otello” di Giuseppe Verdi con la regia di Damiano Michieletto. Dal mondo dello spettacolo a quello della politica, ecco le personalità che hanno presenziato all'evento",
+     "url": "https://tg24.sky.it/spettacolo/2026/12/07/prima-della-scala-milano-vip",
+     "published": "2026-12-08T05:47:12.283535+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8524eb9faf88b4749760a1a0144632242ff2d293/skytg24/it/spettacolo/2026/12/07/prima-della-scala-milano-vip/collage_vip_scala_ansa_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala, Placido Domingo a teatro per \"Otello\"",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/07/prima-alla-scala-placido-domingo-a-teatro-per-otello-1145992",
+     "published": "2026-12-08T05:47:12.283452+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1eb33789631f0c28f3da233ed4daec66fba331d6/skytg24/it/spettacolo/video/2026/12/07/1145992_1796669613925_thumb_494.0000001_1796669871711.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala, applausi e qualche fischio per \"Otello\"",
+     "summary": "Dieci minuti di applausi con fischi da una parte del pubblico per il tenore Brian Jagde e per il regista Damiano Michieletto. Si è chiusa così la Prima dell’Otello che ha inaugurato la nuova stagione del Teatro alla Scala",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/08/prima-alla-scala-applausi-e-qualche-fischio-per-otello-1146021",
+     "published": "2026-12-08T05:47:12.282940+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4c685eb11a12700128437ced941c05bcdf59799f/skytg24/it/spettacolo/video/2026/12/08/1146021_1796686651158_thumb_494.0000001_1796687960686.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "L'Otello alla Scala, dieci minuti di applausi, pubblico diviso su tenore e regia",
+     "summary": "Proteste davanti al teatro, a Milano, contro i \"signori della guerra\", contestata anche la senatrice a vita Liliana Segre, applaudita all'interno della sala",
+     "url": "https://www.rainews.it/video/2026/12/otello-scala-la-liturgia-della-prima-cronaca-e-commenti-longo-d9d7dfe3-b352-4f20-a1c8-3a53c1f31d07.html",
+     "published": "2026-12-08T05:14:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Opera",
+      "fischi",
+      "proteste",
+      "Prima della Scala",
+      "otello",
+      "Applausi",
+      "Teatro alla Scala",
+      "Piazza della scala",
+      "Milano",
+      "Chung",
+      "Ghali",
+      "Laura Longo",
+      "Liliana Segre",
+      "Cub"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796673492048_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Dieci minuti di applausi per 'Otello': ma alla Prima della Scala il loggione fischia tenore e regista",
+     "summary": "(Adnkronos) - La Prima tra consensi e contestazioni: ovazione per Eleonora Buratto e Luca Salsi, accoglienza contrastata per il tenore protagonista e la regia. Chung convince alla guida dell'orchestra. Ortombina: \"Ci vuole tempo per assimilare un linguaggio\"",
+     "url": "https://www.adnkronos.com/spettacoli/prima-scala-otello-ovazione-fischi_YYsKXkUMpNSVI7uWGMk9a",
+     "published": "2026-12-07T23:02:22+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2240bb3beb5c-d08489c7aa5d-1000/format/medium/otello.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia",
+     "summary": "Lo spettacolo ha avuto un record di incassi: due milioni 915.775 euro con 1909 spettatori, 300 mila euro più dell'anno scorso",
+     "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
+     "published": "2026-12-07T22:20:57+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Scala, applausi e “buu”. Segre contestata dai pro Pal all’esterno",
+     "summary": "Vip, influencer, politici e qualche gaffe alla prima dell’Otello. Fischi per il tenore Jagde e per il regista Michieletto. In strada protestano in pochi",
+     "url": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/07/news/otello_prima_scala_applausi_e_buu_segre_contestata_dai_pro_pal-425779642/",
+     "published": "2026-12-07T22:00:01+00:00",
+     "section": "cultura",
+     "categories": [
+      "Palcoscenico"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Alla Scala incasso record di Otello, oltre 2,9 milioni",
+     "summary": "Quasi 300mila euro in più dell'anno scorso",
+     "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-incasso-record-di-otello-oltre-29-milioni_b3e71465-d7a9-43ba-8c36-72ea3b1c7cc0.html",
+     "published": "2026-12-07T21:21:36+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Prima alla Scala, l'Otello di Chung e Michieletto conquista il pubblico: oltre 10 minuti di applausi",
+     "summary": "Sul palco, una prova vocale e scenica intensa guidata dall’eleganza di Eleonora Buratto (Desdemona) e dal carisma di Luca Salsi (Jago)",
+     "url": "https://www.rainews.it/video/2026/12/prima-alla-scala-lotello-di-chung-e-michieletto-conquista-il-pubblico-oltre-10-minuti-di-applausi-2c4e476d-8cf7-46cb-8dd7-ac5edb5a27e9.html",
+     "published": "2026-12-07T20:55:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Teatro",
+      "La Prima del Teatro alla Scala",
+      "Milano",
+      "Teatro alla Scala"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796676167142_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Alla Scala un Otello senza erotismo tra “buu” e applausi",
+     "summary": "Brian Jagde non sta nella parte e la voce, benché potente nello squillo, è disordinata. Il tenore sembra più un ragazzone americano da serie tv che fa il duro tormentato senza esserlo",
+     "url": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/07/news/prima_scala_otello_2026_recensione-425779504/",
+     "published": "2026-12-07T20:39:56+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Palcoscenico"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Otello divide la Scala: applausi per il cast e la direzione di Chung, buu per la regia",
+     "summary": "Luca Salsi domina la scena nel ruolo di Jago accanto a un’intensa Eleonora Buratto. Brian Jagde cresce alla distanza ma non basta a placare i loggionisti, che bocciano l’allestimento contemporaneo di Michieletto",
+     "url": "https://www.rainews.it/articoli/2026/12/otello-divide-la-scala-applausi-per-il-cast-e-la-direzione-di-chung-buh-per-la-regia-077c052f-5448-41e0-a41b-810bb7155522.html",
+     "published": "2026-12-07T20:30:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Musica",
+      "Scala",
+      "La Prima alla Scala",
+      "La Prima del Teatro alla Scala",
+      "La prima della Scala",
+      "Milano",
+      "Eleonora Buratto",
+      "Brian Jagde",
+      "Chung",
+      "Luca Salsi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796673344216_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Prima della Scala, per 'Otello' 10 minuti di applausi: fischi per Brian Jadge e regista Michieletto",
+     "summary": "(Adnkronos) - Ovazione per Liliana Segre, contestazioni in piazza contro la sua presenza. All'esterno circa 200 manifestanti tra sindacati di base, centri sociali e collettivi studenteschi hanno contestato la presenza delle autorità e mostrando cartonati di politici con fucili",
+     "url": "https://www.adnkronos.com/cronaca/prima-scala-otello-proteste-sindacati-piazza_2sks8iggFCdAGkVC5oGDdb",
+     "published": "2026-12-07T17:41:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22409057b6cc-0175001dcbaa-1000/format/medium/brescia_amisano_teatroscala.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Prima alla Scala, a Teatro anche Gabriella Pession",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/video/2026/12/07/prima-alla-scala-a-teatro-anche-gabriella-pession-1145991",
+     "published": "2026-12-08T05:47:12.283474+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/264f927c6f6477d9a5db09e47546ef3cfedff0be/skytg24/it/spettacolo/video/2026/12/07/1145991_1796669554713_thumb_494.0000001_1796669774717.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Alla Scala, l'Otello inaugura l'era Chung",
+     "summary": "AGI - Una scena di specchi destinata ad andare in frantumi, come l'identità di Otello manipolato da Jago e divorato dalla gelosia per Desdemona: è in questo mondo di vetri e riflessi che la Scala ritrova stasera il capolavoro verdiano, nato per questo palcoscenico. Alle 18, nel giorno di Sant'Ambrogio, Otello inaugura la Stagione 2026/2027 e con essa l'era di Myung-Whun Chung , alla prima stagione da direttore musicale dopo Riccardo Chailly . Il teatro, si presenta all'appuntamento alla vigilia delle celebrazioni per il suo primo quarto di millennio e dopo il successo dell'Anteprima Under30. La scelta del titolo ha il sapore di un ritorno a casa. Otello debuttò alla Scala il 5 febbraio 1887, quando Verdi tornò in teatro dopo Aida con un linguaggio musicale rinnovato e una profondità psicologica senza precedenti, sostenuto dal libretto di Arrigo Boito . È anche un'opera che ha segnato la storia delle inaugurazioni: aprì la Stagione con Arturo Toscanini nel 1899, con Carlos Kleiber nel 1976 e con Riccardo Muti nel 2001. Proprio l'edizione del 1976 fu la prima Inaugurazione trasmessa in diretta televisiva dalla Rai, e cinquant'anni dopo è di nuovo Otello a celebrare quell'anniversario. A guidare questo ritorno a casa è il nuovo direttore musicale, che a Milano si sta ambientando con ironia: alla conferenza di presentazione Chung ha raccontato di stare \"studiando per diventare meneghino\". Con Verdi e con questo titolo ha però un legame speciale, perché ha la stessa età, 73 anni, che aveva il compositore quando scrisse Otello. Un parallelo che il maestro ha commentato dicendo che l'esperienza accumulata gli consente di sentirsi autorizzato a riprovare l'opera e a cercare di fare meglio. La regia è di Damiano Michieletto , alla sua ottava produzione scaligera e al suo primo 7 dicembre: con lo scenografo Paolo Fantin ha immaginato la scena di specchi che andrà in pezzi insieme al protagonista, per quello che ha definito \"uno spettacolo imponente\". Completano il gruppo creativo Carla Teti per i costumi, Alessandro Carletti per le luci e Mattia Palma per la drammaturgia, mentre il Coro è preparato da Alberto Malazzi . Il cast dell'opera e il messaggio per il Teatro di Kiev Nel ruolo del Moro c'è il tenore Brian Jagde , che per anni ha rimandato questo personaggio in attesa di sentire la voce pronta e che oggi lo definisce \"il ruolo di una vita\". Lo interpreta senza ricorrere al blackface : la Scala si allinea così a una tendenza internazionale, aperta dal Metropolitan di New York nel 2015, e per il teatro milanese è la prima volta dal debutto dell'opera nel 1887. Accanto a lui Eleonora Buratto , che debutta in una Prima come Desdemona. Jago è Luca Salsi , al suo sesto 7 dicembre, mentre Juan Francisco Gatell veste i panni di Cassio. La durata prevista è di circa tre ore, con un intervallo di quaranta minuti tra le due parti. Prima dell'Inno nazionale sarà letto un messaggio di solidarietà con gli artisti del Teatro dell'Opera di Kiev , bombardato il 2 dicembre da un drone russo. Il palco reale e gli ospiti istituzionali Tutti gli sguardi, come ogni anno, saranno sul palco reale , che per l'occasione sarà decorato con tremila rose bianche, rosa e rosse su un letto di fogliame verde. Il presidente della Repubblica Sergio Mattarella , impegnato in Giordania, non ci sarà, per il terzo anno consecutivo. Al suo posto, al centro, siederà ancora la senatrice a vita Liliana Segre , per la quarta volta di fila dopo il debutto del 2023 con il Don Carlo. Nel palco ci saranno con lei il sindaco Giuseppe Sala , per il quale è l'ultima serata inaugurale da primo cittadino e quindi da presidente del teatro, e il presidente della Regione Lombardia Attilio Fontana . Sono attesi anche il presidente del Senato Ignazio La Russa e il presidente della Corte Costituzionale Francesco Viganò , oltre al ministro della Cultura Alessandro Giuli , con la figlia, e al ministro del Turismo Gianmarco Mazzi , fino ad aprile sottosegretario alla Cultura. I protagonisti della lirica, della moda, dello spettacolo e dello sport Tra gli altri ospiti, Plácido Domingo , interprete dell'Otello diretto da Kleiber nel '76 e mentore di Brian Jagde, che verrà con Leo Nucci . Per la moda sarà la prima uscita pubblica di Dario Vitale , nuovo direttore creativo di Emporio Armani, insieme a Patti Smith , in questi giorni a Milano con la mostra \"Correspondences\" alla Triennale. Il mondo dello spettacolo sarà rappresentato dal cantante Ghali , dall'attore Pierfrancesco Favino e dall'attrice Gabriella Pession . Dallo sport sono attesi il presidente dell'Inter Giuseppe Marotta , Fabio Capello e Marco Tardelli . La diretta su Rai 1, la Prima diffusa e la cena di gala La serata sarà anche, come da tradizione, un grande evento televisivo e cittadino. Rai Cultura la trasmette in diretta su Rai 1 dalle 17:45, oltre che su RaiPlay e su Rai Radio 3 . Torna la Prima diffusa , il progetto del Comune di Milano con Rai, Scala ed Edison, partner principale della serata: diecimila posti gratuiti per seguire lo spettacolo in 39 luoghi della città, dal Teatro Dal Verme al carcere di San Vittore. Dopo l'opera, la Cena di Gala alla Società del Giardino, curata da Caffè Scala Banqueting e firmata dallo chef Cesare Battisti del ristorante Ratanà, porterà in tavola i sapori delle feste milanesi.",
+     "url": "https://www.agi.it/estero/news/2026-12-07/scala-otello-chung-40333742/",
+     "published": "2026-12-07T12:35:39+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/07/111352674-a064040a-8f6d-4425-82cd-62d45b63b2c8.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cultura",
+   "score": 6.8255,
+   "headline": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia",
+   "teaser": "Lo spettacolo ha avuto un record di incassi: due milioni 915.775 euro con 1909 spettatori, 300 mila euro più dell'anno scorso",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f2aba8e712e6ae4eb7654e94fc92338fc6388cde/skytg24/it/spettacolo/video/2026/12/07/1145943_1796658808907_thumb_494.0000001_1796660169911.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "Adnkronos",
+    "ANSA",
+    "la Repubblica",
+    "AGI"
+   ]
+  },
+  {
+   "id": "282d8ea659",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Trasferimento di Caprari, Galliani indagato per false fatture. Lui: \"Accuse infondate\"",
+     "summary": "Il senatore ed ex dirigente della squadra brianzola, per anni amministratore delegato del Milan, è indagato dalla procura di Roma per false fatture. La vicenda riguarda l’operazione del 2022 del passaggio dell’attaccante Gianluca Caprari dall’Hellas Verona al Monza. \"Colpisce, inoltre, che una vicenda risalente al 2022 emerga proprio a pochi giorni dalle elezioni per la Presidenza della FIGC\", dice Galliani",
+     "url": "https://tg24.sky.it/sport/2026/12/07/galliani-indagato-caprari-monza-inchiesta",
+     "published": "2026-12-08T05:47:12.284039+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a6c08522c879f5f3882e9ed893037191bfca345c/skytg24/it/sport/2026/12/07/adriano-galliani-indagato-false-fatture/adriano_galliani_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Adriano Galliani è indagato dalla procura di Roma nell'ambito di un'inchiesta sul passaggio dell'attaccante Gianluca Caprari dal Verona al Monza nel luglio del 2022. Allora Galliani era il legale rappresentante della squadra lombarda.\nL'accusa nei confronti del senatore (per anni amministratore delegato del Milan e attuale candidato alla presidenza della Federcalcio) è utilizzo di fatture per…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Le accuse a Galliani, i soldi e gli agenti senza licenza",
+     "summary": "Una vicenda che rischia di influenzare le prossime elezioni alla presidenza della Figc",
+     "url": "https://www.repubblica.it/sport/calcio/2026/12/08/news/accuse_a_galliani_agenti_senza_licenza-425779610/",
+     "published": "2026-12-08T00:00:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Galliani indagato per fatture false, terremoto sul voto in Figc",
+     "summary": "Nel mirino il passaggio di Caprari al Monza: 'Accuse false, a ridosso delle elezioni...'",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/07/trasferimento-di-caprari-adriano-galliani-indagato-per-false-fatture_47a71dce-4f07-4529-a550-abe916338cdf.html",
+     "published": "2026-12-07T22:12:01+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/27/ae1089ec9904ed82ab12958b2c928c99.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tra una settimana il voto per scegliere il presidente della Federcalcio, e uno dei due candidati finisce nella bufera. Adriano Galliani, amministratore delegato del Milan per tre decenni e del Monza per sette anni, consigliere di amministrazione della Fininvest, senatore di Forza Italia, è indagato dalla procura di Roma per fatture false. Nel mirino dei magistrati il trasferimento di Gianluca…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Figc, Calcagno: 'Piena fiducia in Galliani, avanti con lui'",
+     "summary": "Il presidente dell'Aic conferma il sostegno al candidato dei calciatori",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/07/figc-calcagno-piena-fiducia-in-galliani-avanti-con-lui_8f887001-d152-4054-a181-e2794fad8a2f.html",
+     "published": "2026-12-07T20:28:56+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/12/2/fe52b0a1e4ff2d7644e472459e9fc276.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Abbiamo piena fiducia in Adriano Galliani, andiamo avanti con lui\". Così, al telefono con l'ANSA, Umberto Calcagno, presidente dell'Associazione Italiana Calciatori, ribadisce il sostegno a Galliani nella corsa alla presidenza della Federcalcio dopo l'inchiesta che vede coinvolto il senatore per utilizzo di fatture per operazioni inesistenti in merito al trasferimento di Gianluca Caprari al…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Galliani indagato a 7 giorni dal voto Figc: nel mirino l’acquisto di un giocatore",
+     "summary": "Secondo i pm, il passaggio di Caprari dal Verona al Monza sarebbe stato seguito da un manager senza i titoli, e il pagamento effettuato da un intermediario",
+     "url": "https://www.rainews.it/video/2026/12/adriano-galliani-indagato-elezioni-figc-giovanni-malago-gianluca-caprari-procuratore-calcio-monza-serie-a-video-f1b31e09-6d8f-4f5a-92e2-0cd4157c326f.html",
+     "published": "2026-12-07T20:03:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "FIGC",
+      "Elezioni",
+      "Roma",
+      "Simone Pepe",
+      "Adriano Galliani",
+      "Francesco De Marco",
+      "Gianluca Caprari"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796668825402_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'acquisto incriminato di Caprari, tra i primi del Monza in Serie A",
+     "summary": "Il trasferimento di mercato in prestito con obbligo al centro dell'inchiesta su Galliani",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/07/lacquisto-incriminato-di-caprari-tra-i-primi-del-monza-in-serie-a_db81fb54-f269-421b-b969-4eb5f44e4616.html",
+     "published": "2026-12-07T19:40:00+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Galliani 'colpisce che vicenda del 2022 emerga a pochi giorni da voto Figc'",
+     "summary": "'Accuse infondate, certo di poterlo facilmente dimostrare'",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/07/galliani-colpisce-che-vicenda-del-2022-emerga-a-pochi-giorni-da-voto_d169cd03-6e79-4cc6-b498-ab67186c06d1.html",
+     "published": "2026-12-07T17:56:17+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Galliani indagato per false fatture: nel mirino il trasferimento di Caprari al Monza",
+     "summary": "L'ex amministratore delegato del club brianzolo è indagato per utilizzo di fatture di operazioni inesistenti. La posizione è stata separata dall'indagine sui presunti falsi procuratori",
+     "url": "https://www.rainews.it/articoli/2026/12/galliani-indagato-per-false-fatture-nel-mirino-il-trasferimento-di-caprari-al-monza-cc48f6e3-de53-4a65-8772-ff9b8fbab4ba.html",
+     "published": "2026-12-07T16:32:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "indagini",
+      "Calcio",
+      "Adriano Galliani",
+      "Federcalcio",
+      "Guardia di Finanza",
+      "Gianluca Caprari"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796657696035_large.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trasferimento di Caprari, Adriano Galliani indagato per false fatture",
+     "summary": "Indagine pm Roma su falsi procuratori, tranche su senatore già stralciata",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/07/trasferimento-di-caprari-adriano-galliani-indagato-per-false-fatture_c297720f-1f69-4986-8a91-2c03186a28b9.html",
+     "published": "2026-12-07T15:51:01+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 3.3428,
+   "headline": "Galliani indagato per false fatture: nel mirino il trasferimento di Caprari al Monza",
+   "teaser": "L'ex amministratore delegato del club brianzolo è indagato per utilizzo di fatture di operazioni inesistenti. La posizione è stata separata dall'indagine sui presunti falsi procuratori",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a6c08522c879f5f3882e9ed893037191bfca345c/skytg24/it/sport/2026/12/07/adriano-galliani-indagato-false-fatture/adriano_galliani_ansa.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "a34fd916b0",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Firenze, 15enne prova ad attraversare i binari e muore travolto da un treno",
+     "summary": "Il ragazzo, che era in compagnia di altri due giovani rimasti illesi, è stato travolto da un Frecciarossa diretto verso Milano poco dopo le 16 alla stazione di Rifredi. Il traffico nello snodo fiorentino è stato bloccato per circa un’ora, causando disagi e ritardi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/07/firenze-morto-binari-news",
+     "published": "2026-12-08T05:47:12.283515+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8663d575d5f482af2db0297cc191a1e110f806e4/social-cards/skytg24/2024/06/10/original-7ce836c0-da4a-4903-8300-6e4d64262cb1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una ragazzo di 15 anni è morto dopo essere stato investito da un treno Alta velocità alla stazione di Rifredi a Firenze. L'incidente è avvenuto intorno alle 16 di oggi. Inutili i soccorsi. Secondo la ricostruzione della Polfer, il giovane ha attraversato i binari 4 e 5 dello scalo fiorentino, probabilmente per raggiungere un convoglio, insieme ad altre due persone, sembra altri due ragazzi. Il…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Quindicenne attraversa i binari e viene travolto da un Frecciarossa: tragedia a Firenze",
+     "summary": "(Adnkronos) - Secondo una prima ricostruzione, il ragazzo, insieme a due compagni, stava cercando di oltrepassare i binari 4 e 5, probabilmente per raggiungere un convoglio, e non avrebbe visto sopraggiungere il treno ad Alta velocità",
+     "url": "https://www.adnkronos.com/cronaca/firenze-rifredi-15enne-morto-travolto-frecciarossa-stazione-rifredi_6Td2cigMDd5M6hsPy3WEsl",
+     "published": "2026-12-07T18:33:04+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22405ae995f6-d3bd7b4f8e0e-1000/format/medium/polizia_treni_ipa_20261207193135.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Secondo una prima ricostruzione, il ragazzo, insieme a due compagni, stava cercando di oltrepassare i binari 4 e 5, probabilmente per raggiungere un convoglio, e non avrebbe visto sopraggiungere il treno ad Alta velocità\nE’ stato travolto da un Frecciarossa diretto verso Milano, poco dopo le 16 alla stazione fiorentina di Rifredi un giovane di 15 anni. Secondo una prima ricostruzione, il ragazzo,…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Attraversa i binari, 15enne muore investito da un treno a Firenze",
+     "summary": "Era insieme ad altre due persone, non sarebbe riuscito a raggiungere la banchina",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/attraversa-i-binari-15enne-muore-investito-da-un-treno-a-firenze_0a8b335f-c2ac-4b64-b212-a4b572ca7518.html",
+     "published": "2026-12-07T18:05:31+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/12c10aa177e727e3d692dc447f9c6cd6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un 15enne è morto oggi pomeriggio,\nintorno alle 16, dopo essere stato travolto da un treno Alta\nvelocità alla stazione fiorentina di Rifredi. Da quanto\nricostruito il minore avrebbe attraversato i binari dello scalo\nfiorentino insieme ad altre due persone, sembra altri due\nragazzi, ma non è riuscito a raggiungere la banchina venendo\ntravolto dal convoglio. Gli altri due non sarebbe…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Firenze, ragazzo muore travolto da un Frecciarossa nella stazione di Rifredi",
+     "summary": "Stava attraversando i binari insieme a due amici, riusciti a mettersi in salvo. Circolazione ferroviaria fortemente rallentata, ritardi fino a due ore e cancellazioni",
+     "url": "https://www.rainews.it/articoli/2026/12/firenze-ragazzo-muore-travolto-da-un-frecciarossa-alla-stazione-di-rifredi-fa178794-fa5d-467e-aa54-eabe26be0b51.html",
+     "published": "2026-12-07T16:58:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Investimento",
+      "stazione",
+      "Firenze",
+      "Polizia Ferroviaria",
+      "Polfer",
+      "Rete ferroviaria italiana"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/07/16/1784230820955_treno_frecciarossa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Corteo degli studenti a Firenze, ventenne resta agli arresti a casa",
+     "summary": "Lo ha deciso il gip: 'Contestato recente reato di violenza organizzata in manifestazioni'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/corteo-degli-studenti-a-firenze-ventenne-resta-agli-arresti-a-casa_cedb3039-a5c5-4bf2-a5b8-0cf948468ce9.html",
+     "published": "2026-12-07T13:37:40+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.5483,
+   "headline": "Firenze, 15enne prova ad attraversare i binari e muore travolto da un treno",
+   "teaser": "Il ragazzo, che era in compagnia di altri due giovani rimasti illesi, è stato travolto da un Frecciarossa diretto verso Milano poco dopo le 16 alla stazione di Rifredi. Il traffico nello snodo fiorentino è stato bloccato per circa un’ora, causando disagi e ritardi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/8663d575d5f482af2db0297cc191a1e110f806e4/social-cards/skytg24/2024/06/10/original-7ce836c0-da4a-4903-8300-6e4d64262cb1.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos",
+    "ANSA",
+    "RaiNews"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Gas",
+   "title": "I future sul gas a 75,4 euro, i minimi da ottobre",
+   "source": "ANSA",
+   "published": "2026-12-07T17:18:24+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread Btp-Bund a 99,4 punti",
+   "source": "ANSA",
+   "published": "2026-12-07T17:03:52+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: Europa volatile, in chiusura arretra con tecnologici e industria",
+   "source": "ANSA",
+   "published": "2026-12-07T16:58:44+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude in calo, Ftse Mib -0,26%",
+   "source": "ANSA",
+   "published": "2026-12-07T16:45:51+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Wall Street apre contrastata, Dj +0,10%, Nasdaq -1,46%",
+   "source": "ANSA",
+   "published": "2026-12-07T14:35:12+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 905,
+  "facts": 267,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (21)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (18)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (39)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (97)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (147)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (41)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (47)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (33)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
