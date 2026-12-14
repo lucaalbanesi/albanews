@@ -1,0 +1,769 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T17:36:10.229139+00:00",
+ "local_time": "18:36",
+ "top": [],
+ "sections": {
+  "economia": [
+   "eb38548e34"
+  ],
+  "esteri": [
+   "13fef8e279"
+  ],
+  "cronaca": [
+   "d83366b935",
+   "2fa6e33631",
+   "ac6eb0ccb4"
+  ]
+ },
+ "stories": [
+  {
+   "id": "13fef8e279",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "G20, Burnham: aggressività russa non si ferma a Ucraina",
+     "summary": "Le parole del premier Uk Burnham sul G20 a Miami",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/14/g20-burnham-aggressivita-russa-non-si-ferma-a-ucraina-1147380",
+     "published": "2026-12-14T17:36:13.905349+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d5d0972efaf7585e9c7cde7823eee81bca46845c/skytg24/it/mondo/video/2026/12/14/1147380_1797243234795_thumb_494.0000001_1797249785453.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Le parole del premier Uk Burnham sul G20 a Miami"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Burnham, 'solo Putin può fermare la guerra, lo esorto a farlo subito'",
+     "summary": "Il primo ministro britannico interviene al G20",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/burnham-solo-putin-puo-fermare-la-guerra-lo-esorto-a-farlo-subito_89f667f2-daf5-4fd2-bd02-4f6c3a21a0fa.html",
+     "published": "2026-12-14T16:55:25+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/53e442634ea2fd9885530b432f469a94.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il Regno Unito condanna l'invasione\nillegale dell'Ucraina, e saremo a fianco dell'Ucraina. Il\npresidente Zelensky è pronto a giungere alla pace. C'è una sola\npersona che potrebbe porre fine alle uccisioni proprio ora e\nottenere un cessate il fuoco permanente ed è il presidente\nPutin\". Lo ha detto il primo ministro britannico Andy Burnham al\nG20. \"Esorto il presidente Putin a fare ciò che solo…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "G20, i leader a Miami. Trump: \"Odio tra Putin e Zelensky ma Russia e Ucraina vogliono accordo\"",
+     "summary": "Il presidente Usa conferma il cessate fuoco della Russia per il 24-25-26 dicembre. Putin interviene in video, Zelensky non invitato. Burnham: \"Solo Putin può fermare la guerra, lo esorto a farlo subito\"",
+     "url": "https://www.rainews.it/maratona/2026/12/g20-i-leader-mondiali-a-miami-nel-resort-di-trump-putin-in-video-zelensky-non-invitato-meloni-burnham-17b773aa-d42d-4bca-9d61-960f05a4e494.html",
+     "published": "2026-12-14T16:47:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Vertice G20",
+      "Miami",
+      "Donald Trump",
+      "Vladimir Putin"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/14/1797264021497_familiy.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Putin: \"La Russia pronta a lavorare con Ucraina, Usa e Europa\"\nI poteri e la legittimità della \"corte costituzionale\" in Ucraina \"devono essere ripristinati. Senza questo, non è possibile alcun passo avanti\" verso un accordo di pace. \"Detto ciò, la Russia è certamente pronta a lavorare su questo aspetto, insieme all'Ucraina, agli Stati Uniti e all'Europa\". Lo ha detto il presidente russo Vladimir…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, c'è odio tra Putin e Zelensky ma Russia e Ucraina vogliono un accordo",
+     "summary": "Il tycoon al G20",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/trump-ce-odio-tra-putin-e-zelensky-ma-russia-e-ucraina-vogliono-un-accordo_7fd46e2a-a84a-4e31-a428-9e1b1e60a756.html",
+     "published": "2026-12-14T16:41:02+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Burnham, 'risponderemo con decisione al cyberattacco russo'",
+     "summary": "Il premier al G20, 'non cerchiamo escalation ma difendiamo i nostri interessi'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/burnham-risponderemo-con-decisione-al-cyberattacco-russo_634168c5-0b29-4d86-9605-2cff130cda52.html",
+     "published": "2026-12-14T15:43:49+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "G20, Putin si collega: \"Ucraina? Non è invasione russa, ma difesa di diritti legittimi\". Il premier britannico Burnham: \"Ponga fine alla guerra\" - Diretta",
+     "summary": "(Adnkronos) - Il presidente russo partecipa in videoconferenza. Trump: \"Parleremo di commercio, guerra e pace\". Assente il presidente ucraino Volodymyr Zelensky, non invitato",
+     "url": "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-meloni-leader-ultime-news-diretta_6PKvrXPNCyuenMXtwPvhiX",
+     "published": "2026-12-14T15:28:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-224e4dbbab31-58324316059e-1000/format/medium/putin_miami.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, gli alleati ci aiutino al G20 ad accelerare fornitura Usa sui Patriot",
+     "summary": "'Difficile prendere sul serio spiegazioni Usa per il ritardo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/zelensky-gli-alleati-ci-aiutino-al-g20-ad-accelerare-fornitura-usa-sui-patriot_bf93da80-1e4b-49a1-b28e-6b8f50e7fff5.html",
+     "published": "2026-12-14T13:20:32+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Florida, un G20 in \"formato Trump\": \"La Russia è un grande grande Paese, l'Ucraina no\"",
+     "summary": "Al via nel pomeriggio italiano il summit con i Grandi del mondo, che si porta dietro le polemiche per il mancato invito a Zelensky e sull'intervento in videocollegamento di Putin: gli altri leader presenti alla fine si sono decisi ad ascoltarlo",
+     "url": "https://www.rainews.it/video/2026/12/florida-un-g20-in-formato-trump-la-russia-e-un-grande-grande-paese-lucraina-no-d0e88a7d-5944-4253-824c-43adeb27e0a6.html",
+     "published": "2026-12-14T12:47:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Summit",
+      "partecipazione di Vladimir Putin al G20",
+      "Vertice G20",
+      "florida",
+      "USA",
+      "Donald Trump",
+      "Vladimir Putin",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/14/1797242955665_AFPEEKTvHighRes.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "G20 Miami, Putin: in Ucraina non è un’invasione. Pronti a parlare con Kiev ed Europa | Diretta",
+     "summary": "Il presidente russo si collega in video dopo il duro intervento di BUrnham che lo ha invitato a chiudere una guerra che Trump ha definito “ridicola” e definisce l’operazione contro Kiev: “Non è un’invasione. Pronti a parlare di pace anche con l’Europa”",
+     "url": "https://www.repubblica.it/esteri/2026/12/14/diretta/g20_miami_trump_meloni_oggi-425794112/",
+     "published": "2026-12-14T11:04:23+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Burnham, resterò ad ascoltare Putin e denuncerò la sua invasione illegale",
+     "summary": "'Ci ho riflettuto, restare nella stanza è la cosa più incisiva da fare'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/burnham-restero-ad-ascoltare-putin-e-denuncero-la-sua-invasione-illegale_a18d3c7c-e246-439f-a21e-7ca772e032c7.html",
+     "published": "2026-12-14T08:44:12+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Putin, show di 7 minuti al G20: \"Russia non ha invaso Ucraina, pronto a lavorare con Usa e Europa\"",
+     "summary": "(Adnkronos) - Il presidente russo: \"Non c'è stata un'invasione illegale di soldati, si tratta della necessità di osservare il diritto all'autodeterminazione dei popoli, un principio espresso dall'articolo 1 della Carta dell'Onu\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/putin-discorso-g20-ucraina-russia_6nMWtjdGA1xysh36GyvoYT",
+     "published": "2026-12-14T17:30:36+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-224e5975da2b-ae0449869ca0-1000/format/medium/putin_g20_afp_1412.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Putin al G20, 'quella in Ucraina non è un'invasione'",
+     "summary": "'Abbiamo sentito che l'Ucraina è pronta per la pace, è una cosa positiva'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/putin-al-g20-quella-in-ucraina-non-e-uninvasione_b3d87f49-e8d8-40c1-8f04-10fec6f5e9d5.html",
+     "published": "2026-12-14T17:27:13+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Putin, 'la Russia pronta a lavorare con Ucraina, Usa e Europa'",
+     "summary": "'Ma i poteri e la legittimità della corte costituzionale in Ucraina siano ripristinati'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/putin-la-russia-pronta-a-lavorare-con-ucraina-usa-e-europa_3f7405ba-880c-4b1c-8f34-58bfa5127a44.html",
+     "published": "2026-12-14T17:24:01+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, lavoro per la fine della guerra in Ucraina, 'ridicola'",
+     "summary": "'L'Iran non può avere l'arma nucleare'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/trump-lavoro-per-la-fine-della-guerra-in-ucraina-ridicola_f588a298-2474-45af-a4ea-e4ac1c1c4ef7.html",
+     "published": "2026-12-14T16:33:10+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Trump apre il G20 a Miami. Putin collegato in video: \"In Ucraina nessuna invasione russa\"",
+     "summary": "AGI - Donald Trump ha accolto tutti i leader mondiali con tanto di ricevimento e di cena di gala a Mar-a-Lago: si è aperto il G20 sotto presidenza americana con l'inquilino della Casa Bianca che, nonostante il pressing dei leader europei e dello stesso presidente ucraino Zelensky , punta a spostare l'attenzione dalla guerra tra Mosca e Kiev alla situazione economica internazionale. Anzi, Trump - è il timore espresso sottotraccia dai leader europei - rischia di aprire il fianco alle rimostranze russe dopo l'invito recapitato al presidente russo Putin (che interverrà in videocollegamento , \"la Russia è nel G20, l'Ucraina no\", la tesi del presidente americano) e la presenza a Miami del ministro degli esteri Lavrov . Al Doral resort , la sede voluta da Trump per il vertice (dove spicca una sua statua), il confronto - sotto spinta statunitense - sarà più incentrato su come rilanciare la produttività e la crescita , sui dossier dell' energia e dell'innovazione piuttosto che sul conflitto. Certo, si parlerà di come procedono le trattative, ha ammesso Trump che ha invitato Zelensky a cercare la pace, ma non sarà il tema principale. Il presidente russo, Vladimir Putin, è intervenuto in video collegamento e ha negato che quella della Russia in Ucraina sia una invasione. \"Non c'è stata alcuna invasione russa in Ucraina. Viene definita un'invasione illegale dell'Ucraina da parte delle truppe russe. Vorrei sottolineare che non si tratta di un'invasione\" ma \"della necessità di rispettare i diritti legittimi di quei popoli che esercitano il proprio diritto all'autodeterminazione\", un principio dettato dal diritto internazionale\", ha sostenuto. Il presidente cinese, Xi Jinping, si è espresso a favore di un commercio internazionale \"senza ostacoli\", in un contesto segnato da una fragile tregua commerciale tra il suo Paese e gli Stati Uniti. \"Un commercio senza ostacoli è essenziale\" per un'economia globale sana, ha dichiarato Xi. \"La strada giusta per affrontare gli squilibri commerciali non è imporre restrizioni ai flussi di scambio, bensì ampliare la cooperazione e promuovere l'equilibrio attraverso la crescita\". Quali sono gli obiettivi di Trump al G20 di Miami Non è un caso che Trump avrà martedì una cena privata con il presidente cinese Xi Jinping (il tycoon ricambierà così il pranzo organizzato dal leader cinese in occasione della sua visita a Shenzhen, \"un onore averlo qui\", ha detto). Stati Uniti e Cina sono i grandi 'player' economici, anche sul dossier dell' intelligenza artificiale , mentre i Paesi Ue rischiano di giocare al vertice un ruolo secondario. Stati Uniti e Cina potrebbero, tra l'altro, rilanciare la tregua sui dazi . Per il padrone di casa, quindi, una importante vetrina internazionale dopo la sconfitta nelle elezioni di Midterm , un'organizzazione del summit che prevede la presenza di star internazionali come la cantante Shakira, e la possibilità di molti bilaterali , tra cui uno con il presidente turco Erdogan e un altro con la presidente del Consiglio Giorgia Meloni , accordi con India e con altri leader mondiali, alcuni dei quali alloggeranno proprio nella sede del vertice. Quali incontri avrà Giorgia Meloni al G20 La premier italiana vedrà, oltre al presidente americano, anche la prima ministra giapponese Sanae Takaichi . Ma tra la cena di gala a Mar-a-Lago e gli spazi di tempo a margine delle tre sessioni di lavoro (crescita, energia e innovazioni) al Doral resort, Giorgia Meloni ha l'occasione per diversi contatti con gli altri capi di Stato e di governo arrivati a Miami. Quanto alla presenza di Lavrov fonti italiane hanno ribadito che l' Italia si muoverà in coordinamento europeo . Coordinamento che potrebbe essere rilanciato anche per gli altri dossier, a partire da quello della crescita. Poche le aspettative da parte dell'Europa di passi in avanti dal vertice soprattutto sul dossier delle crisi internazionali . Uno dei temi più complicati sarà raggiungere un accordo sulle regole da dare al settore dell'IA che va molto più veloce dei cambiamenti delle legislazioni dei Paesi mondiali. L'Italia è riuscita a far sì che nella dichiarazione finale venga confermata la necessità di un approccio umano-centrico , ma su come garantire la sicurezza dei nostri dati e sulle regole le posizioni dei paesi mondiali restano differenti. Quali accordi sono previsti nella dichiarazione finale del G20 L'intesa nella dichiarazione finale arriverà sulla crescita economica, la produttività e gli investimenti attraverso la semplificazione normativa e la riduzione degli oneri burocratici, sulla necessità di garantire approvvigionamenti energetici sicuri, affidabili e a costi accessibili , favorendo gli investimenti nelle infrastrutture, la diversificazione delle fonti e delle catene di approvvigionamento e la semplificazione delle procedure autorizzative, con un approccio pragmatico e tecnologicamente neutro nella composizione del mix energetico nazionale . Verrà data attenzione particolare anche alla sicurezza delle catene del valore dei minerali critici e all'accesso all'energia. Ma gli 'sherpa' sono ancora al lavoro sull'intesa. Qual è il programma del G20 di Miami Il vertice si aprirà oggi con gli arrivi ufficiali tra le 9:20 e le 10:00 e la tradizionale foto di famiglia alle 10 del mattino (in Italia le 16). Alle 10:30 il via alla prima sessione plenaria (crescita e semplificazione) , seguita dal pranzo di lavoro alle 13. Nel tardo pomeriggio il trasferimento a Mar-a-Lago. Alle 19:15 è previsto il ricevimento di benvenuto con il presidente Trump e la first Lady , seguito da una seconda foto di famiglia alle 19:30 e dalla cena dei leader dalle 20:00 alle 22:00 . Martedì i lavori riprenderanno con gli arrivi dalle 8:30 alle 10:00. Sarà la volta della seconda sessione plenaria dedicata all'Abbondanza Energetica (10:00 - 12:30) e della terza sessione sull'Innovazione (13:00 - 15:30). Il vertice si concluderà subito dopo con il passaggio formale delle consegne della presidenza del G20 al Regno Unito . Massiccio schieramento di forze di sicurezza Strade quasi deserte e alte recinzioni nere lungo i viali di palme che circondano il Trump National Doral , il complesso di golf del presidente americano che da oggi ospiterà il G20. A Miami è scattato un dispositivo di sicurezza senza precedenti per proteggere le oltre 30 delegazioni attese al vertice. \"Non abbiamo mai ospitato una riunione internazionale di questa natura e di queste dimensioni\", ha dichiarato ieri la sindaca della contea di Miami-Dade , Daniella Levine Cava. Le autorità hanno invitato i residenti a restare a casa e i datori di lavoro a consentire il lavoro da remoto. Le scuole di Doral terranno le lezioni online per tutta la durata del vertice. Sono previste restrizioni al traffico stradale, aereo e marittimo, anche in occasione della cena dei leader in programma lunedì a Mar-a-Lago. Accuse di conflitto di interessi per Trump La scelta di ospitare il G20 in una proprietà di Trump ha suscitato accuse di conflitto d'interessi tra la presidenza e gli affari privati del presidente, respinte dalla Casa Bianca. Diverse delegazioni, tra cui quella del presidente francese Emmanuel Macron , hanno scelto di alloggiare in altri alberghi. Per le manifestazioni di protesta le autorità hanno riservato un'area recintata accanto a un impianto per il trattamento dei rifiuti. A complicare lo svolgimento del vertice potrebbe essere anche il maltempo. Fino a martedì i meteorologi prevedono temporali e forti venti nel sud della Florida, con il rischio di tornado .",
+     "url": "https://www.agi.it/estero/news/2026-12-14/g20-trump-meloni-putin-40411856/",
+     "published": "2026-12-14T17:23:17+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/14/172035604-be8eaa2f-c847-45d4-b6b7-fe36a90bdaef.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 6.786,
+   "headline": "Putin, show di 7 minuti al G20: \"Russia non ha invaso Ucraina, pronto a lavorare con Usa e Europa\"",
+   "teaser": "(Adnkronos) - Il presidente russo: \"Non c'è stata un'invasione illegale di soldati, si tratta della necessità di osservare il diritto all'autodeterminazione dei popoli, un principio espresso dall'articolo 1 della Carta dell'Onu\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/d5d0972efaf7585e9c7cde7823eee81bca46845c/skytg24/it/mondo/video/2026/12/14/1147380_1797243234795_thumb_494.0000001_1797249785453.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "Adnkronos",
+    "la Repubblica",
+    "AGI"
+   ]
+  },
+  {
+   "id": "d83366b935",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Estorsione aggravata, misura cautelare per Carminati. Arrestato anche Bryan Carelli di FN",
+     "summary": "L'indagine della Dda di Roma coinvolge otto persone, accusate a vario titolo di estorsione e reati legati alle armi, aggravati dal metodo mafioso. Tra gli arrestati anche il numero due di Futuro Nazionale a Roma, già esponente di Fratelli d'Italia",
+     "url": "https://tg24.sky.it/cronaca/2026/12/14/massimo-carminati-estorsione-aggravata-bryan-carelli-arresto",
+     "published": "2026-12-14T17:36:13.906371+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a23baea92fd0047b021906e35128fc99d62704fb/skytg24/it/cronaca/2026/12/14/massimo-carminati-estorsione-aggravata-bryan-carelli-arresto/64E9FF37631AA15A22197136E38531C4.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Massimo Carminati è stato raggiunto da una nuova misura cautelare in carcere nell'ambito di un'indagine della Direzione distrettuale antimafia di Roma a carico di otto persone ritenute responsabili, a vario titolo, di estorsione, consumata e tentata, porto e detenzione di armi comuni da sparo, reati aggravati dal metodo mafioso. Tra gli arrestati c'è anche Bryan Carelli, legato a Futuro Nazionale…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Carminati e Carelli, esponente di FN, tra gli 8 arrestati",
+     "summary": "Nuova ordinanza di custodia cautelare in carcere per Massimo Carminati. L'ex terrorista dei Nar è tra gli otto destinatari delle misure emesse dalla DDA di Roma su estorsioni aggravate dal metodo mafioso. In cella finisce anche Bryan Carelli, esponente romano di Futuro Nazionale con un passato in Fratelli d'Italia",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/14/carminati-e-carelli-esponente-di-fn-tra-gli-8-arrestati-1147419",
+     "published": "2026-12-14T17:36:13.904727+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/08d5d5585e95973be0d2d11f4f860f23aa860825/skytg24/it/cronaca/video/2026/12/14/1147419_1797251234713_thumb_494.0000001_1797254444256.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nuova ordinanza di custodia cautelare in carcere per Massimo Carminati. L'ex terrorista dei Nar è tra gli otto destinatari delle misure emesse dalla DDA di Roma su estorsioni aggravate dal metodo mafioso. In cella finisce anche Bryan Carelli, esponente romano di Futuro Nazionale con un passato in Fratelli d'Italia"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Estorsioni di stampo mafioso, misura cautelare per Carminati",
+     "summary": "L'ordine: 'I soldi tuoi li devi prendere'. Coinvolto anche Bryan Carelli legato a Fn. Una delle vittime costretta a dare 1 milione e 200 mila euro. L'indagine è partita da una denuncia",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/estorsioni-di-stampo-mafioso-misura-cautelare-per-carminati_270b8c88-91ef-4942-9883-42dd63f59f1d.html",
+     "published": "2026-12-14T15:01:30+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/2/20/406c2970202d02c8e03670a00d568ca6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Massimo Carminati è stato raggiunto da una misura cautelare in carcere nell'ambito di un'indagine della Dda di Roma a carico di otto persone ritenute responsabili, a vario titolo, di estorsione, consumata e tentata, porto e detenzione di armi comuni da sparo, reati aggravati dal metodo mafioso. Tra le persone arrestate anche Bryan Carelli, quest'ultimo legato a Futuro Nazionale.\nL'operazione…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "La rete di Carminati sulla Capitale, otto arresti per estorsione. C'è anche il n.2 di Vann...",
+     "summary": "AGI – Massimo Carminati e altri sette uomini sono stati raggiunti da misure di custodia cautelare dalle prime ore di questa mattina, nelle province di Roma, Verona e Bolzano , in un'operazione della Polizia di Stato in esecuzione di un’ordinanza emessa dal Gip di Roma su richiesta della Direzione Distrettuale Antimafia a seguito della denuncia di un imprenditore romano su presunte richieste estorsive. Le accuse sono quelle, a vario titolo, di estorsione, consumata e tentata, porto e detenzione di armi comuni da sparo, reati aggravati dal metodo mafioso. Oltre all’ex boss della banda della Magliana, detto ‘er cecato’, il provvedimento riguarda Bryan Carelli, Giuseppe Aliberti, Roberto Brandi , Marco Lelli, Daniele Virgutto, Simone Pasquini e Angelo Sireni. Secondo la procura, Bryan Carelli , detto Brian, 36enne imprenditore numero due di Futuro Nazionale nella Capitale ed ex dirigente di Fratelli d’Italia , e altri due uomini, Giuseppe Aliberti e Marco Lelli , avrebbero costretto un imprenditore ad accettare condizioni capestro negli affari legati alla riqualificazione di alcuni condomini romani . Per l’estorsione i tre avrebbero usato il nome di Carminati indicandolo come loro socio. La nuova misura cautelare raggiunge Carminati in carcere . L'ex Nar, 68 anni, soprannominato il 'cecato', era tornato in carcere a febbraio a Sulmona per scontare il residuo della condanna definitiva a 10 anni per il 'Mondo di Mezzo' , l'indagine sugli intrecci fra criminalità, politica e imprenditoria nella Capitale. Come è nata l'indagine sulle estorsioni a Roma L'inchiesta dell' Antimafia di Roma era nata dalla denuncia presentata a febbraio da un imprenditore romano \"vittima di plurime estorsioni\" per un importo di un milione e 200mila euro nell'ambito dell'esecuzione di lavori edilizi per il Superbonus 110% in alcuni condomini romani. Che cosa scrive il gip sulla condotta di Bryan Carelli \"La grave condotta di Carelli dimostra la sua capacità criminale e la pericolosità \", scrive il gip del tribunale di Roma. La condotta di Carelli, si legge ancora nelle 188 pagine dell'ordinanza , dimostra la sua \"scaltrezza\" nel \"mantenere i suoi piani rinviando ogni ulteriore intervento al momento della scarcerazione di Massimo Carminati (essendo comunque emersa la sua volontà di programmare ulteriori atti intimidatori)\". Inoltre nell' ordinanza cautelare , nel capo di imputazione in cui si fa riferimento a un incontro avvenuto il 7 aprile scorso in un famoso bar dell' Eur e organizzato da Bryan Carelli , viene citata una frase che Massimo Carminati avrebbe detto (“Tu i soldi tuoi li devi piglià\") parlando con uno degli indagati nell'indagine della Dda di Roma e utilizzata da quest'ultimo per fare pressioni nei confronti di un imprenditore al fine di compiere un' estorsione da oltre un milione di euro . Che cosa emerge dalle intercettazioni sul ruolo di Carminati \"Ad un certo punto il lavoro di Lorenzo gli viene tolto da un certo Nero, là ho capito, era un anno che gli stavano appresso\". Hai capito chi è? Il cecato? Il cecato comanda\". Questa intercettazione tra la moglie di Lorenzo Marinucci e un'altra donna, agli atti del procedimento sullo stesso Marinucci e Alessandro Capriotti , \"avvalora il ruolo di Massimo Carminati in attività illecite , nonostante il suo stato di detenzione, elemento indicativo della sua attitudine pericolosa\", si legge nelle 188 pagine dell'ordinanza di custodia cautelare firmata dal gip di Roma, Livio Sabatini . Anche il nome di Alemanno nell'ordinanza C'è anche il nome dell' ex sindaco di Roma, Gianni Alemanno (del tutto estraneo all'indagine, ndr), nell' ordinanza cautelare emessa dal gip di Roma, Livio Sabatino , nei confronti di otto persone , tra cui Massimo Carminati e Bryan Carelli , esponente di Futuro Nazionale . Nelle carte si fa riferimento al rapporto che unisce Carelli all'ex sindaco di Roma che ha lasciato il carcere nel giugno scorso dopo avere scontato un residuo di pena per traffico di influenze illecite , con cui \"aveva stabili contatti subito dopo la sua scarcerazione e gli offriva un reale aiuto finanziario\", si legge nell'ordinanza. E ancora: \"Le intercettazioni telefoniche hanno confermato il sostegno economico di Carelli nei confronti di Alemanno , essendo emerse gravi difficoltà economiche dopo la recente scarcerazione\". \"Bryan, per favore. La questione economica è estremamente urgente\", lamenta Alemanno in un messaggio che è agli atti. Poco più tardi si registrava \"una conversazione telefonica nella quale Alemanno richiedeva a Carelli di erogare la somma in contanti di 4/5.000 euro poiché non poteva utilizzare il conto corrente essendo bloccato\". E Carelli lo rassicurava così: \"Ah, ecco, martedì mattina a posto, fatto..\". Alemanno: \"Sono stanco delle speculazioni\" \"Ora basta. Sono stanco di essere il bersaglio di tutte le speculazioni giornalistiche su ogni inchiesta nella Capitale. Dopo 11 anni di calvario di indagini che hanno dimostrato la mia totale estraneità a qualsiasi contatto con Massimo Carminati , ancora c’è qualche giornalista che cerca di affermare il contrario. Rivendico tranquillamente la mia amicizia politica con Bryan Carelli, della cui innocenza rimango convinto perché mi sembra che quasi tutto si basi sull'ennesima evocazione del fantasma di Carminati . Ma da questo a mettermi in mezzo con l'inchiesta che riguarda Carelli c'e' un abisso\". Cosi', in una nota, l'ex sindaco di Roma Gianni Alemanno. \"Io mentre ero in carcere ho ricevuto solo soldi versati dai miei familiari, come è facile riscontrare dal conto corrente gestito dalla direzione del carcere. Una volta uscito ho solo sollecitato Carelli ad anticiparmi dei fondi che erano stati raccolti da un Comitato di sostegno appositamente e regolarmente costituito per le evidenti necessità economiche di una persona uscita dopo un anno e mezzo di detenzione - aggiunge Alemanno -. Nient'altro. Infatti le carte dell'inchiesta attestano la mia totale estraneità ai fatti, ma evidentemente tutto questo non basta per un certo giornalismo che con basse e capziose ricostruzioni cerca solo di infangare la mia persona e il partito 'Futuro Nazionale' di Roberto Vannacci\". (articolo aggiornato alle ore 15:40)",
+     "url": "https://www.agi.it/cronaca/news/2026-12-14/carminati-estorsione-carelli-vannacci-40419238/",
+     "published": "2026-12-14T14:52:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2017/11/17/171733069-ac159e0b-baaa-41f8-9876-140414d49f3d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Misura cautelare per Massimo Carminati: estorsioni di stampo mafioso",
+     "summary": "L'operazione è stata condotta dalla Direzione distrettuale antimafia di Roma",
+     "url": "https://www.rainews.it/articoli/2026/12/roma-misura-cautelare-per-massimo-carminati-estorsioni-di-stampo-mafioso-79a419d5-befe-4d77-98fa-5152fd3253a0.html",
+     "published": "2026-12-14T12:58:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Roma",
+      "Massimo Carminati"
+     ],
+     "image": "https://www.rainews.it/dl/img/2025/02/20/1740066124542_Imagoeconomica.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Nuovo arresto per Carminati, nella sua rete anche il numero due di Vannacci a Roma",
+     "summary": "“Il nero” in un’inchiesta della Dda su Superbonus e estorsioni. Ordinanza di custodia cautelare anche per Bryan Carelli, membro del coordinamento capitolino di Futuro Nazionale",
+     "url": "https://roma.repubblica.it/cronaca/2026/12/14/news/roma_massimo_carminati_estorsioni_metodo_mafioso_armi_futuro_nazionale-425793729/",
+     "published": "2026-12-14T08:59:38+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.6877,
+   "headline": "Estorsione aggravata, misura cautelare per Carminati. Arrestato anche Bryan Carelli di FN",
+   "teaser": "L'indagine della Dda di Roma coinvolge otto persone, accusate a vario titolo di estorsione e reati legati alle armi, aggravati dal metodo mafioso. Tra gli arrestati anche il numero due di Futuro Nazionale a Roma, già esponente di Fratelli d'Italia",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a23baea92fd0047b021906e35128fc99d62704fb/skytg24/it/cronaca/2026/12/14/massimo-carminati-estorsione-aggravata-bryan-carelli-arresto/64E9FF37631AA15A22197136E38531C4.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "2fa6e33631",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Trapani, mafia e maxi riciclaggio: sequestrati beni per 60 milioni di euro",
+     "summary": "Il complesso dei beni sottoposti a sequestro sarebbe frutto di riciclaggio aggravato dal metodo mafioso di fondi illeciti che gli indagati avrebbero reinvestito nell'acquisto di strutture turistico-ricettive e aziende agricole nella provincia di Trapani",
+     "url": "https://tg24.sky.it/cronaca/2026/12/14/trapani-mafia-maxi-riciclaggio",
+     "published": "2026-12-14T17:36:13.906135+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3590414990c8bf6cba28e5e18899b232dc3ff73b/skytg24/it/cronaca/2026/12/14/trapani-mafia-maxi-riciclaggio/dia_ansa.jfif",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Beni per oltre 60 milioni di euro sono stati sequestrati dalla Direzione investigativa antimafia di Palermo su disposizione del gip di Palermo. Il sequestro preventivo - richiesto dalla procura della Repubblica di Palermo, guidata da Maurizio de Lucia - riguarda il complesso dei beni (società, aziende agricole, immobili e una struttura turistico-ricettiva di Castelvetrano-Selinunte) frutto,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Operazione Dia nel Trapanese, sequestrati beni per 60 mln",
+     "summary": "Operazione della Dia di Palermo contro la mafia trapanese. Sequestrati beni per oltre 60 miioni di euro. Sigilli ad un resort di lusso. Dietro c'era l'ombra di Matteo Messina Denaro. Il servizio del corrispondente",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/14/operazione-dia-mafia-trapanese-1147450",
+     "published": "2026-12-14T17:36:13.904075+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7a6229adac535eaff82a5984ac1ce2e96829f107/skytg24/it/cronaca/video/2026/12/14/1147450_1797259040968_thumb_494.0000001_1797263277549.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Operazione della Dia di Palermo contro la mafia trapanese. Sequestrati beni per oltre 60 miioni di euro. Sigilli ad un resort di lusso. Dietro c'era l'ombra di Matteo Messina Denaro. Il servizio del corrispondente"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mafia e maxi riciclaggio, sequestri per 60 milioni di euro",
+     "summary": "L'inchiesta della Dia da una segnalazione dell'Aise. Sequestrato anche un resort di lusso",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/mafia-e-maxi-riciclaggio-sequestri-per-60-milioni-di-euro_ce4792f3-ff06-4254-b053-b637c24ed927.html",
+     "published": "2026-12-14T14:54:05+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2014/4/16/0a524e025c11521f3cd1dd049e045781.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La D.I.A., coordinata dalla Direzione Distrettuale Antimafia, guidata dal procuratore Maurizio de Lucia, sta eseguendo un sequestro preventivo di beni disposto dal Gip, per un valore di circa 60 milioni di euro. Il complesso dei beni sottoposti a sequestro (società, aziende agricole, immobili e una struttura turistico-ricettiva di Castelvetrano-Selinunte) sarebbe frutto di riciclaggio aggravato…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Sequestrati beni per 60 milioni: è parte del tesoro del boss Matteo Messina Denaro",
+     "summary": "L'indagine della Direzione investigativa antimafia di Palermo mette nel mirino beni acquistati con capitali di provenienza illecita che comprenderebbero società, aziende agricole, immobili e una struttura turistico-ricettiva",
+     "url": "https://www.rainews.it/articoli/2026/12/trapani-messina-denaro-sequestrati-beni-60-milioni-36c60669-f3b2-4760-ace2-8a11b09eba36.html",
+     "published": "2026-12-14T13:15:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "sequestro",
+      "mafia",
+      "Boss mafia",
+      "Trapanese",
+      "Castelvetrano",
+      "Matteo Messina Denaro"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/14/1797241271075_IMGxK.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Riciclaggio di denaro del Fondo sovrano dell'Angola all'ombra della mafia",
+     "summary": "Indagine sul patrimonio di Messina Denaro, sequestri a tre imprenditori e professionisti",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/riciclaggio-di-denaro-del-fondo-sovrano-dellangola-allombra-della-mafia_d57fada8-bf63-4dd8-8579-8dd71af89885.html",
+     "published": "2026-12-14T12:24:04+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Mafia e appalti, interdette 745 imprese: una su cinque nelle costruzioni",
+     "summary": "La relazione del Viminale al Parlamento sulla sicurezza pubblica: 232 provvedimenti riconducibili alla ’ndrangheta, 221 alla camorra e 160 a Cosa nostra. Aumentano del 27% gli accessi della Dia nei cantieri",
+     "url": "https://www.ilsole24ore.com/art/mafia-e-appalti-interdette-745-imprese-su-cinque-costruzioni-AJZHlYlC",
+     "published": "2026-12-14T10:55:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/Imagoeconomica_2510386-U25134243206Gcs-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.7877,
+   "headline": "Trapani, mafia e maxi riciclaggio: sequestrati beni per 60 milioni di euro",
+   "teaser": "Il complesso dei beni sottoposti a sequestro sarebbe frutto di riciclaggio aggravato dal metodo mafioso di fondi illeciti che gli indagati avrebbero reinvestito nell'acquisto di strutture turistico-ricettive e aziende agricole nella provincia di Trapani",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/3590414990c8bf6cba28e5e18899b232dc3ff73b/skytg24/it/cronaca/2026/12/14/trapani-mafia-maxi-riciclaggio/dia_ansa.jfif",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "ac6eb0ccb4",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Qualità vita, Lecco prima nella classifica de Il Sole 24 Ore",
+     "summary": "E' Lecco la provincia dove si vive meglio in Italia. La classifica del sole 24 ore fotografa però un paese diviso: nord in testa, mentre il sud occupa tutte le ultime 21 posizioni",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/14/qualita-vita-lecco-prima-nella-classifica-de-il-sole-24-ore-1147400",
+     "published": "2026-12-14T17:36:13.905197+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ba715db2a376d9f873879849067bad2324c1789c/skytg24/it/cronaca/video/2026/12/14/1147400_1797246638525_thumb_494.0000001_1797250525152.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' Lecco la provincia dove si vive meglio in Italia. La classifica del sole 24 ore fotografa però un paese diviso: nord in testa, mentre il sud occupa tutte le ultime 21 posizioni"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Lecco prima in Italia come qualità della vita, Reggio Calabria è l'ultima in classifica",
+     "summary": "La provincia lombarda risulta seconda in \"Ricchezza e consumi\", quarta in \"Giustizia e sicurezza\" e settima in \"Affari e lavoro\". A chiudere il podio Bolzano e Trento",
+     "url": "https://www.rainews.it/articoli/2026/12/lecco-prima-in-italia-come-qualita-della-vita-reggio-calabria-ultima-18f95a24-65d1-4c40-82fc-6d5ca7e87408.html",
+     "published": "2026-12-14T13:13:00+00:00",
+     "section": "scienza",
+     "categories": [
+      "Ambiente",
+      "qualità della vita",
+      "Reggio Calabria",
+      "Trento",
+      "Bolzano",
+      "Lecco"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/14/1797238157300_andycity.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lecco è la provincia con la migliore qualità della vita in Italia, e Reggio Calabria, fanalino di coda, è la peggiore. È quanto emerge dalla 37esima edizione del rapporto sulla Qualità della vita del Sole 24 Ore.\nLa provincia lombarda era quindicesima nel 2025 e quattordicesima l'anno precedente, e nell'ultimo anno ha avuto un balzo in avanti che le ha permesso di scalare quattordici posizioni e…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Qualità della vita 2026 del Sole 24 ore, prima Lecco e ultima Reggio Calabria",
+     "summary": "Su 107 città esaminate, Milano 5/a e risale Roma. La top ten sulla base di 90 indicatori",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/qualita-della-vita-2026-del-sole-24-ore-prima-lecco-e-ultima_c87f71f0-ea3e-4bff-a7b4-73435a5dc204.html",
+     "published": "2026-12-14T11:28:03+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/27/83d8df0b109d7b3d49ba4cc9123cb5bd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' Lecco la città italiana in testa alla classifica di quelle con la migliore qualità di vita, seguita da Bolzano e Trento. Ultima, invece, è Reggio Calabria, preceduta da Siracusa e Caltanissetta. Milano si colloca al quinto posto, mentre Roma segna una risalita occupando il 43/mo posto dal 46/mo dello scorso anno. E' la graduatoria stilata da Il Sole 24 ore nell'edizione 2026 del progetto…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Qualità della vita 2026: Lecco al primo posto, Reggio Calabria maglia nera",
+     "summary": "AGI - E' Lecco la provincia con la migliore qualità della vita in Italia , Reggio Calabria , fanalino di coda, è la peggiore . E' quanto emerge dalla 37esima edizione del rapporto sulla Qualità della vita del Sole 24 ore . La provincia lombarda era quindicesima nel 2025 e quattordicesima l'anno precedente, e nell'ultimo anno ha avuto un balzo in avanti che le ha permesso di scalare quattordici posizioni e posizionarsi al vertice per la prima volta, con 610,1 punti. Qualità della vità, da Lecco a Milano: i primi posti A chiudere il podio Bolzano , seconda anche nel 2025, e Trento , l'anno scorso prima. Al quarto posto c'è Trieste . A seguire Milano, Bologna, Udine, Monza e Brianza, Bergamo e Aosta. Chiudono la classifica Taranto, Napoli, Caltanissetta, Siracusa e Reggio Calabria. Tra le sei categorie di settore alla base della classifica (\"Ricchezza e consumi\", \"Affari e lavoro\", \"Demografia e società\", \"ambiente e servizi\", \"Giustizia e sicurezza\" e \"Cultura e tempo libero\"), Lecco non è prima in nessuna di queste, ma in ognuna ha raggiunto ottimi piazzamenti che, sommati, hanno consentito alla provincia nata nel 1992 di aggiudicarsi il primo posto assoluto . Lecco risulta seconda in \"Ricchezza e consumi\", quarta in \"Giustizia e sicurezza\" e settima in \"Affari e lavoro\". La top 10 è interamente settentrionale La top 10 è interamente settentrionale . Nel dettaglio, Bolzano ha il tasso di occupazione più alto del Paese (lavora l'80% dei residenti tra i 20 e i 64 anni) ed è prima per depositi bancari delle famiglie consumatrici. Trento risulta invece settima in \" Ambiente e servizi \" e seconda negli indici sintetici di sportività e della qualità della vita degli anziani. Trieste, quarta, ha guadagnato 14 posizioni rispetto al 2025. Roma 'risale' al 43esimo posto Roma si posiziona al 43° posto (era quarantaseiesima nel 2025), mentre Firenze risale al 20esimo posto dal 36eismo dell'anno scorso. Tra gli altri capoluoghi di regione, Torino è 53°, Venezia 56°, Bari 63° e Palermo 100°. La prima provincia del Mezzogiorno è Cagliari (39) e le ultime 21 posizioni sono interamente occupati da regioni meridionali. Reggio Calabria, ultima come nel 2025, ha un tasso di occupazione del 46% dei residenti tra i 20 e i 64 anni. Tuttavia Oristano, 74° in classifica generale, è prima per \"Ambiente e servizi\" e ha la concentrazione media di Pm10 più bassa. A Cagliari , quarta nella stessa categoria, si aggiunge il primato per disponibilità di medici specialisti in rapporto agli abitanti.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-14/milano-roma-lecco-qualita-vita-sole-24-ore-40414670/",
+     "published": "2026-12-14T09:22:58+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/14/091933810-565ad4b7-40bb-4cde-96f7-0581de96902f.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "AInews24 del 14/12/2026",
+     "summary": "",
+     "url": "https://www.rainews.it/rubriche/ainews24/video/2026/12/AInews24-del-14122026-455199c3-c513-4b23-8dc1-66e1dbebf55d.html",
+     "published": "2026-12-14T14:14:08+00:00",
+     "section": null,
+     "categories": [
+      "Rubriche"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/5982_ainews24_ONLINE_14122026_1600.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6483,
+   "headline": "Qualità della vita 2026 del Sole 24 ore, prima Lecco e ultima Reggio Calabria",
+   "teaser": "Su 107 città esaminate, Milano 5/a e risale Roma. La top ten sulla base di 90 indicatori",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ba715db2a376d9f873879849067bad2324c1789c/skytg24/it/cronaca/video/2026/12/14/1147400_1797246638525_thumb_494.0000001_1797250525152.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "eb38548e34",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Bce, ecco le nuove banconote dell'euro: 'fiumi e uccelli' al posto di Da Vinci e Callas",
+     "summary": "Il tema ha prevalso sulle banconote ispirate a figure chiave della cultura europea",
+     "url": "https://www.rainews.it/photogallery/2026/12/bce-ecco-le-nuove-banconote-delleuro-fiumi-e-uccelli-al-posto-di-da-vinci-e-callas-8b617db0-9f03-4128-a39f-d9439bd3b623.html",
+     "published": "2026-12-14T17:26:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "banconote",
+      "Europa",
+      "Bce",
+      "Unione Europea",
+      "Christine Lagarde"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/14/1797268828464_small.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Bce ha scelto il nuovo design delle banconote dell'euro, optando per il tema 'fiumi e uccelli' che alla fine ha prevalso sulle banconote ispirate a figure chiave della cultura europea. Lo ha annunciato la presidente Christine Lagarde all'evento di presentazione delle nuove banconote che entreranno in circolazione a partire dal 2030, spiegando che \"ciascun design aveva i suoi meriti, ma 'fiumi…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bce, design 'fiumi e uccelli' per le nuove banconote dell'euro",
+     "summary": "Lagarde, in circolazione dal 2030",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-nuove-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html",
+     "published": "2026-12-14T17:00:01+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/7/23/01cd6733c8ac27fc488fd27d6235f888.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Bce ha scelto il nuovo design delle banconote dell'euro, optando per il tema 'fiumi e uccelli' che alla fine ha prevalso sulle banconote ispirate a figure chiave della cultura europea.\nLo ha annunciato la presidente Christine Lagarde all'evento di presentazione delle nuove banconote che entreranno in circolazione a partire dal 2030, spiegando che \"ciascun design aveva i suoi meriti, ma 'fiumi…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Bce, ecco come saranno le nuove banconote dell’euro: vince il tema Fiumi e uccelli",
+     "summary": "La decisione dopo un sondaggio avviato nel luglio scorso, che ha coinvolto quasi 10 milioni di persone residenti nell’Eurozona, secondo le stime dell’istituto",
+     "url": "https://www.repubblica.it/economia/2026/12/14/news/banconote_euro_bce_fiumi_uccelli_lagarde-425794971/",
+     "published": "2026-12-14T16:48:21+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bce: via libera a de Cos presidente e agli altri due membri del board",
+     "summary": "Luce verde a Boone e Brunnermeier. I candidati sono considerati tutti 'di riconosciuta levatura ed esperienza professionale in materia monetaria o bancaria'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-via-libera-a-de-cos-presidente-e-agli-altri-due-membri-del_2bc198e4-6ab8-40a2-baba-deaf2a41b714.html",
+     "published": "2026-12-14T16:03:18+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/7c5c0b176c4c0ab9cc2920c661d7d83a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il consiglio direttivo della Bce ha adottato oggi il suo parere favorevole sulla raccomandazione del Consiglio Ue a nominare presidente Pablo Hernandez de Cos come prossimo presidente, assieme agli altri due nomi proposti per il board, quello di Laurence Boone e Markus K. Brunnermeier. Lo comunica la Bce in una nota.\nIl Consiglio Bce - si legge - \"non ha espresso obiezioni sui candidati…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Fiumi e uccelli. La Bce svela le nuove banconote ispirate alla natura",
+     "summary": "AGI - Le prossime serie di banconote in euro della Bce avranno un design basato sul tema \"Fiumi e uccelli: resilienza nella diversità\" . \"Con questa decisione, stiamo delineando il futuro delle banconote in euro, il simbolo più tangibile dell'integrazione europea, che ci unisce oltre i confini e le generazioni\", ha annunciato la presidente della Bce, Christine Lagarde . \"Accolgo con favore il grande interesse dimostrato dai numerosi cittadini europei che hanno espresso le proprie opinioni sulle scelte di design. I fiumi e gli uccelli simboleggiano la libertà e il nostro legame con la natura. Le istituzioni europee rappresentano la nostra unità: una casa comune costruita su valori condivisi\", ha aggiunto. Il design prescelto, spiega la Bce in un comunicato, è stato ideato dall' Atelier Goppel-Toperngpong . I colori vivaci e l'eleganza delle banconote uniscono fiumi, uccelli e istituzioni europee, celebrando un'Europa unita che rispetta la diversità e la natura. Le future banconote in euro incarnano i valori dell'Europa, rendendoli tangibili per ogni cittadino. Esse promuovono un senso di appartenenza e di responsabilità verso il futuro che gli europei stanno costruendo insieme. Il Consiglio direttivo ha selezionato il progetto tra le dieci proposte presentate nel luglio 2026, a seguito di un concorso a livello di Unione europea, tenendo conto delle conclusioni della giuria indipendente del concorso di design e dei risultati di due consultazioni pubbliche. Il sondaggio e le nuove banconote Il design scelto, ha spiegato Lagarde, ha ottenuto il maggior numero di riscontri positivi in tutta l'area dell'euro e in tutte le fasce d'età , sia nel sondaggio pubblico online - che ha raccolto quasi 10 milioni di risposte - sia in un'ulteriore indagine condotta su un campione rappresentativo di 21.000 cittadini dell'area dell'euro. La Bce ha pubblicato oggi un rapporto dettagliato sui risultati di tali consultazioni. Il design sarà oggetto di ulteriore sviluppo prima di essere trasformato in banconote reali e di avviare la produzione. Le nuove banconote integreranno elementi di sicurezza avanzati e saranno più sostenibili dal punto di vista ambientale. L'immissione in circolazione dei primi tagli è prevista per l'inizio degli anni 2030. Le banconote delle serie precedenti manterranno il loro valore e continueranno a circolare accanto alla nuova serie. La nuova serie di banconote contribuirà a garantire che il contante rimanga un mezzo di pagamento sicuro, accessibile ed efficiente.",
+     "url": "https://www.agi.it/economia/news/2026-12-14/nuove-banconote-bce-fiumi-uccelli-40422054/",
+     "published": "2026-12-14T17:15:40+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/14/170857571-166e5179-a53c-43a7-8327-79248a92b984.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 4.6309,
+   "headline": "Bce, ecco le nuove banconote dell'euro: 'fiumi e uccelli' al posto di Da Vinci e Callas",
+   "teaser": "Il tema ha prevalso sulle banconote ispirate a figure chiave della cultura europea",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/14/1797268828464_small.jpg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "RaiNews",
+    "ANSA",
+    "la Repubblica",
+    "AGI"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude calmo a 102 punti base",
+   "source": "ANSA",
+   "published": "2026-12-14T17:03:20+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa conclude incerta, Londra -0,2%",
+   "source": "ANSA",
+   "published": "2026-12-14T16:48:53+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04%",
+   "source": "ANSA",
+   "published": "2026-12-14T16:42:59+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Milano incerta con l'Europa dopo l'avvio di Wall street",
+   "source": "ANSA",
+   "published": "2026-12-14T14:55:17+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Il petrolio è in rialzo a New York, a 77,80 dollari",
+   "source": "ANSA",
+   "published": "2026-12-14T14:06:30+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il prezzo del gas in avvio di settimana è in deciso calo a 72 euro",
+   "source": "ANSA",
+   "published": "2026-12-14T07:10:06+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 884,
+  "facts": 276,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (34)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (9)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (44)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (109)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (117)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (22)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (11)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (26)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (62)"
+ }
+}
