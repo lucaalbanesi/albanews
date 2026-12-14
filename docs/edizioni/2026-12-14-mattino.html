@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Lunedì 14 dicembre 2026 · mattino</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Lunedì 14 dicembre 2026 · <b>edizione del mattino</b> · ore 10:23</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Borse europee · 10:13</b>Borsa: l&#39;Europa apre cauta, Francoforte +0,2%</div><div class="tick"><b>Borsa Milano · 09:08</b>Borsa: Milano apre a +0,34% con Pirelli, Nexi, Technoprobe</div><div class="tick"><b>Spread · 08:27</b>Lo spread tra Btp e Bund in avvio è poco mosso a 101,6 punti base</div><div class="tick"><b>Gas · 08:10</b>Il prezzo del gas in avvio di settimana è in deciso calo a 72 euro</div>
+  </nav>
+  
+
+  
+
+  
+
+  
+  <h2 class="sec">In primo piano</h2>
+  
+  <details class="story" data-id="a48966e367">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/0f2295420ab9cc92e7c2d95c30fa5fa194433154/skytg24/it/mondo/video/2026/12/13/1147239_1797178766374_thumb_494.0000001_1797181314129.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 10:23 · <span class="cov">7 testate</span><span class="badge">✓ letta</span></div>
+          <h3>G20 Miami, Zelensky non c&#39;è, Putin sarà collegato. Atteso bilaterale Trump-Meloni. LIVE</h3>
+          <p class="teaser">&#34;Ho molti incontri, vedrò premier e presidenti. Vedrò leader di Francia e Italia&#34;, ha detto Trump, dicendosi poi &#34;sicuro&#34; che i leader &#34;saranno rispettosi&#34; nei confronti del presidente russo, collegato da remoto. A margine del vertice Xi Jinping-Costa-Ursula von der Leyen. La Cina vede l&#39;Ue come &#34;un partner&#34; e non è &#34;la fonte dei problemi che si trova ad affrontare&#34; he detto il leader di Pechino. Arrivata a Miami anche la premier Meloni e il ministro Giorgetti</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Nel prestigioso golf club della famiglia Trump a Miami, il Trump national Doral, tutto è pronto per ospitare il G20. Il vertice torna in America il 14 e 15 dicembre. Leader in arrivo in Florida, mentre è già polemica sulla partecipazione del presidente russo Vladimir Putin, e…</p><p>Sky TG24: Tutto pronto a Miami, in Florida, per il Vertice dei Capi di Stato e di Governo del G20, in programma lunedì e martedì sotto la presidenza degli Stati Uniti. Già polemica sulla partecipazione del presidente russo Vladimir Putin, e l&#39;assenza del presidente ucraino Volodymyr…</p><p>Sky TG24: Lo stesso Putin ha dichiarato che la Russia è pronta a respingere un eventuale attacco da parte dell’Europa. Il Cremlino ha confermato la sua partecipazione da remoto al summit. Polemiche per il mancato invito a Kiev</p><p>Sky TG24: Al Trump National Doral Miami, in Florida, prende il via oggi il summit, con i rappresentanti delle principali economie mondiali. Presente anche la Russia, con il ministro degli Esteri Sergej Lavrov. Putin, anticipa Trump, si collegherà via zoom. Fanno discutere il mancato…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/13/g20-russia-ucraina-1147239" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/13/g20-russia-ucraina-1147239" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/13/g20-miami-vertice-cena-1147328" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/13/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/14/g20-miami-usa-partecipanti-foto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/14/g20-miami-oggi-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/g20-i-leader-mondiali-a-miami-nel-resort-di-trump-putin-in-video-zelensky-non-invitato-meloni-burnham-17b773aa-d42d-4bca-9d61-960f05a4e494.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-14/g20-trump-meloni-putin-40411856/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/meloni-miami-il-g20-il-nodo-ucraina-e-rapporti-trump-AJp6x0kC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.adnkronos.com/internazionale/esteri/g20-trump-primo-giorno-news_lucf5uzbppEhISzPsAmSo" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/internazionale/esteri/g20-vertice-miami-lavori-al-via-trump-meloni_JA75n8rn9YicfydlAAdr6" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/esteri/2026/12/14/news/g20_trump_putin_intervento_zelensky_escluso-425793137/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/13/xi-arrivato-a-miami-per-il-g20_68c1c3a4-c6f2-4e1b-9c86-429311c4bb14.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="ece58b2f85">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/a715abe2cf36145e3898de70a17f88bf406221b3/skytg24/it/cronaca/2026/12/12/urbania-accoltella-compagno-di-classe-news/urbania-accoltellamento-ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Cronaca · 10:23 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Milano, David Gatti resta in carcere per l&#39;omicidio del 16enne Riccardo Argint</h3>
+          <p class="teaser">AGI - Il gip di Milano ha convalidato il fermo di David Gatti e applicato la custodia cautelare in carcere per il 21enne accusato del concorso nell&#39;omicidio di Riccardo Argint, il 16enne ucciso dopo essere stato colpito da una coltellata al petto l&#39;8 dicembre in via Giuseppe Dezza . Il giovane era stato sottoposto a fermo giovedì dai carabinieri del Nucleo investigativo su delega della procura di Milano dopo essersi presentato spontaneamente dagli inquirenti e ammettendo di aver sferrato la coltellata al minorenne . Il gip di Milano: &#34;Tentennamenti nell&#39;esporre correttamente i fatti&#34; &#34;A fronte di un&#39;originaria ed apprezzabile scelta collaborativa, manifestata principalmente con la presentazione spontanea in Procura, l&#39;indagato - osserva il gip - ha però presto dimostrato tentennamenti nell&#39;esporre correttamente i fatti, soprattutto ha cercato di modulare la versione fornita in base alle possibili conseguenze giuridiche, controllando costantemente il racconto in funzione protettiva, di sé stesso e del co indagato Tufano&#34; L&#39;arma del delitto gettata in un laghetto David Gatti ha detto nel corso dell&#39;udienza di convalida del fermo dell&#39;omicidio di Riccardo Argint di essersi disfatto del coltello gettandolo in un laghetto a Pioltello, nel milanese. Tuttavia, il gip di Milano nell&#39;ordinanza contesta la genuinità della versione: &#34;Anche ammesso che la narrazione secondo cui l&#39;indagato era solito portare con sé un tale strumento di offesa corrisponda alla realtà, infatti, certamente non può essere ritenuta una mera casualità la circostanza che lo stesso abbia scelto di disfarsi di siffatta arma proprio quella notte, dopo averla usata per accoltellare un ragazzo più giovane e solo per aver notato la presenza di residui di fumo sulla lama che avrebbero potuto essergli contestati in occasione di un eventuale controllo di polizia &#34;. La versione dell&#39;omicida: &#34;Non volevo ferirlo gravemente&#34; &#34;L&#39;indagato ha ribadito di non avere avuto intenzione di ferire gravemente Argint, sostenendo di avere creduto che il colpo avesse soltanto lacerato il giubbotto indossato dalla vittima e ha descritto un vero e proprio inseguimento da parte della vittima successivo alla coltellata; inseguimento che si sarebbe protratto fino a fuori dal parco e poi di nuovo dentro, fino a quando Gatti era riuscito a guadagnarsi la fuga&#34;. Lo scrive il gip di Milano nell&#39;ordinanza di convalida del fermo di David Gatti per il concorso insieme all&#39;amico Gennaro Tufano del 16enne Riccardo Argint. Le minacce ricevute dalla vittima Il giudice ricostruisce anche il contesto dell&#39;aggressione: &#34;Assumono, a riguardo, particolare rilievo la documentata esistenza di precedenti contrasti relativi al controllo dell&#39;attività di spaccio nella zona , le minacce già riferite dalla vittima ai propri amici, la deliberata organizzazione dell&#39;incontro con la collaborazione di Tufano, la finalità, ammessa dallo stesso Gatti, di impossessarsi della sostanza stupefacente senza pagarla e di intimidire Argint&#34;. Agli elementi acquisiti dalle indagini della procura condotte dai carabinieri del Nucleo investigativo di Milano si aggiungono &#34; le ammissioni &#34; di David Gatti &#34;circa l&#39;utilizzo del coltello, il rinvenimento della vittima con una ferita da arma da punta e taglio nella regione sottosternale e le dichiarazioni indirette raccolte nell&#39;immediatezza, che avevano già indicato Gatti e un altro soggetto come coinvolti nell&#39; accoltellamento mortale &#34;.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: A parlare al Correre Adriatico è il genitore del ragazzo, di origini nigeriane, che lo scorso venerdì, all’istituto Della Rovere di Urbania, è stato colpito al volto con un coltello da un compagno di scuola 15enne. Nell&#39;intento di fermare l’aggressore e separare i due ragazzi è…</p><p>Sky TG24: L&#39;omicidio di Riccardo Argint, il 16enne ucciso con una coltellata nei giorni scorsi a Milano. Potrebbe arrivare nelle prossime ore la convalida del fermo e della custodia cautelare in carcere per Gennaro Tufano, 22 anni, fermato ieri sera, e ritenuto complice del 21enne che ha…</p><p>Sky TG24: L&#39;omicidio di Riccardo Argint, il 16enne ucciso con una coltellata nei giorni scorsi a Milano. il gip ha convalidato il fermo e la custodia cautelare in carcere per David Gatti, 21 anni, reo confesso dell&#39;omicidio. Fermato ieri anche Gennaro Tufano, 22 anni, ritenuto complice…</p><p>Sky TG24: La gip Lorenza Pasquinelli ha deciso la convalida del fermo, disponendo la custodia cautelare per David Gatti, reo confesso del delitto del 16enne con una coltellata. Per l’omicidio avvenuto nel parchetto di via Dezza a Milano lo scorso 8 dicembre, è stato fermato anche Gennaro…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/13/accoltellatamento-urbania-padre-vittima" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/13/accoltellatamento-urbania-padre-vittima" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/13/ragazzo-accoltellato-milano-fermato-secondo-giovane-1147156" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/13/omicidio-milano-fermo-gatti-1147175" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/13/omicidio-riccardo-argint-milano-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/13/omicidio-argint-gatti-convalida-carcere-1147233" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/14/news/riccardo_argint_david_gatti_convalida_arresto_ricostruzione_omicidio-425792817/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/cronaca/riccardo-argint-david-gatti-oggi_59vBxZaqVDuDmX8HVIMIUQ" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/13/il-16enne-riccardo-argint-ucciso-a-milano-david-gatti-deve-restare-in-carcere_07dc5ea2-7a5d-44ed-bed8-582432ec7a8c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-13/milano-omicidio-argint-40408325/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/13/gatti-al-gip-pensavo-solo-di-aver-lacerato-il-giubbotto-di-riccardo_25cabbae-f135-4d38-9dba-ca6d7e1a2f5a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/13/aggressione-scuola-urbania-indagini-1147182" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/13/aggressione-scuola-urbania-news-1147177" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/13/accoltellato-a-scuola-mio-figlio-aggredito-perche-straniero_dce1b7e3-f09c-4c28-be68-5667ade09235.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="e251cae971">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/24c0f91619630d00ea1f2cc01dd627e2455e4524/skytg24/it/cronaca/2026/12/14/terremoto-acri-oggi/terremoto_acri_oggi.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Cronaca · 10:23 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Terremoto in Calabria, 3 scosse nel Cosentino: la più forte magnitudo 4.1. Epicentro Acri</h3>
+          <p class="teaser">Tre scosse in poco più di 14 minuti nella provincia di Cosenza. Il sisma è stato avvertito in tutta la provincia e ha svegliato i cosentini. I movimenti tellurici sono stati registrati nelle prime ore del mattino: il più intenso, di magnitudo 4.1, è avvenuto alle 5:35. Le successive repliche hanno raggiunto magnitudo 2.1 e 2.4</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Tre scosse in poco più di 14 minuti nella provincia di Cosenza. Il sisma è stato avvertito in tutta la provincia e ha svegliato i cosentini. I movimenti tellurici sono stati registrati nelle prime ore del mattino: il più intenso, di magnitudo 4.1, è avvenuto alle 5:35. Le…</p><p>ANSA: L&#39;epicentro ad Acri ad una profondità di 12 chilometri. Altre due scosse di 2.1 e 2.4</p><p>Il Sole 24 Ore: L’area intorno ad Acri ha registrato una serie di terremoti con intensità variabile a 12 chilometri di profondità</p><p>Adnkronos: (Adnkronos) - Epicentro ad Acri, scossa più forte di magnitudo 4.1</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/14/terremoto-acri-oggi" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/14/terremoto-acri-oggi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terremoto-di-magnitudo-4.1-nel-cosentino-non-segnalati-danni_7b299621-86cd-4b18-b859-adf65b14d031.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/terremoti-3-scosse-provincia-cosenza-piu-forte-magnitudo-41-AJSATNlC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.adnkronos.com/cronaca/terremoto-oggi-cosenza-scosse-acri_1eINNqH8TJmOCjUmu88DOr" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/scossa-di-terremoto-nel-cosentino-allalba-9255440e-03ac-43ca-93e0-98046c2620ef.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="1ca9f7edff">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/2a740a1e33f4dbe108756c01c852d2896d9822c8/skytg24/it/politica/video/2026/12/13/1147294_1797190306551_thumb_494.0000001_1797191058081.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Politica · 10:23 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Il campo largo tenta di ricucire lo strappo sull&#39;Ucraina, domani l&#39;incontro tra Conte e Schlein</h3>
+          <p class="teaser">AGI - Dopo lo strappo sull’Ucraina, nel centrosinistra si tenta di ricucire. Giuseppe Conte e Elly Schlein i due principali ‘azionisti’ del campo largo si vedranno infatti domani. Lo ha annunciato lo stesso presidente del Movimento Cinque Stelle a margine dell&#39;evento &#39;Unitelab&#39;. Il nodo da sciogliere resta legato agli aiuti militari a Kiev. “Se sei patriota chiami Zelensky e gli dici: ‘da domani non ti possiamo mandare armi perché ci stai trascinando in guerra”, le parole del leader 5 Stelle, pronunciate ieri dal palco della kermesse di Fratelli d’Italia Atreju , che hanno fatto saltare il tavolo. Nel centrosinistra si tenta di ricucire &#34;Io e il Movimento siamo sempre pronti a lavorare, a sederci a qualsiasi tavolo, a confrontarci con chiunque sia seriamente orientato a costruire una coalizione. Vincente però. Vincente, le perdenti non ci interessano&#34;, ha sottolineato oggi Conte. Interpellata dall&#39;Agi, la segretaria dem, Schlein aveva poco prima spiegato che si era mossa &#34;per chiedere a Conte di vederci e trovare insieme una soluzione”. Conte: “Il tavolo non si è interrotto per colpa nostra” Il tavolo del programma del centrosinistra &#34;non si è interrotto per volontà nostra, nessuna volontà di interromperlo, anche perché poco prima avevamo portato una proposta di ulteriore mediazione. Quindi invito tutte le forze che sono coinvolte in questo progetto progressista a mantenere l&#39;assoluta tranquillità, la determinazione per un solo obiettivo: quello di costruire un progetto progressista che sia solido, coerente e realmente competitivo, perché dobbiamo andare a vincere&#34;. Lo ha detto il presidente M5s, Giuseppe Conte, a margine di &#39;Unitelab&#39;. Bonaccini: &#34;Senza un programma comune niente primarie&#34; Con l’ennesima fumata nera su Kiev traballano pure le primarie nel campo largo . Il presidente del Pd Stefano Bonaccini sottolinea: &#34;Non ci voglio nemmeno pensare che dopo aver regalato 4 anni fa alla Meloni e alle destre Palazzo Chigi a causa delle nostre divisioni si riproponga di fatto la stessa dinamica. Però è evidente che se non c&#39;è un accordo sul programma non si possa procedere, visto che si era detto prima il programma e poi le primarie. E in ogni caso adesso ognuno si prende la responsabilità di fronte al Paese”. “ Va trovata una soluzione ” dice Bonaccini in un&#39;intervista al Fatto Quotidiano ricordando che “lo stesso Conte ha ribadito dal palco di Atreju che sul 95% delle cose siamo d&#39;accordo. Se serve un supplemento di discussione e confronto sul punto dell&#39;Ucraina lo si faccia, ma si chiuda il prima possibile perché l&#39;Italia ha bisogno di un&#39;alternativa&#34;. Per l&#39;europarlamentare dem &#34;é venuto il tempo di chiudere . Il sostegno a Kiev non può essere in discussione. C&#39;è senz&#39;altro un&#39;idea diversa sugli strumenti per farlo. Aiuti umanitari, dice Conte, aiuti umanitari e difensivi, diciamo noi. Ci accomuna l&#39;idea che occorra rilanciare una vera e forte iniziativa diplomatica europea, sin qui mancata&#34;.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La segreteria dem ha chiesto al leader dei Cinque Stelle di vedersi &#34;per chiarire la situazione&#34;, nel mezzo delle tensioni per le diverse posizioni sul supporto a Kiev. A scatenare la bufera sono state le parole di Conte: &#34;Secondo me, se sei un patriota, oggi chiami Zelensky e…</p><p>Sky TG24: Il leader 5S ha accettato l&#39;invito della segretaria dem a incontrarsi dopo le tensioni degli ultimi giorni: l&#39;invio di armi a Kiev divide il centrosinistra, con i Cinque Stelle del tutto contrari a continuare a supportare l&#39;Ucraina. Dopo la rottura del tavolo di coalizione,…</p><p>Adnkronos: (Adnkronos) - In ballo c&#39;è la tenuta dell&#39;alleanza e il nodo delle primarie. Dagli altri alleati arriva un richiamo alla responsabilità</p><p>la Repubblica: La segretaria cerca l’alleato, poi lo scambio di messaggi per fissare il faccia a faccia. Priorità Pd: tenere insieme la coalizione. L’ipotesi di primarie solo sulla premiership</p>
+      
+      
+      
+      <a class="readmore" href="https://www.adnkronos.com/politica/incontro-schlein-conte-oggi-campo-largo-oggi-primarie_72RJvPRuOGZERuJgPbkfl2" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/13/campo-largo-ucraina-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/14/conte-schlein-campo-largo-ucraina-primarie-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/politica/incontro-schlein-conte-oggi-campo-largo-oggi-primarie_72RJvPRuOGZERuJgPbkfl2" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/politica/2026/12/14/news/campo_largo_mossa_schlein_incontro_conte-425793177/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.repubblica.it/politica/2026/12/14/news/campo_largo_strappo_ucraina_centristi_renzi-425793187/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-13/centrosinistra-ucraina-conte-schlein-40409750/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/13/schlein-a-conte-vediamoci-e-troviamo-soluzione.-domani-lincontro_681fee1d-2fbe-4e13-8f3a-27f63887e751.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/video/2026/12/13/ucraina-vertice-schlein-conte-1147294" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4c6272de56">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/0ffd844fff2cb95eee83c0bd977ac8c791a06b51/skytg24/it/mondo/video/2026/12/13/1147242_1797179529842_thumb_494.0000001_1797181314091.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 10:23 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Israele, governo vuole migliori relazioni internazionali. Von der Leyen: &#34;Pronti a reset&#34;</h3>
+          <p class="teaser">Il nuovo ministro israeliano degli Affari esteri, Yair Lapid - secondo quanto riporta Afp -, ha promesso di porre rimedio alla gestione &#34;catastrofica&#34; delle relazioni internazionali del suo Paese, definendo &#34;criminali&#34; gli autori di aggressioni contro i palestinesi in Cisgiordania e &#34;tragedia umana&#34; la sorte degli abitanti di Gaza ( GLI AGGIORNAMENTI LIVE SUL CONFLITTO ). Poi, secondo quanto riferito da The Times of Israel , ha annunciato che intende ripristinare la piena rappresentanza diplomatica in Spagna e Irlanda . Intanto la presidente della Commissione europea Ursula von der Leyen ha detto di aver parlato al telefono con il nuovo premier israeliano, Gadi Eisenkot , e ha sottolineato che &#34;l&#39;Europa è pronta al reset delle relazioni tra l&#39;Ue e Israele&#34;. E proprio Eisenkot già la prossima settimana volerà a Mar-a-Lago per incontrare Donald Trump, con il nuovo ambasciatore israeliano a Washington, Ron Prosor, appena nominato a confermare la stretta alleanza con gli Usa.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Un nuovo capitolo nelle relazioni tra Israele e Unione europea&#34;: Ursula von der Leyen sceglie queste parole dopo il colloquio telefonico con Gadi Eisenkot, il nuovo primo ministro israeliano. Intanto, il nuovo governo si prepara ad approvare una commissione d&#39;inchiesta statale…</p><p>Sky TG24: Il nuovo ministro israeliano degli Affari esteri, Yair Lapid - secondo quanto riporta Afp -, ha promesso di porre rimedio alla gestione &#34;catastrofica&#34; delle relazioni internazionali del suo Paese, definendo &#34;criminali&#34; gli autori di aggressioni contro i palestinesi in…</p><p>ANSA: La presidente della Commissione ha sentito il nuovo premier al telefono</p><p>RaiNews: Lavrov è già in Florida. Lapid conferma a Sybiha il sostegno di Israele. Kallas annuncia nuove sanzioni. Mosca: operativo il missile Sarmat. Nuovi raid su Zaporizhzhia e rete elettrica</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/13/israele-ue-von-der-leyen-1147242" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/13/israele-ue-von-der-leyen-1147242" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/13/governo-israele-relazioni-internazionali" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_c64c485d-ed16-4436-a26e-c6b3a4fafb86.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/xi-ha-in-programma-un-incontro-con-costa-e-von-der-leyen_0734bebe-7674-4f0c-acdf-d52f06719f1e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-14/cina-xi-von-der-leyen-40413475/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="7f12a48a7c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/dba97a016f45e7c04d95f76581f6b65099caee80/skytg24/it/economia/2026/12/14/manovra-2027-pos-pagamenti-elettronici/pos_pagamenti_elettronici_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">10:23 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Condono, Suv, Pos: cosa cambia con i nuovi emendamenti alla manovra</h3>
+            <p class="teaser">(Adnkronos) - Si attende nuovo fascicolo con proposte su pensioni e risorse per la sanità</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;obbligo di accettare i pagamenti elettronici potrebbe diventare meno stringente per commercianti e professionisti. Tra gli emendamenti della maggioranza presentati dai relatori alla Manovra 2027 c&#39;è una modifica alla legge che regola l&#39;utilizzo del Pos, chiarendo quali…</p><p>Adnkronos: (Adnkronos) - Si attende nuovo fascicolo con proposte su pensioni e risorse per la sanità</p><p>ANSA: Tempi &#39;effettivi&#39; per le soprintendenze. Con il ritardo dei Comuni restituzione del contributo</p>
+      
+      
+      
+      <a class="readmore" href="https://www.adnkronos.com/economia/manovra-2027-condono-suv-pensioni-novita_2r9ZYvJI0yf3LT2Fm8DQRm" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/14/manovra-2027-pos-pagamenti-elettronici" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/economia/manovra-2027-condono-suv-pensioni-novita_2r9ZYvJI0yf3LT2Fm8DQRm" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/13/come-cambia-lemendamento-sul-condono_a4f1eb0a-9adc-47c0-8d89-aeb6650e1c0f.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="83d7d960c4">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2022/4/28/f62ae4dfe582e517c1ff4e2099be2470.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">09:46 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ultima chiamata per la rottamazione di multe e Tari, si paga l&#39;Imu</h3>
+            <p class="teaser">Il 15 il termine d&#39;adesione alla sanatoria quinquies, l&#39;imposta sulla casa il 16.Poi l&#39;Iva</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Il Sole 24 Ore: Si versa entro mercoledì 16 dicembre la seconda rata Imu del 2026 e, come ogni anno, è uno degli appuntamenti fiscali più onerosi</p><p>ANSA: Il 15 il termine d&#39;adesione alla sanatoria quinquies, l&#39;imposta sulla casa il 16.Poi l&#39;Iva</p><p>ANSA: Il 15 il termine d&#39;adesione alla sanatoria quinquies, l&#39;imposta sulla casa il 16. Poi l&#39;Iva</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ilsole24ore.com/art/ultima-chiamata-rottamazione-multe-e-tari-si-paga-l-imu-AJgRb1kC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/13/countdown-per-la-rottamazione-di-multe-e-tasse-comunali-si-paga-limu_f470b6ba-18e0-4b38-8a6d-5694b2297d46.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="626c69dc1a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.rainews.it/dl/img/2023/11/16/1700153641653_Immagine.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">09:23 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Avvio di settimana positivo in Europa in attesa della Bce. Bene l&#39;Asia</h3>
+            <p class="teaser">Seduta con il segno più per le Borse asiatiche, in scia ai futures statunitensi positivi</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: RaiNews</div>
+    <div class="body">
+      
+        <p>RaiNews: Seduta con il segno più per le Borse asiatiche, in scia ai futures statunitensi positivi</p><p>ANSA: In Asia lo yen passa di mano a 161,5 +0,12%</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/avvio-di-settimana-positivo-in-europa-in-attesa-della-bce-bene-lasia-d4999048-dae5-42ed-afd3-a64e485f725e.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.rainews.it/articoli/2026/12/avvio-di-settimana-positivo-in-europa-in-attesa-della-bce-bene-lasia-d4999048-dae5-42ed-afd3-a64e485f725e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/14/avvio-stabile-per-leuro-a-10783_55a19631-6676-4628-83b8-a5df1dde4cfd.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="d883c75746">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/eec80298870ff9e521fef08ac9a4b292616af7b1/skytg24/it/politica/video/2026/12/13/1147168_1797163829210_thumb_494.0000001_1797165830474.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">10:23 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Accordo sul condono edilizio in maggioranza. Ok di Giuli: &#34;Intesa ragionevole&#34;. Salvini soddisfatto</h3>
+            <p class="teaser">AGI – La maggioranza ha raggiunto un&#39;intesa sulle misure per il condono edilizio previste nella manovra di Bilancio . A dare la conferma è stato il ministro della Cultura, Alessandro Giuli , parlando con i giornalisti a margine del Salone italiano delle Riviste a Pistoia. Per il titolare del Mic, &#34;le trattative si sono concluse nel migliore dei modi, con un&#39;intesa ragionevole che permette di dare risposte nei tempi giusti ai cittadini&#34;. Nel dettaglio, a quanto si apprende, le norme riviste prevedono i dodici mesi effettivi , a decorrere da quando il Comune invia la richiesta, per il parere delle soprintendenze . Per Giuli le soprintendenze rimangono &#34;fondamentali per esaminare tutte le pratiche e dare delle risposte nelle condizioni migliori&#34;. &#34;Quindi, in questo momento siamo tutti soddisfatti: era una questione tecnica , la questione è stata risolta e quindi siamo tutti soddisfatti&#34;, ha sottolineato il titolare del Mic. L&#39;opposizione parla di &#34;resa&#34; del ministro L’ opposizione critica immediatamente la ‘svolta’ e Angelo Bonelli parla di “resa” del ministro della Cultura &#34;che dovrebbe essere il primo difensore del paesaggio e del patrimonio italiano”, mentre “dà il suo parere favorevole al condono”. “È una resa – dichiara il deputato di Alleanza Verdi e Sinistra - Giuli baratta la tutela delle coste, dei parchi e dei centri storici con qualche mese in più per le soprintendenze. Dodici mesi invece di sei non cambiano la sostanza&#34;, afferma Angelo Bonelli , portavoce dei Verdi, commentando l&#39;intesa raggiunta nel governo sulla misura. Perché Angelo Bonelli critica il condono edilizio &#34;Ci sono oltre 4 milioni di pratiche di condono ancora pendenti , e le Soprintendenze, già al collasso e senza personale, dovranno esaminare tutte quelle che riguardano aree vincolate. Non ce la faranno, e il governo lo sa benissimo. Scaduto il termine, scatterà comunque il silenzio-assenso e l&#39;abuso diventerà legale, anche sulle spiagge, nei parchi e nei centri storici. Si è solo spostata in avanti la data della svendita. Invece di difendere il paesaggio tutelato dall&#39; articolo 9 della Costituzione , il ministro della Cultura accetta che il silenzio di uffici svuotati diventi una sanatoria. Se davvero volesse tutelare il patrimonio, Giuli pretenderebbe personale e risorse per le Soprintendenze e direbbe no a un condono che premia chi ha violato la legge. Resta un condono criminogeno , il più grande della storia della Repubblica, che dà uno schiaffo ai cittadini onesti. Il governo Meloni vuole vincere le elezioni premiando l&#39;illegalità, e oggi anche il ministero della Cultura si è arreso&#34;, conclude Bonelli. La soddisfazione di Matteo Salvini Di diverso avviso il vice premier e ministro delle Infrastrutture Matteo Salvini . Secondo quanto riferiscono fonti del Mit, infatti, il segretario della Lega esprime soddisfazione per l&#39;intesa nella maggioranza sul testo sulle pratiche pendenti dei condoni edilizi che verrà inserito nella legge di bilancio tramite un emendamento. La procedura, sottolineano le stesse fonti, consentirà a milioni di italiani di avere risposte in tempi certi da parte di Comuni e sovrintendenze. Cosa prevede l&#39;intesa sul condono edilizio secondo la Lega Di &#34;passaggio importante, perché consente di affrontare una questione complessa, mantenendo le imprescindibili tutele per le aree esposte a rischio idrogeologico e sismico &#34; parla Pino Bicchielli , deputato della Lega e presidente della Commissione parlamentare d&#39;inchiesta sul rischio idrogeologico e sismico del territorio italiano. Secondo Bicchielli “la definizione del testo sul condono rappresenta un risultato che valorizza la battaglia portata avanti dalla Lega e dal nostro segretario federale, il ministro Matteo Salvini, per garantire maggiore trasparenza e superare situazioni di incertezza che coinvolgono cittadini, professionisti e amministrazioni, senza mai derogare alle esigenze di sicurezza. C&#39;è un principio che dobbiamo affermare con chiarezza - aggiunge - la sicurezza del territorio non può essere confusa con la paralisi amministrativa. Un procedimento amministrativo che resta fermo per anni non contribuisce a mettere in sicurezza il territorio&#34;, dice Bicchielli, evidenziando come lo &#34; stallo amministrativo rappresenti un ostacolo anche alle attività di prevenzione&#34;. &#34;Ci sono edifici che restano in una condizione di incertezza giuridica , interventi di riqualificazione, adeguamento e messa in sicurezza che non possono essere programmati o realizzati: tutte occasioni mancate per migliorare la qualità e la sicurezza del patrimonio edilizio. In qualità di presidente della Commissione parlamentare d&#39;inchiesta sul rischio idrogeologico e sismico del territorio italiano, considero questo passaggio importante anche in prospettiva. Oggi possiamo affrontare il tema della prevenzione con un quadro più chiaro e strumenti più adeguati. Prevenire significa anche conoscere, censire, verificare e decidere. La certezza dei procedimenti amministrativi , nel rigoroso rispetto delle condizioni di sicurezza, è parte integrante della buona amministrazione e della tutela dei cittadini. Il mio ringraziamento va al nostro leader nazionale e alla Lega per l&#39;importante lavoro portato avanti fino ad oggi &#34;, conclude Bicchielli.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Abbiamo raggiunto un&#39;intesa ragionevole. Così il ministro della Cultura Giuli sul condono in manovra</p><p>Sky TG24: Si è sbloccata, secondo quanto si apprende da fonti del governo, la situazione di stallo nella trattativa sulla sanatoria : i tecnici dei ministeri coinvolti hanno raggiunto una mediazione sulla quale il ministero della Cultura , guidato da Alessandro Giuli, ha dato il proprio…</p><p>AGI: AGI – La maggioranza ha raggiunto un&#39;intesa sulle misure per il condono edilizio previste nella manovra di Bilancio . A dare la conferma è stato il ministro della Cultura, Alessandro Giuli , parlando con i giornalisti a margine del Salone italiano delle Riviste a Pistoia. Per il…</p><p>AGI: AGI - La maggioranza chiude l&#39;accordo sulle pratiche di condono edilizio rimaste in sospeso. L&#39;intesa, che sarà tradotta in un emendamento alla manovra , dà alle soprintendenze dodici mesi effettivi per esprimere il parere. Il termine decorrerà dal momento in cui il Comune invia…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/13/condono-stallo-nella-maggioranza-dopo-lo-stop-di-giuli-1147168" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/13/condono-stallo-nella-maggioranza-dopo-lo-stop-di-giuli-1147168" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/13/giuli-condono-1147269" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/2026/12/13/condono-edilizio-2027-novita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-13/condono-intesa-maggioranza-giuli-40410156/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.agi.it/politica/news/2026-12-13/manovra-condono-40411340/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/13/accordo-raggiunto-sul-condono-ce-parere-favorevole-giuli_5632d5c8-bdb3-4002-aad5-e30a530cb0b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/economia/2026/12/13/news/condono_edilizio_parere_soprintendenze_manovra-425792647/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="fc71828a32">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/1fc609c3793afa356dd0a993b3beb87b51a5575c/skytg24/it/tecnologia/2021/12/13/cybersicurezza-grave-vulnerabilita/08-hacker-ansa%204.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">10:23 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>&#34;Cyberattacco russo al nostro settore energetico a giugno&#34;, Londra accusa Mosca</h3>
+            <p class="teaser">(Adnkronos) - Il Regno Unito annuncia contestualmente l&#39;imposizione di sanzioni contro l&#39;Fsb, il servizio di sicurezza di Mosca</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il Regno Unito ha accusato Mosca di aver condotto un attacco informatico contro il settore energetico britannico e ha annunciato sanzioni contro un&#39;unità dei servizi di sicurezza russi (Fsb) ritenuta responsabile. Nel 2027, la Russia &#34;probabilmente&#34; intensificherà gli attacchi…</p><p>ANSA: Downing Street annuncia sanzioni contro un&#39;unità dei servizi di sicurezza russi</p><p>Adnkronos: (Adnkronos) - Il Regno Unito annuncia contestualmente l&#39;imposizione di sanzioni contro l&#39;Fsb, il servizio di sicurezza di Mosca</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/14/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/14/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/londra-cyberattacco-russo-al-nostro-settore-energetico-a-giugno_60adad13-c6c5-45de-961e-08e4a5c92a16.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/cyberattacco-russia-regno-unito-settore-energetico_6xQ59mqpr0V6Qvy7OSGlov" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/londra-cyberattacco-russo-al-nostro-settore-energetico-a-giugno-laccusa-di-burnham-g20--7827f663-32ac-4c94-bfda-06598783107a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="fa79c8857e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/6e007e001a1821b33c133ced8968b1448d904547/skytg24/it/mondo/2026/12/14/terremoto-cina-oggi/GettyImages-2301859132.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">10:23 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Terremoto in Cina, scossa di magnitudo 5.8: almeno 61 le vittime</h3>
+            <p class="teaser">Il sisma ha colpito all&#39;alba la zona nord-occidentale del PAese ed è stata registrata alle 5,13 ora locale, le 22,13 di ieri in Italia, nella contea di Huining, nell&#39;area di Baiyin, a una profondità di 10 chilometri. Il terremoto ha provocato il crollo di diverse abitazioni. Sul posto sono al lavoro circa 900 soccorritori</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il sisma ha colpito all&#39;alba la zona nord-occidentale del PAese ed è stata registrata alle 5,13 ora locale, le 22,13 di ieri in Italia, nella contea di Huining, nell&#39;area di Baiyin, a una profondità di 10 chilometri. Il terremoto ha provocato il crollo di diverse abitazioni. Sul…</p><p>AGI: AGI - Forte scossa di terremoto in Cina con decine di morti e oltre 100 feriti. E&#39; salito a 61 vittime il bilancio del sisma di magnitudo 5.8 che ha colpito all&#39;alba la Cina nord-occidentale. Secondo l&#39;agenzia Xinhua, nella provincia del Gansu si contano 59 vittime e 116 feriti,…</p><p>RaiNews: La scossa di magnitudo 5,8 ha colpito la contea di Huining, nella città di Baiyin, nella provincia del Gansu</p><p>Adnkronos: (Adnkronos) - Scossa di magnitudo 5.4, persone intrappolate sotto alle macerie. Xi Jinping sollecita un impegno &#34;massimo&#34; per salvare le vittime e ridurre al minimo il numero dei decessi</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/14/terremoto-cina-oggi" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/14/terremoto-cina-oggi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-14/cina-terremoto-morti-feriti-40413277/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/terremoto-nel-nord-ovest-della-cina-almeno-61-morti-e-migliaia-di-case-danneggiate-0646e354-cfb8-470a-8454-ae9b63a098cb.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/terremoto-oggi-cina-morti-feriti_2oUqMh8HG9pzJftjGheI6f" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/forte-terremoto-in-cina-magnitudo-58-nella-provincia-del-gansu-decine-di-vittime-9a4071a0-e6fe-4166-be8d-94f65c2f3faa.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/edificio-danneggiato-dopo-il-terremoto-di-magnitudo-58-nel-gansu-c2b49643-b592-484e-baab-c8557711fb57.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Scienza e salute</h2>
+  
+  <details class="story" data-id="bc5c3fe57f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/11/23/157124b5ea587dbc11af9971357ae994.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">08:25 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Riscritto l&#39;ultimo capitolo di Homo erectus, è vissuto più del previsto</h3>
+            <p class="teaser">Nella foresta pluviale dell&#39;Asia, ambiente ritenuto finora troppo duro</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>ANSA: Nella foresta pluviale dell&#39;Asia, ambiente ritenuto finora troppo duro</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/14/riscritto-lultimo-capitolo-di-homo-erectus-e-vissuto-piu-del-previsto_2e3ed4b5-867a-4179-9e8c-93130e920d38.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/14/riscritto-lultimo-capitolo-di-homo-erectus-e-vissuto-piu-del-previsto_2e3ed4b5-867a-4179-9e8c-93130e920d38.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Tecnologia</h2>
+  
+  <details class="story" data-id="70fd1a82fc">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/eb30eefad1577d3aa8158c40c1c20c4d9b6ffac8/skytg24/it/cronaca/2026/12/14/natale-sicurezza-regole-consigli-garante/truffe_natale_getty1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">10:23 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Disservizi sui social: Instagram e Facebook down, WhatsApp non funziona</h3>
+            <p class="teaser">Dalle prime ore di stamani WhatsApp, Facebook e Instagram down. I problemi sono registrati in tutto il mondo e riguardano anche i servizi accessori di Meta, come Muse e Messenger. Non è ancora chiaro a cosa sia dovuto il disservizio</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il Garante della privacy ha diffuso un vademecum con i consigli da seguire per non rovinarsi le feste. Per proteggere efficacemente i dati personali anche sotto l’albero bisogna fare attenzione e prestare accorgimenti: dagli auguri trappola ai finti avvisi dei corrieri, dai…</p><p>Sky TG24: Dalle prime ore di stamani WhatsApp, Facebook e Instagram down. I problemi sono registrati in tutto il mondo e riguardano anche i servizi accessori di Meta, come Muse e Messenger. Non è ancora chiaro a cosa sia dovuto il disservizio</p><p>RaiNews: Decine di segnalazioni su forum e portali di monitoraggio, al momento non sono chiare le cause</p><p>Adnkronos: (Adnkronos) - Utenti in tutto il mondo hanno riscontrato problemi sui servizi del colosso social. Cosa è successo</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/14/natale-sicurezza-regole-consigli-garante" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/14/natale-sicurezza-regole-consigli-garante" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/tecnologia/2026/12/14/instagram-facebook-whatsapp-down-meta-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/problemi-su-whatsapp-instagram-e-facebook-riportati-disservizi-in-vari-paesi-60f9247e-648b-4a7d-8a91-9be99d1a0610.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/economia/instragram-whatsapp-down-oggi-cosa-succede_27PAqSDGhkg5tJNczBVRzh" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cultura</h2>
+  
+  <details class="story" data-id="e328e9960e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f016161f31640ac7845607ee7f0375918c6a4c7b/skytg24/it/spettacolo/cinema/2026/12/13/dune-parte-tre-napoli/dune-3-napoli.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">10:23 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Dune – Parte Tre, Castel dell&#39;Ovo diventa Arrakis: videomapping sul Golfo di Napoli</h3>
+            <p class="teaser">Sabato 12 dicembre il pianeta più arido della fantascienza si è specchiato nel mare: Castel dell&#39;Ovo e un gigantesco schermo d&#39;acqua nel Golfo di Napoli sono diventati la tela di uno spettacolare videomapping per Dune – Parte Tre, ultimo capitolo della trilogia di Denis Villeneuve, al cinema dal 16 dicembre. Sulle note di Hans Zimmer, tra l&#39;uovo magico di Virgilio, i venditori d&#39;acqua di Arrakeen e gli acquafrescai di Santa Lucia, il deserto di Frank Herbert ha trovato sul lungomare partenopeo una seconda casa</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Sabato 12 dicembre il pianeta più arido della fantascienza si è specchiato nel mare: Castel dell&#39;Ovo e un gigantesco schermo d&#39;acqua nel Golfo di Napoli sono diventati la tela di uno spettacolare videomapping per Dune – Parte Tre, ultimo capitolo della trilogia di Denis…</p><p>Sky TG24: L’adattamento cinematografico di Denis Villeneuve del romanzo Messia di Dune (di Frank Herbert) sbarca sul grande schermo. Tornano i personaggi di Paul Atreides e Chani a cui si affiancano diverse new entry. Cosa succederà e che ruolo avranno Robert Pattinson e Isaach de Bankolé?</p><p>ANSA: Il viaggio di un esploratore urbano in luoghi dimenticati e in attesa di un nuovo futuro</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/spettacolo/cinema/2026/12/13/dune-3-napoli" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/spettacolo/cinema/2026/12/13/dune-3-napoli" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/spettacolo/cinema/video/2026/12/13/dune-3-napoli-1147217" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/spettacolo/cinema/2026/12/14/dune-3-film" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/13/castelli-magici-ville-sontuose-uffici-dismessi-il-fascino-dellitalia-abbandonata_91025107-a908-418c-84e8-18e074465fcc.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Sport</h2>
+  
+  <details class="story" data-id="3d40fc6c17">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.adnkronos.com/resources/02ac-224853ef3a3d-f3747865b57d-1000/format/medium/galliani_e_malago.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">09:41 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Elezioni Figc, oggi la sfida tra Malagò e Galliani. Il calcio sceglie il suo nuovo presidente</h3>
+            <p class="teaser">(Adnkronos) - All&#39;Hilton di Fiumicino il mondo del pallone deve decidere con i suoi 274 delegati chi sarà il nuovo numero 1 federale</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Adnkronos</div>
+    <div class="body">
+      
+        <p>la Repubblica: La trasmissione di Raitre ricostruisce il ruolo del governo sulle le elezioni in Federcalcio. Il messaggio del ministro a Marotta: “Se appoggi Giovanni non presentarti al ministero”</p><p>Adnkronos: (Adnkronos) - All&#39;Hilton di Fiumicino il mondo del pallone deve decidere con i suoi 274 delegati chi sarà il nuovo numero 1 federale</p><p>la Repubblica: Alle 11 via all’assemblea elettiva: la notte precedente in albergo le ultime trame. Il commissario uscente deve rimontare contro il senatore di Forza Italia: “Mi serve un miracolo”</p><p>RaiNews: L&#39;appuntamento è per domani alle ore 11 all&#39;Hotel Hilton di Fiumicino</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/sport/2026/12/13/galliani-o-malago-il-calcio-sceglie-nuovo-presidente-tra-i-veleni_51dfb9dd-e55e-4627-ba4e-097eea857297.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/sport/calcio/2026/12/14/news/report_puntata_figc_galliani_malago-425793683/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/sport/elezioni-figc-galliani-malago_zqslSDxlMxFhjSl1nhYqg" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/sport/calcio/2026/12/14/news/figc_elezioni_galliani_malago_report-425793241/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/calcio-figc-coni-voto-elezione-presidente-adriano-galliani-giovanni-malago-99b22398-5f21-402d-ab02-1c076f803cf1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/sport/2026/12/13/galliani-o-malago-il-calcio-sceglie-nuovo-presidente-tra-i-veleni_51dfb9dd-e55e-4627-ba4e-097eea857297.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mattarella-a-malago-complimenti-allu17-appuntamento-al-quirinale_8d169467-74cb-4eec-99e2-3446472e1b45.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>15 fatti scelti tra 177 · 788 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-14-mattino.html">14/12 mattino</a><a href="../edizioni/2026-12-08-mattino.html">08/12 mattino</a><a href="../edizioni/2026-12-01-mattino.html">01/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
