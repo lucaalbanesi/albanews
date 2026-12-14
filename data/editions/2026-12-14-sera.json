@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-14",
  "generated_at": "2026-12-14T17:36:10.229139+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d5d0972efaf7585e9c7cde7823eee81bca46845c/skytg24/it/mondo/video/2026/12/14/1147380_1797243234795_thumb_494.0000001_1797249785453.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le parole del premier Uk Burnham sul G20 a Miami"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/53e442634ea2fd9885530b432f469a94.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il Regno Unito condanna l'invasione\nillegale dell'Ucraina, e saremo a fianco dell'Ucraina. Il\npresidente Zelensky è pronto a giungere alla pace. C'è una sola\npersona che potrebbe porre fine alle uccisioni proprio ora e\nottenere un cessate il fuoco permanente ed è il presidente\nPutin\". Lo ha detto il primo ministro britannico Andy Burnham al\nG20. \"Esorto il presidente Putin a fare ciò che solo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -67,8 +65,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/14/1797264021497_familiy.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Putin: \"La Russia pronta a lavorare con Ucraina, Usa e Europa\"\nI poteri e la legittimità della \"corte costituzionale\" in Ucraina \"devono essere ripristinati. Senza questo, non è possibile alcun passo avanti\" verso un accordo di pace. \"Detto ciò, la Russia è certamente pronta a lavorare su questo aspetto, insieme all'Ucraina, agli Stati Uniti e all'Europa\". Lo ha detto il presidente russo Vladimir…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -248,12 +245,12 @@
    ],
    "section": "esteri",
    "score": 6.786,
-   "headline": "Putin, show di 7 minuti al G20: \"Russia non ha invaso Ucraina, pronto a lavorare con Usa e Europa\"",
-   "teaser": "(Adnkronos) - Il presidente russo: \"Non c'è stata un'invasione illegale di soldati, si tratta della necessità di osservare il diritto all'autodeterminazione dei popoli, un principio espresso dall'articolo 1 della Carta dell'Onu\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "G20 a Miami: Burnham chiama in causa Putin, Trump conferma tregua",
+   "teaser": "Al G20 di Miami il premier britannico Burnham esorta Putin a fermare la guerra. Trump conferma un cessate il fuoco russo per il 24-26 dicembre; Putin collegato in video.",
+   "body": "Il conflitto in Ucraina ha dominato la giornata del G20 riunito a Miami. Il primo ministro britannico Andy Burnham ha ribadito la condanna dell'invasione e il sostegno del Regno Unito a Kiev, sostenendo che il presidente Zelensky è pronto alla pace e che una sola persona potrebbe fermare subito le uccisioni e ottenere un cessate il fuoco permanente: Vladimir Putin, che ha esortato ad agire immediatamente. Burnham ha anche avvertito che l'aggressività russa non si ferma all'Ucraina e ha promesso una risposta decisa a un cyberattacco attribuito a Mosca, precisando che Londra non cerca un'escalation ma difende i propri interessi.\n\nIl presidente statunitense Donald Trump ha detto che tra Putin e Zelensky c'è odio, ma che sia Russia sia Ucraina vogliono un accordo. Secondo RaiNews, ha confermato un cessate il fuoco russo per il 24, 25 e 26 dicembre, e ha indicato commercio, guerra e pace come temi del vertice.\n\nPutin è intervenuto in videoconferenza. Ha negato che si tratti di un'invasione, parlando di difesa di \"diritti legittimi\", e ha posto come condizione per avanzare verso la pace il ripristino dei poteri della corte costituzionale ucraina, dicendosi pronto a lavorarci con Ucraina, Stati Uniti ed Europa. Zelensky non era presente perché non invitato.\n\nLe posizioni restano quindi distanti: aperture verbali e una breve tregua da una parte, condizioni politiche e accuse di attacchi informatici dall'altra.",
+   "why_it_matters": "Una tregua, anche breve, e le condizioni poste da Mosca orientano le attese su energia, sanzioni e spesa per la difesa in Europa.",
+   "talking_point": "Una tregua di tre giorni annunciata al G20 cambia qualcosa nei nostri scenari di rischio per l'Europa, o la consideriamo solo un segnale politico?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/d5d0972efaf7585e9c7cde7823eee81bca46845c/skytg24/it/mondo/video/2026/12/14/1147380_1797243234795_thumb_494.0000001_1797249785453.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -280,8 +277,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a23baea92fd0047b021906e35128fc99d62704fb/skytg24/it/cronaca/2026/12/14/massimo-carminati-estorsione-aggravata-bryan-carelli-arresto/64E9FF37631AA15A22197136E38531C4.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Massimo Carminati è stato raggiunto da una nuova misura cautelare in carcere nell'ambito di un'indagine della Direzione distrettuale antimafia di Roma a carico di otto persone ritenute responsabili, a vario titolo, di estorsione, consumata e tentata, porto e detenzione di armi comuni da sparo, reati aggravati dal metodo mafioso. Tra gli arrestati c'è anche Bryan Carelli, legato a Futuro Nazionale…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -294,8 +290,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/08d5d5585e95973be0d2d11f4f860f23aa860825/skytg24/it/cronaca/video/2026/12/14/1147419_1797251234713_thumb_494.0000001_1797254444256.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuova ordinanza di custodia cautelare in carcere per Massimo Carminati. L'ex terrorista dei Nar è tra gli otto destinatari delle misure emesse dalla DDA di Roma su estorsioni aggravate dal metodo mafioso. In cella finisce anche Bryan Carelli, esponente romano di Futuro Nazionale con un passato in Fratelli d'Italia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -308,8 +303,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/2/20/406c2970202d02c8e03670a00d568ca6.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Massimo Carminati è stato raggiunto da una misura cautelare in carcere nell'ambito di un'indagine della Dda di Roma a carico di otto persone ritenute responsabili, a vario titolo, di estorsione, consumata e tentata, porto e detenzione di armi comuni da sparo, reati aggravati dal metodo mafioso. Tra le persone arrestate anche Bryan Carelli, quest'ultimo legato a Futuro Nazionale.\nL'operazione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -362,12 +356,12 @@
    ],
    "section": "cronaca",
    "score": 5.6877,
-   "headline": "Estorsione aggravata, misura cautelare per Carminati. Arrestato anche Bryan Carelli di FN",
-   "teaser": "L'indagine della Dda di Roma coinvolge otto persone, accusate a vario titolo di estorsione e reati legati alle armi, aggravati dal metodo mafioso. Tra gli arrestati anche il numero due di Futuro Nazionale a Roma, già esponente di Fratelli d'Italia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Roma, estorsioni con metodo mafioso: nuova misura cautelare per Carminati",
+   "teaser": "Otto misure cautelari della Dda di Roma per estorsioni e armi con l'aggravante mafiosa. Tra i destinatari Massimo Carminati e Bryan Carelli, numero due romano di Futuro Nazionale.",
+   "body": "Massimo Carminati, ex terrorista dei Nar, è di nuovo destinatario di una misura cautelare in carcere. L'ordinanza, firmata dal gip di Roma su richiesta della Direzione distrettuale antimafia, riguarda otto persone accusate a vario titolo di estorsione consumata e tentata e di porto e detenzione di armi comuni da sparo, con l'aggravante del metodo mafioso.\n\nGli arresti, eseguiti dalla Polizia di Stato dalle prime ore del mattino, sono avvenuti nelle province di Roma, Verona e Bolzano. L'inchiesta è nata dalla denuncia di un imprenditore romano che ha segnalato presunte richieste estorsive. Secondo l'ANSA, una delle vittime sarebbe stata costretta a versare un milione e 200 mila euro; tra le frasi riportate dagli inquirenti c'è l'ordine \"I soldi tuoi li devi prendere\".\n\nTra gli arrestati figura anche Bryan Carelli, indicato come numero due di Futuro Nazionale a Roma e in passato esponente di Fratelli d'Italia.\n\nLe accuse dovranno ora essere vagliate nelle fasi successive del procedimento; per tutti gli indagati vale la presunzione di innocenza.",
+   "why_it_matters": "L'indagine tocca il rapporto tra criminalità e imprese nella Capitale e coinvolge un esponente di un partito politico.",
+   "talking_point": "Quanto sono solidi i nostri presidi per far emergere pressioni estorsive su fornitori e partner, e chi in azienda raccoglierebbe una segnalazione del genere?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a23baea92fd0047b021906e35128fc99d62704fb/skytg24/it/cronaca/2026/12/14/massimo-carminati-estorsione-aggravata-bryan-carelli-arresto/64E9FF37631AA15A22197136E38531C4.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -393,8 +387,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3590414990c8bf6cba28e5e18899b232dc3ff73b/skytg24/it/cronaca/2026/12/14/trapani-mafia-maxi-riciclaggio/dia_ansa.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Beni per oltre 60 milioni di euro sono stati sequestrati dalla Direzione investigativa antimafia di Palermo su disposizione del gip di Palermo. Il sequestro preventivo - richiesto dalla procura della Repubblica di Palermo, guidata da Maurizio de Lucia - riguarda il complesso dei beni (società, aziende agricole, immobili e una struttura turistico-ricettiva di Castelvetrano-Selinunte) frutto,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -407,8 +400,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7a6229adac535eaff82a5984ac1ce2e96829f107/skytg24/it/cronaca/video/2026/12/14/1147450_1797259040968_thumb_494.0000001_1797263277549.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Operazione della Dia di Palermo contro la mafia trapanese. Sequestrati beni per oltre 60 miioni di euro. Sigilli ad un resort di lusso. Dietro c'era l'ombra di Matteo Messina Denaro. Il servizio del corrispondente"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -421,8 +413,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2014/4/16/0a524e025c11521f3cd1dd049e045781.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La D.I.A., coordinata dalla Direzione Distrettuale Antimafia, guidata dal procuratore Maurizio de Lucia, sta eseguendo un sequestro preventivo di beni disposto dal Gip, per un valore di circa 60 milioni di euro. Il complesso dei beni sottoposti a sequestro (società, aziende agricole, immobili e una struttura turistico-ricettiva di Castelvetrano-Selinunte) sarebbe frutto di riciclaggio aggravato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -476,12 +467,12 @@
    ],
    "section": "cronaca",
    "score": 4.7877,
-   "headline": "Trapani, mafia e maxi riciclaggio: sequestrati beni per 60 milioni di euro",
-   "teaser": "Il complesso dei beni sottoposti a sequestro sarebbe frutto di riciclaggio aggravato dal metodo mafioso di fondi illeciti che gli indagati avrebbero reinvestito nell'acquisto di strutture turistico-ricettive e aziende agricole nella provincia di Trapani",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Trapani, sequestro da 60 milioni legato al patrimonio di Messina Denaro",
+   "teaser": "La Dia di Palermo ha sequestrato beni per oltre 60 milioni, tra cui un resort a Castelvetrano-Selinunte: sarebbero frutto di riciclaggio aggravato dal metodo mafioso.",
+   "body": "La Direzione investigativa antimafia di Palermo sta eseguendo un sequestro preventivo di beni per oltre 60 milioni di euro, disposto dal gip su richiesta della procura guidata da Maurizio de Lucia. Il provvedimento riguarda società, aziende agricole, immobili e una struttura turistico-ricettiva di lusso a Castelvetrano-Selinunte.\n\nSecondo l'accusa, quei beni sarebbero il risultato di riciclaggio aggravato dal metodo mafioso: capitali illeciti che gli indagati avrebbero reinvestito in strutture turistiche e aziende agricole della provincia di Trapani. L'indagine rientra negli accertamenti sul patrimonio del boss Matteo Messina Denaro e colpisce tre tra imprenditori e professionisti.\n\nL'inchiesta è partita da una segnalazione dell'Aise, l'intelligence per l'estero. Secondo l'ANSA, al centro c'è anche il riciclaggio di denaro proveniente dal Fondo sovrano dell'Angola.\n\nSi tratta di un sequestro preventivo: la destinazione definitiva dei beni dipenderà dall'esito del procedimento.",
+   "why_it_matters": "Mostra come capitali illeciti possano entrare nell'economia legale tramite turismo e agricoltura, falsando la concorrenza sul territorio.",
+   "talking_point": "Nelle acquisizioni o nelle partnership, fin dove arrivano i nostri controlli sull'origine dei capitali delle controparti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/3590414990c8bf6cba28e5e18899b232dc3ff73b/skytg24/it/cronaca/2026/12/14/trapani-mafia-maxi-riciclaggio/dia_ansa.jfif",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -506,8 +497,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ba715db2a376d9f873879849067bad2324c1789c/skytg24/it/cronaca/video/2026/12/14/1147400_1797246638525_thumb_494.0000001_1797250525152.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' Lecco la provincia dove si vive meglio in Italia. La classifica del sole 24 ore fotografa però un paese diviso: nord in testa, mentre il sud occupa tutte le ultime 21 posizioni"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -527,8 +517,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/14/1797238157300_andycity.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lecco è la provincia con la migliore qualità della vita in Italia, e Reggio Calabria, fanalino di coda, è la peggiore. È quanto emerge dalla 37esima edizione del rapporto sulla Qualità della vita del Sole 24 Ore.\nLa provincia lombarda era quindicesima nel 2025 e quattordicesima l'anno precedente, e nell'ultimo anno ha avuto un balzo in avanti che le ha permesso di scalare quattordici posizioni e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -541,8 +530,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/27/83d8df0b109d7b3d49ba4cc9123cb5bd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' Lecco la città italiana in testa alla classifica di quelle con la migliore qualità di vita, seguita da Bolzano e Trento. Ultima, invece, è Reggio Calabria, preceduta da Siracusa e Caltanissetta. Milano si colloca al quinto posto, mentre Roma segna una risalita occupando il 43/mo posto dal 46/mo dello scorso anno. E' la graduatoria stilata da Il Sole 24 ore nell'edizione 2026 del progetto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -578,12 +566,12 @@
    ],
    "section": "cronaca",
    "score": 4.6483,
-   "headline": "Qualità della vita 2026 del Sole 24 ore, prima Lecco e ultima Reggio Calabria",
-   "teaser": "Su 107 città esaminate, Milano 5/a e risale Roma. La top ten sulla base di 90 indicatori",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Qualità della vita 2026: Lecco prima, Reggio Calabria ultima",
+   "teaser": "Nella 37esima classifica del Sole 24 Ore Lecco guida per la prima volta, davanti a Bolzano e Trento. Il Sud occupa le ultime 21 posizioni.",
+   "body": "È Lecco la provincia italiana dove si vive meglio secondo la 37esima edizione del rapporto sulla Qualità della vita del Sole 24 Ore, che mette a confronto 107 territori sulla base di 90 indicatori. La provincia lombarda conquista il primo posto per la prima volta, con 610,1 punti, dopo essere stata quindicesima nel 2025 e quattordicesima l'anno prima: un salto di quattordici posizioni. Spicca in particolare in \"Ricchezza e consumi\" (seconda), \"Giustizia e sicurezza\" (quarta) e \"Affari e lavoro\" (settima).\n\nSul podio salgono anche Bolzano e Trento. Milano è quinta, mentre Roma risale al 43esimo posto dal 46esimo dello scorso anno.\n\nIn fondo alla graduatoria c'è Reggio Calabria, preceduta da Siracusa e Caltanissetta. La fotografia resta quella di un Paese diviso: le province del Nord occupano le prime posizioni, mentre quelle del Sud riempiono tutte le ultime 21.",
+   "why_it_matters": "La classifica è un riferimento per amministrazioni e imprese che valutano dove investire, assumere e attrarre talenti.",
+   "talking_point": "Il divario Nord-Sud della classifica pesa nelle nostre scelte su sedi, assunzioni e lavoro da remoto?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ba715db2a376d9f873879849067bad2324c1789c/skytg24/it/cronaca/video/2026/12/14/1147400_1797246638525_thumb_494.0000001_1797250525152.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -615,8 +603,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/14/1797268828464_small.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Bce ha scelto il nuovo design delle banconote dell'euro, optando per il tema 'fiumi e uccelli' che alla fine ha prevalso sulle banconote ispirate a figure chiave della cultura europea. Lo ha annunciato la presidente Christine Lagarde all'evento di presentazione delle nuove banconote che entreranno in circolazione a partire dal 2030, spiegando che \"ciascun design aveva i suoi meriti, ma 'fiumi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -629,8 +616,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/7/23/01cd6733c8ac27fc488fd27d6235f888.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Bce ha scelto il nuovo design delle banconote dell'euro, optando per il tema 'fiumi e uccelli' che alla fine ha prevalso sulle banconote ispirate a figure chiave della cultura europea.\nLo ha annunciato la presidente Christine Lagarde all'evento di presentazione delle nuove banconote che entreranno in circolazione a partire dal 2030, spiegando che \"ciascun design aveva i suoi meriti, ma 'fiumi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -658,8 +644,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/7c5c0b176c4c0ab9cc2920c661d7d83a.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il consiglio direttivo della Bce ha adottato oggi il suo parere favorevole sulla raccomandazione del Consiglio Ue a nominare presidente Pablo Hernandez de Cos come prossimo presidente, assieme agli altri due nomi proposti per il board, quello di Laurence Boone e Markus K. Brunnermeier. Lo comunica la Bce in una nota.\nIl Consiglio Bce - si legge - \"non ha espresso obiezioni sui candidati…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -680,12 +665,12 @@
    ],
    "section": "economia",
    "score": 4.6309,
-   "headline": "Bce, ecco le nuove banconote dell'euro: 'fiumi e uccelli' al posto di Da Vinci e Callas",
-   "teaser": "Il tema ha prevalso sulle banconote ispirate a figure chiave della cultura europea",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bce, le nuove banconote dell'euro avranno il tema \"fiumi e uccelli\"",
+   "teaser": "La Bce ha scelto il design \"Fiumi e uccelli\" per la prossima serie di banconote, in circolazione dal 2030. Battuta l'opzione dedicata a figure della cultura europea.",
+   "body": "La Banca centrale europea ha deciso il tema delle prossime banconote in euro: \"Fiumi e uccelli: resilienza nella diversità\". Ad annunciarlo è stata la presidente Christine Lagarde durante l'evento di presentazione. Le nuove banconote entreranno in circolazione a partire dal 2030.\n\nIl tema naturalistico ha prevalso sull'alternativa ispirata a grandi figure della cultura europea, tra cui, secondo RaiNews, Leonardo da Vinci e Maria Callas. Lagarde ha riconosciuto che ciascun design aveva i suoi meriti e ha definito le banconote il simbolo più tangibile dell'integrazione europea, capace di unire oltre i confini e le generazioni.\n\nLa presidente ha accolto con favore il grande interesse dei cittadini europei che hanno espresso la propria opinione nella fase di consultazione che ha preceduto la scelta.",
+   "why_it_matters": "Il cambio di serie dal 2030 riguarda banche, gestori del contante, produttori di macchine automatiche e tutti i cittadini dell'Eurozona.",
+   "talking_point": "Con il contante in calo, ha ancora senso investire in nuove banconote, o è soprattutto un messaggio d'identità europea?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/12/14/1797268828464_small.jpg",
    "image_credit": "RaiNews",
    "reader_outlet": "ANSA",
@@ -765,5 +750,6 @@
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (26)",
   "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (62)"
- }
+ },
+ "written_at": "2026-12-14T17:37:44.070314+00:00"
 }
