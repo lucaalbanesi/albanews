@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-15",
  "generated_at": "2026-12-15T05:35:57.652847+00:00",
  "local_time": "06:35",
@@ -54,8 +54,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5a2f98ac8cb6bbf49527c055b4a269e076aeca85/skytg24/it/economia/2026/12/14/euro-nuove-banconote/01_getty_bce_nuove_banconote_euro.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono stati annunciati oggi dalla Banca centrale europea i disegni per le nuove banconote: : l’istituto ha optato per il tema 'fiumi e uccelli’, che ha prevalso sulle banconote ispirate a figure chiave della cultura europea. A contribuire alla scelta è stato un sondaggio pubblico, a cui hanno contribuito milioni di persone. Il loro ingresso nei portafogli è previsto a partire dall'inizio degli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -68,8 +67,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/da4ed4816d7760c7094dd873f0e5fc497eab3432/skytg24/it/economia/video/2026/12/14/1147510_1797266243307_thumb_494.0000001_1797267317680.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono stati annunciati oggi dalla Banca centrale europea i disegni per le nuove banconote: : l’istituto ha optato per il tema 'fiumi e uccelli’, che ha prevalso sulle banconote ispirate a figure chiave della cultura europea. A contribuire alla scelta è stato un sondaggio pubblico, a cui hanno contribuito milioni di persone. Il loro ingresso nei portafogli è previsto a partire dall'inizio degli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -84,8 +82,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-224e7d932316-07646b7f1f41-1000/format/medium/ai_search-20261214_banknotes-design-reveal_fxa2572.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Quando verranno messe in circolazione le nuove banconote (2030-2031, dice la presidente) l'euro digitale sarà già stato lanciato. Le tappe fondamentali per entrambi i risultati sono arrivate questa settimana\nAlla fine, per Christine Lagarde, \"finire il lavoro\" (come diceva già anni fa alla fine del suo ciclo nell'Fmi e come ha ribadito diverse volte anche al comando della Bce) non ha significato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -158,12 +155,12 @@
    ],
    "section": "economia",
    "score": 4.4211,
-   "headline": "Bce, ecco le nuove banconote dell'euro: 'fiumi e uccelli' al posto di Da Vinci e Callas",
-   "teaser": "Il tema ha prevalso sulle banconote ispirate a figure chiave della cultura europea. \"Simboleggiano la libertà e il nostro legame con la natura\" ha spiegato Lagarde. Il bozzetto selezionato è stato realizzato da Atelier Goppel-Toperngpong",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bce, le nuove banconote in euro avranno fiumi e uccelli",
+   "teaser": "La Banca centrale europea ha scelto il tema “Fiumi e uccelli” per la prossima serie di banconote, dopo un sondaggio pubblico. L’arrivo nei portafogli è atteso all’inizio degli anni Trenta.",
+   "body": "La Bce ha presentato l’iconografia della prossima serie di banconote in euro: il tema scelto è “Fiumi e uccelli: resilienza nella diversità”, preferito all’alternativa dedicata a grandi figure della cultura europea, come Da Vinci e Callas. Sulle banconote compariranno paesaggi fluviali e specie come il picchio muraiolo, il martin pescatore e la cicogna bianca. Il bozzetto selezionato porta la firma di Atelier Goppel-Toperngpong.\n\nAlla scelta ha contribuito una consultazione pubblica che, secondo RaiNews, ha coinvolto circa 10 milioni di europei. La presidente Christine Lagarde ha spiegato che le immagini rappresentano la libertà e il legame con la natura, e ha definito la banconota il simbolo più concreto dell’integrazione europea.\n\nI tempi restano lunghi: le nuove banconote dovrebbero entrare in circolazione tra il 2030 e il 2031, secondo quanto indicato dalla stessa Lagarde. Adnkronos sottolinea che a quel punto l’euro digitale sarà già operativo, e che per entrambi i progetti le tappe decisive sono arrivate nella stessa settimana. Il prossimo dossier sul tavolo della Bce, osserva l’agenzia, sono i tassi.",
+   "why_it_matters": "Il rinnovo delle banconote, insieme all’euro digitale, ridisegna nei prossimi anni il modo in cui cittadini, banche e commercianti usano il contante.",
+   "talking_point": "Con euro digitale e nuove banconote in arrivo quasi insieme, come cambierà il peso del contante nei pagamenti della nostra clientela?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5a2f98ac8cb6bbf49527c055b4a269e076aeca85/skytg24/it/economia/2026/12/14/euro-nuove-banconote/01_getty_bce_nuove_banconote_euro.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -188,8 +185,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7d76bf7472489865d5d9df2a96fa0d79576d6212/skytg24/it/economia/video/2026/12/14/1147418_1797251231623_thumb_494.0000001_1797254443579.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Con l'accordo nella maggioranza sul condono da inserire nella manovra si allungano i tempi per i casi più complessi delle vecchie sanatorie edilizie. Si dovrebbe così garantire più rigore quando ci sono vincoli. In ogni passaggio della procedura resta però il silenzio-assenso"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -202,8 +198,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7e771c2e5d01a78340cb26b4e3928f695126aa5d/skytg24/it/politica/2026/03/12/referendum-giustizia-giorgia-meloni/01_ansa_giorgia_meloni_milano.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nL'emendamento dei relatori alla manovra sul condono è stato depositato in commissione Bilancio alla Camera, secondo quanto apprende l'Ansa. Nel testo resta l'acquisizione di pareri sui vincoli \"imposti successivamente, purché non decaduti\". Si conferma dunque la formulazione su cui domenica era stata raggiunta un'intesa di massima, senza recepire la richiesta di Fratelli d'Italia di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -268,12 +263,12 @@
    ],
    "section": "economia",
    "score": 4.3877,
-   "headline": "Condono edilizio, fondi alla sanità e scuola: oggi in Manovra gli emendamenti del governo",
-   "teaser": "AGI - È atteso per oggi il deposito da parte del governo di un nuovo pacchetto di emendamenti alla legge di bilancio. Dopo l'intesa nell'esecutivo sul testo per la riapertura delle istanze pendenti dei condoni edilizi, si lavora per ultimare le proposte in materia di sanità (l'incremento del fondo sanitario nazionale dovrebbe salire di altri 600 milioni), ritocchi della tassazione sulle banche e scuola (con lo stralcio del taglio di 7mila posti tra docenti e personale Ata). Appare più difficile, invece, ci possa essere un intervento anche per il ritocco al rialzo della soglia di stop alla rivalutazione delle pensioni o un rialzo del fondo da 850 milioni di euro che verrà utilizzato per una forma di anticipo dell'uscita dal lavoro. Su questo tema la leader della Cisl Daniela Fumarola ribadisce: \"Non ci piace l'intervento sulla rivalutazione delle pensioni, non si devono toccare: sono il frutto di sacrifici di lavoratori e lavoratrici\" . I lavori alla Camera e i nodi tra governo, relatori e imprese Quanto al testo sul condono, riferiscono fonti parlamentari, si sta ancora valutando se l'emendamento sarà a firma del governo o dei relatori, con una maggiore probabilità per la seconda ipotesi. Con le opposizioni che contestano il provvedimento parlando \"di una sanatoria d'oro a chi ha costruito abusivamente\" . Ieri pomeriggio intanto rappresentanti dell'esecutivo, i relatori della manovra ed esponenti della maggioranza si sono riuniti per fare il punto della situazione e analizzare le diverse centinaia di pareri arrivati sulle proposte di modifica presentate. Oggi entreranno nel vivo i lavori della Commissione Bilancio della Camera sul testo. L'obiettivo della maggioranza è quello di iniziare ad approvare le prime proposte di modifica presentate tra esecutivo e relatori, con l'ipotesi di arrivare a chiudere con il mandato al relatore tra venerdì e sabato, con possibilità di sedute notturne in settimana. Ci sono alcuni appunti sui testi di modifica. Anitec-Assinform , l'associazione delle imprese del digitale e dell'elettronica di consumo aderente a Confindustria, chiede di ritirare il testo dei relatori che prevede una stretta sull'approvvigionamento della capacità di calcolo per l'AI e dei servizi connessi nel settore della Pa poiché \"introduce requisiti di sovranità che restringono sensibilmente la concorrenza\" . Come funziona il condono edilizio: tempi, silenzio-assenso e scontro politico Le opposizioni contestano la norma sul condono edilizio. La bozza su cui la maggioranza ha raggiunto una sintesi prevede dodici mesi per chiudere le pratiche di condono edilizio, ventiquattro se servono verifiche statiche o sismiche oppure pareri sui vincoli. Scaduti i termini senza una decisione del Comune, salvo le esclusioni previste, il titolo in sanatoria si forma per silenzio-assenso . Per aderire c'è tempo fino al 31 dicembre 2027 , anche per gli eredi. Quando occorre un parere, il Comune deve richiederlo entro dieci mesi. Da quel momento la Soprintendenza o l'altro ente competente ha dodici mesi effettivi per rispondere, trascorsi i quali il silenzio vale come assenso. Se l'adesione riguardasse tutte le 4,26 milioni di domande pendenti dei condoni del 1985, 1994 e 2003, il gettito sarebbe di 8,63 miliardi di euro , da dividere a metà tra Stato e Comuni. Per il vice ministro dell'Economia Maurizio Leo : \"È stata una vittoria di tutti quanti. Una scelta politica per trovare una soluzione a tutti i condoni che ci sono stati nel corso del tempo. Qualcuno lo chiama il condono dei condoni, in realtà si mette a posto una situazione pregressa\" . Dalle opposizioni invece Angelo Bonelli di Avs incalza: \"Si sanano anche abusi che le leggi del 1985, del 1994 e del 2003 non consentivano di sanare. È il più grande condono della storia della Repubblica, su oltre 4 milioni di pratiche pendenti\" .",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra, depositato l’emendamento sul condono edilizio",
+   "teaser": "I relatori hanno presentato in commissione Bilancio alla Camera il testo sul condono concordato nella maggioranza. Il governo prepara altri emendamenti su sanità, banche e scuola.",
+   "body": "L’emendamento dei relatori alla legge di bilancio sul condono edilizio è stato depositato in commissione Bilancio alla Camera, secondo quanto riferito dall’Ansa e ripreso da Sky TG24. Il testo riapre le istanze pendenti delle vecchie sanatorie e conferma la formula dell’intesa di massima raggiunta nella maggioranza: restano necessari i pareri sui vincoli “imposti successivamente, purché non decaduti”. Non è stata accolta la richiesta di Fratelli d’Italia di escludere dalle verifiche i vincoli sopravvenuti.\n\nPer i casi più complessi i tempi si allungano, con l’obiettivo di garantire maggiore rigore dove ci sono vincoli, ma in ogni passaggio resta il meccanismo del silenzio-assenso. Il Sole 24 Ore riporta sanzioni elevate per i dirigenti comunali che non rispettano i termini. Adnkronos segnala che diverse ipotesi su certificazioni e verifiche restano da chiarire e che è scoppiato uno scontro sui Lep.\n\nSecondo AGI il governo deposita un nuovo pacchetto di emendamenti: il fondo sanitario nazionale dovrebbe crescere di altri 600 milioni, sono previsti ritocchi alla tassazione delle banche e lo stralcio del taglio di 7mila posti tra docenti e personale Ata. Sul fronte delle imprese, Anitec-Assinform chiede di ritirare la norma sui servizi di intelligenza artificiale alla pubblica amministrazione.",
+   "why_it_matters": "Le modifiche alla manovra toccano edilizia, sanità, banche e fornitori digitali della Pa, con effetti su comuni, imprese e bilanci pubblici.",
+   "talking_point": "Quanto pesano sulle nostre attività le norme dell’ultima ora in manovra, dalla tassazione delle banche agli acquisti di servizi AI della Pa?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/7d76bf7472489865d5d9df2a96fa0d79576d6212/skytg24/it/economia/video/2026/12/14/1147418_1797251231623_thumb_494.0000001_1797254443579.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -298,8 +293,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/882d3405f3a7bd8a0bb89ab65055ab64713e5b49/skytg24/it/economia/video/2026/12/14/1147529_1797271773323_thumb_494.0000001_1797272291961.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'esplosione nella fabbrica serba nei pressi di Belgrado è un duro colpo per le ambizioni europee di autonomia strategica. L'impianto era infatti uno dei pochi nel continente a produrre esplosivi destinati a munizioni, missili e droni. Materiali che l'Europa è costretta a importare in quantità crescenti, a prezzi sempre più elevati"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -312,18 +306,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/14/932b9709d072ea64fd70930fc561de76.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Donald, hai voluto riportare questo\ngruppo alle sue origini. A mio avviso, hai avuto ragione.\n                                    \nSappiamo tutti che questo forum è nato per una ragione precisa:\nla crescita\" ma a darle \"il colpo più duro\" alla crescita è\narrivato proprio dalla \"ingiusta invasione\" russa dell'Ucraina.\n                                    \nCosì la presidente del Consiglio Giorgia…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.35,
-   "headline": "Perché l'esplosione in Serbia è un duro colpo per la difesa europea",
-   "teaser": "L'esplosione nella fabbrica serba nei pressi di Belgrado è un duro colpo per le ambizioni europee di autonomia strategica. L'impianto era infatti uno dei pochi nel continente a produrre esplosivi destinati a munizioni, missili e droni. Materiali che l'Europa è costretta a importare in quantità crescenti, a prezzi sempre più elevati",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Esplosione in una fabbrica serba, colpo alla difesa europea",
+   "teaser": "Lo scoppio in un impianto vicino a Belgrado colpisce uno dei pochi siti europei che producono esplosivi per munizioni, missili e droni.",
+   "body": "Un’esplosione ha colpito una fabbrica in Serbia, nei pressi di Belgrado. Secondo l’analisi di Sky TG24, l’impianto era uno dei pochi nel continente in grado di produrre esplosivi destinati a munizioni, missili e droni.\n\nL’episodio pesa sulle ambizioni europee di autonomia strategica: questi materiali, ricorda la testata, l’Europa deve già importarli in quantità crescenti e a prezzi sempre più alti. Le fonti disponibili non forniscono dettagli sulle cause, sui danni o sui tempi di un eventuale ripristino.",
+   "why_it_matters": "La perdita di capacità produttiva di esplosivi può aumentare costi e dipendenza dall’estero per l’industria della difesa europea.",
+   "talking_point": "Quanto è fragile la filiera europea della difesa se basta un singolo impianto per creare un collo di bottiglia?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/882d3405f3a7bd8a0bb89ab65055ab64713e5b49/skytg24/it/economia/video/2026/12/14/1147529_1797271773323_thumb_494.0000001_1797272291961.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -346,8 +339,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/48617c309a9f7d8f0616e5f75b176888658ddd4b/skytg24/it/politica/video/2026/12/14/1147408_1797250088803_thumb_494.0000001_1797250863660.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Manovra, c'è l'accordo sul condono. \"intesa ragionevole\" dice il Ministro della Cultura Giuli. Possibile il taglio Irpef per i giovani neoassunti. Ospiti Vittorio Macioce, Il Giornale; Giulia Merlo, Domani"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -360,8 +352,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f34972e4c05aa2d1fe8dc95284f9c3a0c732533e/skytg24/it/politica/video/2026/12/14/1147544_1797278112026_thumb_494.0000001_1797280269622.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nella puntata del 14 dicembre di Timeline: lo strappo nel campo largo sul sostegno all'Ucraina e il vertice Conte-Schlein per tentare di ricucire in vista delle primarie del centrosinistra. Ospiti Luciano Tancredi, Vicedirettore La Stampa, Roberto Napoletano, Direttore Il Messaggero"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -374,8 +365,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/56983114be58cd5537ddfa25a673f37fe34b6625/skytg24/it/politica/2026/12/14/conte-schlein-campo-largo-ucraina-primarie-news/01_ansa_vertice_schlein_conte_14_dicembre.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il lavoro costruttivo prosegue, ci aggiorniamo presto. Il clima è costruttivo\" e \"la volontà è di andare avanti insieme”: così si sono espressi il presidente del M5s Giuseppe Conte e la segretaria del Pd Elly Schlein al termine di un lungo incontro alla Camera, durato quattro ore e mezza. Un vertice resosi necessario dopo la rottura del tavolo di coalizione sul nodo dell'invio delle armi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -549,12 +539,12 @@
    ],
    "section": "politica",
    "score": 7.8711,
-   "headline": "Campo largo, Conte e Schlein: “Volontà di andare avanti insieme”. Ma manca intesa su Kiev",
-   "teaser": "Il leader 5S e la segretaria del Pd si sono incontrati oggi alla Camera dei Deputati dopo le tensioni degli ultimi giorni e la rottura del tavolo di coalizione, avvenuta sul nodo dell'inivio delle armi all'Ucraina. Non è previsto per il momento che si riapra il tavolo dei capigruppo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Conte e Schlein si rivedono: “Andiamo avanti insieme”, ma senza intesa su Kiev",
+   "teaser": "Dopo la rottura del tavolo di coalizione sulle armi all’Ucraina, i leader di M5s e Pd si sono incontrati per oltre quattro ore alla Camera.",
+   "body": "Il presidente del M5s Giuseppe Conte e la segretaria del Pd Elly Schlein si sono incontrati alla Camera per circa quattro ore e mezza, dopo le tensioni che avevano portato alla rottura del tavolo di coalizione sul tema dell’invio di armi all’Ucraina.\n\nAl termine i due leader hanno parlato di un clima “costruttivo” e della volontà di “andare avanti insieme”, aggiornandosi a breve. Un accordo sul sostegno militare a Kiev, però, non è stato trovato, e per ora non è prevista la riapertura del tavolo dei capigruppo. Secondo Sky TG24 il vertice serviva a ricucire in vista delle primarie del centrosinistra.\n\nAdnkronos descrive l’incontro come un riavvicinamento dopo la rottura sul programma, con i due leader tornati a lavorare sul futuro della coalizione. Le distanze sulla politica estera restano quindi il principale nodo aperto.",
+   "why_it_matters": "La tenuta dell’alleanza tra Pd e M5s condiziona la principale alternativa di governo e il percorso verso le primarie del centrosinistra.",
+   "talking_point": "Le divisioni sulla politica estera possono pesare sulla stabilità di una futura coalizione più dei temi economici?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/48617c309a9f7d8f0616e5f75b176888658ddd4b/skytg24/it/politica/video/2026/12/14/1147408_1797250088803_thumb_494.0000001_1797250863660.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -593,8 +583,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/14/1797275989890_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente della Repubblica, Sergio Mattarella, avverte dal rischio che pochi privati si collochino al di sopra degli stati e dalla dimensione globale alla nostra democrazia: il capo dello Stato legge nel bilanciamento tra poteri un principio essenziale che si rivela la forza della nostra carta costituzionale, saggia nel prevedere controlli per distinguere la decisione politica dall'arbitrio.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -607,8 +596,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/a6807d6b467db8e70494fa2e1f428667.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In democrazia, nella nostra democrazia costituzionale, le istituzioni devono avere \"coscienza dei limiti\" e rispettare gli altri poteri: questo è l'antidoto alla \"tirannia della maggioranza\". Si trasforma in un'attualissima lezione costituzionale un colloquio del presidente della Repubblica con la storica rivista bolognese 'il Mulino', realizzata ai primi di dicembre.\nNe viene fuori un compendio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -621,8 +609,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/18ec10621f54da920932bc8e65225133.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il primo a porre in guardia dal\nrischio della \"tirannia della maggioranza\" fu Tocqueville. La\nCostituente, consapevole di queste possibili tentazioni, ha\ndisegnato un'architettura istituzionale fondata su un equilibrio\nrealizzato con pesi e contrappesi tra i poteri dello Stato, e\naffidando compiti ben definiti a ciascun organo costituzionale.\n                                    \nQuesto richiede…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -640,12 +627,12 @@
    ],
    "section": "politica",
    "score": 2.1463,
-   "headline": "Mattarella: \"L'equilibrio tra i poteri è antidoto alla tirannia della maggioranza\"",
-   "teaser": "Colloquio con 'il Mulino', 'la sfrontata disparità tra i ricchi e poveri è inaccettabile'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mattarella: l’equilibrio tra i poteri argine alla “tirannia della maggioranza”",
+   "teaser": "In un colloquio con la rivista il Mulino, il capo dello Stato richiama i limiti delle istituzioni e definisce inaccettabile il divario tra ricchi e poveri.",
+   "body": "Il presidente della Repubblica Sergio Mattarella, in un colloquio con la rivista bolognese il Mulino realizzato all’inizio di dicembre, ha indicato nel bilanciamento tra i poteri un principio essenziale della Costituzione. Le istituzioni, ha spiegato, devono avere “coscienza dei limiti” e rispettare gli altri poteri: è questo l’antidoto alla “tirannia della maggioranza”, rischio già segnalato da Tocqueville. La Costituente, ha ricordato, ha disegnato un sistema di pesi e contrappesi con compiti definiti per ciascun organo.\n\nMattarella ha anche messo in guardia dal rischio che pochi soggetti privati si pongano al di sopra degli Stati, e ha richiamato l’articolo 11, che affianca il ripudio della guerra alla cooperazione internazionale.\n\nSul piano sociale, il capo dello Stato ha definito la disparità tra ricchi e poveri insostenibile e moralmente inaccettabile, evocando l’ancien régime.",
+   "why_it_matters": "Le parole del capo dello Stato sul ruolo dei contrappesi entrano nel dibattito sulle riforme istituzionali e sul peso dei grandi poteri privati.",
+   "talking_point": "Quando pochi grandi attori privati contano più degli Stati, che ruolo devono avere le imprese nella tenuta delle istituzioni?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/12/14/1797275989890_videoframe.png",
    "image_credit": "RaiNews",
    "reader_outlet": "ANSA",
@@ -668,8 +655,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/801678dce68fa581d38dca2674a660f4a958b81d/skytg24/it/mondo/2026/12/14/giorgia-meloni-g20-ucraina-russia/meloni-g20.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Giorga Meloni prende parola al G20 di Miami e lancia un messaggio chiaro e netto a Vladimir Putin: \"Abbiamo appena sentito Putin parlare di crescita e pace\", dice, ma \"la principale minaccia alla pace e alla crescita in questi anni è stata la decisione della Russia di attaccare ingiustamente l'Ucraina\". E suelle responsabilità del conflitto, Meloni non ha dubbi: \"C'è stata una invasione che…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -682,8 +668,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d65210c6e317d11d725f8653869348f735451dd7/skytg24/it/mondo/video/2026/12/14/1147531_1797271929380_thumb_494.0000001_1797272048530.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La presidente del Consiglio Giorgia Meloni è intervenuta al G20 di Miami affermando che l'Europa è sempre stata pronta per la pace e puntando il dito contro Mosca: \"Abbiamo appena sentito Putin parlare di crescita e pace\" ma \"la principale minaccia alla pace e alla crescita in questi anni è stata la decisione della Russia di attaccare ingiustamente l'Ucraina\""
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -696,8 +681,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/aa69c58cc2f3cef34358ac4949a84c05fbaabd50/skytg24/it/politica/video/2026/12/14/1147552_1797281293934_thumb_494.0000001_1797284222656.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Al G20 di Miami tocca anche all'Italia. La premier prende la parola subito dopo il collegamento di Putin e risponde punto per punto"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -876,12 +860,12 @@
    ],
    "section": "esteri",
    "score": 7.886,
-   "headline": "Ucraina, Putin in video a G20: “Non è invasione\". Meloni: \"Lo è, noi con Kiev\"",
-   "teaser": "Lo ha detto Vladimir Putin intervenendo al G20 in videocollegamento. \"Abbiamo sentito che l'Ucraina è pronta per la pace, è una cosa positiva\", ha aggiunto. La replica di Meloni: \"Da Russia invasione, siamo dalla parte di Kiev\". Intanto, la Russia ha accettato la tregua con l'Ucraina per il Natale cattolico (24 e 25 dicembre) su richiesta di Trump, confermando gli stop per Capodanno e Natale ortodosso",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "G20 di Miami, Putin nega l’invasione e Meloni replica",
+   "teaser": "Collegato in video, il presidente russo ha sostenuto che in Ucraina non c’è un’invasione. Meloni e gli europei hanno risposto che Mosca è la principale minaccia a pace e crescita.",
+   "body": "Al vertice G20 di Miami Vladimir Putin, intervenuto in videocollegamento, ha affermato che in Ucraina non si tratta di un’invasione, ha giudicato positivo che Kiev si dica pronta alla pace e si è detto disponibile a un tavolo con Stati Uniti e Ue. Il suo intervento è stato accolto con gelo nella plenaria.\n\nLa presidente del Consiglio Giorgia Meloni ha preso la parola subito dopo: “Abbiamo appena sentito Putin parlare di crescita e pace”, ha detto, ma la principale minaccia a entrambe è stata la decisione russa di attaccare l’Ucraina. L’Italia, ha aggiunto, sta dalla parte di Kiev. Rivolgendosi a Trump, ha condiviso la scelta di riportare il forum alla sua vocazione economica. Secondo l’ANSA, gli europei hanno fatto fronte comune.\n\nSecondo Adnkronos, Trump ha definito la guerra “ridicola” e ha punto Zelensky. Sky TG24 riferisce inoltre che la Russia ha accettato, su richiesta di Trump, una tregua per il Natale cattolico, il 24 e 25 dicembre, confermando le pause per Capodanno e per il Natale ortodosso.",
+   "why_it_matters": "Il confronto al G20 mostra la distanza tra europei e Mosca, mentre le tregue natalizie restano il primo segnale concreto sul conflitto.",
+   "talking_point": "Le tregue natalizie possono aprire un negoziato vero o sono solo una pausa? Cosa cambierebbe per energia e mercati europei?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/801678dce68fa581d38dca2674a660f4a958b81d/skytg24/it/mondo/2026/12/14/giorgia-meloni-g20-ucraina-russia/meloni-g20.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -909,8 +893,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9e436a868072b0ab83fa7a50c440e40ac7138e84/skytg24/it/mondo/video/2026/12/14/1147551_1797280723937_thumb_494.0000001_1797281277807.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In Israele il governo guidato dal nuovo premier Gadi Eisenkot ha approvato all'unanimità la commissione d'inchiesta sugli attacchi di Hamas del 7 ottobre 2023. È il primo atto operativo del nuovo esecutivo, un altro segnale della netta discontinuità nell'era post Netanyahu"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -973,8 +956,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/14/1797242394044_Cattura.PNG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Gerusalemme, in fiamme nella notte un grattacielo\nUn incendio è scoppiato in un palazzo residenziale in via Ben Yehuda a Gerusalemme, intrappolando alcune persone all'interno. Lo riporta  'Times of Israel' citando il Servizio dei Vigili del Fuoco e dei Soccorritori. Le persone coinvolte sarebbero tutte coscienti. Sei le persone tratte in salvo dall'edificio, secondo quanto dichiarato dai vigili…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -987,8 +969,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/5a6faef8893be7ce41289214fcfd2771.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A 1.164 giorni dal massacro che ha devastato la società israeliana e a quattro giorni dal suo insediamento, il neo governo Eisenkot mantiene la promessa approvando all'unanimità la commissione d'inchiesta istituzionale sui fatti del 7 ottobre 2023. E' il primo atto operativo del nuovo esecutivo, un altro segnale della netta discontinuità nell'era post-Bibi. Testimoniata anche dall'apertura delle…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1009,12 +990,12 @@
    ],
    "section": "esteri",
    "score": 4.6,
-   "headline": "Israele, governo Eisenkot approva commissione inchiesta 7 ottobre",
-   "teaser": "In Israele il governo guidato dal nuovo premier Gadi Eisenkot ha approvato all'unanimità la commissione d'inchiesta sugli attacchi di Hamas del 7 ottobre 2023. È il primo atto operativo del nuovo esecutivo, un altro segnale della netta discontinuità nell'era post Netanyahu",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Israele, il governo Eisenkot approva l’inchiesta sul 7 ottobre",
+   "teaser": "Primo atto del nuovo esecutivo: via libera all’unanimità alla commissione d’inchiesta sugli attacchi di Hamas. Netanyahu parla di “insabbiamento”.",
+   "body": "In Israele il governo guidato dal nuovo premier Gadi Eisenkot ha approvato all’unanimità una commissione d’inchiesta istituzionale sugli attacchi di Hamas del 7 ottobre 2023. È il primo atto operativo dell’esecutivo, arrivato pochi giorni dopo l’insediamento e letto dalla stampa come un segnale di discontinuità con l’era Netanyahu.\n\nEisenkot ha motivato la scelta con la necessità di evitare nuove catastrofi. L’ex premier Benjamin Netanyahu ha invece definito l’iniziativa un insabbiamento politico.\n\nSecondo AGI, il nuovo primo ministro ha ribadito un impegno preso in campagna elettorale: Hamas dovrà essere distrutto o disarmato entro un anno e mezzo. Nella regione la tensione resta alta: RaiNews riferisce che i pasdaran hanno rivendicato un attacco a un centro droni nella base aerea statunitense di Ali Al-Salem, in Kuwait, e che a Beirut sono riprese le proteste di Hezbollah.",
+   "why_it_matters": "Il cambio di linea a Gerusalemme può incidere sugli equilibri politici israeliani e sulla sicurezza dell’intera regione.",
+   "talking_point": "Un nuovo governo israeliano cambia davvero il quadro di rischio in Medio Oriente per chi opera o investe nell’area?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/9e436a868072b0ab83fa7a50c440e40ac7138e84/skytg24/it/mondo/video/2026/12/14/1147551_1797280723937_thumb_494.0000001_1797281277807.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1039,8 +1020,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/513f33a4466410f7c0d6ad47885944ac3f33242a/skytg24/it/mondo/video/2026/12/14/1147393_1797245718197_thumb_494.0000001_1797249783318.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Al G20 di Miami, per volontà di Donald Trump, la guerra in Ucraina non sarà al centro delle discussioni. Ma l'intervento in videoconferenza di Putin pone molti dubbi ai leader europei che hanno deciso di non disertare la sessione e di inchiodare il presidente russo alle sue responsabilità"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1053,8 +1033,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b43710f247deec65a27f30a05744e19bf126f8bd/skytg24/it/mondo/2026/12/14/g20-miami-trump-leader-foto/G20_miami_gruppo_getty_hero.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Capi di Stato e primi ministri da tutto il mondo - fra cui la premier italia Giorgia Meloni - sono stati accolti nella proprietà del presidente degli Stati Uniti da Monica Crowley, responsabile del cerimoniale del tycoon. Per la Russia presente il ministro degli Esteri Lavrov, assente dalla foto di famiglia che è tradizionalmente riservata ai capi di Stato e di governo\n- Al via il G20 di Miami,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1067,8 +1046,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/70356188c0e53d9dbb75186c293dd5477c50fe4f/skytg24/it/mondo/video/2026/12/14/1147546_1797278294431_thumb_494.0000001_1797280269405.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A Timeline l'apertura del G20 di Miami su crescita ed energia. Putin non partecipa al dibattito su Kiev. Zelensky non invitato al vertice. Ospiti Piero Benassi, Ambasciatore, Riccardo Alcaro, Istituto Affari Internazionali"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1142,12 +1120,12 @@
    ],
    "section": "esteri",
    "score": 3.75,
-   "headline": "G20 Miami, l’arrivo dei leader mondiali al Trump National Doral. FOTO",
-   "teaser": "Capi di Stato e primi ministri da tutto il mondo - fra cui la premier italia Giorgia Meloni - sono stati accolti nella proprietà del presidente degli Stati Uniti da Monica Crowley, responsabile del cerimoniale del tycoon. Per la Russia presente il ministro degli Esteri Lavrov, assente dalla foto di famiglia che è tradizionalmente riservata ai capi di Stato e di governo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "G20 in casa Trump: foto di famiglia senza Lavrov",
+   "teaser": "Il vertice si svolge al Trump National Doral, con cena a Mar-a-Lago. Per la Russia c’è Lavrov, escluso dalla foto riservata ai capi di Stato e di governo.",
+   "body": "Il G20 di Miami si tiene in una proprietà del presidente americano, il Trump National Doral, dove i leader sono stati accolti dalla responsabile del cerimoniale Monica Crowley. Per volontà di Trump la guerra in Ucraina non è al centro dell’agenda, che punta su crescita, energia e intelligenza artificiale. Zelensky non è stato invitato.\n\nLa prima giornata si è chiusa con una cena a Mar-a-Lago e con la tradizionale foto di famiglia: Trump è al centro tra Erdogan e Xi Jinping, mentre il ministro degli Esteri russo Lavrov, presente al vertice, non compare perché lo scatto è riservato a capi di Stato e di governo. Per l’occasione sono sfilati quattro caccia americani.\n\nI leader europei, riferisce Sky TG24, hanno scelto di non disertare la sessione con l’intervento in video di Putin, per richiamarlo alle sue responsabilità, e la giornata è stata dominata dallo scontro con il presidente russo.",
+   "why_it_matters": "Il G20 a guida americana sposta l’agenda su crescita, energia e AI, con effetti sui rapporti tra Usa, Europa e Cina.",
+   "talking_point": "Con un G20 centrato su energia e AI, quali dossier economici rischiano di essere decisi senza l’Europa al tavolo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/513f33a4466410f7c0d6ad47885944ac3f33242a/skytg24/it/mondo/video/2026/12/14/1147393_1797245718197_thumb_494.0000001_1797249783318.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1171,8 +1149,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/08d5d5585e95973be0d2d11f4f860f23aa860825/skytg24/it/cronaca/video/2026/12/14/1147419_1797251234713_thumb_494.0000001_1797254444256.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuova ordinanza di custodia cautelare in carcere per Massimo Carminati. L'ex terrorista dei Nar è tra gli otto destinatari delle misure emesse dalla DDA di Roma su estorsioni aggravate dal metodo mafioso. In cella finisce anche Bryan Carelli, esponente romano di Futuro Nazionale con un passato in Fratelli d'Italia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -1230,8 +1207,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/2/20/406c2970202d02c8e03670a00d568ca6.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Massimo Carminati è stato raggiunto da una misura cautelare in carcere nell'ambito di un'indagine della Dda di Roma a carico di otto persone ritenute responsabili, a vario titolo, di estorsione, consumata e tentata, porto e detenzione di armi comuni da sparo, reati aggravati dal metodo mafioso. Tra le persone arrestate anche Bryan Carelli, quest'ultimo legato a Futuro Nazionale.\nL'operazione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1252,12 +1228,12 @@
    ],
    "section": "cronaca",
    "score": 5.6877,
-   "headline": "Carminati e Carelli, esponente di FN, tra gli 8 arrestati",
-   "teaser": "Nuova ordinanza di custodia cautelare in carcere per Massimo Carminati. L'ex terrorista dei Nar è tra gli otto destinatari delle misure emesse dalla DDA di Roma su estorsioni aggravate dal metodo mafioso. In cella finisce anche Bryan Carelli, esponente romano di Futuro Nazionale con un passato in Fratelli d'Italia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Roma, otto arresti per estorsioni mafiose: c’è anche Carminati",
+   "teaser": "Inchiesta della Dda di Roma su richieste estorsive a un imprenditore legate al Superbonus. Tra i destinatari delle misure Massimo Carminati e Bryan Carelli di Futuro Nazionale.",
+   "body": "Massimo Carminati, ex terrorista dei Nar, è tra gli otto destinatari di misure di custodia cautelare in carcere emesse dal gip di Roma su richiesta della Direzione distrettuale antimafia. Le accuse sono, a vario titolo, estorsione consumata e tentata e porto e detenzione di armi, aggravate dal metodo mafioso. L’operazione della Polizia di Stato si è svolta nelle province di Roma, Verona e Bolzano.\n\nTra gli arrestati c’è anche Bryan Carelli, esponente romano di Futuro Nazionale, con un passato in Fratelli d’Italia. L’indagine è partita dalla denuncia di un imprenditore romano: secondo l’ANSA una delle vittime è stata costretta a versare 1 milione e 200 mila euro.\n\nRepubblica e Il Sole 24 Ore collegano le richieste agli affari del Superbonus 110% e citano intercettazioni su minacce all’imprenditore e rapporti con altri esponenti politici. Gianni Alemanno, chiamato in causa per aiuti economici ricevuti, si è detto stanco di essere bersaglio di speculazioni giornalistiche su ogni inchiesta romana.",
+   "why_it_matters": "L’inchiesta mostra come i grandi incentivi pubblici, come il Superbonus, possano attirare pressioni criminali sulle imprese.",
+   "talking_point": "Quali presidi di controllo servono quando incentivi pubblici molto ricchi attirano interessi illeciti nella filiera edilizia?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/08d5d5585e95973be0d2d11f4f860f23aa860825/skytg24/it/cronaca/video/2026/12/14/1147419_1797251234713_thumb_494.0000001_1797254444256.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1283,8 +1259,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b54326722a4aed837b469dd7eac5fa5055bfc86d/skytg24/it/cronaca/2026/12/14/ventenne-ucciso-a-bra-due-giovani-fermati-a-trieste/SKYPAOLINI_20261214133541870_48463bb0eba4721225d59dbb967407d7.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Due giovani, poco più che ventenni, sono stati sottoposti a fermo per l'omicidio del ventenne Mohamed Er-Rouchani, ucciso a coltellate la notte tra venerdì e sabato scorsi a Bra, nel Cuneese. In base alle indagini dei carabinieri del comando provinciale di Cuneo e della compagnia di Bra, coordinate dalla procura di Asti, l'omicidio sarebbe avvenuto durante uno scontro tra due gruppi di giovani.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1297,8 +1272,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/70e15d7d0a13f3b0da6966019ca19291aae1f631/skytg24/it/cronaca/video/2026/12/14/1147423_1797252267534_thumb_494.0000001_1797254443017.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Mohamed Er-Rouchani è morto nella notte tra venerdì e sabato dopo essere stato accoltellato. Gli investigatori sono giunti ai presunti autori dell'omicidio grazie a testimonianze e all'esame dei sistemi di videosorveglianza"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1311,8 +1285,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/dae947832a58ea2f0b4907a5a463b4cbb95d1868/skytg24/it/cronaca/video/2026/12/14/1147508_1797265312491_thumb_494.0000001_1797267203455.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono stati fermati a Trieste due ragazzi accusati di aver ferito a morte, a coltellate, Mohamed Er-Rouchani, il giovane operaio ucciso nella notte tra venerdì e sabato nel centro di Bra, durante una rissa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1362,12 +1335,12 @@
    ],
    "section": "cronaca",
    "score": 3.6877,
-   "headline": "Ventenne ucciso a Bra, fermati due giovani a Trieste",
-   "teaser": "Mohamed Er-Rouchani è morto nella notte tra venerdì e sabato dopo essere stato accoltellato. Gli investigatori sono giunti ai presunti autori dell'omicidio grazie a testimonianze e all'esame dei sistemi di videosorveglianza",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Omicidio a Bra, due giovani fermati a Trieste",
+   "teaser": "Due ragazzi sono stati fermati per la morte di Mohamed Er-Rouchani, accoltellato durante uno scontro tra gruppi di giovani nel centro di Bra.",
+   "body": "Due giovani poco più che ventenni sono stati fermati a Trieste per l’omicidio di Mohamed Er-Rouchani, giovane operaio ucciso a coltellate nella notte tra venerdì e sabato nel centro di Bra, in provincia di Cuneo, dove viveva.\n\nSecondo le indagini dei carabinieri di Cuneo e della compagnia di Bra, coordinate dalla procura di Asti, l’aggressione sarebbe avvenuta durante uno scontro tra due gruppi di ragazzi. Gli investigatori sono arrivati ai presunti autori grazie alle testimonianze e alle immagini della videosorveglianza.\n\nI due, inizialmente irreperibili, sono stati rintracciati di notte: secondo RaiNews erano in fuga verso i Balcani. A Trieste è prevista l’udienza di convalida del fermo.",
+   "why_it_matters": "Il caso riporta l’attenzione sulla violenza tra gruppi di giovani e sulla sicurezza nei centri urbani di provincia.",
+   "talking_point": "Videosorveglianza e testimonianze sono state decisive: quanto investono le città su questi strumenti di sicurezza?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b54326722a4aed837b469dd7eac5fa5055bfc86d/skytg24/it/cronaca/2026/12/14/ventenne-ucciso-a-bra-due-giovani-fermati-a-trieste/SKYPAOLINI_20261214133541870_48463bb0eba4721225d59dbb967407d7.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1391,8 +1364,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/23/157124b5ea587dbc11af9971357ae994.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Alcuni denti fossili rinvenuti in due grotte della Cina meridionale, nella provincia del Guangxi, hanno riscritto l'ultimo capitolo di Homo erectus, uno degli ominini sopravvissuti più a lungo. I dati indicano che questo nostro lontano parente era ancora presente in Asia tra 324mila e 184mila anni fa, molto più a lungo di quanto si pensasse: finora, infatti, la loro scomparsa era stata fissata a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1405,18 +1377,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/d67c9b4c2108f2f506fe67ae94b4c13a.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pittore, disegnatore e incisore, ma\nanche scrittore immaginifico, poeta, illustratore acuto e\ngraffiante, scenografo e costumista per il teatro e per il\ncinema: Renzo Vespignani è stato davvero un artista \"totale\"\nche, per circa sessant'anni, ha osservato e raccontato con tanti\nmezzi la realtà senza filtri, indagando le trasformazioni della\nsocietà, le tensioni della storia, le periferie…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 1.0393,
-   "headline": "Riscritto l'ultimo capitolo dell'Homo erectus, è vissuto più del previsto",
-   "teaser": "Nella foresta pluviale dell'Asia, ambiente ritenuto finora troppo difficile",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Homo erectus sopravvisse più a lungo del previsto in Asia",
+   "teaser": "Denti fossili trovati in due grotte della Cina meridionale indicano che la specie era ancora presente tra 324mila e 184mila anni fa, anche in ambienti di foresta pluviale.",
+   "body": "Alcuni denti fossili scoperti in due grotte della provincia del Guangxi, nella Cina meridionale, riscrivono l’ultimo capitolo della storia di Homo erectus, uno degli ominini sopravvissuti più a lungo.\n\nSecondo i dati riportati dall’ANSA, questo lontano parente dell’uomo era ancora presente in Asia tra 324mila e 184mila anni fa, molto più a lungo di quanto ritenuto finora. La scoperta indica inoltre che la specie riusciva a vivere nella foresta pluviale asiatica, un ambiente considerato fino a oggi troppo difficile per lei.",
+   "why_it_matters": "La scoperta cambia la cronologia dell’evoluzione umana e mostra una capacità di adattamento finora sottovalutata.",
+   "talking_point": "Anche nella ricerca sulle origini umane un solo dato nuovo può ribaltare un’ipotesi consolidata: quanto rivediamo le nostre previsioni?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/23/157124b5ea587dbc11af9971357ae994.jpeg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -1438,8 +1409,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ba59b9b372bf578a42dee96e4d91cd30c180343f/skytg24/it/tecnologia/video/2026/12/14/1147522_1797269991904_thumb_494.0000001_1797270131460.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il taxi volante sviluppato da Joby Aviation ha completato a Dubai il primo test di volo operativo tra due vertiporti, collegando l'aeroporto internazionale e Dubai Marina in soli 10 minuti contro i 45 minuti solitamente necessari in auto nelle ore di punta. L'avvio commerciale del servizio è previsto nel corso del 2027, previa certificazione e approvazione finali da parte delle autorità…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1460,12 +1430,12 @@
    ],
    "section": "tecnologia",
    "score": 2.15,
-   "headline": "Emirati Arabi, a Dubai primo test operativo del taxi volante",
-   "teaser": "Il taxi volante sviluppato da Joby Aviation ha completato a Dubai il primo test di volo operativo tra due vertiporti, collegando l'aeroporto internazionale e Dubai Marina in soli 10 minuti contro i 45 minuti solitamente necessari in auto nelle ore di punta. L'avvio commerciale del servizio è previsto nel corso del 2027, previa certificazione e approvazione finali da parte delle autorità competenti. Il progetto punta a integrare il taxi volante nel trasporto locale con una rete di quattro strutture di atterraggio e decollo verticale dedicate.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Dubai, primo volo di prova del taxi volante tra due vertiporti",
+   "teaser": "Il velivolo elettrico di Joby Aviation ha collegato l’aeroporto internazionale e Dubai Marina in 10 minuti. Il servizio commerciale è atteso nel 2027.",
+   "body": "Il taxi volante sviluppato da Joby Aviation ha completato a Dubai il primo volo di prova operativo con equipaggio tra due vertiporti urbani certificati. Lo ha reso noto sui social la Roads and Transport Authority dell’emirato.\n\nIl velivolo, un eVTOL elettrico a decollo e atterraggio verticale, ha unito l’aeroporto internazionale e Dubai Marina, circa 32 chilometri, in 10 minuti: in auto, nelle ore di punta, ne servono di solito 45.\n\nL’avvio del servizio commerciale per i passeggeri è previsto nel corso del 2027, dopo la certificazione e le approvazioni finali delle autorità. Il progetto punta a integrare il taxi volante nel trasporto pubblico locale con una rete di quattro strutture dedicate.",
+   "why_it_matters": "Il test avvicina la mobilità aerea urbana al servizio commerciale, con possibili effetti su trasporti, turismo e investimenti infrastrutturali.",
+   "talking_point": "Quando i taxi volanti diventeranno un servizio reale, quali settori, dagli aeroporti all’immobiliare, potrebbero cambiare per primi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ba59b9b372bf578a42dee96e4d91cd30c180343f/skytg24/it/tecnologia/video/2026/12/14/1147522_1797269991904_thumb_494.0000001_1797270131460.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1488,8 +1458,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/316894e4310644cfa96ca1a6c57624dc5e2a2dbf/skytg24/it/spettacolo/musica/2026/12/14/biglietti-sanremo-2027/77-stefano-de-martino-ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L’ufficio stampa Rai ha diramato una nota stampa comunicando come poter acquistare i biglietti per assistere alla 77esima edizione del Festival di Sanremo, in programma da martedì 16 a sabato 20 febbraio 2027, al Teatro Ariston. Alla conduzione Stefano De Martino.\nfestival di sanremo, come acquistare i biglietti\nVenerdì 11 dicembre Stefano De Martino ha finalmente svelato il cast dei Big in gara…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1502,18 +1471,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/24beb6e1127de9c91124487a8c8bc6f5.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Sanremo è uno solo. Diffidate delle\nimitazioni!\". Anche per la prossima edizione del Festival di\nSanremo (16-20 febbraio), la vendita e la gestione dei biglietti\nsono affidate esclusivamente a Vivaticket S.p.A., attraverso i\ncanali ufficiali.\n                                    \nConsiderato il numero limitato di posti disponibili in\nteatro, per avere la possibilità di acquistare i biglietti…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cultura",
    "score": 2.35,
-   "headline": "Festival di Sanremo 2027, il 17 dicembre apre la registrazione per acquistare i biglietti",
-   "teaser": "Stefano De Martino, conduttore e direttore artistico, accompagnerà il pubblico nel corso della 77esima edizione della kermesse canora, in programma da martedì 16 a sabato 20 febbraio. A pochi giorni dall’annuncio dei Big in gara, il sito dell’ufficio stampa Rai ha comunicato le modalità di acquisto dei biglietti per assistere al Festival dal Teatro Ariston",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Sanremo 2027, dal 17 dicembre la registrazione per i biglietti",
+   "teaser": "La Rai ha comunicato come acquistare i posti all’Ariston per il Festival condotto da Stefano De Martino. La vendita è affidata in esclusiva a Vivaticket.",
+   "body": "L’ufficio stampa Rai ha diffuso le modalità per acquistare i biglietti della 77esima edizione del Festival di Sanremo, in programma dal 16 al 20 febbraio 2027 al Teatro Ariston, con Stefano De Martino conduttore e direttore artistico.\n\nDal 17 dicembre si apre la fase di registrazione, passaggio necessario per poter poi acquistare, considerato il numero limitato di posti in teatro. Vendita e gestione dei biglietti sono affidate esclusivamente a Vivaticket attraverso i canali ufficiali, con l’invito a diffidare delle imitazioni.\n\nL’annuncio arriva a pochi giorni dalla presentazione dei Big in gara, svelati da De Martino l’11 dicembre.",
+   "why_it_matters": "Il Festival resta uno dei principali eventi televisivi e commerciali dell’anno per la Rai, gli inserzionisti e l’industria musicale.",
+   "talking_point": "L’allarme sui falsi biglietti di Sanremo ricorda un tema comune: come proteggere i clienti dalle truffe online sui canali di vendita?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/316894e4310644cfa96ca1a6c57624dc5e2a2dbf/skytg24/it/spettacolo/musica/2026/12/14/biglietti-sanremo-2027/77-stefano-de-martino-ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1536,8 +1504,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/656832a22edda638add88209b527891f1e8384f7/skytg24/it/sport/video/2026/12/14/serie-a-atalanta-genoa-3-0-gol-highlights-1147550/atalanta-genoa-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Atalanta vince 3-0 in casa contro il Genoa nella prima delle due sfide del lunedì che chiudono la 15a giornata del campionato italiano di calcio di Serie A. In rete Elmas, Krstovic e Scamacca"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1550,8 +1517,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4008cf6b42cf921f43700dd432b0b760fbecb214/skytg24/it/sport/video/2026/12/14/serie-a-juventus-monza-1-2-gol-highlights-1147560/juventus-monza-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Impresa del Monza che vince 2-1 in casa della Juventus. Al gol iniziale di Woltemade replicano Touré e l'autorete decisiva di Gatti"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1570,8 +1536,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/14/1797271808074_large_.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In gol Elmas, Krstovic e Scamacca, la Dea aggancia il Bologna"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1628,12 +1593,12 @@
    ],
    "section": "sport",
    "score": 2.6048,
-   "headline": "Serie A, Atalanta-Genoa 3-0. Video, gol e highlights",
-   "teaser": "L'Atalanta vince 3-0 in casa contro il Genoa nella prima delle due sfide del lunedì che chiudono la 15a giornata del campionato italiano di calcio di Serie A. In rete Elmas, Krstovic e Scamacca",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Serie A, il Monza espugna lo Stadium, l’Atalanta batte il Genoa",
+   "teaser": "Nei posticipi della 15a giornata la Juventus perde 1-2 in casa contro il Monza, mentre l’Atalanta vince 3-0 sul Genoa e aggancia il Bologna.",
+   "body": "Due partite hanno chiuso la 15a giornata di Serie A. L’Atalanta ha battuto in casa il Genoa per 3-0 con le reti di Elmas, Krstovic e Scamacca: la squadra allenata da Sarri allunga la serie positiva e aggancia il Bologna in classifica.\n\nPassa invece alla Juventus il Monza, che vince 2-1 in rimonta. I bianconeri erano andati in vantaggio con Woltemade, ma nel finale sono arrivati il pareggio di Touré e l’autorete decisiva di Gatti. Per la Juventus è un’altra sconfitta, accolta dai fischi del pubblico dello Stadium.",
+   "why_it_matters": "Il nuovo stop della Juventus pesa sulla sua classifica e sui ricavi legati ai risultati sportivi.",
+   "talking_point": "Quando una grande squadra inanella sconfitte, quanto contano i risultati per sponsor, ricavi e valore del marchio?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/656832a22edda638add88209b527891f1e8384f7/skytg24/it/sport/video/2026/12/14/serie-a-atalanta-genoa-3-0-gol-highlights-1147550/atalanta-genoa-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1657,8 +1622,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ba715db2a376d9f873879849067bad2324c1789c/skytg24/it/cronaca/video/2026/12/14/1147400_1797246638525_thumb_494.0000001_1797250525152.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' Lecco la provincia dove si vive meglio in Italia. La classifica del sole 24 ore fotografa però un paese diviso: nord in testa, mentre il sud occupa tutte le ultime 21 posizioni"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1671,8 +1635,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/27/83d8df0b109d7b3d49ba4cc9123cb5bd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' Lecco la città italiana in testa alla classifica di quelle con la migliore qualità di vita, seguita da Bolzano e Trento. Ultima, invece, è Reggio Calabria, preceduta da Siracusa e Caltanissetta. Milano si colloca al quinto posto, mentre Roma segna una risalita occupando il 43/mo posto dal 46/mo dello scorso anno. E' la graduatoria stilata da Il Sole 24 ore nell'edizione 2026 del progetto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1687,18 +1650,17 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/5989_world24_ONLINE_14122026_2200.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "IN ONDA:\nDal lunedì al venerdì dalle 21:30 alle 21:45\nREDAZIONE:\n - Coordinamento Programmi: Redazione Esteri\n-  Condotto e curato da: Andrea Gerli, Annamaria Esposito, Aldo Anziano, Silvia Arcelli, Andrea Vaccarella, Veronica Fernandes, Ilario Piagnerelli, Marina Lalovic, Emma Farnè, Carlotta Macerollo, Raffaella Cosentino, Alessandro Carboni, Katia Cerratti\n-  Assistenti: Aurora Corbi, Chiara…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cronaca",
    "score": 3.5377,
-   "headline": "Qualità della vita 2026 del Sole 24 ore, prima Lecco e ultima Reggio Calabria",
-   "teaser": "Su 107 città esaminate, Milano 5/a e risale Roma. La top ten sulla base di 90 indicatori",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Qualità della vita 2026: Lecco prima, Reggio Calabria ultima",
+   "teaser": "Nella classifica del Sole 24 Ore su 107 province il Nord domina e il Sud occupa le ultime 21 posizioni. Milano è quinta, Roma risale al 43° posto.",
+   "body": "È Lecco la provincia italiana dove si vive meglio secondo l’edizione 2026 dell’indagine sulla qualità della vita del Sole 24 Ore, costruita su 90 indicatori e 107 territori. Sul podio seguono Bolzano e Trento.\n\nIn fondo alla classifica si trova Reggio Calabria, preceduta da Siracusa e Caltanissetta. Il quadro che emerge è quello di un Paese diviso: il Nord occupa le prime posizioni, mentre il Sud riempie tutte le ultime 21.\n\nTra le grandi città, Milano si colloca al quinto posto. Roma migliora leggermente, salendo al 43° posto dal 46° dello scorso anno.",
+   "why_it_matters": "La classifica orienta il dibattito su divari territoriali, investimenti e scelte di residenza di imprese e lavoratori.",
+   "talking_point": "Il divario Nord-Sud nella qualità della vita incide sulla nostra capacità di attrarre e trattenere talenti nelle diverse sedi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ba715db2a376d9f873879849067bad2324c1789c/skytg24/it/cronaca/video/2026/12/14/1147400_1797246638525_thumb_494.0000001_1797250525152.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1771,5 +1733,6 @@
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (11)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)"
- }
+ },
+ "written_at": "2026-12-15T05:38:09.081827+00:00"
 }
