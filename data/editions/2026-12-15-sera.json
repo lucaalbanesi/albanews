@@ -1,0 +1,815 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T17:35:53.175717+00:00",
+ "local_time": "18:35",
+ "top": [],
+ "sections": {
+  "economia": [
+   "415f60062a"
+  ],
+  "politica": [
+   "723bed4775"
+  ],
+  "cronaca": [
+   "3402a35675",
+   "14eb5576d9",
+   "13fbe08dba"
+  ]
+ },
+ "stories": [
+  {
+   "id": "415f60062a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, in pensione a 64 anni con tetto all'assegno",
+     "summary": "In pensione a 64 anni d'età, con 39 anni di contributi, 38 per le donne. E' questa la proposta che la maggioranza vuole inserire nella manovra. Ma l'anticipo ha un prezzo: tetto all'assegno, calcolato inoltre solo sui contributi versati, e costo per lo Stato di due miliardi e mezzo in tre anni. Si cercano intanto nuovi fondi per la Sanità. Definito il condono",
+     "url": "https://tg24.sky.it/economia/video/2026/12/15/manovra-in-pensione-a-64-anni-con-tetto-allassegno-1147665",
+     "published": "2026-12-15T17:35:54.885468+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In pensione a 64 anni d'età, con 39 anni di contributi, 38 per le donne. E' questa la proposta che la maggioranza vuole inserire nella manovra. Ma l'anticipo ha un prezzo: tetto all'assegno, calcolato inoltre solo sui contributi versati, e costo per lo Stato di due miliardi e mezzo in tre anni. Si cercano intanto nuovi fondi per la Sanità. Definito il condono"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, cosa cambia per le pensioni: da Quota 64 alla rivalutazione. Novità",
+     "summary": "Come ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni . La Manovra per il 2027 , che potrà ancora cambiare durante il passaggio alle Camere, interviene soltanto in parte sul sistema previdenziale : anche questa volta non viene introdotta una riforma generale delle pensioni. Ci sono però alcune novità, alcune molto divisive, che riguardano ad esempio la rivalutazione degli assegni pensionistici all’inflazione, la nuova Quota 64 per uscire in anticipo dal mondo de lavoro e l’Ape sociale.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/pensioni-manovra-2027",
+     "published": "2026-12-15T17:35:54.884876+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7b0b2c6c353ce240740e0c29a846af61f3870015/skytg24/it/economia/approfondimenti/manovra-2027-pensioni-misure/pensionati_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nCome ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni. La Manovra per il 2027, che potrà ancora cambiare durante il passaggio alle Camere, interviene soltanto in parte sul sistema previdenziale: anche questa volta non viene introdotta una riforma generale delle pensioni.\nCi sono però alcune novità, alcune molto divisive, che riguardano ad esempio…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Quota 64, c’è l’accordo: in Manovra con emendamento del governo. Come funziona",
+     "summary": "Secondo quanto si apprende da fonti di governo, Quota 64 sarà introdotta direttamente in Manovra e non con un provvedimento successivo come previsto in un primo tempo. Ma la capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, a margine dei lavori sulla Manovra, ha sottolineato: \"Noi non abbiamo contezza di quello che farà il governo su Quota 64. Personalmente credo che sia una questione che vada comunque molto approfondita. Secondo me obiettivamente la soluzione migliore era quella che era stata immaginata dal governo all'inizio, cioè fare un provvedimento a gennaio-febbraio. Le cose fatte di fretta tendenzialmente non mi piacciono\", ha aggiunto.",
+     "url": "https://tg24.sky.it/economia/2026/12/15/pensioni-quota-64-manovra-2027",
+     "published": "2026-12-15T17:35:54.884679+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSecondo quanto si apprende da fonti di governo, Quota 64 sarà introdotta direttamente in Manovra e non con un provvedimento successivo come previsto in un primo tempo. Ma la capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, a margine dei lavori sulla Manovra, ha sottolineato: \"Noi non abbiamo contezza di quello che farà il governo su Quota 64. Personalmente…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, dal condono alla sanità: oggi in Commissione gli emendamenti del governo",
+     "summary": "Oggi è la giornata del deposito, da parte del governo Meloni, di un nuovo pacchetto di emendamenti alla Legge di bilancio. Dopo l'intesa nell'esecutivo sul testo per la riapertura delle istanze pendenti dei condoni edilizi, i nodi da sciogliere sono ancora molti. Si lavora per ultimare le proposte in materia di sanità, sui ritocchi della tassazione sulle banche e sulla scuola. Il testo della Manovra dovrebbe arrivare entro la fine di questa settimana in Aula - si guarda a domenica 21 dicembre - per le votazioni finali .",
+     "url": "https://tg24.sky.it/economia/2026/12/15/manovra-2027-emendamenti-governo-legge-di-bilancio",
+     "published": "2026-12-15T17:35:54.884624+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/251cae0f4d4072100e6153d9b3c46d86c70cedb2/skytg24/it/economia/2026/03/26/decreto-fiscale-2026-novita/01_ipa_giorgetti_meloni_decreto_fiscale.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ipotesi quota 64 già da maggio 2027. Atteso un emendamento alla manovra",
+     "summary": "AGI - È atteso un emendamento del governo alla manovra che introduce Quota 64 già da maggio 2027 . Lo si apprende da fonti parlamentari che confermano le anticipazioni del Corriere della Sera e del Giornale. La misura dovrebbe consentire, per il 2027, di andare in pensione a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne . I requisiti dovrebbero essere maturati entro il 31 dicembre 2026 . Per presentare la domanda ci sarebbe tempo fino al 30 aprile 2027 , con decorrenza del trattamento pensionistico non prima del primo maggio 2027. Il provvedimento dovrebbe essere quindi integrato direttamente nella legge di bilancio e non con una norma successiva. Nella manovra è stanziato un fondo da 850 milioni di euro per i pensionamenti anticipati.",
+     "url": "https://www.agi.it/economia/news/2026-12-15/quota-64-manovra-emendamento-40430896/",
+     "published": "2026-12-15T17:05:37+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2022/07/21/102959616-27e6bbfc-4381-4a11-a1a4-ea77be43e02e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Pensioni e Quota 64, Cgil: \"Assegno sarà ridotto del 9-10%: si perdono almeno 1000 euro l'anno\"",
+     "summary": "(Adnkronos) - \"Per una retribuzione annua lorda di 20.000 euro, la perdita mensile sarebbe di 96 euro per gli uomini e 84 per le donne, rispettivamente 1248 e 1092 euro all’anno\"",
+     "url": "https://www.adnkronos.com/economia/pensioni-quota-64-assegno-2027_1oBMnmMDutrGQx0Rt4aqp1",
+     "published": "2026-12-15T17:04:59+00:00",
+     "section": "economia",
+     "categories": [
+      "economia"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22505349ba53-a89e84ffa2e8-1000/format/medium/sede_centrale_dell_inps.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Quota 64 in manovra con un emendamento del governo, al via da maggio 2027",
+     "summary": "In via sperimentale per il prossimo anno, i requisiti vanno maturati entro il 2026. FdI: 'No alle cose fatte in fretta'. Cgil: 'Si perde il 10% dell'assegno'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/quota-64-in-manovra-con-un-emendamento-del-governo-al-via-da-maggio-2027_2473adcc-0fcd-41c7-ae7b-43b432d52eba.html",
+     "published": "2026-12-15T15:20:09+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Quota 64, l’anticipo si paga per sempre: fino a 92mila euro di pensione in meno",
+     "summary": "Le simulazioni Cgil: il ricalcolo contributivo riduce l’assegno del 10% per gli uomini e del 9% per le donne. Con uno stipendio di 25mila euro, si rinuncia a oltre cento euro lordi al mese",
+     "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/15/news/pensioni_quota_64_quanto_si_perde_nuove_simulazioni_cgil-425797321/",
+     "published": "2026-12-15T14:43:29+00:00",
+     "section": "economia",
+     "categories": [
+      "manovra finanziaria legge di bilancio",
+      "da non perdere"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Manovra, meno fondi alla carta sanitaria per gli anziani. Per il bonus giovani arriva lo sconto al 30%",
+     "summary": "La carta anziani sarà rimodulata per destinare più fondi alla sanità. Mentre per i giovani si fa verso una riformulazione della flat tax dell’1% per sostituirla con una detassazione del...",
+     "url": "https://www.ilsole24ore.com/art/manovra-meno-fondi-carta-sanitaria-gli-anziani-il-bonus-giovani-arriva-sconto-30percento-AJszuwmC",
+     "published": "2026-12-15T14:39:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/LP_22930100-U56765663248dGJ-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "La novità della manovra: in pensione a 64 anni anche per chi ha cominciato a lavorare prima del 1996",
+     "summary": "Ultimo aggiornamento sulle modiche alla legge di bilancio: il ricalcolo dell'assegno sarebbe su base contributiva. Ma ci sono cambiamenti proposti anche sul condono edilizio",
+     "url": "https://www.rainews.it/video/2026/12/la-novita-della-manovra-in-pensione-a-64-anni-anche-per-chi-ha-cominciato-a-lavorare-prima-del-1996-2f35412a-d13b-4abd-af26-ba02ea531af6.html",
+     "published": "2026-12-15T13:20:00+00:00",
+     "section": null,
+     "categories": [
+      "Pensioni",
+      "pensioni",
+      "Condono",
+      "Manovra",
+      "Italia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797338535714_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Pensioni, uscita anticipata a 64 anni anche per i lavoratori con versamenti contributivi prima del 1° gennaio 1996",
+     "summary": "Consentire l’ uscita anticipata a 64 anni di età nel solo 2027 anche a chi ha versamenti contributivi prima del 31 dicembre 1995 . Estendendo così ai lavoratori del sistema “misto” la...",
+     "url": "https://www.ilsole24ore.com/art/uscita-anticipata-64-anni-anche-i-lavoratori-versamenti-contributivi-prima-1-gennaio-1996-AJzUtbmC",
+     "published": "2026-12-15T09:06:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/01/23/Immagini/Ritagli/pensionati-AdobeStock_552113250-U26155802011FtK-1440x752@IlSole24Ore-Web-U71283787304tXC-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Condono edilizio, fondi alla sanità e scuola: oggi in Commissione gli emendamenti del governo",
+     "summary": "AGI - È atteso per oggi il deposito da parte del governo di un nuovo pacchetto di emendamenti alla legge di bilancio. Dopo l'intesa nell'esecutivo sul testo per la riapertura delle istanze pendenti dei condoni edilizi, si lavora per ultimare le proposte in materia di sanità (l'incremento del fondo sanitario nazionale dovrebbe salire di altri 600 milioni), ritocchi della tassazione sulle banche e scuola (con lo stralcio del taglio di 7mila posti tra docenti e personale Ata). Appare più difficile, invece, ci possa essere un intervento anche per il ritocco al rialzo della soglia di stop alla rivalutazione delle pensioni o un rialzo del fondo da 850 milioni di euro che verrà utilizzato per una forma di anticipo dell'uscita dal lavoro. Su questo tema la leader della Cisl Daniela Fumarola ribadisce: \"Non ci piace l'intervento sulla rivalutazione delle pensioni, non si devono toccare: sono il frutto di sacrifici di lavoratori e lavoratrici\" . I lavori alla Camera e i nodi tra governo, relatori e imprese Quanto al testo sul condono, riferiscono fonti parlamentari, si sta ancora valutando se l'emendamento sarà a firma del governo o dei relatori, con una maggiore probabilità per la seconda ipotesi. Con le opposizioni che contestano il provvedimento parlando \"di una sanatoria d'oro a chi ha costruito abusivamente\" . Ieri pomeriggio intanto rappresentanti dell'esecutivo, i relatori della manovra ed esponenti della maggioranza si sono riuniti per fare il punto della situazione e analizzare le diverse centinaia di pareri arrivati sulle proposte di modifica presentate. Oggi entreranno nel vivo i lavori della Commissione Bilancio della Camera sul testo. L'obiettivo della maggioranza è quello di iniziare ad approvare le prime proposte di modifica presentate tra esecutivo e relatori, con l'ipotesi di arrivare a chiudere con il mandato al relatore tra venerdì e sabato, con possibilità di sedute notturne in settimana. Ci sono alcuni appunti sui testi di modifica. Anitec-Assinform , l'associazione delle imprese del digitale e dell'elettronica di consumo aderente a Confindustria, chiede di ritirare il testo dei relatori che prevede una stretta sull'approvvigionamento della capacità di calcolo per l'AI e dei servizi connessi nel settore della Pa poiché \"introduce requisiti di sovranità che restringono sensibilmente la concorrenza\" . Come funziona il condono edilizio: tempi, silenzio-assenso e scontro politico Le opposizioni contestano la norma sul condono edilizio. La bozza su cui la maggioranza ha raggiunto una sintesi prevede dodici mesi per chiudere le pratiche di condono edilizio, ventiquattro se servono verifiche statiche o sismiche oppure pareri sui vincoli. Scaduti i termini senza una decisione del Comune, salvo le esclusioni previste, il titolo in sanatoria si forma per silenzio-assenso . Per aderire c'è tempo fino al 31 dicembre 2027 , anche per gli eredi. Quando occorre un parere, il Comune deve richiederlo entro dieci mesi. Da quel momento la Soprintendenza o l'altro ente competente ha dodici mesi effettivi per rispondere, trascorsi i quali il silenzio vale come assenso. Se l'adesione riguardasse tutte le 4,26 milioni di domande pendenti dei condoni del 1985, 1994 e 2003, il gettito sarebbe di 8,63 miliardi di euro , da dividere a metà tra Stato e Comuni. Per il vice ministro dell'Economia Maurizio Leo : \"È stata una vittoria di tutti quanti. Una scelta politica per trovare una soluzione a tutti i condoni che ci sono stati nel corso del tempo. Qualcuno lo chiama il condono dei condoni, in realtà si mette a posto una situazione pregressa\" . Dalle opposizioni invece Angelo Bonelli di Avs incalza: \"Si sanano anche abusi che le leggi del 1985, del 1994 e del 2003 non consentivano di sanare. È il più grande condono della storia della Repubblica, su oltre 4 milioni di pratiche pendenti\" .",
+     "url": "https://www.agi.it/economia/news/2026-12-15/manovra-oggi-emendamenti-governo-condono-sanita-40423934/",
+     "published": "2026-12-15T08:33:56+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2023/12/29/180749778-a1ba754f-7f3c-4474-b761-e330f08b60c7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 7.8377,
+   "headline": "Quota 64 in manovra con un emendamento del governo, al via da maggio 2027",
+   "teaser": "In via sperimentale per il prossimo anno, i requisiti vanno maturati entro il 2026. FdI: 'No alle cose fatte in fretta'. Cgil: 'Si perde il 10% dell'assegno'",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "Adnkronos",
+    "ANSA",
+    "la Repubblica",
+    "Il Sole 24 Ore",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "3402a35675",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Maria Sole Barbieri e Andrea Ruscica, chi sono le vittime della rapina in villa a Milano",
+     "summary": "Lei è una influencer del fitness con oltre 230mila follower sui social. Lui è un manager del settore tecnologico, fondatore di uno dei principali gruppi italiani attivi nella consulenza digitale. I cinque malviventi hanno sottratto loro circa 100mila euro in contanti e gioielli per centinaia di migliaia di euro. Il bottino potrebbe superare il milione",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano",
+     "published": "2026-12-15T17:35:54.885064+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La rapina in villa avvenuta nel quartiere milanese di San Siro nella notte tra il 14 e il 15 dicembre ha avuto come vittime Maria Sole Barbieri, 38 anni, una delle più seguite influencer del fitness sui social, e suo marito Andrea Ruscica, 62enne alla guida di un importante gruppo italiano specializzato nell'innovazione digitale. I cinque rapinatori, secondo le prime ricostruzioni, hanno portato…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Rapina in casa a Milano: l'influencer e imprenditrice Maria Sole Barbieri racconta il terrore",
+     "summary": "Cinque malviventi armati con pistole e spranghe, una babysitter nascosta chiama subito 112",
+     "url": "https://www.rainews.it/video/2026/12/rapina-e-assalto-a-milano-barbieri-posta-il-video-e-racconta-il-terrore-abd6bd5b-df9c-4d41-a4a9-24afb0c53faa.html",
+     "published": "2026-12-15T16:43:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "casa",
+      "sequestro",
+      "collegamento",
+      "Milano",
+      "Instagram",
+      "Mariasole Barbieri",
+      "Andrea Ruscica"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797353110402_Cattura.PNG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La rapina avvenuta a Milano ha sconvolto Maria Sole Barbieri e il marito Andrea Ruscica, entrambi imprenditori. La vittima ha condiviso su Instagram le immagini dell'aggressione con la frase «entra nel mio film. Ti accompagno», mentre nel video d'intervista ricostruisce l'irruzione di cinque uomini mentre si allenava in palestra verso le 18.\nBarbieri, nota influencer del fitness, racconta di…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Chi sono Maria Sole Barbieri e Andrea Ruscica, la coppia sequestrata e rapinata nella villa a Milano",
+     "summary": "Lei regina del fitness online, il marito manager del tech: erano in casa con i figli e la baby sitter, che ha dato l’allarme",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_andrea_ruscica_chi_sono_coppia_rapina_in_villa_milano-425797606/",
+     "published": "2026-12-15T16:09:26+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Chi è Maria Sole Barbieri, l'influencer sequestrata in casa col marito imprenditore a Milano: \"Vi accompagno nel mio film\"",
+     "summary": "(Adnkronos) - La 38enne, che lavora nel mondo del fitness e ha oltre 235mila follower su Instagram, ha condiviso il video dell'aggressione. Tanti i commenti, tra cui quello di Chiara Nasti: \"Ti capisco, trauma unico\"",
+     "url": "https://www.adnkronos.com/cronaca/chi-e-maria-sole-barbieri-video-sequestro-milano-marito_5gnqQF2uaiDhGFTblo7GHd",
+     "published": "2026-12-15T16:05:33+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22503e088bc7-e340f69d31bc-1000/format/medium/barbieri.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La 38enne, che lavora nel mondo del fitness e ha oltre 235mila follower su Instagram, ha condiviso il video dell'aggressione. Tanti i commenti, tra cui quello di Chiara Nasti: \"Ti capisco, trauma unico\"\nSi chiama Maria Sole Barbieri, ha 38 anni e lavora nel mondo del fitness, con oltre 235mila followers sul proprio canale Instagram l'influencer che è stata sequestrata e rapinata insieme al marito…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "\"Entra nel mio film, ti accompagno\": rapina in villa a Milano, il terrore in diretta Instagram",
+     "summary": "Il video che mostra l'irruzione in casa subita ieri sera da Mariasole Barbieri e dal marito Andrea Ruscica, coppia di imprenditori aggredita e derubata da una banda di malviventi",
+     "url": "https://www.rainews.it/video/2026/12/entra-nel-mio-film-ti-accompagno-rapina-in-villa-a-milano-il-terrore-in-diretta-instagram-1b4cbe9b-8ead-4186-bf65-e858fdfe3b3f.html",
+     "published": "2026-12-15T15:40:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina in villa",
+      "Furto",
+      "Milano",
+      "Mariasole Barbieri",
+      "Andrea Ruscica"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797346726447_rainewsadfecebce.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Rapina in villa a Milano, il colpo una azione da professionisti",
+     "summary": "A dare l'allarme la baby-sitter che era al piano di sopra",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/rapina-in-villa-a-milano-il-colpo-una-azione-da-professionisti_531e452b-b673-4151-822f-9c87f6eb83cc.html",
+     "published": "2026-12-15T15:13:08+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milano, coppia di imprenditori sequestrata e rapinata in casa. Lei posta video sui social",
+     "summary": "Il colpo è stato messo a segno nella serata di lunedì in un’abitazione in zona San Siro. Le vittime sono l'imprenditore Andrea Ruscica e l'influencer Maria Sole Barbieri. In casa presenti anche il figlio della coppia e la baby sitter. I malviventi hanno bloccato tutti con delle fascette, minacciandoli con una pistola. Intercettati dai carabinieri, hanno abbandonato l’auto nei pressi della tangenziale ovest e sono fuggiti a piedi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/sequestro-rapina-imprenditori-milano",
+     "published": "2026-12-15T17:35:54.884788+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/dea913395d94ffc8dfe0cbf395ee770d62aac8e7/skytg24/it/cronaca/2026/12/15/sequestro-rapina-imprenditori-milano/rapina-milano.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Coppia di imprenditori sequestrata e rapinata in casa: rubati ori e contanti, bottino milionario",
+     "summary": "Ieri sera, in via dei Loredan, a Milano: marito e moglie, entrambi imprenditori, sono stati assaliti nella propria abitazione da un gruppo di cinque uomini armati, ora in fuga. In casa presente anche il figlio piccolo, l'allarme dato dalla babysitter",
+     "url": "https://www.rainews.it/articoli/2026/12/milano-coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-bottino-da-100mila-euro-e-gioielli-c61732b9-e610-4f48-996f-84d024895787.html",
+     "published": "2026-12-15T17:23:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "via dei Loredan",
+      "Milano",
+      "Nucleo Radiomobile"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797348273674_Rapina_in_villa_furto_a_casa_di_Maria_Sole_Barbieri_e_Andrea_Ruscica_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Coppia di imprenditori rapinati a Milano, bufera social sul video pubblicato dalla vittima: \"Succede solo a chi ostenta\"",
+     "summary": "(Adnkronos) - La replica di Maria Sole Barbieri: \"Non si può nascondere la ricchezza\"",
+     "url": "https://www.adnkronos.com/cronaca/milano-coppia-rapina-video-bufera-social_3yNZtwgfl5OJJDZ3ZXQFTJ",
+     "published": "2026-12-15T17:11:24+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22505593b740-79541b8c7b50-1000/format/medium/rapina_imprenditori_milano_fi.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Milano, coppia sequestrata e rapinata in casa: banda in fuga. Colpo milionario",
+     "summary": "AGI - Un imprenditore di 61 anni Andrea Ruscica e la compagna di 38 anni, Maria Sole Barbieri nota influencer nel mondo del fitness, sono stati sequestrati la scorsa notte nella loro abitazione in zona San Siro a Milano da un commando di cinque rapinatori e che sono poi fuggiti con un bottino di 100 mila euro in contanti e diversi orologi preziosi. Un colpo, secondo le prime verifiche, che potrebbe sfiorare i due milioni di euro . La banda era stata intercettata a bordo di un’auto dai carabinieri del Nucleo radiomobile non distante dall’appartamento, ma i malviventi sono riusciti a fuggire . Milano, coppia rapinata in casa, caccia ai banditi L’auto è stata rintracciata abbandonata lungo la tangenziale Ovest . I cinque, descritti come originari dell’Est Europa, sono scappati a piedi con la refurtiva. In casa c’erano anche due figli della coppia e la baby sitter, la prima ad avvisare i carabinieri. Il video della rapina La banda di rapinatori dopo essere entrata furtivamente in casa ha legato con delle fascette da elettricista i presenti e, sotto minaccia di una pistola, si è fatta consegnare i contanti e gli orologi preziosi. Nell’auto abbandonata, un’Audi S4, i militari dell’Arma hanno trovato soltanto gli attrezzi da scasso utilizzati per entrare nell’abitazione. Rubati contanti e oggetti preziosi Dalle prime stime potrebbe aggirarsi tra il milione e 2 milioni di euro la refurtiva della rapina in abitazione in zona San Siro, in cui la coppia di imprenditori è stata sequestrata insieme a due figli ieri sera. Oltre a 100 mila euro in contanti nel bottino sono finiti anche orologi di pregio, il cui valore è ancora da quantificare precisamente. L’uomo di 61 anni è il fondatore di una società di consulenza sull’innovazione digitale del mondo delle imprese. La compagnia invece un’imprenditrice digitale nel settore del fitness.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-15/milano-coppia-rapinata-bottino-milionario-40432554/",
+     "published": "2026-12-15T14:54:08+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/144341821-73e545a7-5f88-401f-aa70-79c86f156d09.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Coppia di imprenditori sequestrata e rapinata in casa a Milano",
+     "summary": "In cinque li hanno legati e minacciati con una pistola, bottino 100mila euro e gioielli",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-a-milano_41a0b153-3a4f-4635-ae02-e84ccbb388a9.html",
+     "published": "2026-12-15T13:40:15+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'influencer rapinata in casa a Milano, 'un far west'",
+     "summary": "'Coperti e preparatissimi, mi hanno immobilizzata in un secondo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/linfluencer-rapinata-in-casa-a-milano-un-far-west_a7ce3fa7-9716-47fd-b9fa-69908358f473.html",
+     "published": "2026-12-15T16:54:45+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Coppia di imprenditori sequestrata e rapinata in casa a Milano. L'influencer: 'un far west'",
+     "summary": "In cinque li hanno legati e minacciati con una pistola, il bottino potrebbe superare il milione di euro",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-a-milano_06a3a83a-797e-47d2-819a-0cbeb8dfc5c8.html",
+     "published": "2026-12-15T16:24:44+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Coppia di imprenditori sequestrati in casa con i figli, picchiati e rapinati: “E’ stato un far west”",
+     "summary": "Vittime Andrea Ruscica, imprenditore 61enne, e la moglie trentunenne Maria Sole Barbieri, nota influencer del fitness. I rapinatori hanno usato una ventosa per staccare parte di un vetro della villa in zona San Siro. Bottino un milione",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/15/news/coppia_imprenditori_sequestrati_casa_figli_rapinati_bottino_1_milione_euro-425797049/",
+     "published": "2026-12-15T13:06:42+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 6.7711,
+   "headline": "Coppia di imprenditori sequestrata e rapinata in casa a Milano. L'influencer: 'un far west'",
+   "teaser": "In cinque li hanno legati e minacciati con una pistola, il bottino potrebbe superare il milione di euro",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "Adnkronos",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "14eb5576d9",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Disastro ferroviario Pioltello, confermate assoluzioni in Appello",
+     "summary": "I giudici hanno respinto le richieste della pm Maura Ripamonti, che aveva chiesto le condanne dell'ex ad di Rfi Maurizio Gentile e degli ex dirigenti Umberto Lebruto e Vincenzo Macello. Ratificata la riduzione dell'unico condannato in primo grado, l'ex responsabile dell'unità di Brescia di Rete ferroviaria italiana Marco Albanesi, che aveva scelto la strada del concordato in appello con il via libera della procura e della procura generale",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/treno-deragliato-pioltello-sentenza-appello",
+     "published": "2026-12-15T17:35:54.886864+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/523c6ca4e24761130054d65c6378aac381711a11/skytg24/it/milano/2021/04/15/treno-deragliato-pioltello-richiesta-processo/treno-deragliato-pioltello-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono state confermate in appello le assoluzioni per il caso del disastro ferroviario avvenuto a Pioltello il 25 gennaio 2018 a Pioltello, in cui morirono tre donne e un altro centinaio di passeggeri rimasero feriti. I giudici hanno inoltre ratificato la riduzione da 5 anni e 3 mesi a 3 anni e 4 mesi della pena di Marco Albanesi, ex responsabile dell'unità di Brescia di Rete ferroviaria italiana,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Disastro Pioltello, confermate in Appello assoluzioni",
+     "summary": "La Corte d'Appello di Milano ha confermato le assoluzioni dell'ex ad di Rfi Maurizio Gentile, di altri due ex dirigenti e della stessa società, nel processo sul disastro ferroviario di Pioltello del 25 gennaio 2018, che col deragliamento di un treno regionale, per un giunto in pessime condizioni, causò tre morti e oltre 100 feriti",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/15/treno-deragliato-pioltello-sentenza-appello-1147723",
+     "published": "2026-12-15T17:35:54.884148+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/25e9db91d6b0fd163b397aff07a4e48024112525/skytg24/it/cronaca/video/2026/12/15/1147723_1797350069433_thumb_494.0000001_1797350459798.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Corte d'Appello di Milano ha confermato le assoluzioni dell'ex ad di Rfi Maurizio Gentile, di altri due ex dirigenti e della stessa società, nel processo sul disastro ferroviario di Pioltello del 25 gennaio 2018, che col deragliamento di un treno regionale, per un giunto in pessime condizioni, causò tre morti e oltre 100 feriti"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Disastro ferroviario di Pioltello, confermate le assoluzioni per gli ex manager di Rfi",
+     "summary": "AGI - La Corte di appello di Milano ha confermato, di fatto, la sentenza di primo grado emessa il 25 febbraio 2025 per il disastro ferroviario di Pioltello del 25 gennaio 2018, in cui morirono tre donne e un altro centinaio di passeggeri rimasero feriti . Sono ribadite le assoluzioni per l’ex amministratore delegato di Rfi Maurizio Gentile, oggi dirigente nel settore privato, e l’allora direttore della direzione produzione Umberto Lebruto, Andrea Guerini e Vincenzo Macello. Assolta anche la società Rfi . L’unica condanna confermata è quella per il dipendente Marco Albanesi , la cui pena è stata rideterminata da 5 anni e 3 mesi a 3 anni e 4 mesi. Le motivazioni saranno depositate entro 90 giorni. L’unico condannato in primo grado, Albanesi, all’epoca capo dell’unità manutentiva di Brescia, ha scelto la via del concordato in appello patteggiando una pena più bassa a 3 anni e 4 mesi. Come per gli altri co-imputati erano contestati i reati di disastro ferroviario, omicidio colposo plurimo e lesioni colpose plurime mentre solo ad alcuni la rimozione od omissione dolosa di cautele contro infortuni sul lavoro. In appello il pm applicato Maura Ripamonti e la sostituta procuratrice generale Olimpia Bossi avevano sollecitato richieste di condanne fino a 8 anni e 4 mesi.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-15/milano-disastro-pioltello-assoluzioni-rfi-40432468/",
+     "published": "2026-12-15T14:14:34+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2018/01/25/124850782-63776169-860b-42ac-94df-61a5732b8f6b.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Disastro ferroviario di Pioltello, confermata l'assoluzione dell'ex ad di Rfi",
+     "summary": "Anche per altri ex dirigenti in appello a Milano. Patteggia un solo imputato",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/disastro-ferroviario-di-pioltello-confermata-lassoluzione-dellex-ad-di-rfi_be0402bf-ca18-4814-a2d2-292098c2b283.html",
+     "published": "2026-12-15T13:29:11+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Pioltello, confermate le assoluzioni per l'ex ad Rfi Maurizio Gentile, per Lebruto e Guerini",
+     "summary": "Nell'incidente ferroviario del 25 gennaio 2018 morirono tre donne e un altro centinaio di passeggeri rimasero feriti",
+     "url": "https://www.rainews.it/articoli/2026/12/disastro-pioltello-confermate-le-assoluzioni-di-primo-grado-per-ex-amministratore-delegato-rfi-maurizio-gentile-lebruto-guerini-ef046199-7248-46f8-b2e0-609161b2be3b.html",
+     "published": "2026-12-15T12:04:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Disastro ferroviario di Pioltello",
+      "Milano"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797335119402_ecfdbabbcaffaf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6483,
+   "headline": "Disastro ferroviario di Pioltello, confermate le assoluzioni per gli ex manager di Rfi",
+   "teaser": "AGI - La Corte di appello di Milano ha confermato, di fatto, la sentenza di primo grado emessa il 25 febbraio 2025 per il disastro ferroviario di Pioltello del 25 gennaio 2018, in cui morirono tre donne e un altro centinaio di passeggeri rimasero feriti . Sono ribadite le assoluzioni per l’ex amministratore delegato di Rfi Maurizio Gentile, oggi dirigente nel settore privato, e l’allora direttore della direzione produzione Umberto Lebruto, Andrea Guerini e Vincenzo Macello. Assolta anche la società Rfi . L’unica condanna confermata è quella per il dipendente Marco Albanesi , la cui pena è stata rideterminata da 5 anni e 3 mesi a 3 anni e 4 mesi. Le motivazioni saranno depositate entro 90 giorni. L’unico condannato in primo grado, Albanesi, all’epoca capo dell’unità manutentiva di Brescia, ha scelto la via del concordato in appello patteggiando una pena più bassa a 3 anni e 4 mesi. Come per gli altri co-imputati erano contestati i reati di disastro ferroviario, omicidio colposo plurimo e lesioni colpose plurime mentre solo ad alcuni la rimozione od omissione dolosa di cautele contro infortuni sul lavoro. In appello il pm applicato Maura Ripamonti e la sostituta procuratrice generale Olimpia Bossi avevano sollecitato richieste di condanne fino a 8 anni e 4 mesi.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/523c6ca4e24761130054d65c6378aac381711a11/skytg24/it/milano/2021/04/15/treno-deragliato-pioltello-richiesta-processo/treno-deragliato-pioltello-ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "13fbe08dba",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Omicidio Taranto, indagata anche la figlia della vittima",
+     "summary": "Salgono a tre gli indagati per la morte di un'anziana donna di 79 anni avvenuta a Taranto la mattina del 9 dicembre nel suo appartamento",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/15/omicidio-taranto-indagata-anche-la-figlia-della-vittima-1147679",
+     "published": "2026-12-15T17:35:54.885248+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/641b7b4098187b8f3254692614b77a5c1cbede5d/skytg24/it/cronaca/video/2026/12/15/1147679_1797343653900_thumb_494.0000001_1797344725269.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Salgono a tre gli indagati per la morte di un'anziana donna di 79 anni avvenuta a Taranto la mattina del 9 dicembre nel suo appartamento"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Taranto, anziana uccisa e nascosta in una botola: indagata anche la figlia",
+     "summary": "AGI - Salgono a tre gli indagati per la morte di un'anziana donna di 79 anni avvenuta a Taranto la mattina del 9 dicembre nel suo appartamento. Insieme ad un giovane di 18 anni, il cui fermo è stato convalidato dal gip con l'accusa di omicidio aggravato dai futili motivi, alla fidanzata minorenne di quest'ultimo, nipote della vittima, adesso è indagata anche la madre della ragazza, a sua volta figlia della donna uccisa. Verso quest'ultima le accuse sono di omicidio e di occultamento di cadavere. Le accuse del 18enne durante l'interrogatorio La madre della ragazza è stata chiamata in correità dal 18enne durante l'interrogatorio davanti al gip Alessandra Rita Romano in sede di convalida del fermo. Il 18enne, nella sua ulteriore versione dei fatti, dopo aver coinvolto la sua ragazza, ha anche sostenuto che la madre di quest'ultima era presente sulla scena del delitto. Il presunto movente del delitto Alla base del delitto - l'anziana è stata rinvenuta senza vita in una botola dell'appartamento - ci sarebbe un risentimento maturato dalla coppia di giovanissimi poiché l'anziana, che spesso li aveva ospitati in casa sua - i due ragazzi erano in una comunità -, ad un certo punto aveva deciso di non tenerli più con sé. Le versioni contrastanti degli indagati Va detto che la fidanzata del ragazzo e la figlia della vittima sono indagate a piede libero ed hanno sempre sostenuto che loro si trovavano a casa loro quando sono avvenuti i fatti nella mattinata del 9 dicembre. Il 18enne, invece, ha sostenuto che la sua ragazza avrebbe partecipato alle fasi del delitto e allo spostamento del cadavere e dichiarato altresì che la madre della sua ragazza avrebbe contribuito al pestaggio dell'anziana tenendo aperto il pannello della botola in cui è stato poi nascosto il corpo. Anche la figlia della vittima era stata in passato ospite dell'abitazione dell'anziana e poi allontanata da quest'ultima. Oggi intanto il medico legale effettuerà l'autopsia sul corpo della vittima.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-15/omicidio-taranto-indagata-figlia-vittima-40429934/",
+     "published": "2026-12-15T11:12:42+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/111200500-f349e20a-159f-41ec-ba60-952ecf3437dd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
+     "summary": "Gli accusati salgono a tre con nipote minorenne e fidanzato 18enne. Oggi l'autopsia",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/anziana-uccisa-a-taranto-indagata-anche-la-figlia-della-vittima_357dde73-e056-4e94-b011-f045ccb1f293.html",
+     "published": "2026-12-15T10:06:32+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/36c23cc85f37a189f831b45c6b0e9032.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Procura di Taranto ha iscritto nel registro degli indagati per omicidio e occultamento di cadavere anche la figlia di Antonia Prete, la 79enne trovata senza vita il 9 dicembre scorso in una botola della sua abitazione a Taranto. Lo riporta la Gazzetta del Mezzogiorno, spiegando che l'avviso di garanzia alla donna, notificato con la fissazione dell'autopsia - che sarà eseguita oggi - fa seguito…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Uccisa a botte dal fidanzato della nipote, indagata anche la figlia della vittima",
+     "summary": "Antonia Prete, 79 anni, voleva mandare via di casa i due ragazzi. Il corpo della donna, per cui oggi è stata fissata l'autopsia, trovato in una botola del suo appartamento",
+     "url": "https://www.rainews.it/articoli/2026/12/uccisa-a-botte-dal-fidanzato-della-nipote-indagata-anche-la-figlia-della-vittima-a6054b15-e5b4-4536-90ae-475ae86ac95c.html",
+     "published": "2026-12-15T11:19:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "omicidio",
+      "Anziana",
+      "Taranto"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/10/1796892319639_PHOTO.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6,
+   "headline": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
+   "teaser": "Gli accusati salgono a tre con nipote minorenne e fidanzato 18enne. Oggi l'autopsia",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/641b7b4098187b8f3254692614b77a5c1cbede5d/skytg24/it/cronaca/video/2026/12/15/1147679_1797343653900_thumb_494.0000001_1797344725269.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "723bed4775",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Mattarella: prevenire allargamento scontro",
+     "summary": "\"La guerra di aggressione della Federazione Russa contro l'Ucraina - che si avvia a entrare nel suo quinto anno - evidenzia come il conflitto si sia propagato ben oltre i confini ucraini, investendo Baltico e Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi terzi sin qui considerati estranei alle ostilità. Alla comunità internazionale appartiene l'ineludibile responsabilità di prevenire ogni ulteriore allargamento dello scontro\". Lo ha affermato il presidente della Repubblica, Sergio Mattarella, alla XIX Conferenza delle ambasciatrici e degli ambasciatori d'Italia",
+     "url": "https://tg24.sky.it/politica/video/2026/12/15/ucraina-mattarella-prevenire-allargamento-scontro-1147630",
+     "published": "2026-12-15T17:35:54.885220+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ca6e08006960e277748d553b2da7dfe3acaa9100/skytg24/it/politica/video/2026/12/15/1147630_1797328957586_thumb_494.0000001_1797344738311.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"La guerra di aggressione della Federazione Russa contro l'Ucraina - che si avvia a entrare nel suo quinto anno - evidenzia come il conflitto si sia propagato ben oltre i confini ucraini, investendo Baltico e Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi terzi sin qui considerati estranei alle ostilità. Alla comunità internazionale appartiene l'ineludibile responsabilità di…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ucraina, il monito di Mattarella: “E’ in gioco la sicurezza e il futuro dell’Europa, risch...",
+     "summary": "AGI - Sergio Mattarella non usa mezzi termini nel rimarcare la condanna della Repubblica italiana alla \" guerra di aggressione \" della Russia contro l'Ucraina. Davanti agli ambasciatori riuniti alla Farnesina , il capo dello Stato avverte che proprio su Kiev è in gioco \"la sicurezza e il futuro dell' Europa \" e ribadisce il perimetro invalicabile del diritto internazionale (\"non è un accessorio\"). \"Le frontiere non si ridisegnano con le armi \", il monito di Mattarella che sollecita la comunità internazionale a compiere con un approccio dettato dal multilateralismo (\" no ad accordi tra pochi leader \") \"ogni sforzo\" per una \" pace giusta, condivisa e duratura \" in Ucraina anche per scongiurare il rischio di una pericolosa escalation del conflitto. \"Universalità\" significa che \"la dignità della persona\" viene \"prima della ragion di Stato. Il diritto internazionale come premessa agli ordinamenti nazionali e non come accessorio \", premette Sergio Mattarella nel suo intervento in apertura della Conferenza delle Ambasciatrici e degli Ambasciatori alla Farnesina. Mattarella sull'Ucraina: \"In gioco il futuro dell'Europa\" \"La guerra di aggressione della Federazione Russa contro l 'Ucraina - che si avvia a entrare nel suo quinto anno - evidenzia come il conflitto si sia propagato ben oltre i confini ucraini, investendo Baltico e Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi terzi sin qui considerati estranei alle ostilità. Alla comunità internazionale appartiene l'ineludibile responsabilità di prevenire ogni ulteriore allargamento dello scontro\", avverte il capo dello Stato. \"Per la pace no ad accordi tra pochi leader\" \"La strada non è quella degli inviti a parti fra loro diseguali a trovare un accomodamento bilaterale, quasi che il tema non sia la pace globale bensì la misura dei rapporti di forza tra singole entità. Gli accordi negli incontri tra pochi leader , in una frusta riproposizione di modelli stantii, di banale imitazione di episodi di irripetibile storia passata non danno origine a ordinamenti ma, al contrario, muovendo da aspirazioni di controllo sui popoli, si cullano nell 'illusione della creazione di nuove zone di influenza secondo logiche di potenza \", ha poi sottolineato Mattarella. \"L'obiettivo - ha aggiunto il Capo dello Stato - deve essere quello di promuovere responsabilmente sedi di confronto multilaterali che riaffermino la centralità della pace quale interesse comune, al di la' degli equilibri di forza tra i singoli Stati\". \"Le frontiere non si ridisegnano con le armi\" \"Di qui la necessità di sostenere ogni sforzo che possa condurre a una pace giusta , condivisa e duratura. E' in gioco anche la sicurezza e dunque il futuro dell'Europa , edificata con fatica sulle macerie del Novecento, con una pace fondata - pensiamo alla Conferenza di Helsinki - sul principio irrinunciabile che le frontiere non si ridisegnano con le armi \". \"\"Il pericolo di un'escalation dagli esiti non più governabili ci ricorda con inequivocabile chiarezza, che la sicurezza di una nazione non può essere perseguita a discapito di quella degli altri\", afferma ancora il presidente della Repubblica. \"Il dialogo sostituito con le minacce anche nucleari\" Oggi \"assistiamo al fatto che il criterio del dialogo - alla base della coesistenza pacifica tra Stati - viene sovente sostituito dalla intimidazione se non dalla minaccia , anche nucleare . A intimidazioni e minacce i Paesi delle democrazie liberali devono essere in grado di reagire respingendo le aggressioni, difendendo gli ordinamenti internazionali posti a presidio dell'eguaglianza fra gli Stati e della dignità delle singole persone, rafforzando i diversi fori di cooperazione internazionale\", è un altro passaggio dell'intervento di Mattarella. \"Stop ai coloni violenti in Cisgiordania\" Il presidente della Repubblica affronta anche le crisi in Medioriente , dalla Striscia, alla Cisgiordania fino al Libano. \"A Gaza e in Libano, l' inaccettabile sofferenza delle popolazioni civili continua a interpellare la coscienza di tutta la comunità internazionale. Va posto fine alla spirale di violenza da parte dei cosiddetti coloni in Cisgiordania che - e non risparmiando neppure luoghi di culto - vulnera l'intesa dei due Stati, unica prospettiva di pace e di sicurezza per tutti. E' imprescindibile dunque la ripresa di un dialogo costruttivo tra tutte le parti, preservando i canali della diplomazia quale unico percorso per una soluzione credibile e sostenibile\", osserva. Tutti i popoli hanno diritto all'autodeterminazione \"Ripercorriamo per un momento le prescrizioni racchiuse nei due Patti (quello sui diritti civili e politici e quello sui diritti economici, sociali e culturali) per interrogarci sulla loro persistente validità che riguarda Stati - nazioni - che hanno condiviso l'esigenza di consolidare una base comune di valori. In entrambi i patti troviamo l'affermazione che tutti i popoli hanno ' diritto all'autodeterminazione ', con la sottolineatura che 'in nessun caso un popolo può essere privato dei propri mezzi di sussistenza\", aggiunge. \"L'Unione europea non sia un edificio incompiuto\" Infine un appello per chiudere il cerchio sulle riforme europee. \"Un edificio incompiuto rischia di precipitare su sé stesso: e si tratta del futuro della prosperità e della sicurezza dei nostri concittadini, delle future generazioni e di un perno della stabilità mondiale\", sottolinea.",
+     "url": "https://www.agi.it/politica/news/2026-12-15/mattarella-europa-ucraina-russia-40427941/",
+     "published": "2026-12-15T12:39:08+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/115211868-761aece7-e260-441f-a7f2-040d6fea0ca7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mattarella, prevenire ogni allargamento dello scontro in Ucraina",
+     "summary": "E porre fine alla spirale di violenza dei coloni in Cisgiordania",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/mattarella-prevenire-ogni-allargamento-dello-scontro-in-ucraina_7d4f75f2-d084-4810-8f48-6bb77699b069.html",
+     "published": "2026-12-15T09:40:52+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/3/525bf8c4052e2e3bf3326628da4ce614.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"La guerra di aggressione della\nFederazione Russa contro l'Ucraina - che si avvia a entrare nel\nsuo quinto anno - evidenzia come il conflitto si sia propagato\nben oltre i confini ucraini, investendo Baltico e Mediterraneo\nallargato, con ripercussioni sulla sovranità di Paesi terzi sin\nqui considerati estranei alle ostilità.\n                                    \nAlla comunità internazionale…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mattarella: 'Le frontiere non si ridisegnano con le armi, è in gioco il futuro dell'Europa'",
+     "summary": "Il capo dello Stato alla Farnesina: 'Al dialogo sostituite anche minacce, le democrazie hanno diritto di reagire. Non possiamo scegliere il vento della storia. Possiamo però scegliere la direzione della nostra navigazione'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/mattarella-il-diritto-internazionale-non-e-un-accessorio_639add86-fcee-4c53-8229-33945d4cdf85.html",
+     "published": "2026-12-15T16:26:55+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Mattarella sull’Ucraina: “In gioco il futuro e la sicurezza dell’Europa. Rischio escalation”",
+     "summary": "Il presidente della Repubblica alla Farnesina per la Conferenza degli ambasciatori. E sull’Ue: “Italia responsabile del progetto comune, deve esercitare il proprio ruolo”",
+     "url": "https://www.repubblica.it/politica/2026/12/15/news/mattarella_ucraina_sicurezza_europa_conflitti_farnesina_ambasciatori-425796503/",
+     "published": "2026-12-15T09:38:51+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 4.5483,
+   "headline": "Ucraina, il monito di Mattarella: “E’ in gioco la sicurezza e il futuro dell’Europa, risch...",
+   "teaser": "AGI - Sergio Mattarella non usa mezzi termini nel rimarcare la condanna della Repubblica italiana alla \" guerra di aggressione \" della Russia contro l'Ucraina. Davanti agli ambasciatori riuniti alla Farnesina , il capo dello Stato avverte che proprio su Kiev è in gioco \"la sicurezza e il futuro dell' Europa \" e ribadisce il perimetro invalicabile del diritto internazionale (\"non è un accessorio\"). \"Le frontiere non si ridisegnano con le armi \", il monito di Mattarella che sollecita la comunità internazionale a compiere con un approccio dettato dal multilateralismo (\" no ad accordi tra pochi leader \") \"ogni sforzo\" per una \" pace giusta, condivisa e duratura \" in Ucraina anche per scongiurare il rischio di una pericolosa escalation del conflitto. \"Universalità\" significa che \"la dignità della persona\" viene \"prima della ragion di Stato. Il diritto internazionale come premessa agli ordinamenti nazionali e non come accessorio \", premette Sergio Mattarella nel suo intervento in apertura della Conferenza delle Ambasciatrici e degli Ambasciatori alla Farnesina. Mattarella sull'Ucraina: \"In gioco il futuro dell'Europa\" \"La guerra di aggressione della Federazione Russa contro l 'Ucraina - che si avvia a entrare nel suo quinto anno - evidenzia come il conflitto si sia propagato ben oltre i confini ucraini, investendo Baltico e Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi terzi sin qui considerati estranei alle ostilità. Alla comunità internazionale appartiene l'ineludibile responsabilità di prevenire ogni ulteriore allargamento dello scontro\", avverte il capo dello Stato. \"Per la pace no ad accordi tra pochi leader\" \"La strada non è quella degli inviti a parti fra loro diseguali a trovare un accomodamento bilaterale, quasi che il tema non sia la pace globale bensì la misura dei rapporti di forza tra singole entità. Gli accordi negli incontri tra pochi leader , in una frusta riproposizione di modelli stantii, di banale imitazione di episodi di irripetibile storia passata non danno origine a ordinamenti ma, al contrario, muovendo da aspirazioni di controllo sui popoli, si cullano nell 'illusione della creazione di nuove zone di influenza secondo logiche di potenza \", ha poi sottolineato Mattarella. \"L'obiettivo - ha aggiunto il Capo dello Stato - deve essere quello di promuovere responsabilmente sedi di confronto multilaterali che riaffermino la centralità della pace quale interesse comune, al di la' degli equilibri di forza tra i singoli Stati\". \"Le frontiere non si ridisegnano con le armi\" \"Di qui la necessità di sostenere ogni sforzo che possa condurre a una pace giusta , condivisa e duratura. E' in gioco anche la sicurezza e dunque il futuro dell'Europa , edificata con fatica sulle macerie del Novecento, con una pace fondata - pensiamo alla Conferenza di Helsinki - sul principio irrinunciabile che le frontiere non si ridisegnano con le armi \". \"\"Il pericolo di un'escalation dagli esiti non più governabili ci ricorda con inequivocabile chiarezza, che la sicurezza di una nazione non può essere perseguita a discapito di quella degli altri\", afferma ancora il presidente della Repubblica. \"Il dialogo sostituito con le minacce anche nucleari\" Oggi \"assistiamo al fatto che il criterio del dialogo - alla base della coesistenza pacifica tra Stati - viene sovente sostituito dalla intimidazione se non dalla minaccia , anche nucleare . A intimidazioni e minacce i Paesi delle democrazie liberali devono essere in grado di reagire respingendo le aggressioni, difendendo gli ordinamenti internazionali posti a presidio dell'eguaglianza fra gli Stati e della dignità delle singole persone, rafforzando i diversi fori di cooperazione internazionale\", è un altro passaggio dell'intervento di Mattarella. \"Stop ai coloni violenti in Cisgiordania\" Il presidente della Repubblica affronta anche le crisi in Medioriente , dalla Striscia, alla Cisgiordania fino al Libano. \"A Gaza e in Libano, l' inaccettabile sofferenza delle popolazioni civili continua a interpellare la coscienza di tutta la comunità internazionale. Va posto fine alla spirale di violenza da parte dei cosiddetti coloni in Cisgiordania che - e non risparmiando neppure luoghi di culto - vulnera l'intesa dei due Stati, unica prospettiva di pace e di sicurezza per tutti. E' imprescindibile dunque la ripresa di un dialogo costruttivo tra tutte le parti, preservando i canali della diplomazia quale unico percorso per una soluzione credibile e sostenibile\", osserva. Tutti i popoli hanno diritto all'autodeterminazione \"Ripercorriamo per un momento le prescrizioni racchiuse nei due Patti (quello sui diritti civili e politici e quello sui diritti economici, sociali e culturali) per interrogarci sulla loro persistente validità che riguarda Stati - nazioni - che hanno condiviso l'esigenza di consolidare una base comune di valori. In entrambi i patti troviamo l'affermazione che tutti i popoli hanno ' diritto all'autodeterminazione ', con la sottolineatura che 'in nessun caso un popolo può essere privato dei propri mezzi di sussistenza\", aggiunge. \"L'Unione europea non sia un edificio incompiuto\" Infine un appello per chiudere il cerchio sulle riforme europee. \"Un edificio incompiuto rischia di precipitare su sé stesso: e si tratta del futuro della prosperità e della sicurezza dei nostri concittadini, delle future generazioni e di un perno della stabilità mondiale\", sottolinea.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ca6e08006960e277748d553b2da7dfe3acaa9100/skytg24/it/politica/video/2026/12/15/1147630_1797328957586_thumb_494.0000001_1797344738311.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "la Repubblica"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Gas",
+   "title": "Il prezzo del gas sale a 71,25 euro al megawattora",
+   "source": "ANSA",
+   "published": "2026-12-15T17:31:57+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude in calo con le banche, scivola Cucinelli",
+   "source": "ANSA",
+   "published": "2026-12-15T17:17:50+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude in calo a 101 punti",
+   "source": "ANSA",
+   "published": "2026-12-15T17:15:03+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali",
+   "source": "ANSA",
+   "published": "2026-12-15T16:56:03+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Milano debole (-1%) con l'Europa dopo l'avvio di Wall street",
+   "source": "ANSA",
+   "published": "2026-12-15T15:02:12+00:00"
+  },
+  {
+   "label": "Euro/dollaro",
+   "title": "Euro poco mosso, scambiato a 1,0732 dollari",
+   "source": "ANSA",
+   "published": "2026-12-15T07:24:48+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 952,
+  "facts": 269,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (31)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (16)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (61)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (60)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (129)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (132)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (26)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (53)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (25)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
+ }
+}
