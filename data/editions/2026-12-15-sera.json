@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-15",
  "generated_at": "2026-12-15T17:35:53.175717+00:00",
  "local_time": "18:35",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In pensione a 64 anni d'età, con 39 anni di contributi, 38 per le donne. E' questa la proposta che la maggioranza vuole inserire nella manovra. Ma l'anticipo ha un prezzo: tetto all'assegno, calcolato inoltre solo sui contributi versati, e costo per lo Stato di due miliardi e mezzo in tre anni. Si cercano intanto nuovi fondi per la Sanità. Definito il condono"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7b0b2c6c353ce240740e0c29a846af61f3870015/skytg24/it/economia/approfondimenti/manovra-2027-pensioni-misure/pensionati_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nCome ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni. La Manovra per il 2027, che potrà ancora cambiare durante il passaggio alle Camere, interviene soltanto in parte sul sistema previdenziale: anche questa volta non viene introdotta una riforma generale delle pensioni.\nCi sono però alcune novità, alcune molto divisive, che riguardano ad esempio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -61,8 +59,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nSecondo quanto si apprende da fonti di governo, Quota 64 sarà introdotta direttamente in Manovra e non con un provvedimento successivo come previsto in un primo tempo. Ma la capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, a margine dei lavori sulla Manovra, ha sottolineato: \"Noi non abbiamo contezza di quello che farà il governo su Quota 64. Personalmente…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -206,12 +203,12 @@
    ],
    "section": "economia",
    "score": 7.8377,
-   "headline": "Quota 64 in manovra con un emendamento del governo, al via da maggio 2027",
-   "teaser": "In via sperimentale per il prossimo anno, i requisiti vanno maturati entro il 2026. FdI: 'No alle cose fatte in fretta'. Cgil: 'Si perde il 10% dell'assegno'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra 2027, il governo porta Quota 64 con un emendamento",
+   "teaser": "La maggioranza punta a inserire in Legge di bilancio l'uscita a 64 anni con 39 anni di contributi (38 per le donne), ma con un tetto all'assegno calcolato solo sui contributi.",
+   "body": "Secondo fonti di governo riportate da Sky TG24, Quota 64 entrerà direttamente nella Manovra tramite un emendamento dell'esecutivo, invece che con un provvedimento successivo come previsto in un primo momento. La misura consentirebbe di lasciare il lavoro a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne.\n\nL'anticipo ha però dei vincoli: l'assegno avrebbe un tetto e sarebbe calcolato soltanto sui contributi versati. Il costo stimato per lo Stato è di circa due miliardi e mezzo in tre anni. Secondo AGI, che cita fonti parlamentari a conferma di anticipazioni di Corriere della Sera e Giornale, la misura potrebbe partire da maggio 2027: i requisiti andrebbero maturati entro il 31 dicembre 2026 e la domanda presentata entro il 30 aprile 2027.\n\nNon mancano le riserve. La capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, ha detto di non avere \"contezza\" delle intenzioni del governo e ha giudicato la questione da approfondire. La Cgil stima un taglio dell'assegno del 9-10%: con 20.000 euro lordi annui, la perdita sarebbe di 96 euro al mese per gli uomini e 84 per le donne.\n\nIntanto il governo deposita in Commissione un nuovo pacchetto di emendamenti: definita l'intesa sul condono edilizio per le istanze pendenti, restano aperti i capitoli sanità, tassazione delle banche e scuola. Il testo dovrebbe arrivare in Aula entro la settimana, con domenica 21 dicembre come riferimento.",
+   "why_it_matters": "Cambia le opzioni di uscita anticipata per chi matura i requisiti nel 2026, con effetti su conti pubblici, pianificazione del personale nelle aziende e importo delle pensioni.",
+   "talking_point": "Quota 64 con assegno ridotto: in azienda vi aspettate un'ondata di uscite anticipate nel 2027 e state pianificando passaggi di competenze e sostituzioni?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -239,8 +236,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La rapina in villa avvenuta nel quartiere milanese di San Siro nella notte tra il 14 e il 15 dicembre ha avuto come vittime Maria Sole Barbieri, 38 anni, una delle più seguite influencer del fitness sui social, e suo marito Andrea Ruscica, 62enne alla guida di un importante gruppo italiano specializzato nell'innovazione digitale. I cinque rapinatori, secondo le prime ricostruzioni, hanno portato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -263,8 +259,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/15/1797353110402_Cattura.PNG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La rapina avvenuta a Milano ha sconvolto Maria Sole Barbieri e il marito Andrea Ruscica, entrambi imprenditori. La vittima ha condiviso su Instagram le immagini dell'aggressione con la frase «entra nel mio film. Ti accompagno», mentre nel video d'intervista ricostruisce l'irruzione di cinque uomini mentre si allenava in palestra verso le 18.\nBarbieri, nota influencer del fitness, racconta di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -295,8 +290,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-22503e088bc7-e340f69d31bc-1000/format/medium/barbieri.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La 38enne, che lavora nel mondo del fitness e ha oltre 235mila follower su Instagram, ha condiviso il video dell'aggressione. Tanti i commenti, tra cui quello di Chiara Nasti: \"Ti capisco, trauma unico\"\nSi chiama Maria Sole Barbieri, ha 38 anni e lavora nel mondo del fitness, con oltre 235mila followers sul proprio canale Instagram l'influencer che è stata sequestrata e rapinata insieme al marito…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -451,12 +445,12 @@
    ],
    "section": "cronaca",
    "score": 6.7711,
-   "headline": "Coppia di imprenditori sequestrata e rapinata in casa a Milano. L'influencer: 'un far west'",
-   "teaser": "In cinque li hanno legati e minacciati con una pistola, il bottino potrebbe superare il milione di euro",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Rapina in villa a San Siro: coppia sequestrata, bottino ingente",
+   "teaser": "Cinque uomini armati hanno fatto irruzione nella casa milanese dell'influencer Maria Sole Barbieri e del marito Andrea Ruscica, portando via contanti e gioielli. L'allarme è partito dalla babysitter.",
+   "body": "Tra il 14 e il 15 dicembre, nel quartiere San Siro di Milano, una banda di cinque persone armate di pistole e spranghe è entrata nella villa di Maria Sole Barbieri, 38 anni, influencer del fitness con oltre 230mila follower, e del marito Andrea Ruscica, manager alla guida di un gruppo italiano di consulenza e innovazione digitale. In casa c'erano anche i figli e la babysitter.\n\nSecondo le prime ricostruzioni, i rapinatori hanno sottratto circa 100mila euro in contanti e gioielli per centinaia di migliaia di euro: il valore complessivo, riferisce Sky TG24, potrebbe superare il milione. Barbieri, intervistata, ha raccontato che l'irruzione è avvenuta mentre si allenava in palestra, verso le 18: un orario che non coincide del tutto con la ricostruzione di Sky TG24, che colloca il fatto nella notte.\n\nA dare l'allarme è stata la babysitter, che si trovava al piano superiore, si è nascosta e ha chiamato subito il 112. Per ANSA si è trattato di un'azione da professionisti.\n\nBarbieri ha poi pubblicato su Instagram le immagini dell'aggressione, accompagnate dalla frase \"entra nel mio film. Ti accompagno\", raccogliendo molti messaggi di solidarietà. Le fonti non riportano al momento arresti.",
+   "why_it_matters": "Riaccende l'attenzione sulla sicurezza delle abitazioni e sull'esposizione sui social di persone con patrimoni visibili, tema sensibile anche per imprenditori e dirigenti.",
+   "talking_point": "Quanto la visibilità sui social di manager e imprenditori aumenta i rischi personali? Le aziende dovrebbero includerla nelle politiche di sicurezza dei dirigenti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -483,8 +477,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/523c6ca4e24761130054d65c6378aac381711a11/skytg24/it/milano/2021/04/15/treno-deragliato-pioltello-richiesta-processo/treno-deragliato-pioltello-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono state confermate in appello le assoluzioni per il caso del disastro ferroviario avvenuto a Pioltello il 25 gennaio 2018 a Pioltello, in cui morirono tre donne e un altro centinaio di passeggeri rimasero feriti. I giudici hanno inoltre ratificato la riduzione da 5 anni e 3 mesi a 3 anni e 4 mesi della pena di Marco Albanesi, ex responsabile dell'unità di Brescia di Rete ferroviaria italiana,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -497,8 +490,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/25e9db91d6b0fd163b397aff07a4e48024112525/skytg24/it/cronaca/video/2026/12/15/1147723_1797350069433_thumb_494.0000001_1797350459798.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Corte d'Appello di Milano ha confermato le assoluzioni dell'ex ad di Rfi Maurizio Gentile, di altri due ex dirigenti e della stessa società, nel processo sul disastro ferroviario di Pioltello del 25 gennaio 2018, che col deragliamento di un treno regionale, per un giunto in pessime condizioni, causò tre morti e oltre 100 feriti"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -548,12 +540,12 @@
    ],
    "section": "cronaca",
    "score": 4.6483,
-   "headline": "Disastro ferroviario di Pioltello, confermate le assoluzioni per gli ex manager di Rfi",
-   "teaser": "AGI - La Corte di appello di Milano ha confermato, di fatto, la sentenza di primo grado emessa il 25 febbraio 2025 per il disastro ferroviario di Pioltello del 25 gennaio 2018, in cui morirono tre donne e un altro centinaio di passeggeri rimasero feriti . Sono ribadite le assoluzioni per l’ex amministratore delegato di Rfi Maurizio Gentile, oggi dirigente nel settore privato, e l’allora direttore della direzione produzione Umberto Lebruto, Andrea Guerini e Vincenzo Macello. Assolta anche la società Rfi . L’unica condanna confermata è quella per il dipendente Marco Albanesi , la cui pena è stata rideterminata da 5 anni e 3 mesi a 3 anni e 4 mesi. Le motivazioni saranno depositate entro 90 giorni. L’unico condannato in primo grado, Albanesi, all’epoca capo dell’unità manutentiva di Brescia, ha scelto la via del concordato in appello patteggiando una pena più bassa a 3 anni e 4 mesi. Come per gli altri co-imputati erano contestati i reati di disastro ferroviario, omicidio colposo plurimo e lesioni colpose plurime mentre solo ad alcuni la rimozione od omissione dolosa di cautele contro infortuni sul lavoro. In appello il pm applicato Maura Ripamonti e la sostituta procuratrice generale Olimpia Bossi avevano sollecitato richieste di condanne fino a 8 anni e 4 mesi.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Pioltello, l'Appello conferma le assoluzioni degli ex vertici Rfi",
+   "teaser": "La Corte d'Appello di Milano ha confermato le assoluzioni per il deragliamento del 25 gennaio 2018, che causò tre vittime e un centinaio di feriti. Unica condanna ridotta con concordato.",
+   "body": "La Corte d'Appello di Milano ha sostanzialmente confermato la sentenza di primo grado del 25 febbraio 2025 sul disastro ferroviario di Pioltello. Il 25 gennaio 2018 il deragliamento di un treno regionale, legato a un giunto in pessime condizioni, provocò la morte di tre donne e il ferimento di circa cento passeggeri.\n\nRestano assolti l'ex amministratore delegato di Rfi Maurizio Gentile e altri ex dirigenti, tra cui Umberto Lebruto e Vincenzo Macello; AGI e RaiNews citano anche Andrea Guerini. Assolta pure la società. I giudici hanno respinto le richieste di condanna della pm Maura Ripamonti.\n\nL'unico condannato in primo grado, Marco Albanesi, ex responsabile dell'unità di Brescia di Rete ferroviaria italiana, aveva scelto il concordato in appello con il consenso della procura e della procura generale: la sua pena scende da 5 anni e 3 mesi a 3 anni e 4 mesi.\n\nLe fonti non indicano ancora se l'accusa intenda ricorrere in Cassazione.",
+   "why_it_matters": "Il caso è un riferimento per la responsabilità dei vertici sulla sicurezza delle infrastrutture: le assoluzioni concentrano le colpe sul livello operativo locale.",
+   "talking_point": "Pioltello e responsabilità dei vertici: nelle grandi organizzazioni, come si garantisce che i rischi sulla manutenzione arrivino davvero fino al management?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/523c6ca4e24761130054d65c6378aac381711a11/skytg24/it/milano/2021/04/15/treno-deragliato-pioltello-richiesta-processo/treno-deragliato-pioltello-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -578,8 +570,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/641b7b4098187b8f3254692614b77a5c1cbede5d/skytg24/it/cronaca/video/2026/12/15/1147679_1797343653900_thumb_494.0000001_1797344725269.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Salgono a tre gli indagati per la morte di un'anziana donna di 79 anni avvenuta a Taranto la mattina del 9 dicembre nel suo appartamento"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -608,8 +599,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/36c23cc85f37a189f831b45c6b0e9032.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Procura di Taranto ha iscritto nel registro degli indagati per omicidio e occultamento di cadavere anche la figlia di Antonia Prete, la 79enne trovata senza vita il 9 dicembre scorso in una botola della sua abitazione a Taranto. Lo riporta la Gazzetta del Mezzogiorno, spiegando che l'avviso di garanzia alla donna, notificato con la fissazione dell'autopsia - che sarà eseguita oggi - fa seguito…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -633,11 +623,11 @@
    "section": "cronaca",
    "score": 4.6,
    "headline": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
-   "teaser": "Gli accusati salgono a tre con nipote minorenne e fidanzato 18enne. Oggi l'autopsia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "teaser": "Salgono a tre gli indagati per la morte di Antonia Prete, 79 anni, trovata il 9 dicembre in una botola del suo appartamento. Oggi è stata fissata l'autopsia.",
+   "body": "La Procura di Taranto ha iscritto nel registro degli indagati anche la figlia di Antonia Prete, la donna di 79 anni morta la mattina del 9 dicembre nella sua abitazione, dove il corpo è stato trovato nascosto in una botola. Alla figlia vengono contestati l'omicidio e l'occultamento di cadavere.\n\nGli indagati diventano così tre. Il primo è un ragazzo di 18 anni, il cui fermo è stato convalidato dal gip con l'accusa di omicidio aggravato dai futili motivi; la seconda è la sua fidanzata minorenne, nipote della vittima. Secondo RaiNews, la donna voleva allontanare da casa i due giovani e sarebbe stata uccisa a botte.\n\nL'avviso di garanzia alla figlia, riferisce ANSA citando la Gazzetta del Mezzogiorno, è stato notificato insieme alla fissazione dell'autopsia, in programma oggi. Gli esiti dell'esame dovrebbero aiutare a chiarire dinamica e responsabilità di ciascuno.",
+   "why_it_matters": "Un caso di violenza intrafamiliare che coinvolge più generazioni e un minore, destinato a pesare sul dibattito su disagio giovanile e tutela degli anziani.",
+   "talking_point": "Casi come Taranto riaprono il tema della solitudine degli anziani: esistono servizi o welfare aziendale che aiutano i dipendenti a gestire genitori fragili?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/641b7b4098187b8f3254692614b77a5c1cbede5d/skytg24/it/cronaca/video/2026/12/15/1147679_1797343653900_thumb_494.0000001_1797344725269.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -662,8 +652,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ca6e08006960e277748d553b2da7dfe3acaa9100/skytg24/it/politica/video/2026/12/15/1147630_1797328957586_thumb_494.0000001_1797344738311.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"La guerra di aggressione della Federazione Russa contro l'Ucraina - che si avvia a entrare nel suo quinto anno - evidenzia come il conflitto si sia propagato ben oltre i confini ucraini, investendo Baltico e Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi terzi sin qui considerati estranei alle ostilità. Alla comunità internazionale appartiene l'ineludibile responsabilità di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -692,8 +681,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/3/525bf8c4052e2e3bf3326628da4ce614.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"La guerra di aggressione della\nFederazione Russa contro l'Ucraina - che si avvia a entrare nel\nsuo quinto anno - evidenzia come il conflitto si sia propagato\nben oltre i confini ucraini, investendo Baltico e Mediterraneo\nallargato, con ripercussioni sulla sovranità di Paesi terzi sin\nqui considerati estranei alle ostilità.\n                                    \nAlla comunità internazionale…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -726,12 +714,12 @@
    ],
    "section": "politica",
    "score": 4.5483,
-   "headline": "Ucraina, il monito di Mattarella: “E’ in gioco la sicurezza e il futuro dell’Europa, risch...",
-   "teaser": "AGI - Sergio Mattarella non usa mezzi termini nel rimarcare la condanna della Repubblica italiana alla \" guerra di aggressione \" della Russia contro l'Ucraina. Davanti agli ambasciatori riuniti alla Farnesina , il capo dello Stato avverte che proprio su Kiev è in gioco \"la sicurezza e il futuro dell' Europa \" e ribadisce il perimetro invalicabile del diritto internazionale (\"non è un accessorio\"). \"Le frontiere non si ridisegnano con le armi \", il monito di Mattarella che sollecita la comunità internazionale a compiere con un approccio dettato dal multilateralismo (\" no ad accordi tra pochi leader \") \"ogni sforzo\" per una \" pace giusta, condivisa e duratura \" in Ucraina anche per scongiurare il rischio di una pericolosa escalation del conflitto. \"Universalità\" significa che \"la dignità della persona\" viene \"prima della ragion di Stato. Il diritto internazionale come premessa agli ordinamenti nazionali e non come accessorio \", premette Sergio Mattarella nel suo intervento in apertura della Conferenza delle Ambasciatrici e degli Ambasciatori alla Farnesina. Mattarella sull'Ucraina: \"In gioco il futuro dell'Europa\" \"La guerra di aggressione della Federazione Russa contro l 'Ucraina - che si avvia a entrare nel suo quinto anno - evidenzia come il conflitto si sia propagato ben oltre i confini ucraini, investendo Baltico e Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi terzi sin qui considerati estranei alle ostilità. Alla comunità internazionale appartiene l'ineludibile responsabilità di prevenire ogni ulteriore allargamento dello scontro\", avverte il capo dello Stato. \"Per la pace no ad accordi tra pochi leader\" \"La strada non è quella degli inviti a parti fra loro diseguali a trovare un accomodamento bilaterale, quasi che il tema non sia la pace globale bensì la misura dei rapporti di forza tra singole entità. Gli accordi negli incontri tra pochi leader , in una frusta riproposizione di modelli stantii, di banale imitazione di episodi di irripetibile storia passata non danno origine a ordinamenti ma, al contrario, muovendo da aspirazioni di controllo sui popoli, si cullano nell 'illusione della creazione di nuove zone di influenza secondo logiche di potenza \", ha poi sottolineato Mattarella. \"L'obiettivo - ha aggiunto il Capo dello Stato - deve essere quello di promuovere responsabilmente sedi di confronto multilaterali che riaffermino la centralità della pace quale interesse comune, al di la' degli equilibri di forza tra i singoli Stati\". \"Le frontiere non si ridisegnano con le armi\" \"Di qui la necessità di sostenere ogni sforzo che possa condurre a una pace giusta , condivisa e duratura. E' in gioco anche la sicurezza e dunque il futuro dell'Europa , edificata con fatica sulle macerie del Novecento, con una pace fondata - pensiamo alla Conferenza di Helsinki - sul principio irrinunciabile che le frontiere non si ridisegnano con le armi \". \"\"Il pericolo di un'escalation dagli esiti non più governabili ci ricorda con inequivocabile chiarezza, che la sicurezza di una nazione non può essere perseguita a discapito di quella degli altri\", afferma ancora il presidente della Repubblica. \"Il dialogo sostituito con le minacce anche nucleari\" Oggi \"assistiamo al fatto che il criterio del dialogo - alla base della coesistenza pacifica tra Stati - viene sovente sostituito dalla intimidazione se non dalla minaccia , anche nucleare . A intimidazioni e minacce i Paesi delle democrazie liberali devono essere in grado di reagire respingendo le aggressioni, difendendo gli ordinamenti internazionali posti a presidio dell'eguaglianza fra gli Stati e della dignità delle singole persone, rafforzando i diversi fori di cooperazione internazionale\", è un altro passaggio dell'intervento di Mattarella. \"Stop ai coloni violenti in Cisgiordania\" Il presidente della Repubblica affronta anche le crisi in Medioriente , dalla Striscia, alla Cisgiordania fino al Libano. \"A Gaza e in Libano, l' inaccettabile sofferenza delle popolazioni civili continua a interpellare la coscienza di tutta la comunità internazionale. Va posto fine alla spirale di violenza da parte dei cosiddetti coloni in Cisgiordania che - e non risparmiando neppure luoghi di culto - vulnera l'intesa dei due Stati, unica prospettiva di pace e di sicurezza per tutti. E' imprescindibile dunque la ripresa di un dialogo costruttivo tra tutte le parti, preservando i canali della diplomazia quale unico percorso per una soluzione credibile e sostenibile\", osserva. Tutti i popoli hanno diritto all'autodeterminazione \"Ripercorriamo per un momento le prescrizioni racchiuse nei due Patti (quello sui diritti civili e politici e quello sui diritti economici, sociali e culturali) per interrogarci sulla loro persistente validità che riguarda Stati - nazioni - che hanno condiviso l'esigenza di consolidare una base comune di valori. In entrambi i patti troviamo l'affermazione che tutti i popoli hanno ' diritto all'autodeterminazione ', con la sottolineatura che 'in nessun caso un popolo può essere privato dei propri mezzi di sussistenza\", aggiunge. \"L'Unione europea non sia un edificio incompiuto\" Infine un appello per chiudere il cerchio sulle riforme europee. \"Un edificio incompiuto rischia di precipitare su sé stesso: e si tratta del futuro della prosperità e della sicurezza dei nostri concittadini, delle future generazioni e di un perno della stabilità mondiale\", sottolinea.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mattarella agli ambasciatori: prevenire l'allargamento della guerra in Ucraina",
+   "teaser": "Alla Farnesina il capo dello Stato ha avvertito che il conflitto si è esteso a Baltico e Mediterraneo e che \"le frontiere non si ridisegnano con le armi\".",
+   "body": "Intervenendo alla Conferenza degli ambasciatori alla Farnesina, il presidente della Repubblica Sergio Mattarella ha ribadito la condanna della \"guerra di aggressione\" russa contro l'Ucraina, che si avvia verso il quinto anno.\n\nSecondo Mattarella il conflitto si è propagato ben oltre i confini ucraini, toccando il Baltico e il Mediterraneo allargato, con ripercussioni sulla sovranità di Paesi finora estranei alle ostilità. Per questo, ha detto, la comunità internazionale ha la responsabilità di impedire ogni ulteriore estensione dello scontro. In gioco, ha aggiunto, ci sono la sicurezza e il futuro dell'Europa; il diritto internazionale \"non è un accessorio\" e le frontiere non vanno ridisegnate con la forza.\n\nIl capo dello Stato ha osservato che al dialogo si sono sostituite anche minacce e che le democrazie hanno il diritto di reagire. Sull'Unione europea ha richiamato l'Italia alla responsabilità verso il progetto comune.\n\nTra gli altri temi, ANSA riporta un appello a porre fine alla spirale di violenza dei coloni in Cisgiordania.",
+   "why_it_matters": "Indica la linea istituzionale dell'Italia sulla sicurezza europea, con riflessi su difesa, energia e rotte commerciali nel Baltico e nel Mediterraneo.",
+   "talking_point": "Mattarella parla di conflitto esteso a Baltico e Mediterraneo: quanto le vostre catene di fornitura e logistica sono esposte a questi rischi geopolitici?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ca6e08006960e277748d553b2da7dfe3acaa9100/skytg24/it/politica/video/2026/12/15/1147630_1797328957586_thumb_494.0000001_1797344738311.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -811,5 +799,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-15T17:37:20.974639+00:00"
 }
