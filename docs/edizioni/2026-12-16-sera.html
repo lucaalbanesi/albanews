@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Mercoledì 16 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Mercoledì 16 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Gas · 18:34</b>Il prezzo del gas scende a 67,74 euro, ai minimi da agosto scorso</div><div class="tick"><b>Borsa Milano · 18:11</b>Borsa: Milano chiude in calo con l&#39;Europa, scivolano Stellantis e Cucinelli</div><div class="tick"><b>Spread · 18:09</b>Lo spread tra Btp e Bund chiude in rialzo a 013 punti</div><div class="tick"><b>Borse europee · 17:54</b>Borsa: l&#39;Europa chiude in calo tra banche centrali e timori per l&#39;Ia</div><div class="tick"><b>Wall Street · 15:48</b>Borsa: l&#39;Europa in rosso dopo la Wall Street, Milano -0,6%</div>
+  </nav>
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="2792a18c8d">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra, il governo riscrive card anziani, scuola, banche e pensioni</h3>
+            <p class="teaser">Con un pacchetto di emendamenti il governo cambia la legge di bilancio: la carta anziani diventa un bonus una tantum, saltano i tagli alla scuola e cambia il prelievo su banche e assicurazioni.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il governo ha depositato in commissione Bilancio della Camera un nuovo pacchetto di modifiche alla legge di bilancio, frutto delle ultime mediazioni con la maggioranza. Le novità toccano pensioni, imprese, banche e sanità.</p><p>La misura più visibile riguarda la carta da 300 euro per gli anziani: secondo l&#39;emendamento, diventa un contributo di pari importo una tantum, riconosciuto su domanda e accreditato sulla pensione. La relazione tecnica precisa che potrà essere usato per spese sanitarie tracciate nel sistema della tessera sanitaria e che la parte non spesa sarà recuperata; le somme residue andranno alla sanità.</p><p>Tra le altre modifiche: lo stop ai tagli previsti per la scuola, nuovi fondi per i Cpr, rivalutazioni delle pensioni più alte e un prelievo diverso su banche e assicurazioni. Secondo Sky TG24 la maggioranza vuole inserire in manovra l&#39;uscita a 64 anni con 39 anni di contributi (38 per le donne), con tetto all&#39;assegno calcolato solo sui contributi e un costo stimato per lo Stato di due miliardi e mezzo in tre anni. La stessa fonte riferisce che è stato definito il condono e che si cercano nuove risorse per la sanità.</p><p>Restano aperti, secondo ANSA, i nodi su idroelettrico ed exit tax. Le testate economiche a pagamento confermano la riscrittura dei pacchetti su banche, pensioni, imprese e sanità.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le modifiche cambiano il peso del fisco su banche e imprese e le misure per pensionati e famiglie nella legge di bilancio del prossimo anno.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il nuovo prelievo su banche e assicurazioni e la ritenuta sulle fatture tra imprese cambiano qualcosa nella vostra pianificazione finanziaria per il prossimo anno?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/economia/2026/12/15/news/manovra_tagli_scuola_banche_sanita-425798505/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-card-anziani-una-tantum-con-la-pensione-fondi-residui_eb248c37-007d-45c9-a309-e63240a337c8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/manovra-le-imprese-arrivano-proroga-dell-iperammortamento-e-bonus-aggregazioni-AJn4JCnC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ilsole24ore.com/art/manovra-meno-fondi-carta-sanitaria-gli-anziani-il-bonus-giovani-arriva-sconto-30percento-AJszuwmC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://tg24.sky.it/economia/video/2026/12/15/manovra-in-pensione-a-64-anni-con-tetto-allassegno-1147665" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/video/2026/12/15/manovra-su-pensioni-verso-quota-64-1147759" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/economia/news/2026-12-15/manovra-maxi-emendamento-governo-40436184/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="dc8d5a4457">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c0f6c9298d4847cc6ca266b39ac6557485018042/skytg24/it/politica/video/2026/12/15/1147749_1797356893747_thumb_494.0000001_1797357158248.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">7 testate</span><span class="badge">✓ letta</span></div>
+            <h3>G20 di Miami, Meloni: “Se Mosca vuole la pace smetta di bombardare”</h3>
+            <p class="teaser">Chiudendo il G20 di Miami, la premier ha chiesto alla Russia di dimostrare di volere la pace, ha detto che avrebbe invitato Zelensky e ha aperto a una moratoria sull&#39;IA.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>A margine del G20 di Miami, la presidente del Consiglio Giorgia Meloni ha detto in un punto stampa che “se la Russia vuole la pace lo deve dimostrare”, smettendo di bombardare i civili e sedendosi al tavolo.</p><p>La premier ha risposto anche a Donald Trump, che aveva usato l&#39;immagine del tango che si balla in due: secondo Meloni, chi al momento non sta ballando è Vladimir Putin. Ha descritto il clima con il presidente statunitense come cordiale, raccontando di averci parlato in diverse occasioni, e ha detto che lei avrebbe invitato Zelensky al vertice, auspicando un cessate il fuoco duraturo.</p><p>Sul fronte interno Meloni ha assicurato l&#39;intesa con Salvini sull&#39;Ucraina e ha insistito per presentare il decreto sugli aiuti a Kiev. Sull&#39;intelligenza artificiale ha aperto a una moratoria, che secondo Il Sole 24 Ore riguarderebbe alcuni settori come la difesa.</p><p>Da Mosca, secondo Adnkronos, Lavrov ha detto che la Russia vuole una pace duratura e non un cessate il fuoco.</p>
+      
+      <div class="box why"><b>Perché conta</b>La posizione italiana al G20 incide sui rapporti con Washington e con i partner europei sul sostegno all&#39;Ucraina.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Una moratoria sull&#39;IA in settori come la difesa potrebbe estendersi ad altri ambiti regolati? Con quali effetti per chi sviluppa o usa queste tecnologie?</div>
+      <a class="readmore" href="https://www.rainews.it/video/2026/12/g20-meloni-se-la-russia-vuole-la-pace-lo-puo-dimostrare-smettendo-di-bombardare-i-civili-c58a66df-f1bc-47ba-80f1-b8c5f25abbc8.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/15/g20-meloni-ucraina-1147749" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/g20-meloni-se-la-russia-vuole-la-pace-lo-puo-dimostrare-smettendo-di-bombardare-i-civili-c58a66df-f1bc-47ba-80f1-b8c5f25abbc8.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/meloni-se-mosca-vuole-la-pace-lo-dimostri-smettendo-di-bombardare-i-civili_14dd51b4-64a8-4dfa-9c2e-e68f6a003219.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/politica/meloni-chiude-g20-ucraina-putin-lavrov_3r9OHGIhUkYSDnIFsUmYmP" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/politica/2026/12/15/news/g20_meloni_zelensky_salvini_dl_aiuti_opposizione-425798083/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ilsole24ore.com/art/meloni-al-g20-avrei-invitato-zelensky-ai-si-moratoria-alcuni-settori-come-difesa-AJrguCnC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/meloni-io-avrei-invitato-zelensky.-tango-si-balla-in-due-e-putin-che-non_ea289e76-6eb7-4af7-9bd1-b5e9bdede056.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/politica/meloni-conferenza-stampa-miami-g20-putin-trump-zelensky_11V5Ip9EWjZdtWpqoEE6I7" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/trump-ribadisce-putin-e-zelensky-il-tango-si-balla-in-due_f0cd7e0a-ef71-40e7-84f0-1c109acb1d49.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/trump-solo-putin-puo-fermare-guerra-il-tango-si-balla-in-due_419d9dbf-6299-4786-87d6-cc0baa1be98d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-15/russia-ucraina-guerra-scambio-prigionieri-40427190/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/15/trump-se-zelensky-vuole-dimettersi-lasciamolo-fare_13805211-7c83-4115-aa6b-2c1396abfb38.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-15/meloni-g20-ucraina-trump-40435015/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="87fb34e56e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/e7f243a21e42f1470cfe5c2de497633a3e88f7ba/skytg24/it/politica/video/2026/12/15/1147652_1797341328779_thumb_494.0000001_1797341582299.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Campo largo, nessuna intesa tra Schlein e Conte sull&#39;Ucraina</h3>
+            <p class="teaser">Dopo un vertice di quattro ore e mezza, Pd e M5S non trovano l&#39;accordo sugli aiuti a Kiev. Nuova telefonata tra i leader, mentre nella coalizione si discute di primarie.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il vertice di lunedì 14 dicembre tra Schlein e Conte, durato quattro ore e mezza, si è chiuso senza un&#39;intesa sugli aiuti all&#39;Ucraina, il punto più delicato per il cosiddetto campo largo.</p><p>La segretaria del Pd ha parlato di un clima costruttivo, mentre il leader del Movimento 5 Stelle ha detto: “Andiamo avanti”. Dopo l&#39;incontro i due si sono sentiti di nuovo al telefono per cercare una quadra, ma secondo Sky TG24 l&#39;accordo appare ancora complicato.</p><p>Nella coalizione si discute anche di primarie. Per Ascani (Pd) vengono prima il programma e poi le primarie; per Patuanelli (M5S) i punti non chiusi possono essere alla base delle primarie. Magi ha definito spregiudicato proporre primarie sull&#39;Ucraina, mentre Avs si è detta contraria, parlando di rischio di “capocrazia”.</p><p>Il confronto avviene mentre la questione ucraina è al centro anche del G20 di Miami.</p>
+      
+      <div class="box why"><b>Perché conta</b>La capacità dell&#39;opposizione di trovare una linea comune sull&#39;Ucraina pesa sulla sua credibilità come alternativa di governo.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto conta, per chi fa impresa, la prevedibilità delle posizioni di politica estera delle possibili coalizioni future?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/15/la-premier-al-g20-a-miami-e-i-nodi-del-campo-largo-1147652" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/15/la-premier-al-g20-a-miami-e-i-nodi-del-campo-largo-1147652" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/15/g20-a-miami-i-leader-europei-contro-putin-1147726" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/15/campo-largo-ucraina-1147722" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/15/giorgia-meloni-g20-miami-dichiarazione" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/15/conte-schlein-campo-largo-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/15/nodi-campo-largo-scontro-tra-pd-avs-e-m5s-su-primarie-1147771" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/politica-stallo-nel-campo-largo-schlein-e-conte-divisi-su-primarie-e-programma-50a2b751-64b1-42e6-9e98-8c67a9c869fa.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/trump-alla-cena-dei-leader-alcuni-di-voi-mi-piacciono-altri-no-ma-aiuto_149981f6-753f-443e-b022-5bef97afb084.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/15/avs-proposta-m5s-su-primarie-siamo-contrari-non-e-una-capocrazia_d90de6c5-57b9-4ace-bd9e-d7d245cb66c5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9bc4e89c-67ab-4356-900e-c9cc1792176b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/wp-scontro-tra-europei-e-trump-su-putin-a-margine-del-g20_2c3b0365-e04b-45bc-8d2e-6d543b22ba3b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/g20-trump-rivendica-il-primato-usa-sulla-superintelligenza-sullucraina-lodio-blocca-la-pace-cad464f5-ccdf-438e-b02f-bee42dd51a20.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/commenti/2026/12/16/news/centrosinistra_le_primarie_della_verita-425798130/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/internazionale/esteri/ucraina-trump-contro-zelensky-guerra_5TkF90C3T5b0Er0YKFzxIz" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2cd64059b6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/1c320f1789ddb998212e9c5a22a4c5d138a785e8/skytg24/it/mondo/video/2026/12/15/1147788_1797372580149_thumb_494.0000001_1797373181962.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Zelensky pronto a farsi da parte se Putin ferma la guerra</h3>
+            <p class="teaser">Il presidente ucraino si dice disposto a non ricandidarsi in cambio della fine della guerra. Intanto nuovo attacco con missili balistici su Kiev e scambio di 500 prigionieri per parte.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il presidente ucraino Volodymyr Zelensky ha detto di essere pronto a farsi da parte e a non ricandidarsi alle prossime elezioni se Vladimir Putin metterà fine alla guerra. Ha però aggiunto che le dichiarazioni di Mosca sulla presunta illegittimità del governo ucraino mostrano che il Cremlino non intende chiudere il conflitto e sono un pretesto per prolungarlo.</p><p>Nelle stesse ore Kiev è stata colpita da un attacco russo con missili balistici, che ha causato anche interruzioni del riscaldamento. Il bilancio varia a seconda delle fonti: il sindaco della capitale parlava di 4 morti, Adnkronos di almeno 5; RaiNews riporta 7 morti complessivi, con dieci feriti nella capitale e vittime anche a Dnipro e Zaporizhzhia. Sul versante russo, un attacco missilistico contro un impianto industriale a Perm ha ferito cinque operai, secondo il governatore regionale.</p><p>Russia e Ucraina hanno intanto scambiato 500 prigionieri di guerra per parte sul territorio della Bielorussia, con il sostegno di inviati statunitensi; RaiNews annuncia una nuova fase. Sul piano diplomatico, l&#39;Ucraina non è menzionata nel comunicato finale del G20 di Miami, con rammarico da parte europea.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;apertura di Zelensky e lo scambio di prigionieri sono segnali da seguire per i mercati energetici e per le prospettive di ricostruzione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se si aprisse davvero una trattativa, quali settori europei sarebbero i primi a muoversi: energia, infrastrutture, difesa?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/15/ucraina-zelensky-pronto-a-farmi-da-parte-per-la-pace-1147788" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/15/ucraina-zelensky-pronto-a-farmi-da-parte-per-la-pace-1147788" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/15/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-b94ff241-ca10-455e-ad06-7d5cf3999af1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_e3d3f962-998a-4faf-acf7-866dde7511a8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/ucarina-attacco-kiev-morti-zelensky-putin-ultime-news_2SHeFXNn39PNrEIEQI0v5l" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_75fe2015-c6d1-4619-bd40-b94c3aa26b9b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/kiev-missili-balistici-russi-sulla-capitale-sentite-esplosioni_07c0d623-ea91-4fcc-af84-acadc1de6009.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-a-kiev-si-contano-gia-5-morti.-i-russi-impediscono-che-la-pace-si-avvicini_133de4dc-19b9-42da-b72e-e6dd13049393.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9d4276540c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/83096e63c1feddbc5d6fdffa22a9ba45b4b67a6c/skytg24/it/mondo/video/2026/12/15/1147654_1797335367563_thumb_494.0000001_1797341581914.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Papa Leone XIV: la politica “disarmi” l&#39;intelligenza artificiale</h3>
+            <p class="teaser">Nel messaggio per la 60ª Giornata mondiale della pace il Papa chiede regole vincolanti sull&#39;uso militare dell&#39;IA, il divieto delle armi autonome letali e no alla militarizzazione dello spazio.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È stato presentato il messaggio di Papa Leone XIV per la 60ª Giornata mondiale della pace, che si celebra il 1° gennaio 2027. Il titolo è “Disarmare la tecnica, servire la pace. La politica come responsabilità preventiva”.</p><p>Al centro del testo c&#39;è l&#39;intelligenza artificiale, in particolare il suo impiego militare. Il Papa avverte che l&#39;uso dell&#39;IA nei sistemi legati alle armi nucleari può avere conseguenze imprevedibili e indica il pericolo che la tecnologia arrivi a sostituire l&#39;uomo. Chiede di vietare le armi autonome letali e di introdurre regole vincolanti, rivolgendo l&#39;appello sia agli Stati sia alle grandi aziende tecnologiche.</p><p>Il messaggio si oppone inoltre alla militarizzazione dello spazio e invita tutti gli Stati ad aderire al Trattato di non proliferazione nucleare. Tra i principi richiamati ci sono la dignità umana, la sacralità della vita e il bene comune; il Papa scrive che ai giovani va lasciata in eredità “la speranza e non la paura”.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;appello rafforza la pressione su governi e big tech per regole vincolanti sull&#39;IA militare, un tema già nell&#39;agenda dei regolatori.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>La richiesta di vincoli anche per le tecnoimprese anticipa una stretta normativa sull&#39;IA che potrebbe toccare anche usi civili e industriali?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/papa-leone-xiv-disarmare-lintelligenza-artificiale-per-costruire-la-pace-d56098da-d157-4e2a-a478-99de03bb047c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/15/papa-leone-ia-su-armi-nucleari-conseguenze-imprevedibili-1147654" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/papa-leone-xiv-disarmare-lintelligenza-artificiale-per-costruire-la-pace-d56098da-d157-4e2a-a478-99de03bb047c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/giornata-mondiale-per-la-pace-il-papa-la-politica-disarmi-lia-no-a-militarizzare-lo-spazio-378101dd-d1ba-458a-bc0d-d9dc6144cddd.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/15/il-papa-pericolo-ia-sostituisca-luomo-vincoli-a-stati-e-tecnoimprese_90b580b2-5c67-4022-812f-7a9c20ef7214.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9537924a00">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/9b6d25cfd0656bfa9b9d09603b244f218086a864/skytg24/it/politica/video/2026/12/15/1147655_1797342445482_thumb_494.0000001_1797344279183.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Sassonia-Anhalt, il governo AfD annuncia un ufficio per la remigrazione</h3>
+            <p class="teaser">Il nuovo ministro presidente Ulrich Siegmund, primo leader di estrema destra a guidare un Land tedesco dal 1945, presenta il programma: ufficio per la remigrazione e stop al linguaggio di genere.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Ulrich Siegmund, esponente di AfD diventato la scorsa settimana ministro presidente della Sassonia-Anhalt, ha presentato al Landtag, il parlamento regionale, il programma del suo governo. Secondo RaiNews è il primo governo regionale tedesco guidato da un leader dell&#39;estrema destra dal 1945.</p><p>Tra gli annunci principali c&#39;è la creazione immediata, presso la cancelleria di Stato, di un ufficio di coordinamento per la remigrazione. Siegmund ha motivato la scelta con la volontà di combattere gli incentivi all&#39;immigrazione clandestina, definendolo un tema che riguarda più ministeri.</p><p>Il ministro presidente ha inoltre annunciato una rapida revisione dei programmi scolastici, il divieto del linguaggio di genere nella pubblica amministrazione e la rescissione del contratto sui media, insieme alla rapida attuazione del programma di governo.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il primo governo regionale guidato da AfD è un test politico per la Germania, prima economia europea e partner chiave dell&#39;Italia.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Un&#39;affermazione di AfD a livello regionale può influenzare la stabilità politica tedesca e le scelte di chi investe in Germania orientale?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/il-discorso-programmatico-di-siegmund-verra-subito-creato-un-ufficio-per-la-remigrazione-36fcb652-32d8-4e00-ada0-1864f2fc8057.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/15/il-discorso-del-presidente-mattarella-agli-ambasciatori-1147655" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/il-discorso-programmatico-di-siegmund-verra-subito-creato-un-ufficio-per-la-remigrazione-36fcb652-32d8-4e00-ada0-1864f2fc8057.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/siegmund-in-sassonia-anhalt-subito-un-ufficio-per-coordinare-remigrazione_311b4546-4ac3-4547-803f-a458a0bf3780.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="c2d6b08d3f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Milano, coppia sequestrata e rapinata in villa a San Siro</h3>
+            <p class="teaser">Cinque uomini armati hanno immobilizzato l&#39;imprenditore Andrea Ruscica, l&#39;influencer Maria Sole Barbieri, il figlio e la babysitter. Bottino che potrebbe superare il milione di euro, banda in fuga.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Nella serata di lunedì 14 dicembre cinque uomini hanno fatto irruzione in una villa nel quartiere di San Siro, a Milano. Le vittime sono l&#39;imprenditore Andrea Ruscica, 62 anni, fondatore di un gruppo italiano di consulenza digitale, e la moglie Maria Sole Barbieri, 38 anni, influencer del fitness con oltre 230mila follower.</p><p>In casa c&#39;erano anche il figlio della coppia e la babysitter. I rapinatori hanno immobilizzato tutti con fascette, minacciandoli con una pistola. Hanno portato via circa 100mila euro in contanti, orologi e gioielli per centinaia di migliaia di euro: secondo le ricostruzioni il bottino potrebbe superare il milione.</p><p>È stata la babysitter a dare l&#39;allarme di nascosto, permettendo un intervento immediato dei carabinieri. Intercettati durante la fuga, i malviventi hanno abbandonato l&#39;auto vicino alla tangenziale Ovest e sono scappati a piedi; per ora non sono stati presi. Barbieri ha poi diffuso sui social il video della rapina.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso riaccende l&#39;attenzione sulla sicurezza delle abitazioni di imprenditori e personaggi molto esposti sui social.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto la visibilità sui social di manager e famiglie può diventare un rischio per la sicurezza personale e aziendale?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/15/sequestro-rapina-imprenditori-milano" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/15/rapina-villa-milano-1147757" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/15/milano-imprenditori-sequestrati-rapinati-villa-1147765" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/chi-sono-andrea-ruscica-e-maria-sole-barbieri-la-coppia-di-imprenditori-rapinata-a-milano-4fddad0f-62ec-4be1-a553-a4e4842663a7.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/16/news/maria_sole_barbieri_andrea_ruscica_rapina_villa_milano-425798225/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/15/coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-a-milano_06a3a83a-797e-47d2-819a-0cbeb8dfc5c8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_ruscica_rapina_milano_intervista-425798001/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/milano-coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-bottino-da-100mila-euro-e-gioielli-c61732b9-e610-4f48-996f-84d024895787.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/rapina-e-assalto-a-milano-barbieri-posta-il-video-e-racconta-il-terrore-abd6bd5b-df9c-4d41-a4a9-24afb0c53faa.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_andrea_ruscica_chi_sono_coppia_rapina_in_villa_milano-425797606/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2026/12/entra-nel-mio-film-ti-accompagno-rapina-in-villa-a-milano-il-terrore-in-diretta-instagram-1b4cbe9b-8ead-4186-bf65-e858fdfe3b3f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/15/rapina-in-villa-a-milano-il-colpo-una-azione-da-professionisti_531e452b-b673-4151-822f-9c87f6eb83cc.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-15/milano-coppia-rapinata-bottino-milionario-40432554/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/15/linfluencer-rapinata-in-casa-a-milano-un-far-west_bcc5437f-f834-43f1-9ce3-112c9d20ecad.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/irruzione-armata-nella-villa-a-milano-terrore-in-casa-e-fuga-in-tangenziale-db561c33-534d-41ec-acad-e64859f9988e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="28b7da03bf">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/033085024aaaef5ef925659edd61e27e5f2f7aa8/social-cards/skytg24/2026/12/07/original-ec6facf1-8810-44f0-af28-ffb05053c419-1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:35 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ragusano, 28enne trovata morta: fermato a Bari l&#39;ex compagno</h3>
+            <p class="teaser">Floriana Gurrieri, 28 anni, madre di una bambina, è stata trovata senza vita con ferite da arma da taglio. Fermato un 24enne con cui aveva chiuso una relazione.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 16/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il corpo di Floriana Gurrieri, 28 anni, originaria di Scicli e madre di una bambina di 6 anni, è stato trovato in un canneto in contrada Monsovile, nelle campagne tra Marina di Ragusa e Santa Croce Camerina. Sul corpo sono state rilevate ferite da arma da taglio.</p><p>La giovane era uscita di casa il 14 dicembre dicendo ai genitori che sarebbe andata dall&#39;avvocato, dopo aver lasciato la figlia dalla nonna. Ha lasciato lo studio del legale alle 19 avvisando che avrebbe tardato. Intorno alle 23 la madre ha provato a chiamarla senza risposta; poco dopo è arrivato un messaggio, “sto tornando”, ma la ragazza non è rientrata e i genitori ne hanno denunciato la scomparsa.</p><p>È stato fermato a Bari un uomo di 24 anni con cui la donna aveva avuto una relazione, chiusa una decina di giorni prima: secondo RaiNews stava tentando di imbarcarsi per l&#39;Albania. Le indagini proseguono.</p>
+      
+      <div class="box why"><b>Perché conta</b>È l&#39;ennesimo caso di violenza contro una donna da parte di un ex partner, tema al centro del dibattito pubblico e legislativo.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Le aziende stanno facendo abbastanza per riconoscere e sostenere le dipendenti esposte a violenza domestica?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/giallo-nel-ragusano-trovata-morta-floriana-gurrieri-fermato-un-24enne-04adc96c-8665-4386-abdb-9456d1fa5278.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/15/floriana-gurrieri-morta-ragusa" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/giallo-nel-ragusano-trovata-morta-floriana-gurrieri-fermato-un-24enne-04adc96c-8665-4386-abdb-9456d1fa5278.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/15/donna-trovata-morta-nel-ragusano-fermato-un-24enne_5ba5762f-79ff-4dee-a58d-f6384999442e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/cronaca/ragusa-trovata-morta-scomparsa-ultime-news_1f7XxC2Ehu6UVJHK0KAqnp" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://palermo.repubblica.it/cronaca/2026/12/15/news/cadavere_ragusa_femminicidio_floriana_gurrieri-425798151/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="bbb314ed7f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5819e987b81d0f174d7e86170284de802314d8bb/skytg24/it/economia/video/2026/12/16/1147900_1797432255006_thumb_494.0000001_1797435228932.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra: la Lega incassa Quota 64, salta l&#39;incremento Ires per le banche</h3>
+            <p class="teaser">La maggioranza sblocca due maxi-emendamenti. Si punta ad andare in Aula domenica</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>ANSA: Equita, conto oltre i 5 miliardi. Disinnescati rilievi costituzionalità</p><p>ANSA: Passa dal 180 al 140%, si recuperano 279,6 milioni</p><p>Il Sole 24 Ore: Cambiano le norme della legge di bilancio sul prelievo previsto a carico del settore bancario e assicurativo. I saldi della manovra non mutano, anzi forse il governo porta a casa...</p><p>la Repubblica: Un emendamento assegna un contributo generico e a tempo indeterminato all’Automobile Club d’Italia presieduto dal figlio del presidente del Senato. La “manina” di Fratelli d’Italia e la capriola dell’esecutivo: l’Aci passa da pagatore a beneficiario</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/video/2026/12/16/dalla-manovra-44-miliardi-per-la-difesa-nel-2027-1147900" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/16/emendamento-governo-alla-manovra-si-dimezza-maxi-deduzione-per-le-lavoratrici-madri_a8174202-9692-45bf-ac83-34498ad4844a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/banche-e-assicurazioni-salta-stretta-ires-e-deducibilita-irap-AJ1JyNnC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.repubblica.it/economia/2026/12/16/news/manovra_aci_governo_geronimo_la_russa-425799776/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="16c1c04d2c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.rainews.it/dl/img/2026/11/06/1793975289345_Cattura.PNG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">17:32 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ex Ilva, l&#39;annuncio di Urso: &#34;I commissari hanno scelto Arvedi, trattativa in esclusiva&#34;</h3>
+            <p class="teaser">AGI - I commissari straordinari di Acciaierie d&#39;Italia e Ilva hanno ritenuto preferibile l&#39;offerta del gruppo Arvedi rispetto a quella di Jindal e hanno chiesto di avviare una trattativa in esclusiva . Lo ha annunciato il ministro delle Imprese, Adolfo Urso , al question time alla Camera. I commissari straordinari hanno giudicato preferibile l&#39;offerta del gruppo Arvedi rispetto a quella di Jindal per Acciaierie d&#39;Italia e Ilva, e hanno trasmesso al ministero e ai comitati di sorveglianza la richiesta di avviare una trattativa in esclusiva. Ex Ilva, da Arvedi 2,8 miliardi per acciaieria elettrica a Taranto Il ministero condivide la scelta &#34;per la solidità del progetto industriale, la valorizzazione economica del complesso aziendale e l&#39;affidabilità del proponente&#34;. La proposta prevede investimenti per circa 2,8 miliardi di euro in una nuova acciaieria elettrica a Taranto , con linea di colata e laminazione in continuo basata sulla tecnologia Esp e una centrale termoelettrica. A regime, nel 2032, lo stabilimento produrrebbe circa 3 milioni di tonnellate di acciaio l&#39;anno , con la possibilità di raddoppiare la capacità con un secondo forno elettrico, e ricadute occupazionali stimate in oltre 5.000 addetti. La richiesta di esclusiva è ora all&#39;esame dei comitati di sorveglianza delle due procedure, dopodiché partirà il negoziato per &#34;superare le problematiche ancora non pienamente definite e addivenire ad una celere intesa sulle condizioni di cessione&#34;. Ex Ilva, &#34;Tutti gli stabilimenti sono una priorità del governo&#34; Nella procedura di cessione dei complessi aziendali di Acciaierie d&#39;Italia e Ilva in amministrazione controllata tutti gli stabilimenti, compresi quelli di Genova Cornigliano e Novi Ligure, sono &#34;una priorità del governo&#34;, ha sottolineato Urso. Nella fase di transizione, ha spiegato, il gruppo Arvedi prevede di mantenere operative le linee di finitura di Genova e Novi Ligure acquistando sul mercato europeo coils laminati a caldo. Urso ha ricordato anche le misure del decreto appena convertito in legge per garantire la continuità degli impianti: 83 milioni per il sostegno al reddito dei lavoratori dell&#39;indotto e 45 milioni per integrare la cassa integrazione straordinaria dei dipendenti di Acciaierie d&#39;Italia. Domani a Palazzo Chigi è previsto l&#39;incontro con i sindacati, che servirà a fare il punto sul piano, sulle misure del ministero del Lavoro e sulle iniziative di rilancio delle aree interessate. Urso: &#34;Produzione di acciaio in aumento, +2,4% sul 2025&#34; &#34; La produzione di acciaio in Italia è in aumento . Lo dicono i dati ufficiali anche di Federacciai. Nei primi 9 mesi del 2026 la produzione italiana di acciaio ha raggiunto 15,9 milioni di tonnellate , con un incremento rispetto allo scorso anno del 2,4%. Crescita tanto più significativa se si aggiunge a quella gia&#39; registrata lo scorso anno del 3,5%: è cresciuta lo scorso anno, 3,5%, cresce anche quest&#39;anno&#34;, ha detto ancora Urso. &#34;La stessa Federacciai, il nuovo presidente, ci segnala che sono buone le aspettative anche per il prossimo anno &#34;, ha proseguito Urso. &#34;Sappiamo - ha aggiunto il ministro - che rimane un deficit commerciale, nel senso che noi importiamo più di quanto produciamo e che quindi c&#39;è ancora possibilità di crescita. Per questo siamo impegnati, lo siamo sin dall&#39;inizio della legislatura e questi dati lo dimostrano&#34;. Esponendo poi le misure specifiche, Urso ha poi detto che &#34;sul fronte del costo dell&#39;energia, la misura dell&#39;Energy Release ha trovato piena attuazione, coinvolgendo oltre 3000 imprese energivore. Ulteriori interventi sono stati previsti nel decreto-legge 21 per il contenimento dei prezzi all&#39;ingrosso dell&#39;energia elettrica e lo sviluppo dei contratti di approvvigionamento a lungo termine da fonti rinnovabili con effetti attesi gia&#39; nel prossimo anno&#34;. Inoltre, ha specificato Urso, &#34;la manovra di bilancio, in corso di approvazione, prevede specifiche misure di riduzione dei costi dell&#39;energia dalle imprese energivore del 2028. E pensiamo che possa continuare ad aumentare la produzione di acciaio, peraltro ormai integralmente green, grazie agli accordi sottoscritti, accordi di programma nel 2025 per Terni e Piombino, finalizzati alle riconversioni e all&#39;efficientamento produttivo, e anche grazie al piano previsto di reindustrializzazione, di salvaguardia occupazionale per quanto riguarda gli stabilimenti ex Ilva&#34;.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: RaiNews</div>
+    <div class="body">
+      
+        <p>RaiNews: Il ministro delle Imprese e del Made in Italy, Adolfo Urso, fa sapere che i commissari ritengono preferibile la proposta dell&#39;azienda siderurgica di Cremona rispetto a quella di Jindal</p><p>AGI: AGI - I commissari straordinari di Acciaierie d&#39;Italia e Ilva hanno ritenuto preferibile l&#39;offerta del gruppo Arvedi rispetto a quella di Jindal e hanno chiesto di avviare una trattativa in esclusiva . Lo ha annunciato il ministro delle Imprese, Adolfo Urso , al question time…</p><p>ANSA: Mantenere linee di finitura di Genova e Novi Ligure con approvvigionamento sul mercato Ue</p><p>ANSA: &#39;Il ministero condivide il valore della proposta&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/ex-ilva-si-tratta-la-vendita-in-esclusiva-con-il-gruppo-arvedi-9f9f4579-2b49-4e76-b2f1-873e96be56bc.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.rainews.it/articoli/2026/12/ex-ilva-si-tratta-la-vendita-in-esclusiva-con-il-gruppo-arvedi-9f9f4579-2b49-4e76-b2f1-873e96be56bc.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/economia/news/2026-12-16/ex-ilva-arvedi-urso-40446612/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/16/urso-piano-arvedi-da-28-miliardi-di-investimenti-e-oltre-5-mila-occupati_d3b70fcc-6448-4085-afde-548038b7ff37.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/ex-ilva-parte-negoziato-esclusiva-arvedi-AJlf4snC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="44a6aadf13">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a6e51a4c3517c405c62be45ea69760a4cfee5cee/skytg24/it/politica/2026/09/12/strade-sicure-maggioranza-governo-lega/salvini_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Salvini spacca la maggioranza: «Chiederò di non inviare più armi all’Ucraina»</h3>
+            <p class="teaser">Il leader della Lega alza di nuovo il tiro contro gli aiuti militari a Kiev, rendendo di nuovo plastica la divisione nella maggioranza</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il vicepremier: &#34;Chiederemo come Lega di non mandare più armi&#34; a Kiev &#34;almeno fino a che ci sarà questo governo in carica&#34;. E se gli alleati fossero contrari? &#34;Ne parleremo&#34;. Ma assicura: &#34;Nessuno strappo sull&#39;Ucraina, i litigi li lasciamo a sinistra&#34;</p><p>AGI: AGI - Se è vero che la questione Ucraina sta mettendo a dura prova i nervi degli esponenti del campo largo, è anche vero che lo stesso tema è oggetto di un ampio dibattito anche nel centrodestra. Sono di oggi le parole del vicepremier e leader della Lega Matteo Salvini, ospite a…</p><p>Il Sole 24 Ore: Il leader della Lega alza di nuovo il tiro contro gli aiuti militari a Kiev, rendendo di nuovo plastica la divisione nella maggioranza</p><p>ANSA: Crosetto avverte sui sabotaggi russi: &#39;Italia non indenne&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/16/salvini-armi-ucraina" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/16/salvini-armi-ucraina" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/16/ucraina-salvini-ok-sostegno-ma-basta-invio-di-armi-1147936" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-16/ucraina-salvini-armi-la-russa-40443003/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/salvini-spacca-maggioranza-chiedero-non-inviare-piu-armi-all-ucraina-AJmmarnC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2026/12/16/news/programma_centrodestra_ucraina_lega_salvini_armi-425799290/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://tg24.sky.it/politica/video/2026/12/16/ucraina-la-russa-il-centrodestra-trovera-una-sintesi-1147889" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="a8161dfc55">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2517564d7fc2ae6d7670b84179c218e8643e6cf7/skytg24/it/cronaca/2026/12/16/omicidio-suicidio-cuneo/cuneo_omicidio_suicidio.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Uccide la moglie a casa e poi si suicida in auto nel Cuneese</h3>
+            <p class="teaser">L&#39;uomo era morto ieri un incidente stradale lungo la Fondovalle Tanaro a Novello, il corpo della donna è stato ritrovato stamattina nella sua abitazione. Secondo quanto emerso la donna è stata accoltellata</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;uomo era morto ieri un incidente stradale lungo la Fondovalle Tanaro a Novello, il corpo della donna è stato ritrovato stamattina nella sua abitazione. Secondo quanto emerso la donna è stata accoltellata</p><p>AGI: AGI - Ennesimo femminicidio in Italia. Un uomo di 50 anni ha ucciso a coltellate la moglie e quindi si è tolto la vita schiantandosi in auto contro un camion nei pressi di Novello , in provincia di Cuneo. L’uomo viveva con la famiglia a Dogliani ed è lì che la sorella della…</p><p>ANSA: Oggi la donna è stata trovata accoltellata a Dogliani, ieri l&#39;omicidio</p><p>ANSA: Originaria della Macedonia lavorava come dipendente della Fag Arti Grafiche nel Cuneese</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/16/uccide-la-moglie-a-casa-e-poi-si-suicida-in-auto-nel-cuneese_2c53b282-b2f7-478c-9997-4a618a3237e5.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/16/omicidio-suicidio-cuneo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-16/femminicidio-cuneo-omicidio-suicidio-40444630/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/16/uccide-la-moglie-a-casa-e-poi-si-suicida-in-auto-nel-cuneese_2c53b282-b2f7-478c-9997-4a618a3237e5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/16/uccide-la-moglie-e-si-suicida-la-donna-era-in-italia-dal-1998_3ccaf2fb-fd4d-4d57-aa9b-9ecc4e00702f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/dogliani-uccide-la-moglie-a-coltellate-e-si-schianta-contro-un-camion-e-omicidio-suicidio-45d9dcae-221e-413c-9334-102b1616ac61.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="5acdf6352c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/597fd27d5ca4db1e511f3149506145701a09aefa/skytg24/it/lifestyle/2026/04/27/spiagge-piu-belle-italia-guardian/arco_dellelefante_pantelleria_getty.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Pantelleria proclamata Capitale italiana del mare 2027</h3>
+            <p class="teaser">L&#39;ha annunciato questa mattina al ministro della protezione civile e delle politiche del mare Nello Musumeci. Oltre all&#39;isola a sud della Sicilia, nella cinquina finale c&#39;erano anche Livorno, Trieste, Porto San Giorgio e Loano</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;ha annunciato questa mattina al ministro della protezione civile e delle politiche del mare Nello Musumeci. Oltre all&#39;isola a sud della Sicilia, nella cinquina finale c&#39;erano anche Livorno, Trieste, Porto San Giorgio e Loano</p><p>RaiNews: L’isola siciliana conquista il prestigioso riconoscimento per la valorizzazione della cultura marittima. L’annuncio del ministro Musumeci. Entusiasmo della vicesindaca Adele Pineda per un risultato frutto del lavoro sinergico di tutto il territorio</p><p>RaiNews: L&#39;iniziativa nasce dalla volontà di valorizzare il rapporto delle comunità con il mare, stimolando progettualità, creatività e nuove opportunità di crescita e sviluppo dei territori</p><p>ANSA: All&#39;isola un milione di euro. Musumeci: &#34;Riscoprire la nostra identità marittima&#34;.</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/pantelleria-proclamata-capitale-italiana-del-mare-2027-ca55a0e8-17a4-494c-95c5-2730eb217207.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/16/pantelleria-capitale-italiana-mare-2027" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/pantelleria-proclamata-capitale-italiana-del-mare-2027-ca55a0e8-17a4-494c-95c5-2730eb217207.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/la-capitale-del-mare-2027-e-pantelleria-musumeci-il-mare-risorsa-straordinaria-5786e1fb-efc7-457e-954c-1a3ec1b187af.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/16/pantelleria-e-capitale-italiana-del-mare-2027_9088b7ea-d0f9-46b7-aecd-28d41d965b57.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-16/pantelleria-capitale-italiana-mare-40441781/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 305 · 1016 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-16-sera.html">16/12 sera</a><a href="../edizioni/2026-12-16-mattino.html">16/12 mattino</a><a href="../edizioni/2026-12-15-sera.html">15/12 sera</a><a href="../edizioni/2026-12-15-mattino.html">15/12 mattino</a><a href="../edizioni/2026-12-14-sera.html">14/12 sera</a><a href="../edizioni/2026-12-14-mattino.html">14/12 mattino</a><a href="../edizioni/2026-12-08-mattino.html">08/12 mattino</a><a href="../edizioni/2026-12-01-mattino.html">01/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
