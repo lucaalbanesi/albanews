@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-16",
  "generated_at": "2026-12-16T17:36:05.995992+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a6e51a4c3517c405c62be45ea69760a4cfee5cee/skytg24/it/politica/2026/09/12/strade-sicure-maggioranza-governo-lega/salvini_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Per me la diplomazia conta più dell'invio di armi\" e \"quello che mi preme è puntare, come dice il Santo Padre, sulla pace, quindi chiederemo come Lega di non mandare più armi almeno fino a che ci sarà questo governo in carica\". Queste le parole del vicepremier e ministro dei Trasporti Matteo Salvini a Mattino Cinque. E se gli alleati fossero contrari? \"Ne parleremo\". Mentre rispetto alla…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7021601ae5ffbe44237087f859b1e6e9969b13c8/skytg24/it/politica/video/2026/12/16/1147936_1797435000685_thumb_494.0000001_1797435523092.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ucraina, Salvini: ok sostegno ma basta invio di armi\nPolitica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -125,12 +123,12 @@
    ],
    "section": "politica",
    "score": 5.7211,
-   "headline": "Salvini spacca la maggioranza: «Chiederò di non inviare più armi all’Ucraina»",
-   "teaser": "Il leader della Lega alza di nuovo il tiro contro gli aiuti militari a Kiev, rendendo di nuovo plastica la divisione nella maggioranza",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, Salvini chiede lo stop all'invio di armi a Kiev",
+   "teaser": "Il leader della Lega annuncia che chiederà alla maggioranza di non mandare più armi all'Ucraina finché resterà in carica questo governo. Gli alleati ribadiscono il sostegno a Kiev.",
+   "body": "Il vicepremier e ministro dei Trasporti Matteo Salvini, intervenendo a Mattino Cinque, ha detto che la Lega chiederà di non inviare più armi all'Ucraina \"almeno fino a che ci sarà questo governo in carica\". Salvini sostiene che per lui la diplomazia pesi più degli aiuti militari e richiama l'appello alla pace del Papa.\n\nAlla domanda su cosa accadrà se gli alleati non saranno d'accordo, ha risposto che se ne discuterà, escludendo però rotture: nella maggioranza, ha spiegato, ci sono posizioni diverse ma la capacità di trovare una sintesi.\n\nLe reazioni nel centrodestra non si sono fatte attendere. Secondo AGI, La Russa e Ciriani hanno ribadito il sostegno a Kiev. ANSA riporta in parallelo l'avvertimento di Crosetto sui sabotaggi russi, dai quali l'Italia, a suo dire, non è immune.\n\nLe testate leggono la mossa in modo simile: Il Sole 24 Ore parla di una maggioranza divisa, la Repubblica scrive che Salvini vorrebbe togliere le armi anche dal programma della coalizione, e AGI nota che il tema agita sia il centrodestra sia il campo largo. Resta da vedere come la richiesta della Lega verrà affrontata dagli alleati.",
+   "why_it_matters": "Una frattura nella maggioranza sugli aiuti militari a Kiev può pesare sulla posizione italiana in Europa e nella NATO e sulla stabilità del governo.",
+   "talking_point": "Se la linea italiana sull'Ucraina diventasse meno prevedibile, quali effetti vedresti su rapporti con partner europei, commesse della difesa e percezione del rischio Paese?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a6e51a4c3517c405c62be45ea69760a4cfee5cee/skytg24/it/politica/2026/09/12/strade-sicure-maggioranza-governo-lega/salvini_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -156,8 +154,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5819e987b81d0f174d7e86170284de802314d8bb/skytg24/it/economia/video/2026/12/16/1147900_1797432255006_thumb_494.0000001_1797435228932.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dalla manovra 4,4 miliardi € per la difesa nel 2027\nEconomia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -170,8 +167,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/2/3686a7e96b129430ca43b0bc74c79acf.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Cambia la natura del contributo straordinario sulle banche previsto dalla Manovra dopo l'emendamento presentato dal governo e vengono disinnescati i rilievi di costituzionalità e della Bce derivanti da un aumento selettivo dell'Ires, pur mantenendo il gettito per le casse pubbliche. Secondo alcune stime di Equita peraltro questo potrebbe anche salire oltre i 5 miliardi, superando quanto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -184,8 +180,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2023/12/27/04d8b8d09a779dfcb510cf4c0ad8228c.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si dimezza, rispetto a quanto previsto originariamente la maxi deduzione per le nuove assunzioni di lavoratrici madri nel 2027. L'emendamento del governo alla manovra corregge il testo base della legge di bilancio che prevedeva per le lavoratrici madri un coefficiente di maggiorazione incrementato all'80% della deducibilità del costo del lavoro per le nuove assunzioni a tempo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -233,12 +228,12 @@
    ],
    "section": "economia",
    "score": 4.6877,
-   "headline": "Manovra: la Lega incassa Quota 64, salta l'incremento Ires per le banche",
-   "teaser": "La maggioranza sblocca due maxi-emendamenti. Si punta ad andare in Aula domenica",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra, il governo riscrive il prelievo sulle banche e altre misure",
+   "teaser": "Con i maxi-emendamenti salta l'aumento dell'Ires per banche e assicurazioni, sostituito da un contributo di natura diversa. Ridotta la deduzione per l'assunzione di madri; alla difesa 4,4 miliardi nel 2027.",
+   "body": "La maggioranza ha sbloccato due maxi-emendamenti alla legge di bilancio, con l'obiettivo di portare il testo in Aula domenica, secondo ANSA. Tra le modifiche, la Lega ottiene Quota 64.\n\nIl capitolo più rilevante riguarda banche e assicurazioni. Salta l'aumento selettivo dell'Ires inizialmente previsto, insieme alla stretta sulla deducibilità dell'Irap: il governo cambia la natura del contributo straordinario chiesto al settore. In questo modo, scrive ANSA, si superano i dubbi di costituzionalità e i rilievi della Bce, senza ridurre il gettito. Anzi, secondo le stime di Equita, l'incasso per lo Stato potrebbe superare i 5 miliardi. Il Sole 24 Ore conferma che i saldi della manovra non cambiano.\n\nUn altro emendamento del governo ridimensiona la maxi-deduzione per le nuove assunzioni di lavoratrici madri nel 2027: la maggiorazione del costo del lavoro deducibile passa dal 180% al 140%, con un risparmio di 279,6 milioni.\n\nSul fronte della spesa, Sky TG24 riporta che la manovra destina alla difesa 4,4 miliardi di euro nel 2027. La Repubblica segnala inoltre un contributo all'Automobile Club d'Italia inserito con un emendamento.\n\nI prossimi passaggi sono il voto sugli emendamenti e l'approdo in Aula.",
+   "why_it_matters": "Il nuovo prelievo su banche e assicurazioni incide sui conti del settore finanziario, mentre i ritocchi a incentivi e spesa per la difesa ridisegnano le priorità di bilancio per il 2027.",
+   "talking_point": "Il contributo straordinario sulle banche potrebbe superare i 5 miliardi: secondo te si tradurrà in condizioni più care per il credito a imprese e famiglie?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5819e987b81d0f174d7e86170284de802314d8bb/skytg24/it/economia/video/2026/12/16/1147900_1797432255006_thumb_494.0000001_1797435228932.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -263,8 +258,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2517564d7fc2ae6d7670b84179c218e8643e6cf7/skytg24/it/cronaca/2026/12/16/omicidio-suicidio-cuneo/cuneo_omicidio_suicidio.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Aveva ucciso la moglie con un coltello, prima di prendere l'auto per schiantarsi contro un camion. E' successo ieri in provincia di Cuneo, quando un 50enne era rimasto vittima di un incidente stradale lungo la Fondovalle Tanaro a Novello.\nAd accorgersi di quanto è accaduto, questa mattina, è stata la sorella della donna, residente a Dogliani (Cuneo). Le forze dell'ordine avevano cercato di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -293,8 +287,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/22/b7fe67853fd870ae1e17f3d24e7f071a.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Aveva ucciso la moglie, prima di prendere l'auto per schiantarsi contro un camion, un cinquantenne che ieri era rimasto vittima di un incidente stradale lungo la Fondovalle Tanaro a Novello, in provincia di Cuneo. Ad accorgersi di quanto è accaduto, questa mattina, è stata la sorella della donna, residente a Dogliani (Cuneo). Per tutta la giornata di ieri le forze dell'ordine avevano cercato di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -333,12 +326,12 @@
    ],
    "section": "cronaca",
    "score": 4.6483,
-   "headline": "Uccide la moglie a casa e poi si suicida in auto nel Cuneese",
-   "teaser": "L'uomo era morto ieri un incidente stradale lungo la Fondovalle Tanaro a Novello, il corpo della donna è stato ritrovato stamattina nella sua abitazione. Secondo quanto emerso la donna è stata accoltellata",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuneese, uccide la moglie e si schianta contro un camion",
+   "teaser": "Un cinquantenne di Dogliani ha ucciso la moglie a coltellate e poi è morto in quello che sembrava un incidente stradale a Novello. La procura di Cuneo indaga.",
+   "body": "Quello che in un primo momento era stato registrato come un incidente stradale si è rivelato un omicidio-suicidio. Un uomo di 50 anni, residente con la famiglia a Dogliani, in provincia di Cuneo, è morto ieri schiantandosi in auto contro un camion lungo la Fondovalle Tanaro, all'altezza di Novello.\n\nPer tutta la giornata le forze dell'ordine avevano cercato di contattare i familiari. Questa mattina la sorella della moglie, anche lei residente a Dogliani, ha trovato il corpo della donna nell'appartamento della coppia e ha dato l'allarme. La donna era stata uccisa a coltellate, secondo quanto ricostruito prima che l'uomo si mettesse alla guida.\n\nLa vittima, secondo ANSA, era originaria della Macedonia, viveva in Italia dal 1998 e lavorava come dipendente della Fag Arti Grafiche nel Cuneese.\n\nI carabinieri hanno svolto gli accertamenti nell'abitazione e sull'episodio indaga la procura di Cuneo, che dovrà ricostruire con precisione la dinamica dei fatti. AGI lo definisce l'ennesimo femminicidio in Italia.",
+   "why_it_matters": "Il caso si aggiunge ai femminicidi in Italia e riporta l'attenzione su prevenzione della violenza domestica e strumenti di protezione per le donne.",
+   "talking_point": "Le aziende possono avere un ruolo nella prevenzione della violenza domestica: esistono nella tua organizzazione canali di ascolto o supporto per chi è in difficoltà?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/2517564d7fc2ae6d7670b84179c218e8643e6cf7/skytg24/it/cronaca/2026/12/16/omicidio-suicidio-cuneo/cuneo_omicidio_suicidio.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -363,8 +356,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/597fd27d5ca4db1e511f3149506145701a09aefa/skytg24/it/lifestyle/2026/04/27/spiagge-piu-belle-italia-guardian/arco_dellelefante_pantelleria_getty.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pantelleria è la capitale del mare 2027: l'ha annunciato questa mattina il ministro della protezione civile e delle politiche del mare Nello Musumeci. Oltre all'isola a sud della Sicilia, nella cinquina finale c'erano anche Livorno, Trieste, Porto San Giorgio e Loano.\n\"Complimenti e congratulazioni a Pantelleria per essere stata proclamata Capitale italiana del mare 2027, una iniziativa che nasce…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -383,8 +375,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/16/1797419388488_gianniciucliff.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pantelleria è la Capitale italiana del mare 2027. Ad annunciarlo è il ministro per la Protezione civile e le Politiche del mare Nello Musumeci.\n\"Complimenti e congratulazioni a Pantelleria per essere stata proclamata Capitale italiana del mare 2027. Una iniziativa - dichiara Musumeci - che nasce dalla volontà di valorizzare il rapporto delle comunità con il mare, stimolando progettualità,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -403,8 +394,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/16/1797426238289__.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pantelleria succede a Ravenna come Capitale italiana del mare nel 2027. Il comune costiero quest'anno era in corsa con altri quattro finalisti: Livorno, Trieste, Porto San Giorgio e Loano. Come contributo statale per la sua vittoria all'isola siciliana sarà assegnato un milione di euro per rilanciare cultura marittima, economia blu e biodiversità.\nIl ministro Musumeci ha promesso che farà visita…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -438,12 +428,12 @@
    ],
    "section": "cronaca",
    "score": 4.6483,
-   "headline": "Pantelleria proclamata Capitale italiana del mare 2027",
-   "teaser": "L'ha annunciato questa mattina al ministro della protezione civile e delle politiche del mare Nello Musumeci. Oltre all'isola a sud della Sicilia, nella cinquina finale c'erano anche Livorno, Trieste, Porto San Giorgio e Loano",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Pantelleria sarà la Capitale italiana del mare 2027",
+   "teaser": "L'isola siciliana ha battuto Livorno, Trieste, Porto San Giorgio e Loano e riceverà un milione di euro. Prende il testimone da Ravenna.",
+   "body": "Pantelleria è stata proclamata Capitale italiana del mare 2027. L'annuncio è arrivato questa mattina dal ministro per la Protezione civile e le Politiche del mare, Nello Musumeci.\n\nL'isola a sud della Sicilia era nella cinquina finale con Livorno, Trieste, Porto San Giorgio e Loano, e succede a Ravenna. Come contributo statale riceverà un milione di euro, destinato a rilanciare cultura marittima, economia blu e biodiversità.\n\nMusumeci ha spiegato che l'iniziativa punta a valorizzare il legame tra le comunità e il mare, stimolando progetti, creatività e nuove occasioni di crescita per i territori, e ha invitato a \"riscoprire la nostra identità marittima\". Il ministro ha anche promesso una visita sull'isola.\n\nDa Pantelleria, la vicesindaca Adele Pineda ha accolto il risultato con entusiasmo, attribuendolo al lavoro comune di tutto il territorio, riferisce RaiNews. AGI collega il riconoscimento a turismo, cultura e sviluppo sostenibile.",
+   "why_it_matters": "Il titolo porta fondi e visibilità a un'isola minore, con possibili ricadute su turismo ed economia del mare.",
+   "talking_point": "L'economia blu vale sempre di più per l'Italia: la tua azienda ha legami con logistica, turismo o energia legati al mare?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/597fd27d5ca4db1e511f3149506145701a09aefa/skytg24/it/lifestyle/2026/04/27/spiagge-piu-belle-italia-guardian/arco_dellelefante_pantelleria_getty.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -473,8 +463,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/11/06/1793975289345_Cattura.PNG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Delle due offerte analizzate per la cessione dei complessi aziendali Acciaierie d'Italia e Ilva in amministrazione straordinaria, i commissari ritengono preferibile quella del gruppo Arvedi. Proposta ritenuta migliore rispetto a quella di Jindal.\nIl piano svelato al Question Time alla Camera\nIl ministro delle Imprese e del Made in Italy Adolfo Urso ha svelato, rispondendo al Question Time alla…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -503,8 +492,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/29/eb9a072e8687e8e28107bdf743125547.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il ministro delle Imprese e del Made in Italy Adolfo Urso ha svelato alla Camera alcuni aspetti della proposta di Arvedi nel dettaglio. \"La proposta - ha spiegato - prevede investimenti per 2,8 miliardi di euro nella realizzazione della nuova acciaieria elettrica, basata sulla tecnologia Esp e della relativa centrale termoelettrica.\nA regime nel 2032 a Taranto si produrrebbero circa 3 milioni di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -537,12 +525,12 @@
    ],
    "section": "economia",
    "score": 4.6388,
-   "headline": "Ex Ilva, l'annuncio di Urso: \"I commissari hanno scelto Arvedi, trattativa in esclusiva\"",
-   "teaser": "AGI - I commissari straordinari di Acciaierie d'Italia e Ilva hanno ritenuto preferibile l'offerta del gruppo Arvedi rispetto a quella di Jindal e hanno chiesto di avviare una trattativa in esclusiva . Lo ha annunciato il ministro delle Imprese, Adolfo Urso , al question time alla Camera. I commissari straordinari hanno giudicato preferibile l'offerta del gruppo Arvedi rispetto a quella di Jindal per Acciaierie d'Italia e Ilva, e hanno trasmesso al ministero e ai comitati di sorveglianza la richiesta di avviare una trattativa in esclusiva. Ex Ilva, da Arvedi 2,8 miliardi per acciaieria elettrica a Taranto Il ministero condivide la scelta \"per la solidità del progetto industriale, la valorizzazione economica del complesso aziendale e l'affidabilità del proponente\". La proposta prevede investimenti per circa 2,8 miliardi di euro in una nuova acciaieria elettrica a Taranto , con linea di colata e laminazione in continuo basata sulla tecnologia Esp e una centrale termoelettrica. A regime, nel 2032, lo stabilimento produrrebbe circa 3 milioni di tonnellate di acciaio l'anno , con la possibilità di raddoppiare la capacità con un secondo forno elettrico, e ricadute occupazionali stimate in oltre 5.000 addetti. La richiesta di esclusiva è ora all'esame dei comitati di sorveglianza delle due procedure, dopodiché partirà il negoziato per \"superare le problematiche ancora non pienamente definite e addivenire ad una celere intesa sulle condizioni di cessione\". Ex Ilva, \"Tutti gli stabilimenti sono una priorità del governo\" Nella procedura di cessione dei complessi aziendali di Acciaierie d'Italia e Ilva in amministrazione controllata tutti gli stabilimenti, compresi quelli di Genova Cornigliano e Novi Ligure, sono \"una priorità del governo\", ha sottolineato Urso. Nella fase di transizione, ha spiegato, il gruppo Arvedi prevede di mantenere operative le linee di finitura di Genova e Novi Ligure acquistando sul mercato europeo coils laminati a caldo. Urso ha ricordato anche le misure del decreto appena convertito in legge per garantire la continuità degli impianti: 83 milioni per il sostegno al reddito dei lavoratori dell'indotto e 45 milioni per integrare la cassa integrazione straordinaria dei dipendenti di Acciaierie d'Italia. Domani a Palazzo Chigi è previsto l'incontro con i sindacati, che servirà a fare il punto sul piano, sulle misure del ministero del Lavoro e sulle iniziative di rilancio delle aree interessate. Urso: \"Produzione di acciaio in aumento, +2,4% sul 2025\" \" La produzione di acciaio in Italia è in aumento . Lo dicono i dati ufficiali anche di Federacciai. Nei primi 9 mesi del 2026 la produzione italiana di acciaio ha raggiunto 15,9 milioni di tonnellate , con un incremento rispetto allo scorso anno del 2,4%. Crescita tanto più significativa se si aggiunge a quella gia' registrata lo scorso anno del 3,5%: è cresciuta lo scorso anno, 3,5%, cresce anche quest'anno\", ha detto ancora Urso. \"La stessa Federacciai, il nuovo presidente, ci segnala che sono buone le aspettative anche per il prossimo anno \", ha proseguito Urso. \"Sappiamo - ha aggiunto il ministro - che rimane un deficit commerciale, nel senso che noi importiamo più di quanto produciamo e che quindi c'è ancora possibilità di crescita. Per questo siamo impegnati, lo siamo sin dall'inizio della legislatura e questi dati lo dimostrano\". Esponendo poi le misure specifiche, Urso ha poi detto che \"sul fronte del costo dell'energia, la misura dell'Energy Release ha trovato piena attuazione, coinvolgendo oltre 3000 imprese energivore. Ulteriori interventi sono stati previsti nel decreto-legge 21 per il contenimento dei prezzi all'ingrosso dell'energia elettrica e lo sviluppo dei contratti di approvvigionamento a lungo termine da fonti rinnovabili con effetti attesi gia' nel prossimo anno\". Inoltre, ha specificato Urso, \"la manovra di bilancio, in corso di approvazione, prevede specifiche misure di riduzione dei costi dell'energia dalle imprese energivore del 2028. E pensiamo che possa continuare ad aumentare la produzione di acciaio, peraltro ormai integralmente green, grazie agli accordi sottoscritti, accordi di programma nel 2025 per Terni e Piombino, finalizzati alle riconversioni e all'efficientamento produttivo, e anche grazie al piano previsto di reindustrializzazione, di salvaguardia occupazionale per quanto riguarda gli stabilimenti ex Ilva\".",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ex Ilva, trattativa in esclusiva con Arvedi: piano da 2,8 miliardi",
+   "teaser": "I commissari preferiscono l'offerta del gruppo di Cremona a quella di Jindal. Urso illustra un piano con acciaieria elettrica a Taranto e oltre 5 mila occupati.",
+   "body": "I commissari straordinari di Acciaierie d'Italia e Ilva hanno giudicato preferibile l'offerta del gruppo siderurgico Arvedi rispetto a quella di Jindal e hanno chiesto di aprire una trattativa in esclusiva. Lo ha annunciato il ministro delle Imprese e del Made in Italy Adolfo Urso durante il question time alla Camera. La richiesta è stata trasmessa al ministero e ai comitati di sorveglianza.\n\nUrso ha definito il progetto solido e ha detto che il ministero ne condivide il valore. Il piano prevede 2,8 miliardi di euro di investimenti per costruire a Taranto una nuova acciaieria elettrica basata sulla tecnologia Esp, con la relativa centrale termoelettrica. Il pieno regime è indicato per il 2032. L'occupazione prevista supera le 5 mila persone.\n\nLa proposta include anche il mantenimento delle linee di finitura di Genova e Novi Ligure, che si rifornirebbero sul mercato europeo.\n\nOra si apre il negoziato in esclusiva, confermato anche da Il Sole 24 Ore, per la cessione degli asset dell'ex Ilva.",
+   "why_it_matters": "Il futuro del principale polo siderurgico italiano incide su migliaia di posti di lavoro, sulla filiera dell'acciaio e sulla transizione verso una produzione elettrica.",
+   "talking_point": "Un'ex Ilva in mano a un gruppo italiano con forno elettrico cambia le prospettive per l'acciaio nazionale: quali effetti vedi su prezzi e forniture per l'industria?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/11/06/1793975289345_Cattura.PNG",
    "image_credit": "RaiNews",
    "reader_outlet": "RaiNews",
@@ -616,5 +604,6 @@
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)"
- }
+ },
+ "written_at": "2026-12-16T17:37:36.774804+00:00"
 }
