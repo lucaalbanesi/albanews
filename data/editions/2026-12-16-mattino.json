@@ -1,0 +1,1956 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T05:35:51.652802+00:00",
+ "local_time": "06:35",
+ "top": [
+  "dc8d5a4457",
+  "c2d6b08d3f",
+  "87fb34e56e",
+  "2792a18c8d",
+  "28b7da03bf"
+ ],
+ "sections": {
+  "economia": [
+   "dce05bf60b",
+   "9a3040b626"
+  ],
+  "esteri": [
+   "2cd64059b6",
+   "9d4276540c",
+   "9537924a00"
+  ],
+  "cronaca": [
+   "8760fce53b"
+  ],
+  "scienza": [
+   "bed14656ab"
+  ],
+  "tecnologia": [
+   "1e8dc6b0b2"
+  ],
+  "cultura": [
+   "4d68f21b24"
+  ],
+  "sport": [
+   "56586f6f08"
+  ]
+ },
+ "stories": [
+  {
+   "id": "2792a18c8d",
+   "articles": [
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra, saltano i tagli alla scuola. Un miliardo per la sanità, cambia il prelievo alle banche",
+     "summary": "Il governo presenta il pacchetto di modifiche: la card per le spese mediche degli anziani diventa un bonus una tantum. Aumentano la ritenuta sulle fatture tra imprese e il bollo sui conti correnti delle società",
+     "url": "https://www.repubblica.it/economia/2026/12/15/news/manovra_tagli_scuola_banche_sanita-425798505/",
+     "published": "2026-12-15T21:12:46+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La manovra cambia: restyling card anziani, stop tagli scuola e fondi a Cpr",
+     "summary": "Salgono le rivalutazioni delle pensioni. Restano i nodi idroelettrico ed exit tax",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html",
+     "published": "2026-12-15T20:47:50+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/15/359987b12725b3bf970520bc836ee220.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La manovra cambia forma sul filo delle ultime mediazioni. Governo e maggioranza lavorano di cesello, stretti tra l'aritmetica dei conti e gli equilibri di coalizione. Quota 64 conquista un posto nella legge di bilancio, cambia il prelievo su banche e assicurazioni, la carta anziani diventa un bonus una tantum in pensione e arrivano nuovi fondi per i Cpr. Ecco le novità portate dagli emendamenti…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Emendamento governo, card anziani una tantum con la pensione, fondi residui a sanità",
+     "summary": "In manovra contributo da 300 euro a domanda, recupero delle somme non spese",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-card-anziani-una-tantum-con-la-pensione-fondi-residui_eb248c37-007d-45c9-a309-e63240a337c8.html",
+     "published": "2026-12-15T19:36:38+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2023/12/27/7051c1d1329f2b2b27636563ad2fed79.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La carta da 300 euro per gli anziani\ndiventa un \"contributo di pari importo una tantum riconosciuto a\ndomanda, accreditato sulla pensione\". E' quanto prevede un\nemendamento del governo alla manovra che sarà depositato a\nbreve. Il bonus, si legge nella relazione tecnica, sarà\n\"utilizzabile per spese sanitarie tracciate nel sistema tessera\nsanitaria e soggetto a recupero per la parte non…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Manovra, il governo riscrive i pacchetti banche, pensioni, imprese e sanità: le novità degli emendamenti",
+     "summary": "Nel nuovo pacchetto di correttivi dell’Esecutivo depositato in commissione Bilancio ci sono anche gli stralci dei tagli alla scuola e dell’addizionale Ires su banche e assicurazioni",
+     "url": "https://www.ilsole24ore.com/art/manovra-le-imprese-arrivano-proroga-dell-iperammortamento-e-bonus-aggregazioni-AJn4JCnC",
+     "published": "2026-12-15T18:36:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/Imagoeconomica_1190160-U88223306138RLn-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Manovra, meno fondi alla carta sanitaria per gli anziani. Per il bonus giovani arriva lo sconto al 30%",
+     "summary": "La carta anziani sarà rimodulata per destinare più fondi alla sanità. Mentre per i giovani si fa verso una riformulazione della flat tax dell’1% per sostituirla con una detassazione del...",
+     "url": "https://www.ilsole24ore.com/art/manovra-meno-fondi-carta-sanitaria-gli-anziani-il-bonus-giovani-arriva-sconto-30percento-AJszuwmC",
+     "published": "2026-12-15T14:39:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/LP_22930100-U56765663248dGJ-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, in pensione a 64 anni con tetto all'assegno",
+     "summary": "In pensione a 64 anni d'età, con 39 anni di contributi, 38 per le donne. E' questa la proposta che la maggioranza vuole inserire nella manovra. Ma l'anticipo ha un prezzo: tetto all'assegno, calcolato inoltre solo sui contributi versati, e costo per lo Stato di due miliardi e mezzo in tre anni. Si cercano intanto nuovi fondi per la Sanità. Definito il condono",
+     "url": "https://tg24.sky.it/economia/video/2026/12/15/manovra-in-pensione-a-64-anni-con-tetto-allassegno-1147665",
+     "published": "2026-12-16T05:35:54.022812+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In pensione a 64 anni d'età, con 39 anni di contributi, 38 per le donne. E' questa la proposta che la maggioranza vuole inserire nella manovra. Ma l'anticipo ha un prezzo: tetto all'assegno, calcolato inoltre solo sui contributi versati, e costo per lo Stato di due miliardi e mezzo in tre anni. Si cercano intanto nuovi fondi per la Sanità. Definito il condono"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, su pensioni verso Quota 64",
+     "summary": "Oggi a Sky TG24 Economia, le ultime limature alla manovra, a pochi giorni dall’approdo in Aula, con la proposta della maggioranza sulle pensioni e la flessibilità in uscita a 64 anni di età e 39 di contributi, 38 per le donne. L’assegno verrebbe ricalcolato solo su quanto versato. Ospiti Raffaele Nevi, portavoce di Forza Italia, Pierfrancesco Majorino del Partito Democratico e Sarah Varetto, EVP Sky Italia ed editorialista. Conduce Giorgio Rizza",
+     "url": "https://tg24.sky.it/economia/video/2026/12/15/manovra-su-pensioni-verso-quota-64-1147759",
+     "published": "2026-12-16T05:35:54.021458+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f40af06a0068b6ce5b935ba56d7268d38d2123b4/skytg24/it/economia/video/2026/12/15/1147759_1797360883275_thumb_494.0000001_1797361404950.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Tutte le novità del maxi emendamento alla manovra: banche, pensioni e sanità",
+     "summary": "AGI – Il governo riscrive, tramite un maxi emendamento , una parte significativa della legge di bilancio , i correttivi riguardano: pensioni, previdenza, banche, iperammortamento per le aziende, sanità e scuola . Viene modificata la modalità del prelievo a carico di banche e assicurazioni. Cambia anche il contributo per le spese sanitarie degli over 75 : la card da 300 euro si trasforma in una tantum a richiesta all'interno della pensione. Arriva l'annunciato stop ai 7.000 tagli all'organico della scuola tra docenti e personale Ata, richiesto nei mesi scorsi dai sindacati. Ci sono anche nuove assunzioni al Ministero della Giustizia , fondi per realizzare i Cpr di Bologna e Castel Volturno , aumentano di 293 milioni di euro nel prossimo triennio le risorse destinate al trasporto pubblico locale . Nell'elenco delle proposte di modifica figurano anche nuovi sgravi fiscali legati allo svolgimento dell' America's Cup a Napoli . Il dettaglio delle misure: quota 64 Arriva l' anticipo pensionistico con Quota 64 , riguarderà circa 40mila lavoratori che potrebbero aderire alla nuova finestra di uscita. La misura - sostenuta dalla Lega - consentirà di lasciare il lavoro con un anticipo massimo medio di circa due anni e mezzo , con punte di tre anni. Potranno accedervi i lavoratori che entro il 31 dicembre 2026 avranno maturato almeno 64 anni di età e 39 di contributi per gli uomini e 38 per le donne . Gli oneri complessivi, compresi quelli per l'anticipo del Tfr , sono stimati in 695 milioni nel 2027, 1,064 miliardi nel 2028 e 532,3 milioni nel 2029 , per un totale di quasi 2,3 miliardi nel triennio . Come cambia la rivalutazione delle pensioni Ancora in tema di previdenza . Salgono leggermente le percentuali di indicizzazione ai prezzi per le pensioni di importo complessivo compreso tra 4 volte e 5 volte il trattamento minimo INPS e tra 5 e 6 volte il medesimo trattamento aumentando le percentuali rispettivamente da 85% a 90% e da 53% a 60% . Capitolo banche. L'aumento dell' addizionale Ires (di tre punti) su banche e intermediari finanziari ma recupera il gettito con una stretta sulle deduzioni che prevede una quota di indeducibilità del 23% , con una franchigia sulla maggiore base imponibile pari a 730mila euro . Le banche e gli intermediari finanziari non potranno più dedurre immediatamente dal reddito sul quale pagano l'Ires il 23% delle spese amministrative e degli ammortamenti eccedenti la franchigia di 730mila euro. La deduzione dovrà essere ripartita in sette quote annuali di pari importo a partire dall'esercizio successivo. Quali sono le novità fiscali per le assunzioni e la sanità Fisco e lavoro. Si dimezza la maggiorazione della deducibilità del costo del lavoro prevista dalla manovra per le nuove assunzioni a tempo indeterminato di lavoratrici madri nel 2027 . Il maxi emendamento del governo riduce dall' 80% al 40% la maggiorazione prevista dal testo originario, allineandola a quella riconosciuta per le assunzioni degli under 36 . Arrivano ulteriori 510 milioni di euro per ciascuno degli anni 2027 e 2028 e 260 milioni annui a decorrere dal 2029 per la sanità . Tra le misure anche un aumento di 10 milioni di euro annui , a partire dal 2027, delle risorse aggiuntive destinate all'attuazione della legge sulle cure palliative , che passano da 20 a 30 milioni. Come funziona il contributo sanitario di 300 euro per gli over 75 La card del valore di 300 euro per le prestazioni sanitarie degli over 75 si trasforma in un contributo di pari importo una tantum riconosciuto a domanda, accreditato sulla pensione. Il contributo sarà utilizzabile per spese tracciate nel Sistema tessera sanitaria e soggetto a recupero per la parte non utilizzata entro il 31 dicembre 2027 . Qualora, sulla base delle domande pervenute entro il termine del 31 maggio 2027 , venga rilevato il mancato raggiungimento del limite di spesa di 1,6 mld per il prossimo anno, le somme residue saranno versate nel 2027 all'entrata del bilancio dello Stato per la successiva riassegnazione ad incremento del livello del finanziamento del fabbisogno sanitario nazionale standard. Confermata la marcia indietro sui tagli agli organici della scuola , l'emendamento dell'esecutivo cancella l'ulteriore riduzione di 4.925 posti di personale docente e di 2.049 unità di personale Ata prevista a decorrere dall'anno scolastico 2027-2028. Complessivamente vengono salvaguardati 6.974 posti . La cancellazione della misura comporta maggiori oneri per 83,9 milioni di euro nel 2027 e 251,7 milioni annui a decorrere dal 2028. Quali contributi sono previsti per le scuole paritarie e le imprese Il contributo fino a 1.500 euro per ciascuno studente che frequenta una scuola paritaria secondaria di primo grado o il primo biennio di una scuola paritaria di secondo grado - prorogato per il 2027 dalla manovra - verrà riconosciuto anche per gli anni 2028 e 2029 alle famiglie con un ISEE non superiore a euro 30.000 . Viene inoltre prorogato di nove mesi l' iperammortamento sugli investimenti delle imprese in beni strumentali nuovi. Nel dettaglio, la misura sposta dal 30 settembre 2028 al 30 giugno 2029 il termine per beneficiare dell'agevolazione. Come cambiano gli obblighi sul Tfr e l'imposta di bollo sui conti correnti Si amplia la platea delle imprese obbligate a versare il Tfr dei dipendenti al Fondo di tesoreria dell'Inps . L'emendamento anticipa dal 2032 al 2029 l'estensione dell'obbligo alle aziende con almeno 40 dipendenti e introduce, a partire dal 2032, un ulteriore abbassamento della soglia a 30 addetti . La disposizione è diretta a \"completare il processo di ampliamento della base assicurativa\" del Fondo già avviato con la precedente legge di bilancio. Viene più che raddoppiata l' imposta di bollo sui conti correnti delle società . Passa dagli attuali 118 a 250 euro annui . La misura riguarda gli estratti conto relativi ai conti correnti bancari e postali e i rendiconti dei libretti di risparmio intestati a soggetti diversi dalle persone fisiche, emessi a decorrere dal primo gennaio 2027 . Sono interessati circa 3,9 milioni di rapporti , per un maggior gettito stimato in 514,8 milioni di euro all'anno . Quanto aumenta la ritenuta d'acconto sulle fatture elettroniche Sale fino al 3% la ritenuta d'acconto sui pagamenti delle fatture elettroniche tra imprese . L'aliquota sarà dell' 1% nel 2028 , del 2% nel 2029 , del 2,5% nel 2030 e nel 2031 e del 3% a decorrere dal 2032 . Rispetto al testo originario della legge di bilancio, la modifica determina maggiori entrate per 734,5 milioni di euro sia nel 2030 sia nel 2031 e per 1,469 miliardi annui a decorrere dal 2032. Sul comparto sicurezza, si prevede lo stanziamento di altri 69,36 milioni di euro nel triennio 2027-2029 per la realizzazione dei Centri di permanenza per i rimpatri di Bologna e Castel Volturno . Secondo la relazione tecnica, 41,36 milioni sono destinati a coprire il fabbisogno residuo per la realizzazione del Cpr di Castel Volturno , il cui costo complessivo è stimato in 56,74 milioni . Altri 28 milioni serviranno per una prima fase di realizzazione del Cpr di Bologna . Quante assunzioni sono previste al ministero della Giustizia Arrivano anche 1.250 assunzioni a tempo indeterminato al ministero della Giustizia . Viene autorizzato il reclutamento da febbraio del 2027 di nuovi funzionari dell'amministrazione giudiziaria attraverso lo scorrimento delle graduatorie dei concorsi pubblici vigenti , in aggiunta alle ordinarie facoltà assunzionali. È prevista inoltre, a partire da dicembre 2027 , la trasformazione da part time a tempo pieno dei contratti di 390 assistenti . Ieri nella tarda serata era stato depositato il testo dell' emendamento dei relatori in materia di riapertura delle pratiche pendenti dei condoni edilizi . È stato stralciato il comma che prevedeva che le norme sulla definizione dei procedimenti straordinari in sanatoria costituissero livelli essenziali di prestazione. Rimane invece la disposizione che chiede \"l'acquisizione di pareri da parte di amministrazioni preposte alla tutela di vincoli imposti anche successivamente alla realizzazione dell'intervento, purché non decaduti\". Come funziona la procedura straordinaria per i condoni edilizi L'emendamento istituisce una procedura straordinaria per chiudere le pratiche di condono edilizio ancora pendenti relative alle leggi del 1985, 1994 e 2003 , la domanda andrà presentata entro il 31 dicembre 2027 , corredata da un contributo straordinario rivalutato. I Comuni dovranno definire i procedimenti in 12 o 24 mesi , a seconda della necessità di verifiche sismiche o pareri sui vincoli, con silenzio-assenso salve cause ostative come inedificabilità assoluta, omessi pagamenti o assenza di elementi essenziali. La relazione illustrativa stima oltre 4,2 di domande rimaste inevase , che potrebbero portare un gettito potenziale di 8,6 miliardi qualora tutti aderissero alla procedura. L'incasso potenziale verrà devoluto per metà allo Stato e per la restante metà, \"tenuto conto dei compiti amministrativi svolti\", ai Comuni competenti alla definizione dell'istanza di sanatoria. Quali nuove norme sono attese su idroelettrico e difesa Per domani è atteso il deposito un nuovo pacchetto di testi dell'esecutivo in materia di norme sull'idroelettrico e sulla Nec difesa , dopo l'interlocuzione con la Commissione Ue .",
+     "url": "https://www.agi.it/economia/news/2026-12-15/manovra-maxi-emendamento-governo-40436184/",
+     "published": "2026-12-15T22:33:53+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2016/10/18/192917459-6afa9271-181d-4cb6-a62f-5a77d88835ad.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 5.75,
+   "headline": "Manovra, il governo riscrive i pacchetti banche, pensioni, imprese e sanità: le novità degli emendamenti",
+   "teaser": "Nel nuovo pacchetto di correttivi dell’Esecutivo depositato in commissione Bilancio ci sono anche gli stralci dei tagli alla scuola e dell’addizionale Ires su banche e assicurazioni",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ddf4e916be3c2f8945bed1ba067fc216ab3debd1/skytg24/it/economia/video/2026/12/15/1147665_1797338820934_thumb_494.0000001_1797344279626.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "la Repubblica",
+    "ANSA",
+    "Il Sole 24 Ore",
+    "Sky TG24",
+    "AGI"
+   ]
+  },
+  {
+   "id": "dce05bf60b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Confetra, la congestione del traffico costa all'Italia 2,83 mld l'anno",
+     "summary": "La congestione del traffico - spiega una nota - brucia ogni anno 132,2 milioni di ore lavorative dei veicoli commerciali leggeri, generando un costo economico per il Paese pari a 2,83 miliardi di euro (dati Osservatorio Freight Insights 2025)",
+     "url": "https://tg24.sky.it/economia/2026/12/15/confetra-manifesto-contro-congestione-traffico",
+     "published": "2026-12-16T05:35:54.022535+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bc1b1a38ac6d47dc5a4d7ba389c9a5b85a745f8a/skytg24/it/economia/2026/12/15/confetra-manifesto-contro-congestione-traffico/WhatsApp_Image_2026-12-15_at_15.55.36.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Da Confetra e dalle federazioni aderenti dell'ultimo miglio un piano in otto punti: tavoli permanenti con i Comuni, regole nazionali uniformi per le ZTL, più aree di carico e scarico nonché maggiore diffusione e utilizzo delle pack station. La congestione del traffico - spiega una nota - brucia ogni anno 132,2 milioni di ore lavorative dei veicoli commerciali leggeri, generando un costo economico…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Confetra, la congestione del traffico costa all'Italia 2,83 miliardi l'anno",
+     "summary": "Manifesto in 8 punti per efficientare le consegne in città",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/confetra-la-congestione-del-traffico-costa-allitalia-283-miliardi-lanno_7547f5a1-10ba-42cd-afbe-d348f55301c9.html",
+     "published": "2026-12-15T14:52:31+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/1/15/1c787a6b111164016a323cfd46ffb2ca.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Da Confetra e dalle federazioni\naderenti dell'ultimo miglio un piano in otto punti: tavoli\npermanenti con i Comuni, regole nazionali uniformi per le ZTL,\npiù aree di carico e scarico nonché maggiore diffusione e\nutilizzo delle pack station.\n                                    \nLa congestione del traffico - sèiega una nota - brucia ogni\nanno 132,2 milioni di ore lavorative dei veicoli…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.35,
+   "headline": "Confetra, la congestione del traffico costa all'Italia 2,83 mld l'anno",
+   "teaser": "La congestione del traffico - spiega una nota - brucia ogni anno 132,2 milioni di ore lavorative dei veicoli commerciali leggeri, generando un costo economico per il Paese pari a 2,83 miliardi di euro (dati Osservatorio Freight Insights 2025)",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/bc1b1a38ac6d47dc5a4d7ba389c9a5b85a745f8a/skytg24/it/economia/2026/12/15/confetra-manifesto-contro-congestione-traffico/WhatsApp_Image_2026-12-15_at_15.55.36.jpeg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "9a3040b626",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Quota 64, c’è l’accordo: in Manovra con emendamento del governo. Come funziona",
+     "summary": "Secondo quanto si apprende da fonti di governo, Quota 64 sarà introdotta direttamente in Manovra e non con un provvedimento successivo come previsto in un primo tempo. Ma la capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, a margine dei lavori sulla Manovra, ha sottolineato: \"Noi non abbiamo contezza di quello che farà il governo su Quota 64. Personalmente credo che sia una questione che vada comunque molto approfondita. Secondo me obiettivamente la soluzione migliore era quella che era stata immaginata dal governo all'inizio, cioè fare un provvedimento a gennaio-febbraio. Le cose fatte di fretta tendenzialmente non mi piacciono\", ha aggiunto.",
+     "url": "https://tg24.sky.it/economia/2026/12/15/pensioni-quota-64-manovra-2027",
+     "published": "2026-12-16T05:35:54.022334+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSecondo quanto si apprende da fonti di governo, Quota 64 sarà introdotta direttamente in Manovra e non con un provvedimento successivo come previsto in un primo tempo. Ma la capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, a margine dei lavori sulla Manovra, ha sottolineato: \"Noi non abbiamo contezza di quello che farà il governo su Quota 64. Personalmente…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Emendamento governo, prorogato iperammortamento, per investimenti fino a giugno 2029",
+     "summary": "Modifica depositata alla legge di bilancio alla Camera",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-prorogato-iperammortamento-per-investimenti-fino-a-giugno-2029_144443cd-d8e8-47d6-a3ff-5f83a4981695.html",
+     "published": "2026-12-15T19:37:23+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/7/14/95d3622c631fce529d41bd1db74c0871.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Viene prorogato di nove mesi, fino al\ngiugno 2029, l'iperammortamento. Un emendamento del governo alla\nmanovra depositato in commissione Bilancio alla Camera estende\nil termine della maggiorazione fiscale del costo deducibile per\nle imprese che investono in beni strumentali nuovi interconnessi\ne impianti per l'autoproduzione di energia rinnovabile. Il\ntermine per gli investimenti viene spostato…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.35,
+   "headline": "Quota 64, c’è l’accordo: in Manovra con emendamento del governo. Come funziona",
+   "teaser": "Secondo quanto si apprende da fonti di governo, Quota 64 sarà introdotta direttamente in Manovra e non con un provvedimento successivo come previsto in un primo tempo. Ma la capogruppo di FdI in commissione Bilancio della Camera, Ylenja Lucaselli, a margine dei lavori sulla Manovra, ha sottolineato: \"Noi non abbiamo contezza di quello che farà il governo su Quota 64. Personalmente credo che sia una questione che vada comunque molto approfondita. Secondo me obiettivamente la soluzione migliore era quella che era stata immaginata dal governo all'inizio, cioè fare un provvedimento a gennaio-febbraio. Le cose fatte di fretta tendenzialmente non mi piacciono\", ha aggiunto.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "dc8d5a4457",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "G20, Meloni: se Mosca vuole pace smetta di bombardare civili",
+     "summary": "\"Se la Russia vuole la pace lo deve dimostrare, smettendo di bombardare i civili e sedendosi al tavolo\", ha detto la presidente del Consiglio Giorgia Meloni in un punto stampa a margine del G20 di Miami",
+     "url": "https://tg24.sky.it/politica/video/2026/12/15/g20-meloni-ucraina-1147749",
+     "published": "2026-12-16T05:35:54.021684+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c0f6c9298d4847cc6ca266b39ac6557485018042/skytg24/it/politica/video/2026/12/15/1147749_1797356893747_thumb_494.0000001_1797357158248.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Se la Russia vuole la pace lo deve dimostrare, smettendo di bombardare i civili e sedendosi al tavolo\", ha detto la presidente del Consiglio Giorgia Meloni in un punto stampa a margine del G20 di Miami"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "G20, Meloni: \"Se la Russia vuole la pace lo può dimostrare smettendo di bombardare i civili\"",
+     "summary": "La premier replica a Trump su Putin (\"non sta ballando\"), avrebbe invitato Zelensky e auspica cessate il fuoco duraturo. Assicura intesa con Salvini su Kiev, insiste per presentare il decreto. Sull'IA apre a una moratoria: mai superare l'essere umano",
+     "url": "https://www.rainews.it/video/2026/12/g20-meloni-se-la-russia-vuole-la-pace-lo-puo-dimostrare-smettendo-di-bombardare-i-civili-c58a66df-f1bc-47ba-80f1-b8c5f25abbc8.html",
+     "published": "2026-12-15T19:10:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "g20",
+      "Vertice",
+      "Mosca",
+      "Miami",
+      "Russia",
+      "Ucraina",
+      "Kiev",
+      "Matteo Salvini",
+      "Donald Trump",
+      "Giorgia Meloni",
+      "Vladimir Putin",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797361830781_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "“È vero che il tango si balla in due, ma attualmente quello che non sta ballando è Vladimir Putin”. A chiusura del G20 di Miami, Giorgia Meloni risponde così alle parole di Donald Trump, in un clima cordiale con il presidente statunitense. La geopolitica irrompe in un vertice pensato per l'economia. Al centro c'è l'Ucraina.\nPer cercare un dialogo, la presidente del Consiglio dice che avrebbe…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Meloni, se Mosca vuole la pace lo dimostri smettendo di bombardare i civili",
+     "summary": "",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/meloni-se-mosca-vuole-la-pace-lo-dimostri-smettendo-di-bombardare-i-civili_14dd51b4-64a8-4dfa-9c2e-e68f6a003219.html",
+     "published": "2026-12-15T17:46:07+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/4ca23f63963a266fcc2746de4a8855c6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Se la Russia vuole la pace lo deve\ndimostrare, smettendo di bombardare i civili e sedendosi al\ntavolo\". Così la presidente del Consiglio Giorgia Meloni in un\npunto stampa a margine del G20 in corso a Miami. \n                                    \nRiproduzione riservata © Copyright ANSA"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Meloni chiude il G20: \"Se Putin vuole la pace lo dimostri, avrei invitato Zelensky\"",
+     "summary": "(Adnkronos) - La conferenza stampa della premier a Miami prima del rientro in Italia. Lavrov: \"Russia vuole pace duratura e non cessate il fuoco\"",
+     "url": "https://www.adnkronos.com/politica/meloni-chiude-g20-ucraina-putin-lavrov_3r9OHGIhUkYSDnIFsUmYmP",
+     "published": "2026-12-15T23:09:00+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2250d577e945-48cf7c555821-1000/format/medium/meloni.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "G20, Meloni: “Io avrei invitato Zelensky. Convincerò Salvini sul dl aiuti”. E pungola l’opposizione",
+     "summary": "La premier: \"Auspico che i miei avversari trovino sintesi sull'Ucraina. Se Putin vuole la pace la smetta di bombardare i civili. Parlato con Trump in diverse occasioni\"",
+     "url": "https://www.repubblica.it/politica/2026/12/15/news/g20_meloni_zelensky_salvini_dl_aiuti_opposizione-425798083/",
+     "published": "2026-12-15T18:51:56+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Meloni: «Al G20 avrei invitato Zelensky. AI, sì a moratoria in alcuni settori, come la difesa»",
+     "summary": "La premier torna sul sostegno a Kiev: «Se Putin vuole la pace smetta di bombardare i civili». Con Trump «scambi cordiali». Intelligenza artificiale, gli altolà italiani",
+     "url": "https://www.ilsole24ore.com/art/meloni-al-g20-avrei-invitato-zelensky-ai-si-moratoria-alcuni-settori-come-difesa-AJrguCnC",
+     "published": "2026-12-15T18:34:03+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/LP_25032376-U11733756801OVG-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Meloni, 'io avrei invitato Zelensky. Tango si balla in due? É Putin che non balla'",
+     "summary": "Dichiarazioni al punto stampa a margine del G20 a Miami",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/meloni-io-avrei-invitato-zelensky.-tango-si-balla-in-due-e-putin-che-non_ea289e76-6eb7-4af7-9bd1-b5e9bdede056.html",
+     "published": "2026-12-15T18:09:31+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Meloni: \"Se Putin vuole la pace lo deve dimostrare, al G20 avrei invitato Zelensky. Trump? Con lui clima cordiale\"",
+     "summary": "(Adnkronos) - La premier in conferenza stampa a margine del vertice G20 a Miami",
+     "url": "https://www.adnkronos.com/politica/meloni-conferenza-stampa-miami-g20-putin-trump-zelensky_11V5Ip9EWjZdtWpqoEE6I7",
+     "published": "2026-12-15T17:53:00+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22506650ea54-f9a34094052c-1000/format/medium/meloni_ok.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump ribadisce, 'Putin e Zelensky? Il tango si balla in due'",
+     "summary": "'Vado d'accordo con entrambi, ma servono due persone per fare un accordo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/trump-ribadisce-putin-e-zelensky-il-tango-si-balla-in-due_f0cd7e0a-ef71-40e7-84f0-1c109acb1d49.html",
+     "published": "2026-12-15T22:24:17+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'solo Putin può fermare guerra? Il tango si balla in due'",
+     "summary": "Presidente Usa contraddice attacco premier Gb al presidente russo al G20",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/trump-solo-putin-puo-fermare-guerra-il-tango-si-balla-in-due_419d9dbf-6299-4786-87d6-cc0baa1be98d.html",
+     "published": "2026-12-15T13:32:54+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ucraina, Trump: \"Il tango si balla in due\". Bombe di Mosca su Zaporizhzhia",
+     "summary": "AGI - Mentre si consuma lo scontro diplomatico tra Putin e i grandi del G20 riuniti a Miami (con l’Italia in primo piano) sulle responsabilità della guerra a Kiev , piovono ancora le bombe di Mosca sull’Ucraina. Un importante scambio di prigionieri è previsto nelle prossime ore in Bielorussia . Trump: \"Per ballare il tango occorre essere in due\" \"Per ballare il tango ci vogliono due persone\". Un tentativo di smorzare i toni arriva dal padrone di casa, Donald Trump che replica alla tesi del premier britannico Burnham secondo cui il solo capo del Cremlino può fermare la guerra. \"Sapete, bisogna coinvolgere anche il presidente Zelensky \", sostiene il presidente americano come riportano i media internazionali. La Russia bombarda Zaporizhzhia, 9 feriti Nella notte nove persone sono rimaste ferite tra cui un bambino , negli attacchi della Russia con bombe plananti su Zaporizhzhia secondo quanto riferisce The Kyiv Independent: colpiti un edificio residenziale e abitazioni in tutta la città, hanno detto le autorità. Raid di Mosca contro una nave a Odessa Sempre nella notte tra lunedì 14 e martedì 15 dicembre, le truppe russe hanno condotto un raid con droni contro un ponte strallato sul fiume Dnipro nella città di Zaporizhzhia , due sottostazioni elettriche nelle regioni di Vinnytsia e Sumy e un'imbarcazione vicino a Odessa che trasportava un carico destinato all'esercito ucraino. Lo ha reso noto il ministero della Difesa di Mosca. Sempre nella zona di Zaporizhzhia, alla periferia della città, droni russi hanno colpito \"diversi gruppi mobili di difesa aerea\" ucraini, ha aggiunto Mosca. Lo scambio di prigionieri in Bielorussia Un importante scambio di prigionieri tra Mosca e Kiev è previsto per oggi e domani in Bielorussia , in base a un accordo raggiunto a novembre durante l'ultimo ciclo di negoziati diretti tra Russia e Ucraina. Lo ha reso noto l'agenzia di stampa statale bielorussa. \"Il più grande scambio di prigionieri russi e ucraini avrà luogo in Bielorussia il 15 e il 16 dicembre\", ha comunicato l'agenzia Belta sul proprio canale Telegram.",
+     "url": "https://www.agi.it/estero/news/2026-12-15/russia-ucraina-guerra-scambio-prigionieri-40427190/",
+     "published": "2026-12-15T10:48:56+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/092531403-9f1b58cc-1dba-4689-b936-b0251d4af852.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'se Zelensky vuole dimettersi, lasciamolo fare'",
+     "summary": "'In molte guerre si sono tenute le elezioni'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/trump-se-zelensky-vuole-dimettersi-lasciamolo-fare_13805211-7c83-4115-aa6b-2c1396abfb38.html",
+     "published": "2026-12-15T22:50:34+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Meloni al G20: \"Avrei invitato Zelensky. Con Trump colloqui cordiali\"",
+     "summary": "AGI – Non utilizza giri di parole la premier Giorgia Meloni : al G20 trasformatosi in un palcoscenico a favore di Putin senza alcun contraddittorio \"io avrei invitato Zelensky\". Non è una critica diretta al presidente americano, con Donald Trump al summit di Miami ci sono stati diversi momenti di confronto, \"occasioni per parlarci. Colloqui cordiali, tutto sereno, tranquillo e positivo\". Ma dopo l'attacco di ieri al presidente russo nella prima sessione dei lavori del vertice, anche oggi la presidente del Consiglio ci tiene a tornare sul dossier Ucraina . Bene le tregue natalizie tra Mosca e Kiev , ma ora occorre che si trasformino in tregue permanenti , il 'refrain'. Il riconoscimento al presidente americano è per aver cercato di mediare, ma l'affondo è contro il leader del Cremlino: \"Dovrebbe smettere di bombardare i civili e sedersi al tavolo\". Perché Meloni accusa Putin di non volere la pace in Ucraina Ieri il presidente americano ha parlato della necessità che il \"tango si balli in due\", la premier - senza fare il controcanto al tycoon - è netta: \"È Putin a non voler ballare\" , cioè a non volere la pace. Insomma, \"se la Russia vuole la pace lo dovrebbe dimostrare\" . Il dossier Ucraina serve alla premier anche per evidenziare le differenze tra la coalizione del centrodestra e quella del campo largo . \"Auspico che i miei avversari trovino un'intesa\", dice Meloni senza in ogni caso affondare il colpo. Cosa dice Meloni sugli aiuti a Kiev e sul confronto con Salvini Del tema degli aiuti a Kiev la presidente del Consiglio ne dovrà parlare anche con gli alleati e soprattutto con Salvini . La premessa è che il leader della Lega ha sempre voluto la pace, \"avrebbe sottoscritto le mie affermazioni\" fatte ieri al G20, il convincimento del Capo dell'esecutivo. \"Io ho detto a Putin che se vuole la pace deve dimostrarlo\", ha argomentato, \"il mio tono è stato istituzionale\". Sul tavolo c'è il dl aiuti , ovvero il provvedimento che dovrebbe arrivare prima della fine dell'anno in Consiglio dei ministri per prolungare la cornice che permetterà il sostegno finanziario a Kiev . \"Non ci sono ancora novità\", ammette Meloni che personalmente non ha dubbi: \"Fino a quando c'è una guerra in corso non bisogna rendere vano lo sforzo\" per la pace. Come Meloni valuta la posizione della maggioranza sul sostegno all'Ucraina E, dunque, \"parlerò con Salvini e con gli alleati\", ma intanto la sottolineatura è che \"continuo ad essere fiero perché la maggioranza ha sempre trovato una sintesi\" . La premier smentisce anche la tesi secondo la quale con la possibilità delle affermazioni delle destre in Europa possa affievolire il sentimento di solidarietà alla causa ucraina : \"Quando ero all'opposizione ricordo che è stato detto che se avesse vinto la Meloni si sarebbe indebolito il sostegno\" a Kiev, \"le cose non sono andate così. Quindi direi che è meglio vedere che cosa accade prima di fare sempre ipotesi catastrofiche basate però su conoscenze molto limitate. Quindi aspetterei...\"",
+     "url": "https://www.agi.it/politica/news/2026-12-15/meloni-g20-ucraina-trump-40435015/",
+     "published": "2026-12-15T21:07:48+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/181337241-ca188211-c639-47c2-9c2b-850e77aa2a1d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 7.8551,
+   "headline": "Meloni: \"Se Putin vuole la pace lo deve dimostrare, al G20 avrei invitato Zelensky. Trump? Con lui clima cordiale\"",
+   "teaser": "(Adnkronos) - La premier in conferenza stampa a margine del vertice G20 a Miami",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c0f6c9298d4847cc6ca266b39ac6557485018042/skytg24/it/politica/video/2026/12/15/1147749_1797356893747_thumb_494.0000001_1797357158248.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos",
+    "la Repubblica",
+    "Il Sole 24 Ore",
+    "AGI"
+   ]
+  },
+  {
+   "id": "87fb34e56e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "La Premier al G20 a Miami e i nodi del campo largo",
+     "summary": "Al G20 di Miami la guerra di Putin finisce sul tavolo dei leader. Lo zar in videocollegamento: “In Ucraina nessuna invasione”. Trump accoglie i leader a Mar a Lago per la cena di gala. Ospite Maurizio Caprara, Corriere della Sera.",
+     "url": "https://tg24.sky.it/politica/video/2026/12/15/la-premier-al-g20-a-miami-e-i-nodi-del-campo-largo-1147652",
+     "published": "2026-12-16T05:35:54.022927+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e7f243a21e42f1470cfe5c2de497633a3e88f7ba/skytg24/it/politica/video/2026/12/15/1147652_1797341328779_thumb_494.0000001_1797341582299.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Al G20 di Miami la guerra di Putin finisce sul tavolo dei leader. Lo zar in videocollegamento: “In Ucraina nessuna invasione”. Trump accoglie i leader a Mar a Lago per la cena di gala. Ospite Maurizio Caprara, Corriere della Sera."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "G20 a Miami, i leader europei contro Putin",
+     "summary": "Nella puntata del 15 dicembre di Timeline si parla del G20 di Miami. Trump alla cena dei leader: \"Alcuni di voi mi piacciono, altri non li rispetto affatto\". Putin in videocollegamento: \"A Kiev nessuna invasione\". Ospiti Stefano Stefanini, Consigliere Scientifico Ispi, Vittorio Emanuele Parsi, Relazioni Internazionali Università Cattolica Milano",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/15/g20-a-miami-i-leader-europei-contro-putin-1147726",
+     "published": "2026-12-16T05:35:54.021933+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/95f3686798936016632e3015d5a73ab7f0d225a0/skytg24/it/mondo/video/2026/12/15/1147726_1797351535086_thumb_494.0000001_1797353558651.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nella puntata del 15 dicembre di Timeline si parla del G20 di Miami. Trump alla cena dei leader: \"Alcuni di voi mi piacciono, altri non li rispetto affatto\". Putin in videocollegamento: \"A Kiev nessuna invasione\". Ospiti Stefano Stefanini, Consigliere Scientifico Ispi, Vittorio Emanuele Parsi, Relazioni Internazionali Università Cattolica Milano"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "I nodi del campo largo: accordo in salita sull'Ucraina",
+     "summary": "Nella puntata del 15 dicembre di Timeline: campo largo, un vertice di quattro ore e mezza e nessuna intesa tra Schlein e Conte sugli aiuti a Kiev. Lei parla di clima costruttivo. \"Andiamo avanti\", dice il leader 5stelle. Ospiti Venanzio Postiglione, Direttore 7 e vicedirettore Corriere della Sera, Massimo De Manzoni, Condirettore La Verità",
+     "url": "https://tg24.sky.it/politica/video/2026/12/15/campo-largo-ucraina-1147722",
+     "published": "2026-12-16T05:35:54.021913+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bc5ea73dcf8ebfe6c0ca8f4dcb54e128f391ea17/skytg24/it/politica/video/2026/12/15/1147722_1797351884659_thumb_494.0000001_1797353559297.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nella puntata del 15 dicembre di Timeline: campo largo, un vertice di quattro ore e mezza e nessuna intesa tra Schlein e Conte sugli aiuti a Kiev. Lei parla di clima costruttivo. \"Andiamo avanti\", dice il leader 5stelle. Ospiti Venanzio Postiglione, Direttore 7 e vicedirettore Corriere della Sera, Massimo De Manzoni, Condirettore La Verità"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "G20 a Miami, Meloni: \"La Russia dimostri di volere la pace, avrei invitato anche Zelensky\"",
+     "summary": "La premier in conferenza stampa durante la seconda e ultima giornata del summit: \"Trump ha detto che il tango si balla in due? Sì, ma chi non sta ballando è Putin. Salvini sottoscriverebbe le mie parole sulla guerra in Ucraina\". E a proposito del leader Usa: \"Ci sono state diverse occasioni per parlare con lui, ha chiesto come andava in Italia. Qui il clima è cordiale, tutto sereno, positivo\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/15/giorgia-meloni-g20-miami-dichiarazione",
+     "published": "2026-12-16T05:35:54.021626+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/746d45eca4b4719c9091e0bacc51d9d886b21762/skytg24/it/mondo/2026/12/15/giorgia-meloni-g20-miami-dichiarazione/photo_2026-12-15_18-49-07.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Campo largo, nuovo colloquio Conte-Schlein: telefonata dopo l’incontro senza intesa",
+     "summary": "Dal vertice di lunedì 14 dicembre di quattro ore e mezza tra i due leader è emerso che \"il clima è costruttivo\". Ma resta il nodo Ucraina, con l'intesa che appare ancora complicata. Oggi c'è stato un nuovo colloquio telefonico per provare a trovare una quadra. Ascani (Pd): “Prima il programm e poi le primarie”. Patuanelli (M5s): \"I punti non chiusi possono essere alla base delle primarie\". Magi: \"Spregiudicato proporre primarie su Kiev\". Avs: \"Siamo contrari, non è una capocrazia\"",
+     "url": "https://tg24.sky.it/politica/2026/12/15/conte-schlein-campo-largo-ultime-notizie",
+     "published": "2026-12-16T05:35:54.021330+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f067017ca1d27300c40163b8677c3b5f528dd2d2/skytg24/it/politica/2026/12/13/campo-largo-ucraina-ultime-notizie/conte_schlein-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Nodi Campo Largo, scontro tra Pd Avs e M5S su primarie",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/15/nodi-campo-largo-scontro-tra-pd-avs-e-m5s-su-primarie-1147771",
+     "published": "2026-12-16T05:35:54.021267+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0e0bab98fca65e0463912f0a8593ed876b7421d5/skytg24/it/politica/video/2026/12/15/1147771_1797364007775_thumb_494.0000001_1797364592022.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Stallo nel campo largo: Schlein e Conte divisi su primarie e programma",
+     "summary": "Trattative in salita tra Pd e Movimento 5 Stelle: i nodi restano patrimoniale e Kiev",
+     "url": "https://www.rainews.it/video/2026/12/politica-stallo-nel-campo-largo-schlein-e-conte-divisi-su-primarie-e-programma-50a2b751-64b1-42e6-9e98-8c67a9c869fa.html",
+     "published": "2026-12-15T18:24:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "campo largo",
+      "incontro",
+      "Primarie",
+      "Roma",
+      "Schlein",
+      "Conte"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797359281878_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump alla cena dei leader, 'alcuni di voi mi piacciono, altri no ma aiuto tutti'",
+     "summary": "'Alcuni non li rispetto minimamente'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/trump-alla-cena-dei-leader-alcuni-di-voi-mi-piacciono-altri-no-ma-aiuto_149981f6-753f-443e-b022-5bef97afb084.html",
+     "published": "2026-12-15T13:32:47+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Avs, proposta M5s su primarie? Siamo contrari, non è una capocrazia",
+     "summary": "Fratoianni e Bonelli respingono la soluzione avanzata da Patuanelli",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/avs-proposta-m5s-su-primarie-siamo-contrari-non-e-una-capocrazia_d90de6c5-57b9-4ace-bd9e-d7d245cb66c5.html",
+     "published": "2026-12-15T12:22:22+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi'",
+     "summary": "'In tutta la mia vita ho fatto accordi e credo che il russo voglia un'intesa''",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9bc4e89c-67ab-4356-900e-c9cc1792176b.html",
+     "published": "2026-12-15T23:05:21+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”",
+     "summary": "Nel comunicato conclusivo del vertice nemmeno un accenno alla guerra in corso. Lavrov ringrazia: “È l’approccio giusto”",
+     "url": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/",
+     "published": "2026-12-15T22:41:43+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Wp, 'scontro tra europei e Trump su Putin a margine del G20'",
+     "summary": "'Per europei il tycoon indica Zelensky come ostacolo a pace,per lui ha richieste radicali'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/wp-scontro-tra-europei-e-trump-su-putin-a-margine-del-g20_2c3b0365-e04b-45bc-8d2e-6d543b22ba3b.html",
+     "published": "2026-12-15T09:39:05+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "G20, Trump rivendica il primato Usa sulla \"superintelligenza\". Sull'Ucraina: l'odio blocca la pace",
+     "summary": "La Casa Bianca rifiuta regole globali sull'Ia, ma apre a paletti con la Cina. Cena a Mar-a-Lago con Musk, Altman e Cook. Burnham avverte: rischio incidenti entro settimane. Dopo il video di Putin, Merz annuncia pressione su Mosca",
+     "url": "https://www.rainews.it/video/2026/12/g20-trump-rivendica-il-primato-usa-sulla-superintelligenza-sullucraina-lodio-blocca-la-pace-cad464f5-ccdf-438e-b02f-bee42dd51a20.html",
+     "published": "2026-12-15T19:16:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "superintelligenza",
+      "invasione russa dell'Ucraina",
+      "Mosca",
+      "Cina",
+      "Washington",
+      "Ucraina",
+      "Casa Bianca",
+      "Volodymyr Zelenskiy",
+      "Friedrich Merz",
+      "Andy Burnham",
+      "Vladimir Putin"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797362356462_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Le primarie della verità",
+     "summary": "Queste saranno le uniche consultazioni che avrà senso proporre agli elettori progressisti. Ampie, sincere, vincolanti. Non il falso, immorale e insultante referendum tra chi sarebbe più pacifista e chi meno, bensì un confronto civile ma esplicito sull’Italia e sulla sua collocazione in una Europa e in un mondo divisi",
+     "url": "https://www.repubblica.it/commenti/2026/12/16/news/centrosinistra_le_primarie_della_verita-425798130/",
+     "published": "2026-12-15T23:01:00+00:00",
+     "section": null,
+     "categories": [
+      "Commenti"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina, Trump: \"Putin vuole un accordo. Zelensky non è un buon presidente e non vuole intesa, dovrebbe farsi da parte\"",
+     "summary": "(Adnkronos) - Il presidente degli Stati Uniti dopo il G20: \"Zelensky ha perso il 28% del territorio e un milione di uomini, dovrebbe affrontare le elezioni\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-contro-zelensky-guerra_5TkF90C3T5b0Er0YKFzxIz",
+     "published": "2026-12-15T22:54:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2250d18af523-3ced2d6f5e55-1000/format/medium/trump_conferenza_g20_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 5.786,
+   "headline": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”",
+   "teaser": "Nel comunicato conclusivo del vertice nemmeno un accenno alla guerra in corso. Lavrov ringrazia: “È l’approccio giusto”",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/e7f243a21e42f1470cfe5c2de497633a3e88f7ba/skytg24/it/politica/video/2026/12/15/1147652_1797341328779_thumb_494.0000001_1797341582299.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "2cd64059b6",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Zelensky: pronto a farmi da parte per la pace",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/15/ucraina-zelensky-pronto-a-farmi-da-parte-per-la-pace-1147788",
+     "published": "2026-12-16T05:35:54.021134+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1c320f1789ddb998212e9c5a22a4c5d138a785e8/skytg24/it/mondo/video/2026/12/15/1147788_1797372580149_thumb_494.0000001_1797373181962.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ucraina, Zelensky: pronto a farmi da parte per la pace\nMondo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina Russia, Zelensky: \"Pronto a farmi da parte se Putin ferma la guerra\"",
+     "summary": "Il presidente ucraino ha detto di essere pronto a ''non ricandidarsi alle prossime elezioni'' se il leader del Cremlino decide di mettere fine alla guerra contro il suo Paese. Allo stesso tempo, però, Zelensky ha aggiunto che ''le dichiarazioni di Putin sulla legittimità del governo ucraino dimostrano che non intende porre fine alla guerra''. Sono 500 per parte i prigionieri di guerra scambiati oggi da Russia e Ucraina sul territorio della Bielorussia, al confine con l'Ucraina",
+     "url": "https://tg24.sky.it/mondo/2026/12/15/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-16T05:35:54.021084+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c9a616a4b422c707d739057e9cc5ef565563058a/skytg24/it/mondo/2026/12/15/guerra-ucraina-russia-ultime-notizie-diretta/zelensky.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nIl presidente ucraino Volodymr Zelensky ha detto di essere ''pronto a farmi da parte'' e a ''non ricandidarsi alle prossime elezioni'' se il leader del Cremlino Vladimir Putin mette fine alla guerra contro il suo Paese. Allo stesso tempo, però, Zelensky ha aggiunto che ''le dichiarazioni di Putin sulla legittimità del governo ucraino dimostrano che non intende porre fine alla…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Missili balistici su Kiev, 7 morti. Zelensky: \"Pronto a farmi da parte se Putin ferma la guerra\"",
+     "summary": "Dieci feriti nella capitale, vittime a Dnipro e Zaporizhzhia. Il presidente esclude di ricandidarsi ma Trump al G20 lo scarica e non si parla di Ucraina nel comunicato finale. Rammarico europeo. Scambiati 500 prigionieri per parte: oggi nuova fase",
+     "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-b94ff241-ca10-455e-ad06-7d5cf3999af1.html",
+     "published": "2026-12-16T00:59:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "aiuti",
+      "Patriot",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Sanzioni",
+      "trilaterale",
+      "Mosca",
+      "Italia",
+      "Stati Uniti",
+      "Oleshky",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Europa",
+      "Polonia",
+      "Kiev",
+      "Dmitry Peskov",
+      "Ucraina",
+      "coalizione dei volenterosi",
+      "NATO",
+      "Volodymyr Zelensky",
+      "Donald Trump",
+      "Paul Richard Gallagher",
+      "Russia",
+      "Unione Europea",
+      "g20",
+      "CIA",
+      "Vladimir Putin",
+      "onu"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797373098084__...jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Russia, attacco missilistico colpisce un impianto industriale a Perm: cinque feriti\nCinque operai sono rimasti feriti durante le operazioni con cui la Russia ha respinto un attacco missilistico diretto contro un impianto industriale nella città di Perm, vicino ai monti Urali. A renderlo noto su Telegram è stato il governatore regionale Dmitry Makhonin, precisando che uno degli edifici dello…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, 'pronto a farmi da parte se Putin ferma la guerra'",
+     "summary": "'Mosca dice che il nostro governo è illegittimo, un pretesto per prolungare il conflitto'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_e3d3f962-998a-4faf-acf7-866dde7511a8.html",
+     "published": "2026-12-15T21:26:05+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina, attacco russo su Kiev: almeno 5 morti. Zelensky: \"Pronto a farmi da parte se Putin ferma la guerra\"",
+     "summary": "(Adnkronos) - Il presidente ucraino su X: \"Raid russi mentre inviati Usa sostengono scambio prigionieri\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/ucarina-attacco-kiev-morti-zelensky-putin-ultime-news_2SHeFXNn39PNrEIEQI0v5l",
+     "published": "2026-12-15T21:08:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2250aa67bad7-0d134e0f6d45-1000/format/medium/attacco_russo_a_kiev.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Sindaco di Kiev, '4 morti per il raid russo con missili balistici sulla città'",
+     "summary": "L'attacco contro la capitale ucraina ha anche causato interruzioni nel riscaldamento",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_75fe2015-c6d1-4619-bd40-b94c3aa26b9b.html",
+     "published": "2026-12-15T21:09:22+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Kiev, 'missili balistici russi sulla capitale, sentite esplosioni'",
+     "summary": "Lo annuncia il sindaco Vitaly Klitschko",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/kiev-missili-balistici-russi-sulla-capitale-sentite-esplosioni_07c0d623-ea91-4fcc-af84-acadc1de6009.html",
+     "published": "2026-12-15T19:40:46+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, 'a Kiev si contano già 5 morti. I russi impediscono che la pace si avvicini'",
+     "summary": "'Cari partner non tacete su ciò che sta realmente accadendo. Questa guerra va fermata'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-a-kiev-si-contano-gia-5-morti.-i-russi-impediscono-che-la-pace-si-avvicini_133de4dc-19b9-42da-b72e-e6dd13049393.html",
+     "published": "2026-12-15T21:15:38+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.65,
+   "headline": "Missili balistici su Kiev, 7 morti. Zelensky: \"Pronto a farmi da parte se Putin ferma la guerra\"",
+   "teaser": "Dieci feriti nella capitale, vittime a Dnipro e Zaporizhzhia. Il presidente esclude di ricandidarsi ma Trump al G20 lo scarica e non si parla di Ucraina nel comunicato finale. Rammarico europeo. Scambiati 500 prigionieri per parte: oggi nuova fase",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1c320f1789ddb998212e9c5a22a4c5d138a785e8/skytg24/it/mondo/video/2026/12/15/1147788_1797372580149_thumb_494.0000001_1797373181962.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "9d4276540c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Papa Leone: IA su armi nucleari, conseguenze imprevedibili",
+     "summary": "Presentato il messaggio di papa leone per la 60esima Giornata Mondiale della Pace che ricorre il prossimo 1 gennaio 2027 sul tema: \"Disarmare la tecnica, servire la pace. La politica come responsabilità preventiva\". Un testo sui tempi complessi che viviamo e sul futuro delle nazioni alla luce dell'utilizzo dell' I.A. Il papa ha espresso preoccupazione soprattutto per l'utilizzo in ambito militare con l'appello alla politica e alle big tech",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/15/papa-leone-ia-su-armi-nucleari-conseguenze-imprevedibili-1147654",
+     "published": "2026-12-16T05:35:54.022965+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/83096e63c1feddbc5d6fdffa22a9ba45b4b67a6c/skytg24/it/mondo/video/2026/12/15/1147654_1797335367563_thumb_494.0000001_1797341581914.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Presentato il messaggio di papa leone per la 60esima Giornata Mondiale della Pace che ricorre il prossimo 1 gennaio 2027 sul tema: \"Disarmare la tecnica, servire la pace. La politica come responsabilità preventiva\". Un testo sui tempi complessi che viviamo e sul futuro delle nazioni alla luce dell'utilizzo dell' I.A. Il papa ha espresso preoccupazione soprattutto per l'utilizzo in ambito militare…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Papa Leone XIV: “Disarmare” l'intelligenza artificiale per costruire la pace",
+     "summary": "Per la 60ª Giornata mondiale della pace, il Papa invoca responsabilità etica e prevenzione nell' uso militare dell' intelligenza artificiale",
+     "url": "https://www.rainews.it/articoli/2026/12/papa-leone-xiv-disarmare-lintelligenza-artificiale-per-costruire-la-pace-d56098da-d157-4e2a-a478-99de03bb047c.html",
+     "published": "2026-12-15T16:00:00+00:00",
+     "section": null,
+     "categories": [
+      "Vaticano",
+      "Giornata Mondiale della Pace",
+      "Papa Prevost",
+      "Papa Leone XIV"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/10/1796898175148_rainewsfebbcaaeaefa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Per la 60ª Giornata mondiale della pace, il Papa invoca responsabilità etica e prevenzione nell'uso militare dell'intelligenza artificiale. Chiede di vietare le armi autonome letali e introdurre “regole vincolanti”. Al centro, la dignità umana, la sacralità della vita e il bene comune.\n“Disarmare la tecnica, servire la pace. La politica come responsabilità preventiva”. È questo il titolo del…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Giornata mondiale per la pace, il Papa: \"La politica disarmi l'IA, no a militarizzare lo spazio\"",
+     "summary": "Diffuso oggi il testo che Leone XIV ha preparato per la LX Giornata mondiale per la pace, che si celebra il 1° gennaio: \"Tutti gli Stati aderiscano al Trattato di non proliferazione\"",
+     "url": "https://www.rainews.it/video/2026/12/giornata-mondiale-per-la-pace-il-papa-la-politica-disarmi-lia-no-a-militarizzare-lo-spazio-378101dd-d1ba-458a-bc0d-d9dc6144cddd.html",
+     "published": "2026-12-15T13:33:00+00:00",
+     "section": "tecnologia",
+     "categories": [
+      "Vaticano",
+      "messaggio",
+      "intelligenza artificiale",
+      "Giornata Mondiale della Pace",
+      "Leone XIV"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797341041182_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Giornata mondiale per la pace, il Papa: \"La politica disarmi l'IA, no a militarizzare lo spazio\"\nDiffuso oggi il testo che Leone XIV ha preparato per la LX Giornata mondiale per la pace, che si celebra il 1° gennaio: \"Tutti gli Stati aderiscano al Trattato di non proliferazione\""
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il Papa, pericolo IA sostituisca l'uomo, vincoli a stati e tecnoimprese",
+     "summary": "\"Ai giovani va lasciata in eredità la speranza e non la paura\"",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/il-papa-pericolo-ia-sostituisca-luomo-vincoli-a-stati-e-tecnoimprese_90b580b2-5c67-4022-812f-7a9c20ef7214.html",
+     "published": "2026-12-15T11:06:14+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.6,
+   "headline": "Papa Leone XIV: “Disarmare” l'intelligenza artificiale per costruire la pace",
+   "teaser": "Per la 60ª Giornata mondiale della pace, il Papa invoca responsabilità etica e prevenzione nell' uso militare dell' intelligenza artificiale",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/83096e63c1feddbc5d6fdffa22a9ba45b4b67a6c/skytg24/it/mondo/video/2026/12/15/1147654_1797335367563_thumb_494.0000001_1797341581914.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "9537924a00",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Il discorso del Presidente Mattarella agli ambasciatori",
+     "summary": "Da Miami dura la replica di Meloni: \"Mosca una minaccia alla pace e alla crescita\". Da Merz a Macron, appello per la fine della guerra. Nuove sanzioni dell'Europa alla Russia. Con ospiti Pietro Senaldi, Condirettore Libero; Emiliano Fittipaldi, Direttore Domani",
+     "url": "https://tg24.sky.it/politica/video/2026/12/15/il-discorso-del-presidente-mattarella-agli-ambasciatori-1147655",
+     "published": "2026-12-16T05:35:54.022831+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9b6d25cfd0656bfa9b9d09603b244f218086a864/skytg24/it/politica/video/2026/12/15/1147655_1797342445482_thumb_494.0000001_1797344279183.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Da Miami dura la replica di Meloni: \"Mosca una minaccia alla pace e alla crescita\". Da Merz a Macron, appello per la fine della guerra. Nuove sanzioni dell'Europa alla Russia. Con ospiti Pietro Senaldi, Condirettore Libero; Emiliano Fittipaldi, Direttore Domani"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Il discorso programmatico di Siegmund: \"Verrà subito creato un ufficio per la remigrazione\"",
+     "summary": "Il neoeletto ministro presidente nel Landtag: \"Rivedere rapidamente i programmi scolastici e vietare il linguaggio di genere nella Pubblica amministrazione\". Annunciata la rapida attuazione del programma e la rescissione del contratto sui media",
+     "url": "https://www.rainews.it/articoli/2026/12/il-discorso-programmatico-di-siegmund-verra-subito-creato-un-ufficio-per-la-remigrazione-36fcb652-32d8-4e00-ada0-1864f2fc8057.html",
+     "published": "2026-12-15T16:40:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Programma",
+      "Remigrazione",
+      "Germania",
+      "Sassonia-Anhalt",
+      "Ulrich Siegmund"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797351192997_rainewsdaeebdfecc.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "“Verrà subito creato un Ufficio di coordinamento per la remigrazione nella cancelleria statale” ha annunciato oggi Ulrich Siegmund, esponente di Afd diventato la scorsa settimana il ministro presidente della Sassonia-Anhalt, in un discorso al Parlamentino del land (Landtag) in cui ha presentato il programma del primo governo regionale tedesco guidato da un leader dell'estrema destra dal 1945. Il…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Siegmund, 'in Sassonia-Anhalt subito un ufficio per coordinare remigrazione'",
+     "summary": "'Vogliamo combattere gli incentivi all'immigrazione clandestina'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/siegmund-in-sassonia-anhalt-subito-un-ufficio-per-coordinare-remigrazione_311b4546-4ac3-4547-803f-a458a0bf3780.html",
+     "published": "2026-12-15T10:22:39+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/c51882679623c3d33029de482421f703.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Presso la cancelleria di Stato\nistituiremo immediatamente un ufficio di coordinamento per la\nremigrazione. Questo semplicemente perché vogliamo combattere\ngli incentivi all'immigrazione clandestina e questo è un\nproblema trasversale ai ministeri, non è una novità\". Lo ha\ndetto il neo-eletto governatore della Sassonia-Anhalt Ulrich\nSiegmund nella sua prima dichiarazione di governo. \n             …"
+    }
+   ],
+   "section": "esteri",
+   "score": 3.5377,
+   "headline": "Il discorso programmatico di Siegmund: \"Verrà subito creato un ufficio per la remigrazione\"",
+   "teaser": "Il neoeletto ministro presidente nel Landtag: \"Rivedere rapidamente i programmi scolastici e vietare il linguaggio di genere nella Pubblica amministrazione\". Annunciata la rapida attuazione del programma e la rescissione del contratto sui media",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/9b6d25cfd0656bfa9b9d09603b244f218086a864/skytg24/it/politica/video/2026/12/15/1147655_1797342445482_thumb_494.0000001_1797344279183.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "c2d6b08d3f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Maria Sole Barbieri e Andrea Ruscica, chi sono le vittime della rapina in villa a Milano",
+     "summary": "Lei è una influencer del fitness con oltre 230mila follower sui social. Lui è un manager del settore tecnologico, fondatore di uno dei principali gruppi italiani attivi nella consulenza digitale. I cinque malviventi hanno sottratto loro circa 100mila euro in contanti e gioielli per centinaia di migliaia di euro. Il bottino potrebbe superare il milione",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano",
+     "published": "2026-12-16T05:35:54.022558+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La rapina in villa avvenuta nel quartiere milanese di San Siro nella notte tra il 14 e il 15 dicembre ha avuto come vittime Maria Sole Barbieri, 38 anni, una delle più seguite influencer del fitness sui social, e suo marito Andrea Ruscica, 62enne alla guida di un importante gruppo italiano specializzato nell'innovazione digitale. I cinque rapinatori, secondo le prime ricostruzioni, hanno portato…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milano, coppia di imprenditori sequestrata e rapinata in casa. Lei posta video sui social",
+     "summary": "Il colpo è stato messo a segno nella serata di lunedì in un’abitazione in zona San Siro. Le vittime sono l'imprenditore Andrea Ruscica e l'influencer Maria Sole Barbieri. In casa presenti anche il figlio della coppia e la baby sitter. I malviventi hanno bloccato tutti con delle fascette, minacciandoli con una pistola. Intercettati dai carabinieri, hanno abbandonato l’auto nei pressi della tangenziale ovest e sono fuggiti a piedi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/sequestro-rapina-imprenditori-milano",
+     "published": "2026-12-16T05:35:54.022397+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/dea913395d94ffc8dfe0cbf395ee770d62aac8e7/skytg24/it/cronaca/2026/12/15/sequestro-rapina-imprenditori-milano/rapina-milano.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Rapina nella serata di lunedì 14 dicembre in una abitazione in zona San Siro, a Milano. Una coppia di imprenditori, marito e moglie, sono stati aggrediti da cinque uomini, mentre erano in casa insieme ad altre persone. I malviventi hanno bloccato la coppia e le altre persone (secondo le prime informazioni, con loro c'era almeno un figlio piccolo) con delle fascette, minacciandoli con una…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Rapina in villa a Milano, bottino da oltre 1 milione di euro",
+     "summary": "Attimi drammatici, quelli vissuti da una coppia di imprenditori milanesi, rapinati nella propria abitazione nel quartiere di San Siro di Milano. Grazie all’allarme dato di nascosto dalla babysitter l’intervento dei carabinieri è stato immediato, ma dopo una fuga rocambolesca di rapinatori sono riusciti per ora a fuggire",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/15/rapina-villa-milano-1147757",
+     "published": "2026-12-16T05:35:54.021515+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ed9c90d0b5f254d6455672c1de17fe3f4df81452/skytg24/it/cronaca/video/2026/12/15/1147757_1797359178800_thumb_494.0000001_1797359390217.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Attimi drammatici, quelli vissuti da una coppia di imprenditori milanesi, rapinati nella propria abitazione nel quartiere di San Siro di Milano. Grazie all’allarme dato di nascosto dalla babysitter l’intervento dei carabinieri è stato immediato, ma dopo una fuga rocambolesca di rapinatori sono riusciti per ora a fuggire"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milano,imprenditori sequestrati e rapinati nella loro villa",
+     "summary": "Una coppia di imprenditori è stata sequestrata e rapinata nella propria villa in zona San Siro, a Milano. Cinque uomini hanno fatto irruzione nell’abitazione, immobilizzando i presenti con fascette e minacciandoli con una pistola. I malviventi hanno portato via 100mila euro in contanti, orologi e gioielli. Durante la fuga sono stati intercettati dai carabinieri e hanno abbandonato l’auto nei pressi della tangenziale Ovest, proseguendo a piedi. La moglie ha diffuso sui social il video della rapina ripreso dalle telecamere di sicurezza.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/15/milano-imprenditori-sequestrati-rapinati-villa-1147765",
+     "published": "2026-12-16T05:35:54.021357+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/10d185ed21250ba632e6341751e97bad75b848e5/skytg24/it/cronaca/video/2026/12/15/1147765_1797362477509_thumb_494.0000001_1797362547095.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Chi sono Andrea Ruscica e Maria Sole Barbieri, la coppia di imprenditori rapinata a Milano",
+     "summary": "Lui ha fondato un colosso della consulenza tecnologica, lei ha trasformato la passione per il fitness in un'impresa milionaria",
+     "url": "https://www.rainews.it/articoli/2026/12/chi-sono-andrea-ruscica-e-maria-sole-barbieri-la-coppia-di-imprenditori-rapinata-a-milano-4fddad0f-62ec-4be1-a553-a4e4842663a7.html",
+     "published": "2026-12-16T05:17:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "Influencer",
+      "fitness",
+      "Milano",
+      "Maria Sole Barbieri",
+      "Andrea Ruscica"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/16/1797398159494_rainewsebfaceb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Violenta rapina in villa a Milano, la banda in fuga: sequestrati per ore con un figlio e picchiati",
+     "summary": "Vittime gli imprenditori Andrea Ruscica e Maria Sole Barbieri, influencer che ha condiviso l’assalto sui social. Bottino da 1 milione di euro",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/16/news/maria_sole_barbieri_andrea_ruscica_rapina_villa_milano-425798225/",
+     "published": "2026-12-16T00:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Coppia di imprenditori sequestrata e rapinata in casa a Milano",
+     "summary": "Rubati 100mila euro e gioielli, la babysitter dà l'allarme. I ladri in fuga",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-a-milano_06a3a83a-797e-47d2-819a-0cbeb8dfc5c8.html",
+     "published": "2026-12-15T19:17:10+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Maria Sole Barbieri: “Il video della rapina l’ho postato per esorcizzare, è fondamentale reagire”",
+     "summary": "L’influencer del fitness vittima di una violenta rapina in villa con il marito: “Ero nella palestra, ho aperto la portafinestra, erano già appostati”",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_ruscica_rapina_milano_intervista-425798001/",
+     "published": "2026-12-15T18:23:58+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Coppia di imprenditori sequestrata e rapinata in casa: rubati ori e contanti, bottino milionario",
+     "summary": "Ieri sera, in via dei Loredan, a Milano: marito e moglie, entrambi imprenditori, sono stati assaliti nella propria abitazione da un gruppo di cinque uomini armati, ora in fuga. In casa presente anche il figlio piccolo, l'allarme dato dalla babysitter",
+     "url": "https://www.rainews.it/articoli/2026/12/milano-coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-bottino-da-100mila-euro-e-gioielli-c61732b9-e610-4f48-996f-84d024895787.html",
+     "published": "2026-12-15T17:23:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "via dei Loredan",
+      "Milano",
+      "Nucleo Radiomobile"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797348273674_Rapina_in_villa_furto_a_casa_di_Maria_Sole_Barbieri_e_Andrea_Ruscica_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Rapina in casa a Milano: l'influencer e imprenditrice Maria Sole Barbieri racconta il terrore",
+     "summary": "Cinque malviventi armati con pistole e spranghe, una babysitter nascosta chiama subito 112",
+     "url": "https://www.rainews.it/video/2026/12/rapina-e-assalto-a-milano-barbieri-posta-il-video-e-racconta-il-terrore-abd6bd5b-df9c-4d41-a4a9-24afb0c53faa.html",
+     "published": "2026-12-15T16:43:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "casa",
+      "sequestro",
+      "collegamento",
+      "Milano",
+      "Instagram",
+      "Mariasole Barbieri",
+      "Andrea Ruscica"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797353110402_Cattura.PNG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Chi sono Maria Sole Barbieri e Andrea Ruscica, la coppia sequestrata e rapinata nella villa a Milano",
+     "summary": "Lei regina del fitness online, il marito manager del tech: erano in casa con i figli e la baby sitter, che ha dato l’allarme",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_andrea_ruscica_chi_sono_coppia_rapina_in_villa_milano-425797606/",
+     "published": "2026-12-15T16:09:26+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "\"Entra nel mio film, ti accompagno\": rapina in villa a Milano, il terrore in diretta Instagram",
+     "summary": "Il video che mostra l'irruzione in casa subita ieri sera da Mariasole Barbieri e dal marito Andrea Ruscica, coppia di imprenditori aggredita e derubata da una banda di malviventi",
+     "url": "https://www.rainews.it/video/2026/12/entra-nel-mio-film-ti-accompagno-rapina-in-villa-a-milano-il-terrore-in-diretta-instagram-1b4cbe9b-8ead-4186-bf65-e858fdfe3b3f.html",
+     "published": "2026-12-15T15:40:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina in villa",
+      "Furto",
+      "Milano",
+      "Mariasole Barbieri",
+      "Andrea Ruscica"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797346726447_rainewsadfecebce.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Rapina in villa a Milano, il colpo una azione da professionisti",
+     "summary": "A dare l'allarme la baby-sitter che era al piano di sopra",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/rapina-in-villa-a-milano-il-colpo-una-azione-da-professionisti_531e452b-b673-4151-822f-9c87f6eb83cc.html",
+     "published": "2026-12-15T15:13:08+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Milano, coppia sequestrata e rapinata in casa: banda in fuga. Colpo milionario",
+     "summary": "AGI - Un imprenditore di 61 anni Andrea Ruscica e la compagna di 38 anni, Maria Sole Barbieri nota influencer nel mondo del fitness, sono stati sequestrati la scorsa notte nella loro abitazione in zona San Siro a Milano da un commando di cinque rapinatori e che sono poi fuggiti con un bottino di 100 mila euro in contanti e diversi orologi preziosi. Un colpo, secondo le prime verifiche, che potrebbe sfiorare i due milioni di euro . La banda era stata intercettata a bordo di un’auto dai carabinieri del Nucleo radiomobile non distante dall’appartamento, ma i malviventi sono riusciti a fuggire . Milano, coppia rapinata in casa, caccia ai banditi L’auto è stata rintracciata abbandonata lungo la tangenziale Ovest . I cinque, descritti come originari dell’Est Europa, sono scappati a piedi con la refurtiva. In casa c’erano anche due figli della coppia e la baby sitter, la prima ad avvisare i carabinieri. Il video della rapina La banda di rapinatori dopo essere entrata furtivamente in casa ha legato con delle fascette da elettricista i presenti e, sotto minaccia di una pistola, si è fatta consegnare i contanti e gli orologi preziosi. Nell’auto abbandonata, un’Audi S4, i militari dell’Arma hanno trovato soltanto gli attrezzi da scasso utilizzati per entrare nell’abitazione. Rubati contanti e oggetti preziosi Dalle prime stime potrebbe aggirarsi tra il milione e 2 milioni di euro la refurtiva della rapina in abitazione in zona San Siro, in cui la coppia di imprenditori è stata sequestrata insieme a due figli ieri sera. Oltre a 100 mila euro in contanti nel bottino sono finiti anche orologi di pregio, il cui valore è ancora da quantificare precisamente. L’uomo di 61 anni è il fondatore di una società di consulenza sull’innovazione digitale del mondo delle imprese. La compagnia invece un’imprenditrice digitale nel settore del fitness.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-15/milano-coppia-rapinata-bottino-milionario-40432554/",
+     "published": "2026-12-15T14:54:08+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/144341821-73e545a7-5f88-401f-aa70-79c86f156d09.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'influencer rapinata in casa a Milano, 'un far west'",
+     "summary": "'Coperti e preparatissimi, mi hanno immobilizzata in un secondo'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/linfluencer-rapinata-in-casa-a-milano-un-far-west_bcc5437f-f834-43f1-9ce3-112c9d20ecad.html",
+     "published": "2026-12-15T16:54:45+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Irruzione armata nella villa a Milano: terrore in casa e fuga in tangenziale",
+     "summary": "Cinque malviventi bloccano famiglia e personale, rubano contanti e preziosi poi scappano dopo l'allarme al 112 e l'intervento dei carabinieri",
+     "url": "https://www.rainews.it/video/2026/12/irruzione-armata-nella-villa-a-milano-terrore-in-casa-e-fuga-in-tangenziale-db561c33-534d-41ec-acad-e64859f9988e.html",
+     "published": "2026-12-15T19:28:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "Irruzione",
+      "Ladri",
+      "villa",
+      "Influencer",
+      "Milano"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797363140521_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.9,
+   "headline": "Chi sono Maria Sole Barbieri e Andrea Ruscica, la coppia sequestrata e rapinata nella villa a Milano",
+   "teaser": "Lei regina del fitness online, il marito manager del tech: erano in casa con i figli e la baby sitter, che ha dato l’allarme",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/eaa5d291c5a4d9ca1e6c1f2116d7e109d8b312ad/skytg24/it/cronaca/2026/12/15/maria-sole-barbieri-andrea-ruscica-chi-sono-rapina-milano/vittime_rapina_milano.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "28b7da03bf",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Trovata morta la 28enne scomparsa a Scicli, fermato un 24enne",
+     "summary": "Il corpo senza vita di Floriana Gurrieri è stato ritrovato in contrada Monsovile, nelle campagne tra Marina di Ragusa e Santa Croce Camerina, nel Ragusano. Fermato un giovane di origini albanesi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/floriana-gurrieri-morta-ragusa",
+     "published": "2026-12-16T05:35:54.021256+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/033085024aaaef5ef925659edd61e27e5f2f7aa8/social-cards/skytg24/2026/12/07/original-ec6facf1-8810-44f0-af28-ffb05053c419-1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È stato trovato senza vita il corpo di Floriana Gurrieri, la 28enne che era sparita nella giornata di ieri, 14 dicembre, a Scicli, nel Ragusano. Il ritrovamento è avvenuto in contrada Monsovile, nelle campagne tra Marina di Ragusa e Santa Croce Camerina. Sul corpo della giovane sono state individuate ferite correlate ad un'arma da taglio. La ragazza aveva mandato un messaggio ieri sera alla…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Femminicidio a Marina di Ragusa, 28enne trovata morta in un canneto: fermato a Bari l'ex di 24 anni",
+     "summary": "Il corpo della donna madre di una bimba di sei anni, trovato nelle campagne con ferite da taglio. Bloccato mentre tentava l'imbarco per l'Albania l'uomo con cui aveva chiuso una relazione dieci giorni fa",
+     "url": "https://www.rainews.it/articoli/2026/12/giallo-nel-ragusano-trovata-morta-floriana-gurrieri-fermato-un-24enne-04adc96c-8665-4386-abdb-9456d1fa5278.html",
+     "published": "2026-12-16T05:16:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "24enne",
+      "Cadavere donna",
+      "fermato",
+      "ritrovamento",
+      "Albania",
+      "Marina di Ragusa",
+      "Ragusa",
+      "Floriana Gurrieri",
+      "Santo Fornassier"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797374216227_FEMM.PNG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il corpo senza vita di Floriana Gurrieri, 28 anni, madre di una bambina di 6 anni, è stato rinvenuto in un canneto in contrada Monsovile, tra Marina di Ragusa e Santa Croce Camerina, con ferite da arma da taglio.\nLa giovane si era allontanata a bordo di un'auto dopo aver lasciato la figlia dalla nonna per recarsi a Ragusa; intorno alle 23 aveva inviato un ultimo messaggio alla madre per…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Femminicidio nel Ragusano, fermato un 24enne",
+     "summary": "I due avevano avuto una relazione, la donna colpita con arma da taglio",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/donna-trovata-morta-nel-ragusano-fermato-un-24enne_5ba5762f-79ff-4dee-a58d-f6384999442e.html",
+     "published": "2026-12-15T21:40:44+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/22/b7fe67853fd870ae1e17f3d24e7f071a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Era uscita di casa ieri pomeriggio dicendo ai genitori che sarebbe andata dall'avvocato. Alle 19 ha lasciato lo studio del legale avvertendo che avrebbe tardato. Ma a casa Floriana Gurrieri, giovane donna di 28 anni originaria di Scicli, nel Ragusano, non è mai tornata. Alle 23 la madre ha provato a chiamarla ma non ha avuto risposta. Poco dopo le è arrivato il messaggio: \"sto tornando\", ma non è…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Giallo a Ragusa, trovata morta 28enne scomparsa: sul corpo ferite da arma da taglio",
+     "summary": "(Adnkronos) - I genitori avevano denunciato la sparizione della ragazza ieri sera: indagini in corso",
+     "url": "https://www.adnkronos.com/cronaca/ragusa-trovata-morta-scomparsa-ultime-news_1f7XxC2Ehu6UVJHK0KAqnp",
+     "published": "2026-12-15T20:39:11+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22509fe2c226-779ce2bea0a0-1000/format/medium/carpaneto_piacentino_roberta_bruzzone_e_i_ris_nella_casa_del_ricercato_massimo_sebastiani.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Giovane donna uccisa a coltellate nel Ragusano, fermato a Bari l’ex compagno",
+     "summary": "Floriana Gurrieri, 28 anni, madre di una bambina di 6 anni, era andata dal suo avvocato, poi si erano perse le sue tracce. Il corpo rinvenuto tra Marina di Ragusa e Santa Croce Camerina, è stato l’uomo a indicare il luogo del cadavere",
+     "url": "https://palermo.repubblica.it/cronaca/2026/12/15/news/cadavere_ragusa_femminicidio_floriana_gurrieri-425798151/",
+     "published": "2026-12-15T19:07:47+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.5483,
+   "headline": "Femminicidio a Marina di Ragusa, 28enne trovata morta in un canneto: fermato a Bari l'ex di 24 anni",
+   "teaser": "Il corpo della donna madre di una bimba di sei anni, trovato nelle campagne con ferite da taglio. Bloccato mentre tentava l'imbarco per l'Albania l'uomo con cui aveva chiuso una relazione dieci giorni fa",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/033085024aaaef5ef925659edd61e27e5f2f7aa8/social-cards/skytg24/2026/12/07/original-ec6facf1-8810-44f0-af28-ffb05053c419-1.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "bed14656ab",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Futuro24. Dentro El Niño: la Laura Bassi studio l'anomalia nel Pacifico",
+     "summary": "Il fenomeno del Niño sta surriscaldando una vasta area, con effetti considerevoli sugli ecosistemi e sull'atmosfera. Ci siamo collegati con la rompighiaccio italiana Laura Bassi, che sta attraversando la zona mentre naviga verso l'Antartide",
+     "url": "https://www.rainews.it/video/2026/12/futuro24-dentro-el-nio-la-laura-bassi-studio-lanomalia-nel-pacifico-ba9bac85-06d6-4f95-8737-a48d7f5a19e2.html",
+     "published": "2026-12-15T20:42:00+00:00",
+     "section": "scienza",
+     "categories": [
+      "Scienza e tecnologia",
+      "Clima",
+      "allarme climatico",
+      "ambiente",
+      "Mare",
+      "Emergenza climatica",
+      "Crisi climatica",
+      "el nino",
+      "cambiamento climatico",
+      "Oceano Pacifico"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797367941336_Futuro__dicembre_senza_graficaframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Futuro24. Dentro El Niño: la Laura Bassi studio l'anomalia nel Pacifico\nIl fenomeno del Niño sta surriscaldando una vasta area, con effetti considerevoli sugli ecosistemi e sull'atmosfera. Ci siamo collegati con la rompighiaccio italiana Laura Bassi, che sta attraversando la zona mentre naviga verso l'Antartide"
+    }
+   ],
+   "section": "scienza",
+   "score": 0.9284,
+   "headline": "Futuro24. Dentro El Niño: la Laura Bassi studio l'anomalia nel Pacifico",
+   "teaser": "Il fenomeno del Niño sta surriscaldando una vasta area, con effetti considerevoli sugli ecosistemi e sull'atmosfera. Ci siamo collegati con la rompighiaccio italiana Laura Bassi, che sta attraversando la zona mentre naviga verso l'Antartide",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/15/1797367941336_Futuro__dicembre_senza_graficaframe.jpeg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "1e8dc6b0b2",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Monitor TCL 32X3A OLED+, la recensione video",
+     "summary": "Uno schermo OLED da 32 pollici pensato per il gaming, ma adatto anche al lavoro e all'intrattenimento. Tra i punti di forza il contrasto, la frequenza di aggiornamento fino a 480 Hz e l'audio sviluppato con Bang & Olufsen Leggi la recensione completa",
+     "url": "https://tg24.sky.it/tecnologia/now/video/2026/12/15/monitor-tcl-32x3a-oled-recensione-video-1147684",
+     "published": "2026-12-16T05:35:54.021799+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/578192f016d324cae224143d353a863286954862/skytg24/it/tecnologia/now/video/2026/12/15/1147684_1797346752685_thumb_494.0000001_1797368394669.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Uno schermo OLED da 32 pollici pensato per il gaming, ma adatto anche al lavoro e all'intrattenimento. Tra i punti di forza il contrasto, la frequenza di aggiornamento fino a 480 Hz e l'audio sviluppato con Bang & Olufsen\nLeggi la recensione completa"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "TCL 32X3A OLED+, il monitor 4K che punta su immagini e audio",
+     "summary": "Uno schermo OLED da 32 pollici pensato per il gaming, ma adatto anche al lavoro e all'intrattenimento. Tra i punti di forza il contrasto, la frequenza di aggiornamento fino a 480 Hz e l'audio sviluppato con Bang & Olufsen",
+     "url": "https://tg24.sky.it/tecnologia/now/2026/12/15/tcl-32x3a-oled-plus-monitor-4k-recensione-video",
+     "published": "2026-12-16T05:35:54.021667+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0dd0d632ee28af1b19bd12396cacc5376da3833d/skytg24/it/tecnologia/now/2026/12/15/tcl-32x3a-oled-plus-monitor-4k-recensione-video/tcl-monitor-32x32a-skytg24-00.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "TCL amplia la propria presenza nel mercato dei monitor per computer con il nuovo 32X3A OLED+, un modello di fascia alta che cerca di combinare le caratteristiche di uno schermo professionale con quelle richieste dai videogiocatori più esigenti. La diagonale è di 31,5 pollici, la risoluzione arriva al 4K e la tecnologia OLED assicura neri profondi, colori brillanti e tempi di risposta estremamente…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.15,
+   "headline": "Monitor TCL 32X3A OLED+, la recensione video",
+   "teaser": "Uno schermo OLED da 32 pollici pensato per il gaming, ma adatto anche al lavoro e all'intrattenimento. Tra i punti di forza il contrasto, la frequenza di aggiornamento fino a 480 Hz e l'audio sviluppato con Bang & Olufsen Leggi la recensione completa",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/578192f016d324cae224143d353a863286954862/skytg24/it/tecnologia/now/video/2026/12/15/1147684_1797346752685_thumb_494.0000001_1797368394669.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "4d68f21b24",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Dionne Warwick a 86 anni annuncia il ritiro definitivo",
+     "summary": "Dopo quasi 66 anni di carriera e successi internazionali, arriva l'annuncio dell'addio definitivo ai concerti. Una decisione accompagnata da un messaggio di gratitudine rivolto al pubblico che l'ha seguita e sostenuta per generazioni",
+     "url": "https://tg24.sky.it/spettacolo/musica/2026/12/15/dionne-warwick-ritiro",
+     "published": "2026-12-16T05:35:54.022576+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f69284ce3d4f2379a4ccfa66db34cfdf396b14b5/skytg24/it/spettacolo/musica/2026/12/15/dionne-warwick-ritiro/GettyImages-2273858918.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dopo quasi 66 anni trascorsi sui palcoscenici di tutto il mondo, Dionne Warwick dice addio alle esibizioni dal vivo. La cantante americana, che ha compiuto 86 anni il 12 dicembre, ha comunicato la decisione attraverso un messaggio pubblicato sui social, intitolato \"Over & Out\". \"È arrivato il momento. Ho trascorso quasi 66 anni su quei palcoscenici e i miei piedi iniziano a essere un po'…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Dionne Warwick va in pensione, dopo oltre 60 anni",
+     "summary": "La cantante ha 86 anni, in ottobre aveva cancellato un concerto a New York",
+     "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/dionne-warwick-va-in-pensione-dopo-oltre-60-anni_7f70b0af-9907-4649-9913-d29a65a5e3ff.html",
+     "published": "2026-12-15T17:03:09+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/7/9/122fa4bcafc93c419b642e73878f48e3.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dionne Warwick ha annunciato la fine di una illustre carriera sul palcoscenico: dopo oltre sei decenni la leggendaria cantante di I Say a Little Prayer, I'll Never Fall in Love Again, Do You Know the Way to San Jose e molti altri successi del genere pop e soul ha dato l'addio ai fan sui suoi profili social.\n\"E' arrivato il momento e penso che fosse l'ora. Sono quasi 66 anni che calco il…"
+    },
+    {
+     "outlet": "bbc",
+     "outlet_name": "BBC",
+     "title": "US star Dionne Warwick, 86, announces retirement from performing",
+     "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-15T11:08:09+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c8/live/53c85a10-f874-11f1-aaf2-df08abe20933.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "- Published\nUS singer Dionne Warwick has announced her retirement from performing after 66 years.\nThe Walk on By and Do You Know the Way to San Jose singer, 86, posted on social media that her feet were \"getting a little tired\" from taking to the stage.\nLast year she had emergency leg surgery and recently cancelled a concert in New York City.\nWarwick was awarded a Grammy Lifetime Achievement…"
+    }
+   ],
+   "section": "cultura",
+   "score": 3.4377,
+   "headline": "Dionne Warwick a 86 anni annuncia il ritiro definitivo",
+   "teaser": "Dopo quasi 66 anni di carriera e successi internazionali, arriva l'annuncio dell'addio definitivo ai concerti. Una decisione accompagnata da un messaggio di gratitudine rivolto al pubblico che l'ha seguita e sostenuta per generazioni",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f69284ce3d4f2379a4ccfa66db34cfdf396b14b5/skytg24/it/spettacolo/musica/2026/12/15/dionne-warwick-ritiro/GettyImages-2273858918.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "BBC"
+   ]
+  },
+  {
+   "id": "56586f6f08",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cimici alla Figc, Procura di Roma indaga per intercettazioni illecite",
+     "summary": "Il caso riguarda le cimici e le microspie trovate nel settembre scorso nell'ufficio dell'ex commissario della Figc, Giovanni Malagò. Si tratta, per il momento, di un procedimento contro ignoti. Proprio ieri, 14 dicembre, Malagò, a margine delle elezioni del nuovo presidente, aveva fatto riferimento al ritrovamento delle cimici affermando che in una nuova bonifica, avvenuta alcuni giorni fa in un altro luogo, è stato trovato altro materiale \"di persone che spiavano la mia stanza e il mio ufficio\"",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/cimici-figc-intercettazioni-illecite-indagine-procura-roma",
+     "published": "2026-12-16T05:35:54.023183+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ea03fac502df5f2935f9685d296ba14f7e197f96/skytg24/it/cronaca/2026/12/15/cimici-figc-intercettazioni-illecite-indagine-procura-roma/figc_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Procura di Roma ha aperto un fascicolo di indagine per intercettazione illecita in relazione alle cimici e microspie trovate nel settembre scorso nell'ufficio dell'ex commissario della Figc, Giovanni Malagò (IL RACCONTO DI SKY SPORT). Si tratta, per il momento, di un procedimento contro ignoti. Proprio ieri, 14 dicembre, Malagò, a margine delle elezioni del nuovo presidente, aveva fatto…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Primo giorno per Galliani presidente, ma si indaga sulle cimici in Figc",
+     "summary": "Consiglio il 23: frizioni tra club. Procura indaga sulle intercettazioni a Malagò",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/15/primo-giorno-in-figc-per-galliani-parte-il-campionato-vinciamo-qualche-partita_0a7c0a95-8a61-4495-bfb3-a51a732013af.html",
+     "published": "2026-12-15T18:20:47+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/ac154b2f361b4fa290e859c96b6c8d1f.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Non si calmano le agitate acque del calcio italiano: il primo giorno di Adriano Galliani che debutta da presidente nella sede della Figc a via Allegri coincide con la contemporanea apertura di un'inchiesta da parte della Procura di Roma sulle cimici e sulle microspie trovate negli uffici utilizzati dall'ex commissario Giovanni Malagò. E, come se non bastasse, mentre il nuovo numero uno del calcio…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Figc, microspie negli uffici: la vicenda Malagò arriva in Procura",
+     "summary": "Aperto un fascicolo sul ritrovamento di cimici e microspie negli uffici della Figc utilizzati dall'ex commissario Giovanni Malagò. I dispositivi erano stati scoperti lo scorso settembre. Abodi: “Il ritrovamento di cimici in Figc è inquietante”",
+     "url": "https://www.rainews.it/articoli/2026/12/figc-giovanni-malago-la-procura-di-roma-indaga-per-intercettazioni-illecite-ca703a82-54c7-444b-bb12-92ca9385b899.html",
+     "published": "2026-12-15T17:29:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "cimici",
+      "Microspie",
+      "sorveglianza",
+      "FICG",
+      "Adriano Galliani",
+      "Giovanni Malagò"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/07/28/1785243392891_RAN..frame.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Procura di Roma ha aperto un fascicolo per fare luce sul ritrovamento di cimici e microspie nell'ufficio di Giovanni Malagò, ex commissario straordinario della Figc. L'ipotesi di reato è quella di intercettazione illecita. Al momento il procedimento è contro ignoti e gli accertamenti sono stati affidati ai carabinieri della sezione reati informatici del Nucleo investigativo, sotto il…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Abodi 'ritrovamento cimici in Figc inquietante, cosa estranea a mondo sport'",
+     "summary": "Ministro Sport, si faccia chiarezza e si ricominci da capo",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/abodi-ritrovamento-cimici-in-figc-inquietante-cosa-estranea-a-mondo-sport_ec5119f4-5771-4a5e-8bd7-333a900c76be.html",
+     "published": "2026-12-15T16:02:14+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Cimici alla Figc, la Procura indaga per intercettazioni illecite",
+     "summary": "Trovate nell'ufficio dell'ex commissario Malagò. Verifiche affidate ai carabinieri",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/cimici-alla-figc-la-procura-roma-indaga-per-intercettazioni-illecite_7713da87-9d8c-41e9-83f6-e314154a2781.html",
+     "published": "2026-12-15T15:34:01+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Malagò saluta la Figc, 'rivendico scelte e risultati, ma a qualcuno non interessa'",
+     "summary": "Ex n.1 Federcalcio: \"Lavorato per rimettere calcio in condizioni di guardare avanti\"",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/malago-saluta-la-figc-rivendico-scelte-e-risultati-ma-a-qualcuno-non-interessa_0913668d-3e3e-444b-9237-8f9f34e282ed.html",
+     "published": "2026-12-15T13:18:35+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Figc: cimici nell'ufficio di Malagò, la Procura indaga per intercettazioni illecite",
+     "summary": "AGI - In relazione alle cimici e alle microspie trovate nel settembre scorso nell'ufficio dell'ex commissario Figc, Giovanni Malagò, la Procura di Roma ha aperto un fascicolo di indagine per il reato intercettazione illecita. Il procedimento è al momento contro ignoti e i pm coordinati dall'aggiunto Sergio Colaiocco hanno affidato le indagini ai carabinieri della sezione reati informatici del Nucleo investigativo dei carabinieri. Proprio ieri Malagò, a margine delle elezioni del nuovo presidente, aveva affermato \"in una nuova bonifica, avvenuta alcuni giorni fa in altro luogo, è stato trovato altro materiale di persone che spiavano la mia stanza e il mio ufficio\". E su questo secondo ritrovamento, i Pm attendono un'integrazione di denuncia. La denuncia dell'ex commissario straordinario \"Vittoria politica? Non rispondo a queste cose. Una cosa però la dico: è incredibile che a settembre sia stata fatta una bonifica degli uffici ed è uscito di tutto tra cimici, telecamere e ricetrasmittenti\". È la denuncia fatta dal commissario straordinario uscente della Figc, Giovanni Malagò, rispondendo ai cronisti a margine dell'assemblea elettiva all'hotel Hilton di Fiumicino che ha eletto il suo sfidante Adriano Galliani nuovo presidente federale. \"Questa stessa cosa è stata ripetuta pochi giorni fa in un altro luogo, dove è stato trovato altro materiale di persone che spiavano e controllavano la mia stanza e il mio ufficio - ha sottolineato l'ex numero uno del calcio italiano - Non penso che queste persone fossero felici che io fossi il numero uno della Figc\". \"Adesso è tutto in mano ai carabinieri, secondo me ci sono tutti gli estremi per risalire a chi lo ha fatto perché l'ultimo intervento risale a pochi giorni fa: è stato spostato un tramezzo e collocato un dispositivo su un televisore\", ha concluso. Le prime parole di Galliani all'ingresso in sede \"Qui sono venuto in consiglio federale per una vita. Non è la prima volta che entro qui. È come se fosse la prima giornata di campionato, un campionato che dura due anni e nel quale dobbiamo vincere qualche partita\". Queste le prime parole di Adriano Galliani, nuovo presidente della Figc, all'ingresso della sede della Federcalcio a Roma. \"Sono un giovane dirigente con poca esperienza\", ha ironizzato Galliani, eletto ieri con il 61,9% dei voti contro il 35,7% di Giovanni Malagò, per poi entrare in Figc. Malagò: \"Lascio sereno, era difficile fare meglio\" \"Si chiude la mia esperienza in Figc, un capitolo importante del mio percorso professionale. Lo faccio con la serenità di chi ha preso decisioni, si è assunto responsabilità e ha lavorato con un obiettivo preciso: rimettere il calcio italiano nelle condizioni di guardare avanti\". Inizia così il messaggio di congedo via social di Giovanni Malagò. L'ex presidente e commissario ripercorre questi mesi in via Allegri, ricordando quanto fatto: \"Ho scelto di lasciare il ruolo di presidente del Club Italia a Claudio Ranieri. Ho voluto accanto a noi un grande ex come Gianfranco Zola, per dare nuovo impulso al lavoro sui giovani, sempre con l'eccezionale coordinamento di Maurizio Viscidi. E ho sostenuto Roberto Mancini per la panchina della Nazionale maggiore, anche quando farlo significava andare controcorrente: una scelta che ha rilanciato la squadra e riacceso in tanti italiani la passione per la maglia azzurra. Abbiamo valorizzato il lavoro di Silvio Baldini con l'Under 21, quello di Andrea Soncin con la Nazionale femminile e il percorso di Daniele Franceschini con l'Under 17, capace di conquistare un primo, storico, commovente titolo mondiale\".",
+     "url": "https://www.agi.it/cronaca/news/2026-12-15/figc-cimici-intercettazione-illecita-40430468/",
+     "published": "2026-12-15T12:49:44+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/15/115225414-85c4e047-2841-42f1-b5cd-5e6663752d6a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Microspie nell’ufficio di Malagò alla Figc, indagine a carico di ignoti",
+     "summary": "L’inchiesta è coordinata dal procuratore aggiunto Sergio Colaiocco. Gli inquirenti attendono un’integazione della denuncia dell’ex commissario della Fgic dopo il ritrovamento di altro materiale per intercettare",
+     "url": "https://www.ilsole24ore.com/art/microspie-nell-ufficio-malago-procura-roma-indaga-intercettazione-illecita-AJ7DgkmC",
+     "published": "2026-12-15T11:31:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/muwjqoojwnx2h520uqa-U32437164864Tgm-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Primo giorno in Figc per Galliani 'parte il campionato, vinciamo qualche partita'",
+     "summary": "Il nuovo presidente a Via Allegri: 'Sono un giovane dirigente con poca esperienza...'",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/primo-giorno-in-figc-per-galliani-parte-il-campionato-vinciamo-qualche-partita_125b4483-7927-4d61-bc72-b418e4a40f75.html",
+     "published": "2026-12-15T10:21:20+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 4.1128,
+   "headline": "Figc: cimici nell'ufficio di Malagò, la Procura indaga per intercettazioni illecite",
+   "teaser": "AGI - In relazione alle cimici e alle microspie trovate nel settembre scorso nell'ufficio dell'ex commissario Figc, Giovanni Malagò, la Procura di Roma ha aperto un fascicolo di indagine per il reato intercettazione illecita. Il procedimento è al momento contro ignoti e i pm coordinati dall'aggiunto Sergio Colaiocco hanno affidato le indagini ai carabinieri della sezione reati informatici del Nucleo investigativo dei carabinieri. Proprio ieri Malagò, a margine delle elezioni del nuovo presidente, aveva affermato \"in una nuova bonifica, avvenuta alcuni giorni fa in altro luogo, è stato trovato altro materiale di persone che spiavano la mia stanza e il mio ufficio\". E su questo secondo ritrovamento, i Pm attendono un'integrazione di denuncia. La denuncia dell'ex commissario straordinario \"Vittoria politica? Non rispondo a queste cose. Una cosa però la dico: è incredibile che a settembre sia stata fatta una bonifica degli uffici ed è uscito di tutto tra cimici, telecamere e ricetrasmittenti\". È la denuncia fatta dal commissario straordinario uscente della Figc, Giovanni Malagò, rispondendo ai cronisti a margine dell'assemblea elettiva all'hotel Hilton di Fiumicino che ha eletto il suo sfidante Adriano Galliani nuovo presidente federale. \"Questa stessa cosa è stata ripetuta pochi giorni fa in un altro luogo, dove è stato trovato altro materiale di persone che spiavano e controllavano la mia stanza e il mio ufficio - ha sottolineato l'ex numero uno del calcio italiano - Non penso che queste persone fossero felici che io fossi il numero uno della Figc\". \"Adesso è tutto in mano ai carabinieri, secondo me ci sono tutti gli estremi per risalire a chi lo ha fatto perché l'ultimo intervento risale a pochi giorni fa: è stato spostato un tramezzo e collocato un dispositivo su un televisore\", ha concluso. Le prime parole di Galliani all'ingresso in sede \"Qui sono venuto in consiglio federale per una vita. Non è la prima volta che entro qui. È come se fosse la prima giornata di campionato, un campionato che dura due anni e nel quale dobbiamo vincere qualche partita\". Queste le prime parole di Adriano Galliani, nuovo presidente della Figc, all'ingresso della sede della Federcalcio a Roma. \"Sono un giovane dirigente con poca esperienza\", ha ironizzato Galliani, eletto ieri con il 61,9% dei voti contro il 35,7% di Giovanni Malagò, per poi entrare in Figc. Malagò: \"Lascio sereno, era difficile fare meglio\" \"Si chiude la mia esperienza in Figc, un capitolo importante del mio percorso professionale. Lo faccio con la serenità di chi ha preso decisioni, si è assunto responsabilità e ha lavorato con un obiettivo preciso: rimettere il calcio italiano nelle condizioni di guardare avanti\". Inizia così il messaggio di congedo via social di Giovanni Malagò. L'ex presidente e commissario ripercorre questi mesi in via Allegri, ricordando quanto fatto: \"Ho scelto di lasciare il ruolo di presidente del Club Italia a Claudio Ranieri. Ho voluto accanto a noi un grande ex come Gianfranco Zola, per dare nuovo impulso al lavoro sui giovani, sempre con l'eccezionale coordinamento di Maurizio Viscidi. E ho sostenuto Roberto Mancini per la panchina della Nazionale maggiore, anche quando farlo significava andare controcorrente: una scelta che ha rilanciato la squadra e riacceso in tanti italiani la passione per la maglia azzurra. Abbiamo valorizzato il lavoro di Silvio Baldini con l'Under 21, quello di Andrea Soncin con la Nazionale femminile e il percorso di Daniele Franceschini con l'Under 17, capace di conquistare un primo, storico, commovente titolo mondiale\".",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ea03fac502df5f2935f9685d296ba14f7e197f96/skytg24/it/cronaca/2026/12/15/cimici-figc-intercettazioni-illecite-indagine-procura-roma/figc_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "8760fce53b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Garlasco, indagato il perito De Stefano per falso in perizia nell'Appello bis su Stasi",
+     "summary": "L'esperto aveva effettuato la perizia sul Dna sulle unghie di Chiara Poggi nel 2014. In quella circostanza aveva ritenuto quel profilo genetico non comparabile: oggi è accusato di \"falsa perizia\" sulla base di un esposto della difesa dell'ex bocconiano risalente a quasi un anno fa",
+     "url": "https://tg24.sky.it/cronaca/2026/12/15/caso-garlasco-indagato-perito-de-stefano",
+     "published": "2026-12-16T05:35:54.021647+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/fe2f0c46c16c87fa8c7fe98bca4f8b7eed9cb637/skytg24/it/cronaca/2026/12/15/caso-garlasco-indagato-perito-de-stefano/francesco-de-stefano.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Arriva un ulteriore scossone nell'ambito del caso Garlasco. Infatti risulta essere indagato dalla Procura di Milano il perito Francesco De Stefano, l'esperto che aveva effettuato la perizia sul Dna sulle unghie della vittima, Chiara Poggi, nel processo d'appello bis a carico di Alberto Stasi. De Stefano, che in quella circostanza aveva ritenuto quel profilo genetico non comparabile, è accusato di…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Altre ombre sul caso Garlasco, indagato il perito dell'appello bis",
+     "summary": "De Stefano denunciato da difesa Stasi, analizzò Dna su unghie. Domani Garofano davanti pm",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/domani-a-pavia-linterrogatorio-dellex-comandante-dei-ris-garofano_6cdf3509-641d-48ec-b56c-64fb6bc60e33.html",
+     "published": "2026-12-15T22:29:06+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/8/dfde438bd28662d4691e86bff4528740.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Accelera uno dei nuovi filoni aperti a Pavia sul caso Garlasco, quello su presunte anomalie e depistaggi nell'operato del Ris che condusse le indagini scientifiche nel 2007. Domani l'ex generale Luciano Garofano sarà faccia a faccia con i pm. E intanto spunta l'ennesimo fascicolo che fa rumore. Sulla base di un altro esposto dei legali di Alberto Stasi, è finito indagato, stavolta a Milano, il…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Caso Garlasco, genetista De Stefano indagato per falsa perizia sul Dna",
+     "summary": "Il perito dell'appello bis su Stasi finisce nel mirino della Procura di Milano dopo l'esposto della difesa. Inchiesta verso la definizione",
+     "url": "https://www.rainews.it/articoli/2026/12/caso-garlasco-de-stefano-indagato-per-falsa-perizia-sul-dna-d04d0b37-0345-4ea0-8deb-0f7dec25cf5d.html",
+     "published": "2026-12-15T19:44:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca giudiziaria",
+      "indagato",
+      "Perito",
+      "Garlasco",
+      "Pavia",
+      "Francesco De Stefano",
+      "Chiara Poggi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2025/08/12/1755013185028_rainewsbffdccafab.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il perito Francesco De Stefano, che nel 2014 analizzò il Dna sulle unghie di Chiara Poggi nel processo d’appello bis a carico di Alberto Stasi per il delitto di Garlasco, è indagato dalla Procura di Milano per falsa perizia. L’iscrizione al registro degli indagati arriva sulla base di un esposto presentato quasi un anno fa dai legali dell’ex bocconiano, condannato a 16 anni. La notizia,…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Altre ombre sul caso Garlasco, indagato il perito dell'appello bis",
+     "summary": "Procura di Milano sospetta falso nella consulenza 2014 sulle unghie; domani l'ex Ris sente i pm a Pavia dopo l'esposto della difesa Stasi",
+     "url": "https://www.rainews.it/video/2026/12/altre-ombre-sul-caso-garlasco-indagato-il-perito-dellappello-bis-d97bea09-d82b-48e1-b218-adaa41a9f5f5.html",
+     "published": "2026-12-15T19:34:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Garlasco",
+      "DNA",
+      "indagato",
+      "Perito",
+      "Pavia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797363433719_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Garlasco, indagato l’esperto De Stefano: sua la perizia del Dna sulle unghie di Chiara Poggi",
+     "summary": "Indagine nata dall’esposto dei legali di Stasi, il perito aveva preso parte al processo d’appello bis a carico del fidanzato della vittima",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/15/news/garlasco_indagato_perito_de_stefano_dna_unghie_chiara_poggi-425797729/",
+     "published": "2026-12-15T16:52:03+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Garlasco, indagato il perito De Stefano dell'appello bis su Stasi",
+     "summary": "Inchiesta Milano per falsa perizia. Effettuò analisi sul Dna sulle unghie di Chiara Poggi",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/garlasco-indagato-il-perito-de-stefano-dellappello-bis-su-stasi_edc7a510-8171-4307-a576-98ac9e4e124d.html",
+     "published": "2026-12-15T16:46:44+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6877,
+   "headline": "Garlasco, indagato il perito De Stefano per falso in perizia nell'Appello bis su Stasi",
+   "teaser": "L'esperto aveva effettuato la perizia sul Dna sulle unghie di Chiara Poggi nel 2014. In quella circostanza aveva ritenuto quel profilo genetico non comparabile: oggi è accusato di \"falsa perizia\" sulla base di un esposto della difesa dell'ex bocconiano risalente a quasi un anno fa",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/fe2f0c46c16c87fa8c7fe98bca4f8b7eed9cb637/skytg24/it/cronaca/2026/12/15/caso-garlasco-indagato-perito-de-stefano/francesco-de-stefano.jpeg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude in calo con le banche, scivola Cucinelli",
+   "source": "ANSA",
+   "published": "2026-12-15T18:00:39+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il prezzo del gas sale a 71,25 euro al megawattora",
+   "source": "ANSA",
+   "published": "2026-12-15T17:31:57+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude in calo a 101 punti",
+   "source": "ANSA",
+   "published": "2026-12-15T17:15:03+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali",
+   "source": "ANSA",
+   "published": "2026-12-15T16:56:03+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Milano debole (-1%) con l'Europa dopo l'avvio di Wall street",
+   "source": "ANSA",
+   "published": "2026-12-15T15:02:12+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 975,
+  "facts": 310,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (18)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (66)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (31)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (68)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (132)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (141)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (26)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (43)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (31)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
