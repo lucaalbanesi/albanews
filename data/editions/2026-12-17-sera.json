@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-17",
  "generated_at": "2026-12-17T17:36:05.787775+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/536ce2e2edc67303b20116610db150cc312fc0bf/skytg24/it/mondo/video/2026/12/17/1148036_1797505788553_thumb_494.0000001_1797507413083.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Camera voterà per ribaltare il veto di Trump alla legge sugli Epstein files\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/478d03ee7d09d964439c14a8aa2bf9f0d62ccad1/skytg24/it/mondo/video/2026/12/17/1148066_1797510414361_thumb_494.0000001_1797510758745.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente degli Stati Uniti Donald Trump ha posto il veto sul disegno di legge “Epstein Files Transparency Act II”. Il provvedimento avrebbe imposto la pubblicazione di ulteriori documenti relativi al caso Epstein. La decisione è arrivata pochi minuti prima della mezzanotte, quando il testo sarebbe diventato legge. Trump ha spiegato le ragioni del veto, definendo il disegno di legge…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -61,8 +59,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b62c2a044330a899d1286ce7d5410bc378de2f40/skytg24/it/mondo/2026/11/29/elezioni-spagna-meloni/ANSA-TRUMP.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Camera a maggioranza repubblicana ha votato per aggirare il veto di Donald Trump sul caso Jeffrey Epstein. Il presidente degli Stati Uniti aveva posto il veto all'\"Epstein Files Transparency Act II\", il disegno di legge che avrebbe imposto la pubblicazione di ulteriori documenti relativi al caso Epstein. La decisione del tycoon era arrivata pochi minuti prima della mezzanotte di ieri, termine…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -188,12 +185,12 @@
    ],
    "section": "esteri",
    "score": 5.8189,
-   "headline": "Usa, la Camera annulla veto di Trump su Epstein Files. Tycoon: \"Approvare carta diritti per vittime\"",
-   "teaser": "La controproposta di Trump. Camera statunitense ha votato per annullare il veto del presidente su una legge che obbliga la sua amministrazione a rendere pubblici ulteriori documenti relativi a Jeffrey Epstein. 415 voti a favore e 5 contrari",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Epstein, la Camera Usa supera il veto di Trump: 415 sì",
+   "teaser": "Con 415 voti favorevoli e 5 contrari la Camera statunitense ha superato il veto presidenziale sulla legge che impone di pubblicare altri documenti del caso Epstein. Ora decide il Senato.",
+   "body": "Il presidente degli Stati Uniti Donald Trump ha posto il veto all'\"Epstein Files Transparency Act II\", il disegno di legge che obbligherebbe a rendere pubblici ulteriori documenti sul caso Epstein. Il veto è arrivato pochi minuti prima della mezzanotte, il termine oltre il quale il testo sarebbe diventato legge in automatico.\n\nTrump ha motivato la scelta definendo il provvedimento incostituzionale e sostenendo che danneggerebbe le vittime di Epstein.\n\nLa Camera, dove i repubblicani hanno la maggioranza, ha però votato per scavalcare il veto con un risultato netto: 415 voti a favore e 5 contrari. Secondo la lettura di alcune testate, il voto segnala che una parte consistente del partito del presidente non lo ha seguito su questo dossier.\n\nPer rendere effettivo il superamento del veto serve ora il pronunciamento del Senato, che è il prossimo passaggio atteso.",
+   "why_it_matters": "Un voto quasi unanime contro il veto misura i rapporti di forza tra Casa Bianca e Congresso e la tenuta della maggioranza repubblicana.",
+   "talking_point": "Quando un leader perde il sostegno della propria maggioranza su un tema di trasparenza, quanto cambia la sua capacità di far passare le altre priorità?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/536ce2e2edc67303b20116610db150cc312fc0bf/skytg24/it/mondo/video/2026/12/17/1148036_1797505788553_thumb_494.0000001_1797507413083.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -219,8 +216,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a60c09e151296baaaaa2db62d6ed7528bf5766e6/skytg24/it/economia/2026/12/17/tassi-bce-lagarde-oggi/bce_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Come previsto da esperti e analisti, è arrivato il rialzo dei tassi di interesse da parte della Bce, dopo che lo scorso ottobre il Consiglio direttivo aveva deciso di mantenere il costo del denaro fermo. L'aumento è di 25 punti base: il tasso sui depositi passa dal 2,50% al 2,75%, quello sui rifinanziamenti principali dal 2,65% al 2,90% e quello sui prestiti marginali dal 2,90% al 3,15% (COSA…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -233,8 +229,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3ce2dd537530aba9fe1eaa06fb31b52a4b7a88af/skytg24/it/economia/video/2026/12/17/1148088_1797518708519_thumb_494.0000001_1797519606951.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Bce alza tassi interesse, le parole della presidente Lagarde\nEconomia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -247,8 +242,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d60d6c3e3011486b5390b3e84b13f7dc0c75fb02/skytg24/it/economia/video/2026/12/17/1148143_1797524322067_thumb_494.0000001_1797524758274.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Proviamo a capire meglio le ragioni che hanno spinto la Bce ad alzare ancora una volta quest'anno i tassi di interesse. A che livelli sono arrivati e quali conseguenze avranno su mutui e finanziamenti? Il wall di Irene Elisei"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -354,12 +348,12 @@
    ],
    "section": "economia",
    "score": 5.7983,
-   "headline": "La Bce alza i tassi di interesse di un quarto di punto al 2,75%: \"Prospettive incerte\"",
-   "teaser": "Come previsto, dall'istituto di Francoforte arriva \"la stretta di Natale\", con un aumento del costo del denaro di 25 punti base, dopo lo stop di ottobre. La decisione è in linea con le mosse della Fed, che la settimana scorsa ha rialzato i tassi proprio dello 0,25%. Al rialzo le stime per l'inflazione: 3,1% nel 2026. Intanto, mentre la presidenza Lagarde volge al termine, ci si interroga già su cosa succederà il prossimo anno",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "La Bce alza i tassi di 25 punti: depositi al 2,75%",
+   "teaser": "Terzo rialzo dell'anno della Banca centrale europea, atteso dagli analisti. Inflazione stimata al 3,1% e Pil dell'area euro rivisto all'1,1% per il 2026.",
+   "body": "La Banca centrale europea ha aumentato il costo del denaro di un quarto di punto, dopo la pausa decisa a ottobre. Il tasso sui depositi sale dal 2,50% al 2,75%, quello sulle operazioni di rifinanziamento principali dal 2,65% al 2,90% e quello sui prestiti marginali dal 2,90% al 3,15%. La mossa era ampiamente attesa da economisti e analisti.\n\nSecondo RaiNews è il terzo rialzo dell'anno, deciso per contenere un'inflazione legata alla crisi energetica. Le nuove stime vedono i prezzi crescere del 3,1% nel 2026, mentre la previsione sul Pil dell'area euro è stata alzata all'1,1%. La presidente Lagarde ha parlato di \"prospettive incerte\", indicando l'intelligenza artificiale e la spesa per la difesa come fattori che sostengono la crescita.\n\nLa decisione è in linea con la Federal Reserve, che la settimana scorsa ha alzato i tassi dello 0,25%, mentre la Banca d'Inghilterra ha lasciato il suo tasso fermo al 4%.\n\nLe conseguenze immediate riguardano mutui e finanziamenti, destinati a diventare più cari. Sullo sfondo, con il mandato di Lagarde verso la conclusione, ci si interroga sulla linea della Bce nel prossimo anno.",
+   "why_it_matters": "Credito più caro per famiglie e imprese: mutui variabili, prestiti e costo del debito aziendale salgono ancora.",
+   "talking_point": "Con tassi in risalita e inflazione al 3%, state rivedendo piani di investimento o struttura del debito per il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a60c09e151296baaaaa2db62d6ed7528bf5766e6/skytg24/it/economia/2026/12/17/tassi-bce-lagarde-oggi/bce_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -385,8 +379,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0a3a92a6f9b5253a8d9d833ddfcb566a3b860c5e/skytg24/it/cronaca/2026/12/17/rapina-milano-gioielleria/rapina_milano.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Rapina a mano armata in una gioielleria di Milano. Il colpoè avvenuto nel negozio di orologeria di lusso Watch&Diamond, situato in zona Monforte, alle spalle della chiesa di Santa Maria della Passione. Dopo essere entrati nel locale, i quattro rapinatori hanno minacciato con una pistola l’addetto alla sicurezza e i tre dipendenti, per poi rompere con un martelletto frangivetro le vetrinette e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -399,8 +392,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/dcf458a9d5bea11c3fee672d43277d127c3f7d4d/skytg24/it/cronaca/2026/12/17/rapina-milano-gioielleria-foto/rapina_milano_ansa_6.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Quattro rapinatori sono arrivati intorno alle 11,30 di questa mattina nel negozio Watch&Diamond di via Bellini e, dopo aver immobilizzato l’addetto alla sicurezza e aver minacciato i dipendenti con delle pistole, hanno sfondato le vetrine e portato via un bottino da un milione di euro. Investigatori al lavoro per identificare i malviventi che sono fuggiti a bordo di scooter\n- La polizia e gli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -413,8 +405,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/7ec6f709c8fa78e843276cb8186703a7.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una rapina dal bottino ingente, che si aggira intorno a un milione di euro, è stata messa a segno questa mattina in una gioielleria del centro di Milano. Quattro uomini armati alle 11.30 sono riusciti a entrare nel negozio, in via Bellini, e dopo aver immobilizzato tre dipendenti e un addetto alla sicurezza hanno sfondato con dei martelletti alcuni espositori scappando con 60 tra orologi e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -470,12 +461,12 @@
    ],
    "section": "cronaca",
    "score": 5.6877,
-   "headline": "Milano, rapina a mano armata in una gioielleria: furto da un milione di euro",
-   "teaser": "Dopo essere entrati nel negozio, i quattro rapinatori hanno minacciato con una pistola l’addetto alla sicurezza e i tre dipendenti, per poi rompere con un martelletto frangivetro le vetrinette e impossessarsi di gioielli e orologi. Il valore totale della refurtiva è di circa 1 milione di euro. Sono in corso le indagini",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Milano, rapina armata in gioielleria: bottino da un milione",
+   "teaser": "Quattro uomini armati hanno fatto irruzione in un negozio di orologi di lusso in via Bellini, immobilizzato personale e vigilante e portato via circa 60 pezzi.",
+   "body": "Rapina a mano armata in tarda mattinata in una gioielleria del centro di Milano, il negozio Watch&Diamond di via Vincenzo Bellini. Le fonti indicano l'orario tra poco dopo le 11 e le 11.30 e collocano la zona tra la zona Monforte e piazza Tricolore.\n\nQuattro uomini sono entrati nel locale e, minacciando con le pistole tre dipendenti e l'addetto alla sicurezza, li hanno tenuti sotto controllo mentre spaccavano le vetrinette con martelletti frangivetro. Secondo AGI l'azione è durata circa sette minuti.\n\nIl bottino comprende una sessantina tra orologi, gioielli e, secondo AGI, borse griffate, per un valore stimato attorno a un milione di euro. I rapinatori sono poi fuggiti in scooter.\n\nLe indagini sono in corso: gli investigatori stanno lavorando per identificare i responsabili.",
+   "why_it_matters": "Colpi di questo valore nel lusso milanese riaccendono il tema della sicurezza per commercianti, assicurazioni e vigilanza privata.",
+   "talking_point": "Nel retail di alta gamma, quanto pesano oggi costi di sicurezza e assicurazione sui margini dei punti vendita nei centri storici?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0a3a92a6f9b5253a8d9d833ddfcb566a3b860c5e/skytg24/it/cronaca/2026/12/17/rapina-milano-gioielleria/rapina_milano.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -501,8 +492,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/94b043b130d9d31a0e73ea73bedee9526c4809ab/skytg24/it/cronaca/video/2026/12/17/1148033_1797505292272_thumb_494.0000001_1797505353217.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un aliscafo partito da Napoli è finito contro gli scogli dell'isola di Ponza. L'imbarcazione, che aveva a bordo solamente i 9 membri dell'equipaggio, si è schiantata contro lo Scoglio Rosso, a circa 200 metri dall'ingresso del porto. A riportare le conseguenze più gravi sono stati il comandante e due marinai. Dopo l’urto, l’aliscafo è affondato: al momento non si segnalano sversamenti di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -515,8 +505,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b3351e4efc78c72b520f3b0a2dc4b8cd287f8062/skytg24/it/cronaca/2026/12/17/ponza-aliscafo-incidente-scoglio-rosso-foto/aliscafo_ponza_guardia_costiera_2.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il mezzo, partito da Napoli, si è schiantato a circa 200 metri dall'imboccatura del porto dell'isola. Poi ha iniziato a sprofondare. A bordo solamente i 9 membri dell'equipaggio. Sono tre i feriti più gravi: il comandante e due marinai. Non si segnalano sversamenti di gasolio nell'ambiente marino\n- Un aliscafo con a bordo nove persone è finito contro lo Scoglio Rosso dell’isola di Ponza nella…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -529,8 +518,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c2717030a724887388568f29de24f516a886c6f7/skytg24/it/cronaca/video/2026/12/17/1148056_1797508137368_thumb_494.0000001_1797510396959.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'incidente dell'aliscafo alle porte di Ponza. Sono cinque i feriti, tutti membri dell'equipaggio dell'aliscafo che si è scontrato contro lo scoglio rosso all'ingresso dell'isola. Per stabilire le cause ci vorrà del tempo ha fatto sapere la Guardia costiera che sta coordinando le operazioni di soccorso"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -628,12 +616,12 @@
    ],
    "section": "cronaca",
    "score": 4.7755,
-   "headline": "Ponza, aliscafo contro gli scogli: quattro feriti gravi",
-   "teaser": "Un aliscafo con a bordo solamente nove membri dell’equipaggio è finito mercoledì sera contro lo Scoglio Rosso dell’isola di Ponza. Il mezzo, partito da Napoli, si è schiantato a circa 200 metri dall'imboccatura del porto dell'isola. Il bilancio è di sette feriti, di cui quattro in modo più grave. Al momento, fanno sapere le autorità, non si registrano sversamenti di gasolio. Si indaga sulle cause dell'incidente.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ponza, aliscafo contro lo Scoglio Rosso e affonda: feriti nell'equipaggio",
+   "teaser": "Un aliscafo partito da Napoli con solo nove membri d'equipaggio ha urtato uno scoglio vicino al porto ed è affondato. Feriti gravi tra cui il comandante; la procura apre un'inchiesta.",
+   "body": "Un aliscafo partito da Napoli si è schiantato contro lo Scoglio Rosso, a circa 200 metri dall'imboccatura del porto di Ponza. A bordo non c'erano passeggeri ma solo i nove membri dell'equipaggio. Dopo l'impatto il mezzo ha iniziato ad affondare.\n\nIl bilancio dei feriti varia a seconda delle fonti: si parla di tre feriti gravi, tra cui il comandante e due marinai, ma altri resoconti contano cinque feriti oppure sette, di cui quattro in condizioni più serie. Le autorità segnalano che non ci sono sversamenti di gasolio in mare.\n\nLa Guardia costiera coordina i soccorsi e ha avvertito che servirà tempo per chiarire le cause. Il presidente della Regione Lazio, Rocca, ha annunciato l'arrivo di sommozzatori e di un elicottero.\n\nLa procura di Cassino ha aperto un'inchiesta e chiesto di acquisire la scatola nera dell'imbarcazione.",
+   "why_it_matters": "L'incidente pone domande sulla sicurezza dei collegamenti marittimi con le isole, da cui dipendono residenti e turismo.",
+   "talking_point": "Nei trasporti, quanto investite in sistemi di registrazione dati e analisi degli incidenti per prevenire, non solo ricostruire?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/94b043b130d9d31a0e73ea73bedee9526c4809ab/skytg24/it/cronaca/video/2026/12/17/1148033_1797505292272_thumb_494.0000001_1797505353217.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -658,8 +646,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ef54f1eb29fd9364e57395619b2ae0c86a548734/skytg24/it/cronaca/2024/03/13/medy-cartier-arresto-bologna/cartier_instagram.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "El Mehdi El Marbouh, più comunemente conosciuto nel mondo della musica trap con lo pseudonimo di \"Medy Cartier\", è stato condannato alla pena di 7 anni di carcere per violenza sessuale ai danni di una ragazza di 15 anni. Lo ha deciso oggi, 17 dicembre, la corte penale di Bologna, presieduta da Claudia Gualtieri, il quale ha mandato a processo l'artista anche con l'accusa di evasione.\nLa vicenda…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -672,8 +659,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f22fc7589f4e00946fe0df081dcffbe95256377c/skytg24/it/cronaca/video/2026/12/17/1148079_1797516159016_thumb_494.0000001_1797517322887.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La morte di Fakir a Bologna bloccato a terra da due poliziotti. La famiglia dell'uomo ha depositato una consulenza realizzata in 3D."
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -690,8 +676,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2024/02/24/1708768025928_RAPPER.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sette anni di reclusione per violenza sessuale aggravata su una minorenne ed evasione dagli arresti domiciliari. È la condanna inflitta in primo grado dal Tribunale di Bologna a Medy Cartier, trapper bolognese di origini marocchine, 25 anni, già detenuto per altre vicende. La Procura aveva chiesto sei anni e due mesi."
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -757,12 +742,12 @@
    ],
    "section": "cronaca",
    "score": 4.7211,
-   "headline": "Bologna, violenza sessuale su una 15enne: condannato a 7 anni il trapper Medy Cartier",
-   "teaser": "La vicenda risale al 2021, quando lo stesso trapper aveva violato il regime degli arresti domiciliari a cui era sottoposto per andare in un locale notturno. In quella circostanza aveva conosciuto una ragazza con cui aveva consumato quello che poi la giovane avrebbe denunciato come stupro",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bologna, trapper Medy Cartier condannato a 7 anni",
+   "teaser": "Il tribunale di Bologna ha condannato in primo grado il trapper per violenza sessuale su una quindicenne ed evasione dai domiciliari. La procura chiedeva sei anni e due mesi.",
+   "body": "Il tribunale di Bologna ha condannato in primo grado a sette anni di reclusione El Mehdi El Marbouh, trapper di 25 anni noto come Medy Cartier. Le accuse sono violenza sessuale aggravata ai danni di una ragazza di 15 anni ed evasione dagli arresti domiciliari. La pena supera la richiesta del pm Andrea De Feis, che aveva chiesto sei anni e due mesi.\n\nI fatti risalgono all'estate del 2021. Il giovane, allora ai domiciliari, era uscito con un amico per andare in un locale notturno a Casalecchio di Reno, dove aveva conosciuto la ragazza, che in seguito ha denunciato la violenza.\n\nSecondo AGI l'imputato era presente in aula ed è stato condannato anche a risarcire la persona offesa con 40.000 euro. RaiNews riferisce che si trova già in carcere per un cumulo di reati precedenti.",
+   "why_it_matters": "La sentenza, più severa della richiesta dell'accusa, è un segnale sul trattamento giudiziario della violenza sessuale sui minori.",
+   "talking_point": "Per i brand che lavorano con artisti e influencer, quanto pesano oggi le verifiche reputazionali prima di una collaborazione?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ef54f1eb29fd9364e57395619b2ae0c86a548734/skytg24/it/cronaca/2024/03/13/medy-cartier-arresto-bologna/cartier_instagram.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -842,5 +827,6 @@
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (10)"
- }
+ },
+ "written_at": "2026-12-17T17:37:30.062182+00:00"
 }
