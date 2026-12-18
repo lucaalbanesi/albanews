@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-18",
  "generated_at": "2026-12-18T05:36:18.039835+00:00",
  "local_time": "06:36",
@@ -54,8 +54,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a60c09e151296baaaaa2db62d6ed7528bf5766e6/skytg24/it/economia/2026/12/17/tassi-bce-lagarde-oggi/bce_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Come previsto da esperti e analisti, è arrivato il rialzo dei tassi di interesse da parte della Bce, dopo che lo scorso ottobre il Consiglio direttivo aveva deciso di mantenere il costo del denaro fermo. L'aumento è di 25 punti base: il tasso sui depositi passa dal 2,50% al 2,75%, quello sui rifinanziamenti principali dal 2,65% al 2,90% e quello sui prestiti marginali dal 2,90% al 3,15% (COSA…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -68,8 +67,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3ce2dd537530aba9fe1eaa06fb31b52a4b7a88af/skytg24/it/economia/video/2026/12/17/1148088_1797518708519_thumb_494.0000001_1797519606951.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Bce alza tassi interesse, le parole della presidente Lagarde\nEconomia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -82,8 +80,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d60d6c3e3011486b5390b3e84b13f7dc0c75fb02/skytg24/it/economia/video/2026/12/17/1148143_1797524322067_thumb_494.0000001_1797524758274.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Proviamo a capire meglio le ragioni che hanno spinto la Bce ad alzare ancora una volta quest'anno i tassi di interesse. A che livelli sono arrivati e quali conseguenze avranno su mutui e finanziamenti? Il wall di Irene Elisei"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -285,12 +282,12 @@
    ],
    "section": "economia",
    "score": 6.686,
-   "headline": "Sale l'inflazione, la BCE alza i tassi di interesse dello 0,25%. Mutui più cari",
-   "teaser": "\"Situazione molto incerta\", il tasso di riferimento sale al 2,75% - è il terzo ritocco all'insù del 2026. Per le famiglie prestiti e mutui diventano più onerosi",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "La Bce alza i tassi al 2,75%: prospettive molto incerte",
+   "teaser": "Rialzo di 25 punti base, il terzo del 2026. L'inflazione stimata per quest'anno sale al 3,1%; mutui e prestiti diventano più cari.",
+   "body": "La Banca centrale europea ha aumentato i tassi di interesse di un quarto di punto, come si aspettavano gli analisti. Il tasso sui depositi, quello di riferimento, passa dal 2,50% al 2,75%. Il tasso sui rifinanziamenti principali sale dal 2,65% al 2,90%, quello sui prestiti marginali dal 2,90% al 3,15%.\n\nSecondo RaiNews è il terzo rialzo del 2026 e arriva dopo la pausa di ottobre, quando il Consiglio direttivo aveva lasciato il costo del denaro invariato. La direzione è la stessa della Federal Reserve, che la settimana scorsa ha alzato i propri tassi di 0,25 punti.\n\nA spingere la decisione è l'inflazione: la stima per il 2026 è stata rivista al rialzo, al 3,1%. La presidente Christine Lagarde parla di prezzi destinati a restare più alti e più a lungo. Sul fronte della crescita, l'ANSA segnala il contributo positivo dell'intelligenza artificiale.\n\nLa Bce definisce le prospettive molto incerte e non dà indicazioni sulle prossime mosse. L'effetto più immediato riguarda le famiglie, con prestiti e mutui più onerosi.\n\nSullo sfondo c'è il cambio al vertice: il mandato di Lagarde sta per concludersi e ci si interroga già sulla linea che l'istituto seguirà il prossimo anno.",
+   "why_it_matters": "Il denaro più caro pesa su mutui, prestiti alle imprese e costo del debito, e l'assenza di indicazioni rende più difficile pianificare.",
+   "talking_point": "Nei vostri piani per il 2027, quale costo del finanziamento state ipotizzando, se la Bce non esclude né conferma altri rialzi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a60c09e151296baaaaa2db62d6ed7528bf5766e6/skytg24/it/economia/2026/12/17/tassi-bce-lagarde-oggi/bce_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -316,8 +313,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/331ab9caecc03b95835b4de47d3f7dabad9e2c14/skytg24/it/economia/video/2026/12/17/1148075_1797514517300_thumb_494.0000001_1797514808990.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "TikTok dovrà pagare una multa da 1,91 miliardi di euro. La Commissione europea contesta alla piattaforma un design che favorisce l'utilizzo compulsivo, con rischi per la salute fisica e mentale degli utenti, in particolare dei minori. Al wall Lorenzo Borga"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -330,8 +326,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/9/11/5643a3d608291a70decc4a24fedee12e.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Come una slot machine, accessibile 24 ore su 24, 7 giorni su 7 anche ai minori. È l'immagine scelta dalla Commissione europea per descrivere TikTok e motivare la multa storica da 1,91 miliardi di euro inflitta all'app di ByteDance, la più alta mai comminata nell'ambito della legge sui servizi digitali (Dsa). Sotto accusa è il design della piattaforma, progettato, secondo palazzo Berlaymont, per…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -365,12 +360,12 @@
    ],
    "section": "economia",
    "score": 3.5,
-   "headline": "Scroll infinito e design compulsivo, maxi multa Ue a TikTok da 1,9 miliardi",
-   "teaser": "La piattaforma contrattacca: 'Decisione su motivi politici'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Multa Ue da 1,91 miliardi a TikTok: «Design che crea dipendenza»",
+   "teaser": "Per Bruxelles scorrimento infinito, riproduzione automatica e feed personalizzati favoriscono un uso compulsivo. L'azienda annuncia ricorso e parla di decisione politica.",
+   "body": "La Commissione europea ha inflitto a TikTok una multa di 1,91 miliardi di euro per violazione del Digital Services Act, la legge europea sui servizi digitali. Secondo l'ANSA è la sanzione più alta mai decisa in base a queste norme.\n\nLa contestazione non riguarda i singoli contenuti, ma il modo in cui l'app di ByteDance è costruita. Nel mirino ci sono tre funzioni di uso quotidiano: lo scorrimento infinito, l'avvio automatico dei video e i feed personalizzati. Per Bruxelles, questo insieme spinge gli utenti a un utilizzo compulsivo.\n\nLa Commissione ha paragonato la piattaforma a una slot machine accessibile a ogni ora, anche ai minori. I rischi indicati riguardano la salute fisica e mentale, in particolare quella dei più giovani.\n\nTikTok respinge le accuse: sostiene che la decisione abbia motivazioni politiche e ha scelto di fare ricorso. La partita si sposta quindi sul piano legale.",
+   "why_it_matters": "La sanzione colpisce il design del prodotto e non i contenuti: un segnale per tutte le piattaforme che vivono del tempo passato sullo schermo.",
+   "talking_point": "Se il regolatore giudica anche il design, chi in azienda valuta i rischi di un'interfaccia pensata per trattenere l'utente?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/331ab9caecc03b95835b4de47d3f7dabad9e2c14/skytg24/it/economia/video/2026/12/17/1148075_1797514517300_thumb_494.0000001_1797514808990.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -394,8 +389,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ec9839dbdf60a863dc9a83140bd8e7097c24a806/skytg24/it/cronaca/video/2026/12/17/1148123_1797521854727_thumb_494.0000001_1797522252785.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La cessione dell’ex Ilva entra in una fase cruciale. I commissari straordinari di Acciaierie d’Italia hanno infatti scelto di proseguire le trattative in esclusiva con il gruppo italiano Arvedi, preferendolo agli indiani di Jindal."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -408,8 +402,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/279f42d8aaa3da9e7c5fdcff69fe15a087457efc/skytg24/it/economia/2026/12/17/ex-ilva-arvedi-governo-sindacati-ultime-notizie/01_ansa_ilva_arvedi_governo_.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il governo punta a chiudere l’accordo con Arvedi sull’ex Ilva entro luglio: a dirlo è una nota di Palazzo Chigi, dopo il tavolo di confronto tenutosi nella sede dell’esecutivo con le organizzazioni sindacali e presieduto dal sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano. Nel testo si legge che \"il governo ha confermato la proposta, da parte dei Commissari straordinari, di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -422,8 +415,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ed4738b78341007ad8910bd1cc1fce8b014a3b28/skytg24/it/economia/video/2026/12/17/1148170_1797533511645_thumb_494.0000001_1797534192263.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La cessione dell’ex Ilva entra in una fase cruciale. I commissari straordinari di Acciaierie d’Italia hanno infatti scelto di proseguire le trattative in esclusiva con il gruppo italiano Arvedi, preferendolo agli indiani di Jindal"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -480,12 +472,12 @@
    ],
    "section": "economia",
    "score": 2.6211,
-   "headline": "Ex Ilva, governo dopo tavolo con sindacati: “Obiettivo closing con Arvedi entro 5/6 mesi”",
-   "teaser": "L’esecutivo, si legge in una nota di Palazzo Chigi, “ha riferito di condividere in linea di massima la proposta del gruppo Arvedi per la solidità del progetto industriale, del piano finanziario e per le prospettive occupazionali, indicando il termine del 29 gennaio 2027 per il miglioramento di alcuni aspetti dell'offerta e per il perfezionamento della bozza di contratto”",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ex Ilva, trattativa esclusiva con Arvedi: chiusura entro luglio",
+   "teaser": "I commissari preferiscono il gruppo italiano agli indiani di Jindal. Il governo chiede di migliorare l'offerta entro il 29 gennaio 2027; sindacati ancora lontani.",
+   "body": "I commissari straordinari di Acciaierie d'Italia hanno scelto di proseguire in esclusiva con il gruppo Arvedi la trattativa per la cessione dell'ex Ilva. Resta fuori il gruppo indiano Jindal.\n\nLa scelta è stata al centro di un incontro a Palazzo Chigi con i sindacati, presieduto dal sottosegretario alla Presidenza del Consiglio Alfredo Mantovano. In una nota, il governo dice di condividere in linea di massima la proposta, citando la solidità del progetto industriale, il piano finanziario e le prospettive occupazionali.\n\nLe tappe indicate sono due. Entro il 29 gennaio 2027 dovranno essere migliorati alcuni aspetti dell'offerta e perfezionata la bozza di contratto. L'obiettivo è poi arrivare alla chiusura dell'operazione in cinque o sei mesi, quindi entro luglio.\n\nSi parte dal piano per Taranto. Sky TG24 indica tra le possibilità aperte dall'arrivo di Arvedi anche la produzione di acciaio green.\n\nIl nodo resta il lavoro: secondo quanto riporta l'ANSA, per i sindacati le soluzioni per i dipendenti sono ancora lontane.",
+   "why_it_matters": "Dall'esito dipendono il futuro dello stabilimento di Taranto, i suoi lavoratori e una parte importante della siderurgia italiana.",
+   "talking_point": "In una cessione così complessa, quanto conta un compratore nazionale rispetto a un grande gruppo internazionale?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ec9839dbdf60a863dc9a83140bd8e7097c24a806/skytg24/it/cronaca/video/2026/12/17/1148123_1797521854727_thumb_494.0000001_1797522252785.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -508,8 +500,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/bb957ab70340e707359721b02781c5f587db6b13/skytg24/it/politica/2026/09/08/centrosinistra-festa-avs-roma-programma/SKYPAOLINI_20260908232601657_7bb5ae5db5bad0523c8087c5b0d8260a.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il tema degli aiuti all’Ucraina continua a far discutere sia le opposizioni che le forze della maggioranza. Una nuova proposta scritta di Avs per il programma di centrosinistra parla di \"sostegno a Kiev, tutela della popolazione e protezione\". Ma mentre il Pd l’ha giudicata \"buona\", è arrivata una bocciatura da parte del M5s, secondo cui \"apre ad armi e noi siamo contro escalation\". Diversità di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -522,8 +513,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f8ef7335887c1f2affee894ffe2d653a26026a96/skytg24/it/politica/video/2026/12/17/1148147_1797533356541_thumb_494.0000001_1797535389273.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le armi all'Ucraina dividono la maggioranza e il campo largo\nPolitica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -536,8 +526,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/57c078bddb7cd41b55f433d21ca462fa8c675eaf/skytg24/it/politica/video/2026/12/17/1148184_1797540973067_thumb_494.0000001_1797541129184.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il tema del sostegno all'Ucraina continua a dividere gli schieramenti politici. Nel centrodestra Salvini ribadisce lo stop all'invio di armi fino alle elezioni. Nel centrosinistra, il M5s boccia la proposta di mediazione di Avs"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -591,12 +580,12 @@
    ],
    "section": "politica",
    "score": 3.6877,
-   "headline": "Ucraina, Campo largo ancora diviso. Cdx, Salvini: \"Stop invio nuove armi fino a elezioni\"",
-   "teaser": "Per il programma di centrosinistra Avs propone “sostegno a Kiev, tutela della popolazione e protezione”. La formula piace al Pd mentre il M5s la boccia: “Noi siamo contro escalation”. Diversità di vedute sul tema degli aiuti anche tra le forze della maggioranza, con la Lega sempre più contraria all’invio di aiuti militari. Salvini: \"Troveremo accordo, ma stop invio nuove armi fino alle elezioni\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Armi all'Ucraina, divisioni sia nella maggioranza sia nel campo largo",
+   "teaser": "Salvini chiede di fermare nuovi invii fino alle elezioni, Crosetto parla di un decreto «cornice». Nel centrosinistra il M5s boccia la proposta di Avs.",
+   "body": "Il sostegno militare a Kiev divide entrambi gli schieramenti in vista del voto.\n\nNel centrodestra, il leader della Lega Matteo Salvini si dice favorevole al sostegno all'Ucraina, ma chiede di non inviare nuove armi fino alle elezioni. Ritiene comunque che un accordo nella maggioranza si troverà. Per Fratelli d'Italia un nuovo invio non è urgente.\n\nIl ministro della Difesa Guido Crosetto attribuisce alla Lega obiettivi elettorali. In audizione ha spiegato che passerà un decreto «cornice», capace di accontentare tutti, e che le armi non partiranno prima del voto. Ha aggiunto che l'Italia deve prepararsi a un'Europa con una presenza americana molto ridotta.\n\nNel centrosinistra il confronto riguarda il programma comune. Avs ha presentato una formula scritta che parla di sostegno a Kiev, tutela della popolazione e protezione. Il Pd l'ha giudicata buona. Il Movimento 5 Stelle l'ha respinta: a suo avviso lascia spazio alle armi, mentre il partito si dichiara contrario a un'escalation.\n\nAl momento, quindi, nessuna delle due coalizioni ha una posizione condivisa da tutte le sue componenti.",
+   "why_it_matters": "La politica estera entra nella campagna elettorale e condiziona impegni internazionali e programmi di entrambe le coalizioni.",
+   "talking_point": "Se l'Europa dovrà contare su meno americani, come dice Crosetto, quali settori industriali italiani ne sentiranno di più gli effetti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/bb957ab70340e707359721b02781c5f587db6b13/skytg24/it/politica/2026/09/08/centrosinistra-festa-avs-roma-programma/SKYPAOLINI_20260908232601657_7bb5ae5db5bad0523c8087c5b0d8260a.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -620,8 +609,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/513729551041d56b0726cc63a3877aa19d168650/skytg24/it/mondo/2026/12/17/meloni-eisenkot-israele-telefonata/hero_ansa_meloni_eisenkot_israele.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Da una parte la richiesta di contrastare la violenza dei coloni estremisti, dall’altra la gratitudine per il sostegno mostrato a Israele: la presidente del Consiglio Giorgia Meloni ha avuto oggi una conversazione telefonica con il nuovo primo ministro israeliano, Gadi Eisenkot, “al quale ha rinnovato le più sincere congratulazioni per l'importante responsabilità assunta”. Secondo quanto riferito…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -636,8 +624,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-2254aa282db4-65e700c4dee6-1000/format/medium/einsekot_meloni.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La premier ha insistito sull’urgenza di garantire a Gaza un accesso umanitario pieno e senza ostacoli, dando completa attuazione al Piano di pace. Il primo ministro israeliano: \"Grazie per costante sostegno e posizione contro sanzioni\"\nLa presidente del Consiglio, Giorgia Meloni, ha avuto oggi una conversazione telefonica con il primo ministro dello Stato di Israele, Gadi Eisenkot, al quale ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -650,18 +637,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/05715fffecbcd76212525f1985d02c2c.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La presidente del Consiglio Giorgia\nMeloni ha avuto oggi una conversazione telefonica con il primo\nministro di Israele Gadi Eisenkot, \"al quale ha rinnovato le più\nsincere congratulazioni per l'importante responsabilità\nassunta\". Come spiega una nota di Palazzo Chigi, \"nel\nriaffermare l'amicizia tra Italia e Israele\", Meloni \"ha\nribadito il proprio impegno per un nuovo corso nelle relazioni\ntra…"
+     "fulltext_allowed": true
     }
    ],
    "section": "politica",
    "score": 3.3377,
-   "headline": "Meloni sente Eisenkot: \"Impegno per nuovo corso relazioni Ue-Israele, ma va contrastata violenza coloni\"",
-   "teaser": "(Adnkronos) - La premier ha insistito sull’urgenza di garantire a Gaza un accesso umanitario pieno e senza ostacoli, dando completa attuazione al Piano di pace. Il primo ministro israeliano: \"Grazie per costante sostegno e posizione contro sanzioni\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Meloni a Eisenkot: nuovo corso con l'Ue, ma fermare i coloni violenti",
+   "teaser": "Telefonata con il nuovo premier israeliano: la presidente del Consiglio chiede gesti concreti su coloni, fondi dell'Anp e aiuti a Gaza. Corretta la nota israeliana.",
+   "body": "Giorgia Meloni ha parlato al telefono con Gadi Eisenkot, nuovo primo ministro israeliano, e gli ha rinnovato le congratulazioni per l'incarico. Secondo la nota di Palazzo Chigi, la presidente del Consiglio ha riaffermato l'amicizia tra Italia e Israele e il proprio impegno per un nuovo corso nelle relazioni con l'Unione europea.\n\nQuesto percorso, però, va accompagnato da gesti concreti da parte israeliana. Meloni ha chiesto di contrastare la violenza dei coloni estremisti e di sbloccare i fondi dell'Autorità nazionale palestinese. Ha inoltre insistito sull'urgenza di un accesso umanitario pieno e senza ostacoli a Gaza, dando completa attuazione al Piano di pace.\n\nDa parte israeliana c'è stato un piccolo caso diplomatico. La prima versione del comunicato dell'ufficio di Eisenkot ringraziava Meloni anche per la sua posizione contro le sanzioni. Quel passaggio è stato poi rimosso: secondo fonti israeliane citate da Sky TG24, la nota sarebbe stata diffusa per errore.",
+   "why_it_matters": "Il colloquio indica come l'Italia intende muoversi tra Israele e Unione europea dopo il cambio di governo israeliano.",
+   "talking_point": "Un comunicato corretto dopo la pubblicazione può pesare più della telefonata: come gestite i testi condivisi con una controparte?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/513729551041d56b0726cc63a3877aa19d168650/skytg24/it/mondo/2026/12/17/meloni-eisenkot-israele-telefonata/hero_ansa_meloni_eisenkot_israele.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -685,8 +671,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/478d03ee7d09d964439c14a8aa2bf9f0d62ccad1/skytg24/it/mondo/video/2026/12/17/1148066_1797510414361_thumb_494.0000001_1797510758745.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente degli Stati Uniti Donald Trump ha posto il veto sul disegno di legge “Epstein Files Transparency Act II”. Il provvedimento avrebbe imposto la pubblicazione di ulteriori documenti relativi al caso Epstein. La decisione è arrivata pochi minuti prima della mezzanotte, quando il testo sarebbe diventato legge. Trump ha spiegato le ragioni del veto, definendo il disegno di legge…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -699,8 +684,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f3c8db37316b45bcc4d0428f8a69eef1261bb37e/skytg24/it/mondo/2026/12/17/caso-epstein-trump-veto-legge/trump_epstein_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Congresso supera il veto di Donald Trump sul disegno di legge che impone la pubblicazione di ulteriori documenti legati a Jeffrey Epstein. Dopo il 415 a 5 alla Camera, anche il Senato ha votato a favore del provvedimento con 98 a 1. Con il voto del Congresso, il provvedimento diventa legge e il presidente non può porre un nuovo veto.\nIl presidente degli Stati Uniti aveva posto il veto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -713,8 +697,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/dcc89e9db27c359c1eb0d24cfb35bc87a448412b/skytg24/it/mondo/video/2026/12/17/1148141_1797524740505_thumb_494.0000001_1797526433181.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nella puntata di Timeline del 17 dicembre si parla del voto alla Camera statunitense per annullare il veto imposto da Trump sul caso Epstein. Ospite l'ambasciatore Michele Valensise, Presidente dell'Istituto Affari Internazionali"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -854,12 +837,12 @@
    ],
    "section": "esteri",
    "score": 5.8377,
-   "headline": "Epstein: Trump mette il veto alla pubblicazione di nuovi file, ma Camera e Senato lo superano",
-   "teaser": "AGI - A pochi minuti dalla scadenza, il presidente degli Stati Uniti ha messo il veto all'Epstein Transparency Act I I, approvato a stragrande maggioranza dal Congresso, che ordina, tra i vari punti, al dipartimento di Giustizia di pubblicare altri milioni di documenti legati al caso Epstein. Senza un veto sulla pubblicazione di nuovi fascicoli sul caso Epstein, il dipartimento di Giustizia verrebbe ingolfato dal lavoro in un momento in cui \"il Paese ha molte altre cose da fare\", ha scritto Trump su Truth. La legge su cui Donald Trump ha messo il veto consente ai membri del Congresso, ai procuratori generali dei singoli Stati, ai procuratori distrettuali, alle vittime e ad altri soggetti di intentare cause contro il dipartimento di Giustizia, accusandolo di aver omesso di pubblicare o di aver oscurato documenti relativi all'indagine su Jeffrey Epstein che, in base alla legge originaria, avrebbero dovuto essere resi pubblici. La normativa consente inoltre ai \"tribunali federali di ordinare al dipartimento di Giustizia di adottare diverse misure correttive\". I procuratori generali degli Stati e le vittime potrebbero anche chiedere un risarcimento economico attraverso le loro azioni legali. Un primo Transparency Act, promulgato nel novembre 2025, imponeva al dipartimento di Giustizia di rendere pubblici tutti i documenti in suo possesso relativi a Epstein, ma il dipartimento non lo ha fatto, pubblicandone solo una parte. Prima la Camera, poi il Senato superano il veto di Trump La Camera del Congresso degli Stati Uniti ha votato a stragrande maggioranza per superare il veto. Solo cinque repubblicani hanno votato contro. Lo Speaker, Mike Johnson, ha votato a favore della legge. Adesso il testo passa all'esame del Senato. Serve anche nella Camera alta una maggioranza di due terzi per approvare il testo. Anche il Senato, dopo la Camera dei Rappresentanti, si è espresso quasi all'unanimità per superare il veto del presidente Usa, Donald Trump, sulla pubblicazione di nuovi fascicoli legati al caso del defunto finanziere e predatore sessuale Jeffrey Epstein. Trump, la pubblicazione danneggerebbe le vittime \"La proposta di legge H.R. 185 non porterebbe a una maggiore trasparenza pubblica. Al contrario, danneggerebbe le vittime di Epstein e i testimoni innocenti, anche se, come già detto, si sono rifiutati di testimoniare sotto giuramento, rendendo pubbliche le loro informazioni più private e personali, comprese le identità e i luoghi in cui si trovano le vittime\". È quanto scrive il presidente degli Stati Uniti Donald Trump in una lettera indirizzata alla Camera dei rappresentanti in cui spiega le ragioni che lo hanno spinto a porre il suo veto sul disegno di legge che avrebbe obbligato il dipartimento di Giustizia a rendere pubblici altri documenti riguardanti l'indagine sul finanziere Jeffrey Epstein. \"Di fatto, per la prima volta nella storia della nostra nazione - aggiunge -, questa legge darebbe ai funzionari statali, e persino locali, il potere di citare in giudizio i funzionari federali presso i tribunali federali per il semplice fatto di svolgere il proprio lavoro, proteggendo la privacy e le informazioni personali sensibili delle potenziali vittime di reato\". Perché il Congresso può superare il veto di Trump Il Congresso degli Stati Uniti può superare il veto di Donald Trump alla pubblicazione di altri file su Jeffrey Epstein, rendendolo legge. Lo strumento legislativo si chiama \"veto override\" . Serve che sia la Camera sia il Senato approvino l'Epstein Transparency Act II con una maggioranza di due terzi. Obiettivo che appare facilmente raggiungibile: il testo su cui Trump ha messo il veto era stato approvato alla Camera con 419 voti a favore e solo quattro contrari, e all'unanimità dal Senato. L'attacco di Schumer: \"Uno dei veti presidenziali più vergognosi di tutti i tempi\" Il leader dei democratici al Senato degli Stati Uniti, Chuck Schumer, ha definito quello posto da Donald Trump alla pubblicazione dei file Epstein \"uno dei veti presidenziali più vergognosi di tutti i tempi\". \"La Camera deve procedere immediatamente al voto per superare questo veto e chiedo al Senato di fare altrettanto, con la massima urgenza possibile\", ha scritto sul social X, riferendosi alla legge che ordina al dipartimento di Giustizia di pubblicare l'altra metà di file legati a Jeffrey Epstein, il finanziere morto nel 2019 in carcere, dove era finito con l'accusa di traffico sessuale di minorenni. \"Le coraggiose ed eroiche vittime dei terribili crimini di Epstein meritano giustizia\", ha aggiunto Schumer, concludendo con una promessa: \"Supereremo il veto di Trump e garantiremo agli americani la giustizia che meritano\". Trump: \"Legge incostituzionale\" Donald Trump è tornato a scrivere sul social Truth per attaccare la legge che ordina al dipartimento di Giustizia di rilasciare tutti i documenti sul caso Jeffrey Epstein. Il presidente degli Stati Uniti l'ha definita \"manifestamente incostituzionale\". \"Perché i funzionari e gli agenti federali dovrebbero consentire di diventare bersaglio di una caccia alla streghe, procedimenti giudiziari e attacchi politici, strumentali e incostituzionali, da parte di procuratori e politici statali e locali, cosa che non è mai stata consentita nella storia del nostro Paese e certamente non dovrebbe esserlo adesso?\".",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Documenti Epstein, il Congresso supera il veto di Trump",
+   "teaser": "Camera e Senato approvano a larghissima maggioranza: la legge che impone di pubblicare altri file entra in vigore nonostante l'opposizione del presidente.",
+   "body": "Il Congresso degli Stati Uniti ha annullato il veto di Donald Trump sull'«Epstein Files Transparency Act II», la legge che impone la pubblicazione di altri documenti sul caso di Jeffrey Epstein. I voti sono stati 415 a 5 alla Camera e 98 a 1 al Senato: anche i repubblicani hanno votato con i democratici. Il testo diventa così legge e il presidente non può bloccarlo di nuovo.\n\nTrump aveva posto il veto poche ore prima, a pochi minuti dalla mezzanotte, termine oltre il quale il provvedimento sarebbe entrato in vigore da solo. Lo aveva definito palesemente incostituzionale, sostenendo che avrebbe danneggiato le vittime di Epstein e testimoni innocenti. Secondo la BBC, tra le sue obiezioni c'era anche il rischio di esporre i funzionari ad attacchi legali.\n\nLa stessa BBC descrive il voto come una rara sconfessione del presidente.\n\nOra tocca al dipartimento di Giustizia rendere pubblici i documenti investigativi. Come nota l'AGI, non è detto che tutto sia disponibile subito o senza parti oscurate: restano da chiarire quali file saranno consegnati, con quali tempi e con quali eccezioni.",
+   "why_it_matters": "Il voto quasi unanime mostra un limite concreto al potere del presidente, con i repubblicani schierati in massa contro il suo veto.",
+   "talking_point": "Trasparenza e tutela delle persone coinvolte possono entrare in conflitto: chi decide, in un'organizzazione, che cosa va oscurato?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/478d03ee7d09d964439c14a8aa2bf9f0d62ccad1/skytg24/it/mondo/video/2026/12/17/1148066_1797510414361_thumb_494.0000001_1797510758745.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -885,8 +868,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/be55599f44f41eee91ea1d15e10492da424602c3/skytg24/it/mondo/2026/12/17/regno-unito-camera-lord-abolizione/01_ipa_house_of_lords_westminster.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una delle più antiche istituzioni del Regno Unito potrebbe presto essere cancellata: il premier laburista Andy Burnham ha infatti annunciato alla Camera dei Comuni - l’Aula elettiva del Parlamento britannico, che detiene il potere legislativo nel Paese - l’intenzione di presentare in questa legislatura una proposta di legge per abolire la Camera dei Lord, e sostituirla con un Senato delle nazioni…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -899,8 +881,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/75188ba8a96d81b85d733437245780d7.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Andy Burnham ha deciso a sorpresa di consegnare alla storia uno dei simboli istituzionali più antichi del Regno Unito, la pletorica e non elettiva Camera dei Lord, facendo della sua abolizione la misura simbolo del piano decennale presentato oggi. C'è anche una netta rottura con l'era Thatcher che passa per il ritorno in mano pubblica delle società idriche e degli autobus, insieme a un massiccio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -930,8 +911,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/17/1797532271485_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Addio alla Camera dei Lord, il più scenografico e anacronistico organo della democrazia parlamentare britannica. \n700 anni di storia, molto più antica di queste auguste sale, 792 membri all'ultimo conteggio una settimana fa: che nessuno ha mai eletto.\nIl primo ministro Burnham promette, prima delle prossime elezioni, una legge per sostituirli con un nuovo Senato delle regioni e delle nazioni,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -965,12 +945,12 @@
    ],
    "section": "esteri",
    "score": 4.6483,
-   "headline": "Regno Unito, premier Burnham: “Aboliremo la Camera dei Lord, al suo posto Senato elettivo”",
-   "teaser": "Il successore di Keir Starmer ha spiegato alla House of Commons: “Alle prossime elezioni voglio che ogni singolo voto espresso conti per eleggere l'intero Parlamento, non solo una sua metà”",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Burnham vuole abolire la Camera dei Lord: arriverà un Senato elettivo",
+   "teaser": "La riforma è la misura simbolo del piano decennale del premier britannico, che prevede anche il ritorno in mano pubblica di acqua e autobus.",
+   "body": "Il primo ministro britannico Andy Burnham, laburista e successore di Keir Starmer, ha annunciato ai Comuni una proposta di legge per abolire la Camera dei Lord. Intende presentarla in questa legislatura. Al suo posto nascerebbe un Senato elettivo delle nazioni e delle regioni, con molti meno membri.\n\nLa Camera alta ha circa 700 anni di storia e 792 componenti, secondo l'ultimo conteggio citato da RaiNews. Nessuno di loro è eletto dai cittadini. L'obiettivo del premier è che alle prossime elezioni ogni voto serva a scegliere l'intero Parlamento e non solo una metà.\n\nLa riforma è la proposta più vistosa di un piano decennale di oltre 200 pagine, pensato per ridare speranza a cittadini e imprese. Il documento prevede anche il ritorno in mano pubblica delle società idriche e degli autobus, una svolta che l'ANSA legge come rottura con l'era Thatcher.\n\nNon mancano le resistenze. L'ANSA riferisce di perplessità del re. La leader conservatrice Kemi Badenoch ha fatto notare un errore di ortografia nel documento, proprio nella parola «crescita».",
+   "why_it_matters": "Cambierebbero l'assetto istituzionale britannico e le regole per chi investe in servizi come acqua e trasporti.",
+   "talking_point": "Le rinazionalizzazioni tornano nell'agenda di un grande Paese europeo: quali servizi essenziali funzionano meglio in mano pubblica?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/be55599f44f41eee91ea1d15e10492da424602c3/skytg24/it/mondo/2026/12/17/regno-unito-camera-lord-abolizione/01_ipa_house_of_lords_westminster.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -995,8 +975,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c31a95e1b0f7a504f19b14d93b331aa73cd30c99/skytg24/it/cronaca/2026/12/17/volo-roma-tel-aviv/Screenshot_2026-12-17_190713.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È rientrato a Roma dopo circa mezz’ora dal decollo un volo WizzAir partito dalla Capitale e diretto a Tel Aviv, in Israele. I passeggeri, come rende noto il sito israeliano Ynetnews, hanno riferito che, una volta atterrati, la polizia è entrata nella cabina di pilotaggio e che è stato loro comunicato che il volo sarebbe ripartito dopo la sostituzione dell'equipaggio. L’aereo, come mostra anche il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1009,8 +988,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/69ed09274c3bcf5b9da8e940f6d0ffd8.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un volo della compagnia Wizz Air decollato da Roma Fiumicino e diretto a Tel Aviv è rientrato nel pomeriggio allo scalo di partenza dopo circa mezz'ora di volo per il ritrovamento di un oggetto sospetto nella cabina di pilotaggio, che poi si è scoperto essere una torcia. A dare l'allarme il portale d'informazione israeliano Ynet, che ha riportato la comunicazione del ministero dei Trasporti di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1023,8 +1001,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/15b91e5749d86a8742d63a0620582754.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un volo della compagnia Wizz Air decollato da Roma Fiumicino e diretto a Tel Aviv è rientrato nel pomeriggio allo scalo di partenza dopo circa mezz'ora di volo per il ritrovamento di un oggetto sospetto nella cabina di pilotaggio, che poi si è scoperto essere una torcia. A dare l'allarme il portale d'informazione israeliano Ynet, che ha riportato la comunicazione del ministero dei Trasporti di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1073,12 +1050,12 @@
    ],
    "section": "esteri",
    "score": 4.4877,
-   "headline": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
-   "teaser": "L'oggetto sospetto in cabina di pilotaggio ha fatto scattare il protocollo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Volo Roma-Tel Aviv torna a Fiumicino: l'oggetto sospetto era una torcia",
+   "teaser": "L'aereo Wizz Air è rientrato dopo circa mezz'ora per un oggetto non riconosciuto in cabina di pilotaggio. Sostituito l'equipaggio, ripartenza prevista in serata.",
+   "body": "Un volo Wizz Air partito da Roma Fiumicino e diretto a Tel Aviv è rientrato allo scalo dopo circa mezz'ora. A far scattare il protocollo di sicurezza è stato un oggetto sospetto trovato nella cabina di pilotaggio, poi risultato essere una torcia elettrica.\n\nSecondo la ricostruzione di Sky TG24, la torcia si trovava nel borsone di uno dei piloti e all'inizio non era stata riconosciuta. La compagnia ha confermato che il ritrovamento è stato fatto dal personale di bordo.\n\nLa notizia è stata diffusa dal sito israeliano Ynet. I passeggeri hanno raccontato che, dopo l'atterraggio, la polizia è entrata in cabina di pilotaggio e che è stato annunciato loro il cambio dell'equipaggio.\n\nI controlli hanno chiarito l'equivoco. L'AGI riferisce comunque dell'avvio di un'indagine e di verifiche aggiuntive sul velivolo. La nuova partenza era prevista intorno alle 20.45, con un altro equipaggio.",
+   "why_it_matters": "Anche un falso allarme comporta ritardi, controlli e un nuovo equipaggio, soprattutto su una rotta sensibile come quella per Israele.",
+   "talking_point": "Un protocollo che scatta per una torcia è un eccesso di prudenza o la prova che funziona? Vale anche per le procedure aziendali.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c31a95e1b0f7a504f19b14d93b331aa73cd30c99/skytg24/it/cronaca/2026/12/17/volo-roma-tel-aviv/Screenshot_2026-12-17_190713.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1103,8 +1080,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0a3a92a6f9b5253a8d9d833ddfcb566a3b860c5e/skytg24/it/cronaca/2026/12/17/rapina-milano-gioielleria/rapina_milano.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Rapina a mano armata in una gioielleria di Milano. Il colpoè avvenuto nel negozio di orologeria di lusso Watch&Diamond, situato in zona Monforte, alle spalle della chiesa di Santa Maria della Passione. Dopo essere entrati nel locale, i quattro rapinatori hanno minacciato con una pistola l’addetto alla sicurezza e i tre dipendenti, per poi rompere con un martelletto frangivetro le vetrinette e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1117,8 +1093,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/dcf458a9d5bea11c3fee672d43277d127c3f7d4d/skytg24/it/cronaca/2026/12/17/rapina-milano-gioielleria-foto/rapina_milano_ansa_6.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Quattro rapinatori sono arrivati intorno alle 11,30 di questa mattina nel negozio Watch&Diamond di via Bellini e, dopo aver immobilizzato l’addetto alla sicurezza e aver minacciato i dipendenti con delle pistole, hanno sfondato le vetrine e portato via un bottino da un milione di euro. Investigatori al lavoro per identificare i malviventi che sono fuggiti a bordo di scooter\n- La polizia e gli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1131,8 +1106,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/23d7cdd75aa01d953c709b0907dd43ac8677f488/skytg24/it/cronaca/video/2026/12/17/1148167_1797531461107_thumb_494.0000001_1797531802751.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Rapina a mano armata in una gioielleria di via Bellini, nel centro di Milano. La banda ha portato via una sessantina tra orologi e gioielli, per un valore stimato di un milione di euro. Indaga la Squadra Mobile"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1191,12 +1165,12 @@
    ],
    "section": "cronaca",
    "score": 4.6877,
-   "headline": "Milano, rapina a mano armata in una gioielleria: furto da un milione di euro",
-   "teaser": "Dopo essere entrati nel negozio, i quattro rapinatori hanno minacciato con una pistola l’addetto alla sicurezza e i tre dipendenti, per poi rompere con un martelletto frangivetro le vetrinette e impossessarsi di gioielli e orologi. Il valore totale della refurtiva è di circa 1 milione di euro. Sono in corso le indagini",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Milano, rapina da un milione in una gioielleria del centro",
+   "teaser": "Quattro uomini armati hanno svaligiato in sette minuti il negozio Watch&Diamond di via Bellini, portando via una sessantina di pezzi. Indaga la Squadra Mobile.",
+   "body": "Quattro rapinatori armati hanno assaltato in tarda mattinata la gioielleria e orologeria di lusso Watch&Diamond, in via Bellini, nel centro di Milano. Il bottino è stimato in un milione di euro.\n\nSecondo l'AGI il colpo è durato sette minuti. Gli uomini hanno minacciato con le pistole l'addetto alla sicurezza e tre dipendenti, poi hanno rotto le vetrinette con un martelletto frangivetro. Hanno preso una sessantina di pezzi tra orologi, gioielli e borse griffate e sono fuggiti in scooter.\n\nLe fonti divergono su alcuni dettagli: l'AGI colloca l'ingresso poco dopo le 11 e parla di due pistole, mentre Sky TG24 indica le 11.30 circa e in un articolo cita una sola arma.\n\nPer RaiNews i banditi sapevano dove colpire. Le indagini sono affidate alla Squadra Mobile, al lavoro per identificare i responsabili.\n\nL'ANSA parla di un'altra rapina milionaria in città e ricorda che prosegue anche la caccia agli autori del colpo ai danni di alcuni imprenditori.",
+   "why_it_matters": "Il ripetersi di colpi milionari riporta l'attenzione sulla sicurezza dei negozi di lusso e del centro di Milano.",
+   "talking_point": "Sette minuti, quattro persone, bersagli precisi: quanto conta oggi proteggere le informazioni, oltre alle vetrine?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0a3a92a6f9b5253a8d9d833ddfcb566a3b860c5e/skytg24/it/cronaca/2026/12/17/rapina-milano-gioielleria/rapina_milano.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1221,8 +1195,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f644597333cef0d9f18ffbc24f98330056b6fd20/skytg24/it/cronaca/2026/12/17/molotov-contro-casa-ex-milano/tribunale_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'ex editore del quotidiano \"L'Unità\" e amministratore delegato di una impresa di costruzioni edili, Guido Stefanelli, 59 anni, è stato fermato a Milano con l'accusa di stalking e incendio doloso. Stando alle indagini che lo hanno visto coinvolto, coordinate dalla Procura lombarda, avrebbe minacciato più volte l'ex compagna, che lo ha lasciato ad aprile scorso, fino ad arrivare a lanciare cinque…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1235,8 +1208,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/10/17/548cc124cf9c014230fca7758ba5a5fa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dopo una prima intimidazione contro l'ex compagna, in particolare dopo aver minacciato con una pistola il fidanzato della figlia di lei, è andato avanti con una \"escalation\" di atti persecutori. Fino ad arrivare ad appiccare il fuoco all'esterno della casa della donna, \"ponendo concretamente a repentaglio la sua incolumità\". Il tutto con una \"evidente pianificazione\" e solo perché lei aveva…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1257,12 +1229,12 @@
    ],
    "section": "cronaca",
    "score": 3.4377,
-   "headline": "Molotov contro la casa dell'ex, in carcere l'imprenditore Stefanelli",
-   "teaser": "Ex editore Unità accusato di stalking e incendio. Gip: 'Escalation pericolosa di violenze'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Molotov contro l'ex compagna, in carcere l'imprenditore Guido Stefanelli",
+   "teaser": "L'ex editore dell'Unità, 59 anni, è accusato di stalking e incendio doloso. Il gip parla di «escalation» di atti persecutori.",
+   "body": "Guido Stefanelli, 59 anni, ex editore del quotidiano l'Unità e amministratore delegato di un'impresa di costruzioni, è in carcere a Milano con le accuse di stalking e incendio doloso ai danni dell'ex compagna.\n\nL'imprenditore era stato fermato il 16 dicembre. Dopo l'interrogatorio a San Vittore, il gip ha disposto la custodia cautelare in carcere, pur ritenendo non fondato il pericolo di fuga sostenuto dalla Procura.\n\nSecondo l'accusa, Stefanelli avrebbe minacciato più volte la donna, che lo aveva lasciato ad aprile. Avrebbe anche minacciato con una pistola il fidanzato della figlia di lei. Gli atti persecutori sarebbero poi cresciuti fino al lancio di cinque molotov contro l'abitazione; l'AGI parla di bottiglie incendiarie contro l'auto della donna.\n\nPer il giudice si tratta di una «escalation» con un'evidente pianificazione, che ha messo concretamente in pericolo l'incolumità della donna. Tra gli elementi dell'accusa c'è anche il tentativo di nascondere le tracce con una benda al braccio.\n\nLe accuse sono nella fase delle indagini e dovranno essere valutate nel procedimento.",
+   "why_it_matters": "Il caso richiama l'attenzione sulla violenza dopo la fine di una relazione e sull'importanza di intervenire ai primi segnali.",
+   "talking_point": "Le aziende possono essere un luogo in cui chi subisce persecuzioni trova ascolto: esistono da voi canali riservati per chiedere aiuto?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f644597333cef0d9f18ffbc24f98330056b6fd20/skytg24/it/cronaca/2026/12/17/molotov-contro-casa-ex-milano/tribunale_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1286,18 +1258,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/b74d9cfeee7efcdaae851426f7b571f0.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono circa 400, secondo gli organizzatori, i rappresentati degli enti pubblici di ricerca che hanno organizzato un presidio in piazza Montecitorio per chiedere che la legge di Bilancio preveda più fondi per la ricerca e in particolare per le stabilizzazioni del personale precario.\n\"Fuori i precari, via i cervelli, la ricerca va a brandelli\", si legge su un cartellone firmato dai Precari uniti del…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 1.0406,
-   "headline": "Manovra, in 400 a piazza Montecitorio chiedono più fondi per la ricerca",
-   "teaser": "Ipotesi di 10 milioni per concorsi riservati ai precari, al lavoro Mur e Mef",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ricerca, presidio a Montecitorio: più fondi per stabilizzare i precari",
+   "teaser": "Circa 400 partecipanti, secondo gli organizzatori, chiedono risorse nella legge di Bilancio. Allo studio 10 milioni per concorsi riservati.",
+   "body": "I rappresentanti degli enti pubblici di ricerca hanno manifestato in piazza Montecitorio per chiedere che la legge di Bilancio destini più risorse al settore. Secondo gli organizzatori erano circa 400.\n\nLa richiesta principale riguarda il personale precario e i fondi per la sua stabilizzazione. Uno dei cartelli, firmato dai Precari uniti, collegava l'uscita dei precari alla fuga dei cervelli.\n\nSul tavolo c'è un'ipotesi da 10 milioni di euro per concorsi riservati ai precari. Ci stanno lavorando il ministero dell'Università e della Ricerca e quello dell'Economia. Per ora si tratta appunto di un'ipotesi.",
+   "why_it_matters": "Dalle scelte in manovra dipendono la stabilità di chi lavora negli enti pubblici e la capacità del Paese di trattenere ricercatori.",
+   "talking_point": "Quanto costa a un'organizzazione perdere competenze formate per anni, rispetto al costo di stabilizzarle?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/b74d9cfeee7efcdaae851426f7b571f0.jpeg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -1319,18 +1290,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ef8000769f9ef13d17f93831c6b5fe083ae2e42c/skytg24/it/tecnologia/2026/10/02/ai-google-gemini-4-argon/gemini_argon_.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Google ha accettato di pagare un miliardo di dollari e di consentire a genitori e scuole di utilizzare il suo motore di ricerca senza le funzionalità basate sull'intelligenza artificiale. L'accordo, raggiunto per chiudere un contenzioso con la Federal Trade Commission americana, è stato riportato dai media statunitensi. Il colosso tecnologico dovrà offrire la possibilità di scegliere una versione…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 1.0,
-   "headline": "Google permetterà alle scuole di disattivare le funzioni AI dopo una causa negli Usa",
-   "teaser": "L'accordo con la Federal Trade Commission prevede una sanzione da un miliardo di dollari. Genitori e scuole potranno scegliere una versione del motore di ricerca senza funzionalità AI",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Google, accordo da un miliardo: le scuole potranno disattivare l'AI",
+   "teaser": "Intesa con la Federal Trade Commission americana: genitori e istituti potranno scegliere una versione del motore di ricerca senza intelligenza artificiale.",
+   "body": "Google ha accettato di pagare un miliardo di dollari per chiudere un contenzioso con la Federal Trade Commission, l'autorità americana. La notizia è stata riportata dai media statunitensi e ripresa da Sky TG24.\n\nOltre alla sanzione, l'intesa prevede un impegno sul prodotto. L'azienda dovrà offrire a genitori e scuole la possibilità di scegliere una versione del motore di ricerca priva delle funzioni basate sull'intelligenza artificiale.\n\nLe informazioni disponibili non precisano i tempi di introduzione dell'opzione, né se sarà estesa fuori dagli Stati Uniti.",
+   "why_it_matters": "L'accordo tratta l'AI come una funzione che si deve poter rifiutare, un principio che potrebbe interessare anche altri prodotti digitali.",
+   "talking_point": "Nei software che usate in azienda, le funzioni AI si possono disattivare? E chi dovrebbe deciderlo: fornitore, azienda o singolo utente?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ef8000769f9ef13d17f93831c6b5fe083ae2e42c/skytg24/it/tecnologia/2026/10/02/ai-google-gemini-4-argon/gemini_argon_.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1352,8 +1322,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e32da6d64f9d6925ffffa887c9107d00d4d5d73a/skytg24/it/spettacolo/cinema/2026/12/17/film-natale-streaming/visore-film-natale.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Con le feste ormai alle porte, non c'è niente di meglio che scegliere un film natalizio da guardare sul divano, tra grandi classici, commedie romantiche, avventure per tutta la famiglia e storie capaci di restituire la magia del Natale. Ecco 15 titoli disponibili sulle principali piattaforme di streaming, per accompagnare le serate delle vacanze\nA cura di Camilla Sernagiotto"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1366,18 +1335,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/7fba886c6499dd849c8c6ac73715b8a7.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sullo sfondo di una Madrid natalizia\nma a tratti malinconica e dei paesaggi suggestivi di Lanzarote\nuna storia di amore, perdita e rinascita. Arriva in esclusiva su\nSky Cinema in prima tv Amarga Navidad, il nuovo film scritto e\ndiretto da Pedro Almodóvar, con protagonisti Bárbara Lennie e\nLeonardo Sbaraglia. Il film esordirà domenica 20 dicembre alle\n21.15 su Sky Cinema Stories, in streaming solo…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cultura",
    "score": 2.35,
-   "headline": "15 film di Natale da vedere in streaming, da Sky a Netflix",
-   "teaser": "Con le feste ormai alle porte, non c'è niente di meglio che scegliere un film natalizio da guardare sul divano, tra grandi classici, commedie romantiche, avventure per tutta la famiglia e storie capaci di restituire la magia del Natale. Ecco 15 titoli disponibili sulle principali piattaforme di streaming, per accompagnare le serate delle vacanze A cura di Camilla Sernagiotto",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Natale in streaming: 15 film da vedere e il nuovo Almodóvar",
+   "teaser": "Sky TG24 seleziona 15 titoli natalizi sulle principali piattaforme. Dal 20 dicembre arriva su Sky «Amarga Navidad» di Pedro Almodóvar.",
+   "body": "Con le feste alle porte, Sky TG24 propone una selezione di 15 film natalizi disponibili sulle principali piattaforme di streaming, tra cui Sky e Netflix. La lista mescola grandi classici, commedie romantiche e avventure adatte a tutta la famiglia.\n\nTra le novità c'è «Amarga Navidad», scritto e diretto da Pedro Almodóvar, in arrivo in prima tv su Sky Cinema. I protagonisti sono Bárbara Lennie e Leonardo Sbaraglia.\n\nIl film racconta una storia di amore, perdita e rinascita, ambientata tra una Madrid natalizia dai toni malinconici e i paesaggi di Lanzarote. L'appuntamento è domenica 20 dicembre alle 21.15 su Sky Cinema Stories, e sarà disponibile anche in streaming.",
+   "why_it_matters": "Le feste sono un momento centrale per le piattaforme, che si contendono il pubblico tra classici rassicuranti e titoli d'autore in esclusiva.",
+   "talking_point": "Classico rivisto ogni anno o novità d'autore? Una domanda leggera per chiudere una riunione prima delle feste.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/e32da6d64f9d6925ffffa887c9107d00d4d5d73a/skytg24/it/spettacolo/cinema/2026/12/17/film-natale-streaming/visore-film-natale.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1400,8 +1368,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ca3f09850b56b68fc11afac0ee8eca8da027c026/skytg24/it/sport/video/2026/12/17/conference-league-atalanta-mjallby-4-0-gol-highlights-1148192/atalanta-mijallby-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Atalanta vince 4-0 contro il Mjallby e conquista l'accesso diretto agli ottavi di Conference League. Doppietta di Scamacca che apre e chiude le marcature. In mezzo le reti di Samardzic ed Ederson su calcio di rigore"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1414,8 +1381,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/441be519f18d03bfa8ec251583ee5a50.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"La classifica della League Phase\nsolitamente è sconfessata dai turni successivi. Squadre forti ce\nne sono, è presto per dirci favoriti. Tre edizioni su cinque\nsono state vinte da squadre inglesi, sempre le favorite\".\n                                    \nMaurizio Sarri, dopo la qualificazione agli ottavi di Conference\nLeague col 4-0 al Mjallby, designa di fatto il Brighton come\nprima candidata…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1428,8 +1394,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/6df98a5636808a402c9203a15bd467b3.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Scamacca spiana la via e chiude sul 4-0 nel finale, Samardzic sfrutta un regalo del portiere ospite ed Ederson arrotonda su rigore prima dell'intervallo. Ottavi di finale diretti prenotati senza sforzo dall'Atalanta (terza nella classifica finale) che stende il Mjällby, eliminandolo dalla corsa playoff perché gli Hearts hanno segnato due gol in più, nella sesta e ultima giornata della League…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1447,12 +1412,12 @@
    ],
    "section": "sport",
    "score": 1.75,
-   "headline": "Conference League: l'Atalanta batte 4-0 il Mjallby e passa agli ottavi",
-   "teaser": "Doppio Scamacca, Samardzic e Ederson, per la Dea la qualificazione diretta",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Conference League, Atalanta batte 4-0 il Mjällby e vola agli ottavi",
+   "teaser": "Doppietta di Scamacca, reti di Samardzic ed Ederson su rigore. I nerazzurri chiudono terzi e saltano i playoff.",
+   "body": "L'Atalanta ha battuto 4-0 il Mjällby nella sesta e ultima giornata della prima fase di Conference League e si è qualificata direttamente agli ottavi di finale. I nerazzurri chiudono la classifica al terzo posto.\n\nScamacca ha aperto e chiuso le marcature, completando la doppietta nel finale. In mezzo sono arrivati il gol di Samardzic, favorito da un errore del portiere avversario, e quello di Ederson su rigore prima dell'intervallo.\n\nPer il Mjällby la sconfitta significa eliminazione: la squadra resta fuori dai playoff perché gli Hearts hanno segnato due gol in più.\n\nL'allenatore Maurizio Sarri ha elogiato l'interpretazione della gara e attribuito alla squadra il merito della qualificazione. Sul seguito è prudente: ritiene che i turni successivi spesso smentiscano la classifica della prima fase. Le favorite, a suo giudizio, restano le inglesi, vincitrici di tre edizioni su cinque. Secondo l'ANSA il riferimento è soprattutto al Brighton.",
+   "why_it_matters": "L'accesso diretto agli ottavi evita all'Atalanta il turno dei playoff e tiene una squadra italiana in corsa in Europa.",
+   "talking_point": "Sarri vince 4-0 e indica altri come favoriti: abbassare le aspettative dopo un successo è una buona tecnica di leadership?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ca3f09850b56b68fc11afac0ee8eca8da027c026/skytg24/it/sport/video/2026/12/17/conference-league-atalanta-mjallby-4-0-gol-highlights-1148192/atalanta-mijallby-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1475,8 +1440,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/70d4967ca6d9ebff8742c9f271c1d4227956a152/skytg24/it/mondo/2026/12/17/palestina-cardinale-pizzaballa-gaza-natale/PIZZABALLA.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il cardinale Pierbattista Pizzaballa, patriarca latino di Gerusalemme, è entrato a Gaza per una visita pastorale in vista del Natale. Lo annuncia il Patriarcato spiegando che il cardinale \"è arrivato oggi a Gaza per una visita pastorale alla parrocchia della Sacra Famiglia, fedele alla tradizione di essere con la comunità nei giorni che portano al Natale\".\nLa visita alla comunità cristiana di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1501,8 +1465,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/17/1797533276467_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le domande, le richieste sono tante. “Abbiamo bisogno di teli, di coperte” dice una donna. Il patriarca ascolta e tocca con mano l'immensità del disastro nella tragedia, quello provocato da giorni incessanti di pioggia, in una terra devastata dalla guerra. L'ascolto e la speranza di poter fare di più. Poco prima, tra le mura della parrocchia, il Cardinale aveva incontrato la piccola comunità…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1515,8 +1478,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/11/c174f2afc4aeb616693f4a94fc5a7443.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il cardinale Pierbattista Pizzaballa, patriarca latino di Gerusalemme, si è recato oggi a Gaza per una visita pastorale pre-natalizia. Lo ha annunciato il Patriarcato spiegando che Piazzaballa \"è arrivato oggi a Gaza per una visita pastorale alla parrocchia della Sacra Famiglia, fedele alla tradizione di essere con la comunità nei giorni che portano al Natale\". Ad accompagnare il cardinale, suor…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1534,12 +1496,12 @@
    ],
    "section": "esteri",
    "score": 3.6,
-   "headline": "Palestina, il cardinale Pizzaballa è entrato a Gaza dove celebrerà la messa di Natale",
-   "teaser": "Il patriarca latino di Gerusalemme è arrivato nella parrocchia della Sacra Famiglia per una visita pastorale in vista del Natale. Domenica presiederà la celebrazione durante la quale alcuni bambini riceveranno la prima comunione e la cresima",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Gaza, il cardinale Pizzaballa in visita: domenica la messa di Natale",
+   "teaser": "Il patriarca latino di Gerusalemme è arrivato alla parrocchia della Sacra Famiglia e ha camminato tra le tende, nel fango.",
+   "body": "Il cardinale Pierbattista Pizzaballa, patriarca latino di Gerusalemme, è entrato a Gaza per una visita pastorale in vista del Natale. Lo ha annunciato il Patriarcato, che parla di una tradizione: stare con la comunità nei giorni che precedono la festa.\n\nLa prima tappa è stata la parrocchia della Sacra Famiglia, dove ha incontrato la piccola comunità cristiana. Domenica presiederà la messa di Natale, durante la quale alcuni bambini riceveranno la prima comunione e la cresima.\n\nRaiNews racconta che il patriarca ha voluto camminare nel fango tra le tende, per ascoltare le richieste delle persone. Una donna gli ha chiesto teli e coperte. Giorni di pioggia incessante hanno aggravato le condizioni di un territorio già devastato dalla guerra.\n\nLa visita ha anche un risvolto politico. Secondo l'ANSA, Pizzaballa si è rivolto al nuovo primo ministro israeliano Eisenkot, auspicando l'apertura di una stagione di riconciliazione.",
+   "why_it_matters": "La visita riporta l'attenzione sulle condizioni dei civili a Gaza in inverno e sul ruolo di mediazione della Chiesa.",
+   "talking_point": "Pizzaballa sceglie di camminare tra le tende: quanto cambia una decisione quando chi guida vede di persona la situazione?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/70d4967ca6d9ebff8742c9f271c1d4227956a152/skytg24/it/mondo/2026/12/17/palestina-cardinale-pizzaballa-gaza-natale/PIZZABALLA.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1618,5 +1580,6 @@
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (11)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-18T05:38:21.347534+00:00"
 }
