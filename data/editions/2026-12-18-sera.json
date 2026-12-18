@@ -1,0 +1,717 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T17:36:18.626988+00:00",
+ "local_time": "18:36",
+ "top": [],
+ "sections": {
+  "economia": [
+   "0c09f92607",
+   "b601990859"
+  ],
+  "cronaca": [
+   "bc016d3d3c",
+   "ea88b14f53",
+   "d589c2ff85"
+  ]
+ },
+ "stories": [
+  {
+   "id": "bc016d3d3c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Naufragio a Lampedusa, gommone di migranti contro gli scogli. FOTO",
+     "summary": "Sono almeno 15 le vittime del naufragio avvenuto al largo di Cala Maluk, tra cui 7 bambini. Tutti adulti, secondo Sea-Watch, i 32 superstiti. Proseguono le ricerche in mare: alcuni migranti risulterebbero ancora dispersi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/naufragio-lampedusa-gommone-migranti-morti-foto",
+     "published": "2026-12-18T17:36:21.099110+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bca6d279bf51bb87522f147582ec5db01209da2d/skytg24/it/cronaca/2026/12/18/naufragio-lampedusa-gommone-migranti-morti-foto/lampedusa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono almeno 15 le vittime del naufragio avvenuto al largo di Cala Maluk, tra cui 7 bambini. Tutti adulti, secondo Sea-Watch, i 32 superstiti. Proseguono le ricerche in mare: alcuni migranti risulterebbero ancora dispersi\n- Quindici morti, 32 superstiti e alcuni presunti dispersi: è il bilancio ancora provvisorio del naufragio avvenuto nella notte a Lampedusa. Il gommone su cui viaggiavano i…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, gommone di migranti contro gli scogli. Il salvataggio di un naufrago. VIDEO",
+     "summary": "Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, a Lampedusa. Ci sono diverse vittime, tra cui bambini e donne. Nelle immagini il salvataggio di uno dei naufraghi durante la notte da parte degli uomini della Guardia Costiera ( GLI AGGIORNAMENTI SUL NAUFRAGIO )",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/lampedusa-gommone-di-migranti-morti-1148247",
+     "published": "2026-12-18T17:36:21.098781+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/90a49b5b2f22c7db1cda0ad9da7d494b92709135/skytg24/it/cronaca/video/2026/12/18/1148247_1797593793887_thumb_494.0000001_1797594228222.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, a Lampedusa. Ci sono diverse vittime, tra cui bambini e donne. Nelle immagini il salvataggio di uno dei naufraghi durante la notte da parte degli uomini della Guardia Costiera (GLI AGGIORNAMENTI SUL NAUFRAGIO)"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Naufragio Lampedusa, Meloni: “Cordoglio per le vittime, trafficanti uomini vanno fermati”",
+     "summary": "\"Questa ennesima tragedia conferma quanto sia necessario fermare i trafficanti di esseri umani, organizzazioni criminali che lucrano sulla disperazione e mettono a rischio vite innocenti\" afferma una nota di Palazzo Chigi. Nel naufragio hanno perso la vita 8 donne e 7 bambini",
+     "url": "https://tg24.sky.it/politica/2026/12/18/naufragio-lampedusa-reazioni-meloni",
+     "published": "2026-12-18T17:36:21.097702+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f9b0ddbd560eda0065db4ad009cc6af0db0d69e6/skytg24/it/cronaca/2026/10/20/milano-proteste-cdm-decreto-ultime-notizie-diretta/meloni_cdm.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La presidente del Consiglio, Giorgia Meloni, \"esprime il proprio profondo cordoglio, personale e a nome del Governo, per le vittime del tragico naufragio avvenuto sugli scogli di Lampedusa\". Lo riferisce una nota di Palazzo Chigi. La premier \"ringrazia tutti coloro che, nonostante le condizioni meteorologiche avverse, hanno immediatamente attivato le ricerche dei dispersi e prestato soccorso, in…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, gommone di migranti affonda: almeno 15 morti",
+     "summary": "Un gommone con a bordo circa 50 migranti partito da Zuwara, in Libia, ha urtato contro gli scogli di Cala Maluk a Lampedusa nella notte, provocando almeno 15 morti, 8 donne e 7 bambini. In seguito all'impatto, l'imbarcazione è affondata e sul luogo della tragedia sono subito intervenute motovedette della Guardia costiera e un elicottero. Secondo quanto si apprende, 32 migranti sono stati tratti in salvo, ma alcune persone risultano ancora disperse. Sul posto il sindaco Filippo Mannino ha parlato di strazio; la portavoce di Sea-Watch, Giorgia Linardi, ha detto che tutti i minori a bordo risultano morti o dispersi.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/lampedusa-gommone-affondato-morti-1148337",
+     "published": "2026-12-18T17:36:21.097305+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/66af12278573bc7f7a4e0361ecaec295765a2940/skytg24/it/cronaca/video/2026/12/18/1148337_1797606045435_thumb_494.0000001_1797606418079.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Migranti, donne e bambini annegano davanti a Lampedusa",
+     "summary": "Sono bambini e donne le vittime dell'ennesimo naufragio avvenuto davanti a Lampedusa, alla fine di un anno che registra un calo negli arrivi ma un netto aumento dei morti, quasi 2300 secondo l'agenzia Onu OIM",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/migranti-donne-e-bambini-annegano-davanti-a-lampedusa-1148339",
+     "published": "2026-12-18T17:36:21.097194+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/12b208f34830c493b462b0ad95d40292c9abae43/skytg24/it/cronaca/video/2026/12/18/1148339_1797607006379_thumb_494.0000001_1797607381069.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, gommone di migranti contro gli scogli: 15 morti. Sono 8 donne e 7 bambini",
+     "summary": "Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, a Lampedusa. Una trentina i superstiti, mentre alcune persone risulterebbero ancora disperse. Domani, 19 dicembre, il ministro dell'Interno Piantedosi sarà sull'isola per fare il punto della situazione con le autorità locali e con le forze impegnate nei soccorsi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti",
+     "published": "2026-12-18T17:36:21.096412+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/edb526b478af174d2d839487f62992d6f3569009/skytg24/it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti/lampedusa_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Lampedusa, gommone carico di migranti si schianta sugli scogli: morti sette bambini e 8 do...",
+     "summary": "AGI - Sono 15 le vittime, otto donne e sette bambini di un naufragio , avvenuto nella notte tra 17 e 18 dicembre a Lampedusa , dove un gommone carico di migranti ha urtato contro la scogliera di Cala Maluk durante l'avvicinamento alla costa. I bambini sono di età compresa tra cinque e dieci anni. I cadaveri sono stati recuperati nelle acque tra Cala Maluk e Cala Francese nel corso della mattinata di venerdì, ai quali si aggiungono le quattro vittime recuperate all'arrivo dei soccorsi. Sei corpi sono stati individuati e recuperati dai militari della guardia di finanza a Cala Francese. Sono 32 i superstiti, tre dei quali trasferiti al poliambulatorio dell'isola. Sul gommone, partito mercoledì mattina da Zuwara, in Libia , intorno alle 7 di mercoledì, viaggiavano 49 persone, tra loro etiopi, ghanesi, nigeriani, sudanesi e somali. Per la traversata i migranti avevano pagato somme comprese tra 700 e 6 mila euro a persona, secondo quanto riferito dai sopravvissuti. All'appello mancherebbero ancora tre migranti. Proseguono le ricerche in mare con le motovedette e un elicottero della guardia costiera. \"A mezzanotte siamo stati informati dell'arrivo - ricostruisce Imad Dalil , responsabile hotspot Croce rossa italiana Lampedusa - di uno sbarco presso una delle cale dell'isola. Immediatamente sono state salvate 32 persone e trasferite presso l'hotspot di contrada Embriacola, dove il nostro team sanitario ha offerto la primissima assistenza. Nelle ore successive sono state rinvenute 14 salme di cui otto donne e sei bambini\". Le 32 persone sono \"costantemente monitorate dalla nostra equipe multidisciplinare che sta offrendo loro tutto il supporto psicologico necessario. Attualmente presso l'hotspot sono presenti 419 persone ed è previsto un trasferimento di circa 130 persone questa sera verso Porto Empedocle\" . Oim: da gennaio più di 1.200 migranti morti nel Mediterraneo Da inizio anno, secondo i dati Oim, \"oltre 1.200 migranti hanno perso la vita nel Mediterraneo centrale. Salvare vite in mare deve restare una priorità\". Così l'Ufficio di coordinamento per il Mediterraneo dell'Organizzazione Internazionale per le migrazioni. L'agenzia delle Nazioni Unite per le migrazioni parla di \"tragico naufragio nella notte a Lampedusa\", ribadendo che le ultime informazioni \"indicano 14 morti (8 donne e 6 bambini) e almeno 3 dispersi\". Migranti, il 17 dicembre a Lampedusa 337 arrivi con nove sbarchi Nella sola giornata del 17 dicembre a Lampedusa sono approdati 337 migranti , con nove sbarchi. Le motovedette della guardia costiera e della guardia di finanza hanno soccorso gruppi composti da 23 a 99 persone, originarie di Egitto, Somalia, Bangladesh, Etiopia, Pakistan, Siria, Eritrea e Sudan. Un gommone di otto metri, sul quale viaggiavano 32 migranti, tra cui dieci donne e tre minori, ha raggiunto autonomamente il molo Papa Francesco dopo avere urtato le barriere frangiflutti. Una donna è stata trasferita al poliambulatorio per sospetta ipotermia. Le imbarcazioni erano tutte partite dalla Libia, dalle località di Zawiya, Tripoli, Zuwara e Abu Kammash. I migranti sono stati accompagnati all'hotspot di contrada Imbriacola, che all'alba era vuoto. Save the Children: \"Ancora vittime, l'Europa si svegli\" \"Il naufragio avvenuto questa notte a Lampedusa, a pochi metri dalla salvezza, proprio nel giorno in cui il mondo celebra la Giornata internazionale dei migranti, è una coincidenza tragica che mette a nudo la contraddizione intollerabile tra i principi che proclamiamo e i diritti che, nei fatti, continuiamo a negare . Non possiamo continuare a contare le vittime e i dispersi senza chiamare in causa le responsabilità politiche di chi continua a privilegiare la difesa dei confini rispetto alla protezione delle vite umane\". Lo ha detto Daniela Fatarella , direttrice generale di Save the children . L'Organizzazione sottolinea che sono quasi 36 mila le persone morte o disperse nel Mediterraneo dal 2014, di cui oltre 1.500 minori, e più di 27mila solo nel Mediterraneo centrale. \" Ogni nuovo naufragio è anche il fallimento di un'Europa a e dei suoi Stati membri che continuano a investire energie nel cercare di rendere invalicabili le proprie frontiere, senza garantire la sicurezza di chi prova ad attraversarle, soprattutto delle persone più vulnerabili, tra cui i minori. Servono scelte concrete: un sistema europeo strutturato di ricerca e soccorso in mare, vie di accesso sicure e regolari e la garanzia che ogni bambino e adolescente in fuga sia prima di tutto riconosciuto come un minore da proteggere. La tutela della vita umana non può essere oggetto di compromesso politico. E salvare vite non può essere considerato un'opzione , quando è un obbligo inderogabile degli Stati\", conclude. Migranti, il Viminale: \"Nel 2026 sbarchi diminuiti del 54%\" Intanto, il ministero dell'interno ha definito \"positivi\" i risultati sul fronte del contrasto all'immigrazione irregolare. È quanto emerso dai lavori del Comitato nazionale per l'ordine e la sicurezza pubblica, presieduto nel pomeriggio del 17 dicembre al Viminale dal ministro dell'Interno Matteo Piantedosi , al quale hanno preso parte i vertici delle Forze di polizia e dell'intelligence. Quest'anno, fa sapere il Viminale, gli sbarchi sono ulteriormente diminuiti del 54%, con una flessione complessiva da inizio legislatura che raggiunge l'81%. Parallelamente sono aumentati i rimpatri, raddoppiati rispetto al 2023. Solo nel 2026 sono stati ricondotti nel loro Paese d'origine circa 9mila stranieri pericolosi per la sicurezza.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-18/migranti-morti-lampedusa-40487654/",
+     "published": "2026-12-18T17:16:17+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/18/121357267-2b4b6aa6-71b2-4b45-acd2-baa42de9c84d.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Migranti, nel Mediterraneo in 12 anni oltre 35mila vittime",
+     "summary": "15 morti e una persona ancora dispersa: questo è il bilancio del naufragio che ha coinvolto un gommone di migranti venerdì 18 dicembre al largo dell’isola di Lampedusa ....",
+     "url": "https://www.ilsole24ore.com/art/migranti-mediterraneo-12-anni-oltre-35mila-vittime-AJbH1XqC",
+     "published": "2026-12-18T17:05:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/ilsolematera_20261218173545164_d2f4ec35176b7501ea271fedddce001f-U10810241643bkC-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Gommone con migranti a bordo contro la scogliera a Lampedusa, almeno 15 morti",
+     "summary": "Le vittime sono per la maggior parte donne e bambini che avevano tra i 5 e i 10 anni. Continuano le ricerche in mare. Sotto shock anche i finanzieri che hanno recuperato i corpi",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-15-morti_96342136-aa0e-4895-a866-eb2905301958.html",
+     "published": "2026-12-18T16:51:45+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Le tragedie del mare, nel 2013 oltre 360 morti a Lampedusa",
+     "summary": "L'isola teatro di diversi naufragi di migranti",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/le-tragedie-del-mare-nel-2013-oltre-360-morti-a-lampedusa_86e3950e-303d-4dbd-a18a-042da4705be5.html",
+     "published": "2026-12-18T15:17:14+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa",
+     "summary": "\"Grazie a Forze dell'ordine e Guardia costiera per i soccorsi e la ricerca dei dispersi\"",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
+     "published": "2026-12-18T13:37:57+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Strage di migranti sulle coste di Lampedusa, 15 vittime, proseguono le ricerche. Domani Piantedosi sull’isola. Le reazioni",
+     "summary": "Un gommone si è incagliato contro gli scogli al largo dell’isola di Lampedusa , causando la morte di 15 migranti, tra cui sette bambini e otto donne . Sono stati recuperati i...",
+     "url": "https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC",
+     "published": "2026-12-18T12:52:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/LP_25041405-U82255102245GPf-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Gommone di migranti contro gli scogli a Lampedusa: 15 morti, 7 erano bambini",
+     "summary": "Son 32 i superstiti salvati nelle acque antistanti a Cala Maluk. Il sindaco Filippo Mannino: “Ho visto scene strazianti, basta”. Uno dei piccoli annegati indossava una felpa con la scritta “Hope”",
+     "url": "https://palermo.repubblica.it/cronaca/2026/12/18/news/gommone_di_migranti_contro_una_scogliera_a_lampedusa_morti_in_4-425805822/",
+     "published": "2026-12-18T07:30:45+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "P.Chigi, la tragedia di Lampedusa conferma che i trafficanti di uomini vanno fermati",
+     "summary": "\"Dal 2023 traffici ridotti dell'80%, il governo continuerà a lavorare per azzerarli\"",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/p.chigi-la-tragedia-di-lampedusa-conferma-che-i-trafficanti-di-uomini-vanno-fermati_47533500-867f-4460-bb47-cd60738e4d54.html",
+     "published": "2026-12-18T13:42:41+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.8711,
+   "headline": "Lampedusa, gommone di migranti contro gli scogli: 15 morti. Sono 8 donne e 7 bambini",
+   "teaser": "Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, a Lampedusa. Una trentina i superstiti, mentre alcune persone risulterebbero ancora disperse. Domani, 19 dicembre, il ministro dell'Interno Piantedosi sarà sull'isola per fare il punto della situazione con le autorità locali e con le forze impegnate nei soccorsi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/bca6d279bf51bb87522f147582ec5db01209da2d/skytg24/it/cronaca/2026/12/18/naufragio-lampedusa-gommone-migranti-morti-foto/lampedusa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "Il Sole 24 Ore",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "0c09f92607",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, ancora novità. Bozza: verso riapertura domande di condono fino al 2003",
+     "summary": "Sono molte le novità che riguardano la Manovra 2027 , con il cantiere che è ancora apertissimo. Intanto, proseguono i lavori della Commissione Bilancio della Camera che torna a riunirsi in giornata. Ieri, dalla exit tax ai giovani , fino alle cure dentistiche, sono arrivate diverse modifiche che impatteranno sulla Legge di bilancio. E continuano le novità anche per il tema del condono : non solo è previsto lo smaltimento delle vecchie pratiche attraverso il silenzio-assenso, ma potrebbe esserci anche la possibilità di presentare nuove domande per il terzo condono edilizio del 2003 . La bozza di una riformulazione dell'emendamento di Fratelli d'Italia, a prima firma di Imma Vietri, si aggiunge infatti alla proposta dei relatori e riapre i termini per le istanze \"dichiarate inammissibili, respinte o non presentate\" a causa di norme regionali successivamente dichiarate incostituzionali, come spiega la relazione illustrativa. Il testo, non ancora depositato, punta a sciogliere il nodo della Campania che all'epoca si oppose alla sanatoria varata dal governo Berlusconi. La nuova finestra per presentare le domande si aprirebbe il primo marzo e si chiuderà il primo giugno 2027.",
+     "url": "https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio",
+     "published": "2026-12-18T17:36:21.096615+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6c8b906d496d66d7b8d1cc1e471f05e08fe6ec63/skytg24/it/economia/approfondimenti/manovra-2026-irpef-fisco-tasse/01_ansa_giorgetti_meloni_manovra_fisco.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSono molte le novità che riguardano la Manovra 2027, con il cantiere che è ancora apertissimo. Intanto, proseguono i lavori della Commissione Bilancio della Camera che torna a riunirsi in giornata. Ieri, dalla exit tax ai giovani, fino alle cure dentistiche, sono arrivate diverse modifiche che impatteranno sulla Legge di bilancio.\nLa giornata è stata segnata anche dal tema del…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Manovra: ritirato l'emendamento sul condono del 2003",
+     "summary": "La proposta era a prima firma Vietri. Lo fanno sapere le opposizioni al termine della riunione con il governo a margine dei lavori della commissione Bilancio della Camera",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-bozza-si-allarga-il-condono-possibile-riaprire-tutte-le-domande-fino-al-2003_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+     "published": "2026-12-18T17:28:55+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2022/2/17/d0d09f150dcbe283058ebfbd9e9db4a2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' stato ritirato l'emendamento alla manovra sul condono 2003 a prima firma Vietri, lo fanno sapere le opposizioni al termine della riunione con il governo a margine dei lavori della commissione Bilancio della Camera.\nQuello che prevedeva la bozza\nNon solo lo smaltimento delle vecchie pratiche attraverso il silenzio-assenso, ma anche la possibilità di presentare nuove domande per il terzo condono…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Slitta l'esame della manovra: condono, salta la riapertura della sanatoria 2003",
+     "summary": "Domenica in Aula. Il sottosegretario Freni: \"Si vota l'emendamento dei relatori\". Protestano le opposizioni. Intelligenza artificiale nella PA, subemendamenti bipartisan per consentire la partecipazione di società sottoposte a golden power",
+     "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "published": "2026-12-18T15:52:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Condono",
+      "Manovra",
+      "legge di bilancio",
+      "Emendamenti",
+      "Roma",
+      "Giorgia Meloni",
+      "Giancarlo Giorgetti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2022/10/13/1665650749950_rainewsaeacdeceb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In bozza le spese per l'esame delle domande sul terzo condono si pagano ex novo\nLa riapertura del terzo condono edilizio non modifica i costi della sanatoria del 2003. Secondo la relazione tecnica della bozza di riformulazione dell'emendamento di FdI alla manovra, i diritti e gli oneri amministrativi per l'istruttoria delle domande dovranno essere “corrisposti ex novo” da chi beneficia della…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Ultimo blitz sul condono: il governo riapre la sanatoria 2003 di Berlusconi in tutta l’Italia",
+     "summary": "La riformulazione di un emendamento alla manovra di FdI ammette le domande “inammissibili, respinte o non presentate” ventitré anni fa. Il regalo elettorale della destra a Campania e Marche. Via libera di Giuli: in linea con i vincoli paesaggistici",
+     "url": "https://www.repubblica.it/economia/2026/12/18/news/condono_governo_riapertura_sanatoria_2003_berlusconi_italia-425807528/",
+     "published": "2026-12-18T13:44:22+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "da non perdere"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Condono in Campania verso il traguardo, via libera della Cultura",
+     "summary": "Prende quota la riapertura della sanatoria 2003 in Regione con un emendamento alla manovra",
+     "url": "https://www.ilsole24ore.com/art/condono-campania-il-traguardo-via-libera-cultura-AJKLtGqC",
+     "published": "2026-12-18T13:36:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/napoli-AdobeStock_559846927-U50856706534gLC-1440x752@IlSole24Ore-Web.jpeg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra, rush finale alla Camera. Marcia indietro del governo sull'estensione del condono",
+     "summary": "Voto in commissione Bilancio, si va verso una seduta fiume. Salta la stretta sugli acquisti IA della pubblica amministrazione. Attesa per la riformulazione dell’emendamento di FdI che punta a riaprire la sanatoria 2003 per Napoli",
+     "url": "https://www.repubblica.it/economia/2026/12/18/diretta/manovra_voto_camera_condono_campania_ia_governo_meloni-425806965/",
+     "published": "2026-12-18T11:59:11+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 5.7877,
+   "headline": "Manovra 2027, ancora novità. Bozza: verso riapertura domande di condono fino al 2003",
+   "teaser": "Sono molte le novità che riguardano la Manovra 2027 , con il cantiere che è ancora apertissimo. Intanto, proseguono i lavori della Commissione Bilancio della Camera che torna a riunirsi in giornata. Ieri, dalla exit tax ai giovani , fino alle cure dentistiche, sono arrivate diverse modifiche che impatteranno sulla Legge di bilancio. E continuano le novità anche per il tema del condono : non solo è previsto lo smaltimento delle vecchie pratiche attraverso il silenzio-assenso, ma potrebbe esserci anche la possibilità di presentare nuove domande per il terzo condono edilizio del 2003 . La bozza di una riformulazione dell'emendamento di Fratelli d'Italia, a prima firma di Imma Vietri, si aggiunge infatti alla proposta dei relatori e riapre i termini per le istanze \"dichiarate inammissibili, respinte o non presentate\" a causa di norme regionali successivamente dichiarate incostituzionali, come spiega la relazione illustrativa. Il testo, non ancora depositato, punta a sciogliere il nodo della Campania che all'epoca si oppose alla sanatoria varata dal governo Berlusconi. La nuova finestra per presentare le domande si aprirebbe il primo marzo e si chiuderà il primo giugno 2027.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/6c8b906d496d66d7b8d1cc1e471f05e08fe6ec63/skytg24/it/economia/approfondimenti/manovra-2026-irpef-fisco-tasse/01_ansa_giorgetti_meloni_manovra_fisco.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "la Repubblica",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "b601990859",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milleproroghe 2027, dall'aumento delle multe alla carta d'identità cartacea: la bozza",
+     "summary": "Mentre il governo e la maggioranza sono ancora al lavoro per trovare la quadra per la Legge di Bilancio 2027 , ha iniziato a circolare la prima bozza del decreto Milleproroghe : si tratta di un testo di 17 articoli, che va a toccare diversi temi. Il Milleproroghe è il tradizionale provvedimento di fine anno, che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza al termine di questo 2026: il testo definitivo è atteso in Consiglio dei ministri il 22 dicembre.",
+     "url": "https://tg24.sky.it/politica/2026/12/18/decreto-milleproroghe-2027-bozza-cosa-prevede",
+     "published": "2026-12-18T17:36:21.096483+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nMentre il governo e la maggioranza sono ancora al lavoro per trovare la quadra per la Legge di Bilancio 2027, ha iniziato a circolare la prima bozza del decreto Milleproroghe: si tratta di un testo di 17 articoli, che va a toccare diversi temi. Il Milleproroghe è il tradizionale provvedimento di fine anno, che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La carta d’identità cartacea resta valida nel 2027. Multe, stop agli aumenti: ecco il Milleproroghe",
+     "summary": "Pronta la bozza del tradizionale decreto prenatalizio atteso per martedì a palazzo Chigi. Prorogato anche lo scudo penale per i medici, mentre gli italiani all’estero avranno più tempo per scegliere dove votare",
+     "url": "https://www.repubblica.it/economia/2026/12/18/news/carta_identita_cartacea_2027_multe_stop_aumenti_decreto_milleproroghe-425808061/",
+     "published": "2026-12-18T16:39:53+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bozza decreto Milleproroghe, 17 articoli dal Pnrr alla carta d'identità cartacea",
+     "summary": "Più tempo dai commissari ai Giochi del Mediterraneo. Stop anche nel 2027 all'aumento delle multe stradali",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html",
+     "published": "2026-12-18T16:10:57+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/6/17/4b25d990e01b2ab89d637e289e8005d8.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un testo in 17 articoli con proroghe che vanno dagli incarichi dirigenziali a tempo negli enti locali per il Pnrr alla durata di diversi commissari, dalla validità della carta d'identità cartacea al completamento delle opere dei Giochi del Mediterraneo di Taranto. E' la bozza del decreto Milleproroghe il tradizionale provvedimento di fine anno che rinvia l'entrata in vigore di norme o prolunga la…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Milleproroghe, dalle multe stradali alla validità della carta d'identità cartacea: la bozza",
+     "summary": "(Adnkronos) - Cosa prevede il testo, atteso la prossima settimana in Consiglio dei Ministri",
+     "url": "https://www.adnkronos.com/economia/milleproroghe-bozza-decreto-multe-stradali-carta-identita_25SGBoo3dvMIPh8an1Sqt6",
+     "published": "2026-12-18T14:32:00+00:00",
+     "section": "economia",
+     "categories": [
+      "economia"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22562589921e-1673e082d8b8-1000/format/medium/giornata_a_targhe_alterne_contro_lo_smog.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Cosa prevede il testo, atteso la prossima settimana in Consiglio dei Ministri\nAnche nel 2027 è stato sospeso l'aggiornamento biennale all'inflazione delle multe per le violazioni al codice della strada. E' quanto si legge nella bozza del decreto Milleproroghe, insieme ad altre novità. Il provvedimento estende al 2027 (dal 2023) la sospensione dell'aggiornamento biennale all'inflazione delle…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Milleproroghe: carta d’identità cartacea fino al 31 dicembre 2027, multe bloccate e assicurazioni Pa rinviate",
+     "summary": "Diciassette articoli, uno per ministero, e una lunga fila di scadenze che dal 31 dicembre 2026 scivolano al 2027, in qualche caso fino al 2029. Comincia a prendere forma il...",
+     "url": "https://www.ilsole24ore.com/art/milleproroghe-carta-d-identita-cartacea-fino-31-dicembre-2027-multe-bloccate-e-assicurazioni-pa-rinviate-AJL7G6pC",
+     "published": "2026-12-18T10:53:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/multe-U84772166817Tbs-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 5.5483,
+   "headline": "Milleproroghe 2027, dall'aumento delle multe alla carta d'identità cartacea: la bozza",
+   "teaser": "Mentre il governo e la maggioranza sono ancora al lavoro per trovare la quadra per la Legge di Bilancio 2027 , ha iniziato a circolare la prima bozza del decreto Milleproroghe : si tratta di un testo di 17 articoli, che va a toccare diversi temi. Il Milleproroghe è il tradizionale provvedimento di fine anno, che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza al termine di questo 2026: il testo definitivo è atteso in Consiglio dei ministri il 22 dicembre.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "ANSA",
+    "Adnkronos",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "ea88b14f53",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Garlasco, l'ex avvocato di Sempio gettò il cellulare prima di una perquisizione",
+     "summary": "Federico Soldani è indagato nell'inchiesta per corruzione legata ai presunti pagamenti dei genitori di Sempio per garantire l'archiviazione del figlio. In una intercettazione con la segretaria, afferma di aver spaccato il telefonino e averlo gettato in un cestino a Milano prima della perquisizione nella sua abitazione",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/delitto-garlasco-avvocato-sempio-cellulare-perquisizione",
+     "published": "2026-12-18T17:36:21.099080+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/00fc800dfac36156ca2c74d3412861f863de5456/skytg24/it/cronaca/video/2026/11/12/1139512_1794501143949_thumb_494.0000001_1794501436149.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'ex legale di Andrea Sempio Federico Soldani (indagato nell'inchiesta per i presunti pagamenti della famiglia di Sempio, nel 2017, per garantire l'archiviazione di Andrea nell'indagine per l'omicidio di Chiara Poggi), ha gettato il suo telefonino prima della perquisizione nella sua abitazione, avvenuta il 30 novembre scorso. La notizia, anticipata dalla trasmissione Mattino Cinque di Canale 5,…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Le intercettazioni dell’ex avvocato di Andrea Sempio: \"Ho buttato il cellulare in un cestino\"",
+     "summary": "AGI - Il cellulare \"l'ho messo nel sacchetto... sono uscito, l'ho buttato in un cestino in San Babila... sono stato lì tre ore... difficilissimo da vedere... poi sono andato a denunciare... dicendo che andavo a Buenos Aires a compere di Natale\" a Milano. Così l' avvocato Federico Soldani parlava intercettato lo scorso 25 novembre dalla procura di Pavia nell'ambito dell' inchiesta per concorso in induzione indebita con l'allora carabiniere Silvio Sapone sul presunto insabbiamento delle indagini del 2016-17 a carico di Andrea Sempio per il delitto di Garlasco. Il cellulare gettato prima della perquisizione Il legale, che assisteva all'epoca l'amico di Marco Poggi con i colleghi Massimo Lovati e Simone Grassi, secondo i carabinieri del Nucleo investigativo di Milano, si sarebbe disfatto del suo cellulare pochi giorni prima di essere perquisito. La trascrizione dell'intercettazione, anticipata dal programma tv Mattino 5 e visionata dall'AGI, è stata depositata dai pm di Pavia in vista dell'udienza del Riesame di lunedì contro la perquisizione subita da Soldani. Lo sfogo di Grassi con Soldani: \"Per cinque mila euro di merda\" \"Incredibile... Incredibile Dove cazzo ci hanno infilato per cinque mila euro di merda \". Così si sfogava lo scorso 30 novembre l'ex legale di Andrea Sempio, Simone Grassi, con il collega Federico Soldani. Entrambi nel 2017 avevano difeso, con Massimo Lovati , Sempio nella prima inchiesta a suo carico, archiviata a marzo dello stesso anno, per l'omicidio di Chiara Poggi. I due avvocati sono stati da poco perquisiti dai carabinieri, su ordine dei pm di Pavia, nell'ambito dell'inchiesta del presunto insabbiamento delle indagini di 9 anni fa sul delitto di Garlasco. Le cimici captano il loro dialogo in auto. I compensi dei legali e l'ipotesi degli investigatori \"Quanto detto infatti da Grassi è in realtà quanto si era ipotizzato incrociando i prelievi eseguiti dai Sempio, le date in cui avvenivano i fatti e i messaggi audio scambiati\" tra Andrea Sempio e l'amica Angela Taccia, oggi sua legale, \"nel 2018 in cui si parlava appunto di una somma \"per la prima volta\" di 15.000 euro - annotano gli investigatori dell'Arma in una nota depositata agli indagati -. Questo dimostrerebbe quindi che effettivamente i tre legali percepirono una somma di soli 5.000 euro a testa per un totale quindi di 15.000 euro e che la restante somma sia quella che Soldani, con la complicità dei Sempio, aveva garantito al luogotenente Silvio Sapone nel corso di quei contatti avvenuti il 22.01.2017\" durante la prima inchiesta in cui Sempio era iscritto per l'omicidio Poggi.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-18/garlasco-legale-sempio-cellulare-40498179/",
+     "published": "2026-12-18T14:36:16+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/18/143517067-1c86bea3-8f66-4da7-85e1-437dcc5cf756.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "L'ex legale di Sempio intercettato prima della perquisizione: \"Ho distrutto il cellulare\"",
+     "summary": "Federico Soldani intercettato mentre racconta di aver spaccato il telefono e di averlo poi gettato. Poi con l'altro legale Grassi: \"Guarda dove ci siamo infilati per 5mila euro...\"",
+     "url": "https://www.rainews.it/articoli/2026/12/caso-garlasco-federico-soldani-cellulare-distrutto-prima-della-perquisizione-il-racconto-dellex-legale-di-sempio-alla-segretaria-78246680-bd25-464d-824d-99295b4bdb9b.html",
+     "published": "2026-12-18T14:34:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Delitto Garlasco",
+      "Pavia",
+      "Vigevano",
+      "Andrea Sempio"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/16/1797432223760_WhatsApp_Image__at_...jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ha gettato il suo telefono cellulare prima di essere perquisito. Federico Soldani, ex legale di Andrea Sempio, ora potrebbe rischiare nuove contestazioni. Il particolare, non di poco conto, emerge da una conversazione intercettata nel suo studio tra l'avvocato e la sua segretaria. \"In San Babila... dentro al cesso...l'ho spaccato... poi sono uscito, l'ho buttato in un cestino in San Babila... poi…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Garlasco, l'ex avvocato di Sempio intercettato: il cellulare distrutto prima della perquisizione",
+     "summary": "Federico Soldani racconta alla segretaria di aver gettato il telefono in un cestino a Milano. In un'altra conversazione con il collega Grassi: «Dove ci siamo infilati per 5mila euro».",
+     "url": "https://www.rainews.it/video/2026/12/garlasco-lex-avvocato-di-sempio-intercettato-il-cellulare-distrutto-prima-della-perquisizione-8dfd7dc5-8e87-471e-a0a3-592b2211aabe.html",
+     "published": "2026-12-18T12:57:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "indagini",
+      "Garlasco",
+      "Andrea Sempio"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/10/07/1791329072637_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'avvocato di Sempio ha gettato il cellulare prima di essere perquisito",
+     "summary": "Garlasco, l'episodio emerge da un'intercettazione nell'indagine sulla corruzione",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/lavvocato-di-sempio-ha-gettato-il-cellulare-prima-di-essere-perquisito_775569b3-4100-4fa4-956f-9628f0489e3d.html",
+     "published": "2026-12-18T12:24:54+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6483,
+   "headline": "Garlasco, l'ex avvocato di Sempio intercettato: il cellulare distrutto prima della perquisizione",
+   "teaser": "Federico Soldani racconta alla segretaria di aver gettato il telefono in un cestino a Milano. In un'altra conversazione con il collega Grassi: «Dove ci siamo infilati per 5mila euro».",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/00fc800dfac36156ca2c74d3412861f863de5456/skytg24/it/cronaca/video/2026/11/12/1139512_1794501143949_thumb_494.0000001_1794501436149.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "d589c2ff85",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Famiglia nel bosco, oggi il Tribunale per i minorenni decide sul ricongiungimento a Natale",
+     "summary": "Nella giornata di oggi scade il termine assegnato alle parti per presentare osservazioni e controdeduzioni sull'istanza avanzata dalla difesa della coppia. Secondo la relazione degli assistenti i sociali, i bambini mostrerebbero segni di \"regressione\" dopo le visite ai genitori",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/famiglia-nel-bosco-ultime-notizie",
+     "published": "2026-12-18T17:36:21.097056+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2de12d3d8d787cbb33b9c6f438e1aa006e5a484a/skytg24/it/cronaca/video/2026/03/24/1084998_1774364625444_thumb_494.0000001_1774366532519.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'albero di Natale e il presepe sono già pronti, preparati insieme prima di dover tornare a separarsi. Per la \"famiglia nel bosco\" è attesa oggi la decisione del Tribunale per i minorenni dell'Aquila, chiamato a stabilire se Catherine e Nathan Trevallion potranno trascorrere le festività natalizie insieme ai loro tre figli, attualmente ospitati in una struttura protetta a Vasto.\nCosa si decide…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Famiglia nel bosco: oggi Tribunale decide se si riunirà a Natale",
+     "summary": "I genitori hanno già condiviso alcuni momenti di preparazione delle festività, realizzando l'albero di Natale e il presepe assieme ai tre fratellini. Assistenti sociali: \"Bimbi del bosco regrediscono dopo le visite ai genitori\"",
+     "url": "https://www.rainews.it/articoli/2026/12/famiglia-nel-bosco-oggi-tribunale-decide-se-insieme-a-natale-chieti--a47764ab-01bd-432a-b6ce-319dd8a0451b.html",
+     "published": "2026-12-18T16:04:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Famiglia nel bosco",
+      "ricongiungimento",
+      "Palmoli",
+      "Chieti",
+      "Simone Pillon",
+      "Famiglia nel bosco"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/9/1796832199514_Catherine_Birmingham_e_i__tre_figli.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Per la famiglia nel bosco è attesa per oggi la decisione del Tribunale per i minorenni dell'Aquila sull'istanza presentata dalla difesa di Catherine e Nathan Trevallion per consentire ai genitori di trascorrere il Natale insieme ai tre figli, attualmente ospitati in una struttura protetta a Vasto.\nSecondo la nuova relazione degli assistenti sociali, i figli di Catherine Birmingham e Nathan…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "++ Assistenti sociali, 'bimbi del bosco regediscono dopo le visite ai genitori' ++",
+     "summary": "Oggi il deposito in Tribunale, la scuola smentisce gli atti di bullismo",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/assistenti-sociali-bimbi-del-bosco-regediscono-dopo-le-visite-ai-genitori_3b32c753-a53d-41b6-bfc3-8fd08769333f.html",
+     "published": "2026-12-18T15:44:39+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/3/9/aab50f87555fe0d1d93d53cc15bedc44.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Secondo la nuova relazione degli\nassistenti sociali, i figli di Catherine Birmingham e Nathan\nTrevallion, la cosiddetta 'famiglia del bosco', avrebbero\nmostrato nuovi segni di \"regressione\" in concomitanza con il\nloro graduale rientro dai genitori disposto dal tribunale.\n                                    \nSecondo quanto si apprende, nel nuovo documento - che sarà\npresentato oggi nell'ambito…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Famiglia nel bosco, oggi il verdetto sul Natale insieme ai tre figli: si attende la decisi...",
+     "summary": "AGI - L'albero di Natale e il presepe sono già pronti, preparati insieme prima di dover tornare a separarsi. Per la \"famiglia nel bosco\" è attesa oggi la decisione del Tribunale per i minorenni dell'Aquila , chiamato a stabilire se Catherine e Nathan Trevallion potranno trascorrere le festività natalizie insieme ai loro tre figli, attualmente ospitati in una struttura protetta a Vasto . Cosa si decide oggi in Tribunale Nella giornata di oggi scade infatti il termine assegnato alle parti per presentare osservazioni e controdeduzioni sull'istanza avanzata dalla difesa della coppia. La palla passa quindi ai giudici, che dovranno valutare se concedere o meno ai tre fratellini un ricongiungimento temporaneo con i genitori proprio in occasione delle feste di Natale. L'albero e il presepe fatti insieme a Palmoli Nell'attesa del verdetto, la famiglia ha comunque potuto condividere un primo assaggio di festa durante gli incontri previsti dal percorso di ricongiungimento graduale . Nelle abitazioni messe a disposizione della coppia a Palmoli (Chieti), genitori e bambini hanno realizzato insieme gli addobbi, preparando l' albero di Natale e il presepe , prima del ritorno dei piccoli nella struttura protetta.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-18/famiglia-bosco-decisione-natale-figli-40487269/",
+     "published": "2026-12-18T07:11:19+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/08/27/152121689-a0c29708-05db-4c8e-bb47-db4bd6169536.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6,
+   "headline": "Famiglia nel bosco, oggi il Tribunale per i minorenni decide sul ricongiungimento a Natale",
+   "teaser": "Nella giornata di oggi scade il termine assegnato alle parti per presentare osservazioni e controdeduzioni sull'istanza avanzata dalla difesa della coppia. Secondo la relazione degli assistenti i sociali, i bambini mostrerebbero segni di \"regressione\" dopo le visite ai genitori",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2de12d3d8d787cbb33b9c6f438e1aa006e5a484a/skytg24/it/cronaca/video/2026/03/24/1084998_1774364625444_thumb_494.0000001_1774366532519.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "AGI"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Gas",
+   "title": "Il gas in lieve rialzo (+0,8%) a 70,3 euro al Megawattora",
+   "source": "ANSA",
+   "published": "2026-12-18T17:12:17+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude stabile a 100 punti base",
+   "source": "ANSA",
+   "published": "2026-12-18T17:12:01+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa conclude in aumento, Londra +0,8%",
+   "source": "ANSA",
+   "published": "2026-12-18T16:46:16+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude in rialzo, Ftse Mib +1,08%",
+   "source": "ANSA",
+   "published": "2026-12-18T16:43:07+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Milano (+0,6%) tiene con l'Europa dopo l'avvio di Wall street",
+   "source": "ANSA",
+   "published": "2026-12-18T14:49:52+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Il petrolio poco mosso a New York a 81,50 dollari",
+   "source": "ANSA",
+   "published": "2026-12-18T14:15:19+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 971,
+  "facts": 250,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (22)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (34)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (56)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (44)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (137)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (167)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (44)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (28)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (21)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (11)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)"
+ }
+}
