@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-19",
  "generated_at": "2026-12-19T17:36:10.019367+00:00",
  "local_time": "18:36",
@@ -31,8 +31,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/78c4f7d11a693bee8b0f3d6e778699b46033e81b/skytg24/it/cronaca/2026/12/19/torino-icidente-carignano-oggi/incidente-stradale-carignano.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Due ragazzi e una ragazza sono morti la notte scorsa in un incidente stradale avvenuto a Carignano, in provincia di Torino. Secondo le prime informazioni le vittime erano di età comprese tra i 16 e i 19 anni e viaggiavano su un'automobile insieme ad altre due persone, rimaste ferite. Sul posto sono intervenuti gli operatori del servizio 118.\nDue 18enne feriti\nL'incidente è avvenuto sulla strada…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -45,8 +44,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/82db030d604b72e9b8ec6ac17d30ed17.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Uno schianto nella notte, un'automobile che si ribalta, tre ragazzi che perdono la vita. E' successo a Carignano, 10 mila abitanti a una ventina di km da Torino, poco prima delle due. Una Peugeot 208 con cinque amici a bordo proveniente da Piobesi sta affrontando una rotonda lungo la provinciale 142 ma tira dritto, urta un muretto, sbanda e finisce la sua corsa in un prato, sottosopra. I vigili…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -61,8 +59,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225814ae8854-31f00af43179-1000/format/medium/irene_giacomelli.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'incidente forse per l'alta velocità. Uno dei due 18enni soccorsi e trasportati in ospedale è in condizioni più gravi\nNon c'è stato nulla da fare per il 18enne Pietro Fenoglio, il 19enne Davide Sola e per Irene Giacomelli, di soli 16 anni. Sono loro le tre vittime tra i cinque giovani rimasti coinvolti nell'incidente nella notte a Carignano, nel Torinese\nI cinque viaggiavano a bordo di una…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -120,12 +117,12 @@
    ],
    "section": "cronaca",
    "score": 5.5877,
-   "headline": "Torino, tre ragazzi tra 16 e 19 anni morti in un incidente stradale",
-   "teaser": "Il tragico schianto nella notte a Carignano. I tre viaggiavano su un'automobile insieme a una quarta persona, rimasta ferita",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Schianto nel Torinese, morti tre ragazzi tra 16 e 19 anni",
+   "teaser": "A Carignano un'auto con cinque giovani a bordo si è ribaltata dopo una rotonda: tre le vittime, due i feriti. Cause in corso di accertamento.",
+   "body": "Tre giovani, due ragazzi e una ragazza di 18, 19 e 16 anni, hanno perso la vita nella notte in un incidente stradale a Carignano, in provincia di Torino.\n\nSecondo la ricostruzione dell'ANSA, poco prima delle due una Peugeot 208 con cinque amici a bordo arrivava da Piobesi e stava affrontando una rotonda sulla provinciale 142. L'auto sarebbe andata dritta, avrebbe colpito un muretto e, dopo aver sbandato, si sarebbe fermata capovolta in un prato.\n\nGli altri due occupanti, entrambi diciottenni, sono stati soccorsi dal 118 e portati in ospedale. Uno dei due è in condizioni più gravi: RaiNews parla di codice rosso e l'AGI di pericolo di vita.\n\nLe cause sono ancora da accertare. L'Adnkronos indica come ipotesi l'alta velocità, che al momento non risulta confermata. Anche sul numero delle persone in auto c'è una discordanza: un sommario di Sky TG24 ne cita quattro, mentre le altre testate e il testo dello stesso articolo ne indicano cinque.\n\nL'ANSA riferisce anche di un secondo schianto, nel quale è morta una donna di 52 anni.",
+   "why_it_matters": "L'incidente riporta l'attenzione sulla sicurezza stradale notturna e sui rischi per i più giovani, con effetti diretti su famiglie e comunità locali.",
+   "talking_point": "Che cosa può fare un'azienda, con formazione o soluzioni di mobilità, per ridurre i rischi alla guida dei dipendenti più giovani?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/78c4f7d11a693bee8b0f3d6e778699b46033e81b/skytg24/it/cronaca/2026/12/19/torino-icidente-carignano-oggi/incidente-stradale-carignano.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -151,8 +148,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/edb526b478af174d2d839487f62992d6f3569009/skytg24/it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti/lampedusa_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono almeno 15 le vittime del naufragio di migranti avvenuto nella notte tra il 17 e il 18 dicembre a Lampedusa, dove un gommone ha urtato la scogliera di Cala Maluk. I morti sono 8 donne e 7 bambini, tra i 5 e i 10 anni. Altri 32 migranti sono stati soccorsi e trasferiti nell'hotspot di Contrada Imbricola per ricevere assistenza medica e psicologica. Due persone risultano disperse. Il gommone…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -165,8 +161,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/52e4bd5192dffeab56ef1e1edb95d7fa493b113f/skytg24/it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo/numeri_ansa_sky.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si torna a discutere sulla tenuta del sistema di soccorso in mare, dopo l’ultima tragedia a Lampedusa in cui sono morte almeno 8 donne e 7 bambini tra i 5 e i 10 anni. Il loro gommone era partito dalla Libia. È solo uno dei molti episodi che confermano come la rotta del Mediterraneo centrale sia la più pericolosa di tutte. Ma quali sono stati i naufragi più gravi dell’anno? Che Paese dell’Unione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -179,8 +174,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c527c5fe8d341d1e88f66ff1186d4ee2b36647ac/skytg24/it/cronaca/video/2026/12/19/1148531_1797693909925_thumb_494.0000001_1797694062241.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si aggrava il bilancio del naufragio di migranti avvenuto nella notte tra giovedì e venerdì a Cala Maluk, a Lampedusa. Dopo i 15 corpi recuperati venerdì, oggi sono stati trovati altri cadaveri. Secondo i racconti dei 32 superstiti, sul gommone partito da Zuwara, in Libia, potrebbero esserci state circa 54 persone e proseguono le ricerche di altri dispersi. Sull'isola, in lutto cittadino, è…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -359,12 +353,12 @@
    ],
    "section": "cronaca",
    "score": 4.8711,
-   "headline": "Lampedusa, strage migranti: trovati altri corpi, 19 morti. Piantedosi: \"Fermare partenze\"",
-   "teaser": "Dopo il naufragio avvenuto nella notte fra giovedì e venerdì, ieri erano stati trovati i corpi senza vita di 15 persone: 8 donne e 7 bambini. Oggi recuperati altri quattro cadaveri: due persone adulte e due minorenni, probabilmente anche loro erano sul gommone partito dalla Libia che ha urtato gli scogli. A bordo, forse, c’erano più migranti rispetto alle prime ricostruzioni: i sopravvissuti, infatti, parlano di altri dispersi. A Lampedusa, dov'è arrivato il ministro Piantedosi, oggi lutto cittadino. Ancora sbarchi",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Naufragio a Lampedusa, recuperati altri quattro corpi: i morti sono 19",
+   "teaser": "Il gommone partito dalla Libia ha urtato gli scogli di Cala Maluk. Si cercano altri dispersi, mentre sull'isola in lutto cittadino è arrivato il ministro Piantedosi.",
+   "body": "Sale a 19 morti il bilancio del naufragio avvenuto a Lampedusa nella notte tra il 17 e il 18 dicembre, quando un gommone di migranti ha urtato la scogliera di Cala Maluk. Ai 15 corpi recuperati venerdì, otto donne e sette bambini tra i 5 e i 10 anni, se ne sono aggiunti altri quattro: due adulti e due minorenni, che probabilmente viaggiavano sulla stessa imbarcazione.\n\nI superstiti sono 32 e sono stati trasferiti nell'hotspot dell'isola per l'assistenza medica e psicologica. Il gommone era partito da Zuwara, in Libia. Il numero delle persone a bordo resta incerto: le prime ricostruzioni ne indicavano 49, mentre i racconti dei sopravvissuti portano a circa 54. Secondo RaiNews mancherebbero ancora due bambini e un adulto, e le ricerche continuano.\n\nÈ stato aperto un fascicolo per naufragio colposo. Intanto gli arrivi proseguono: l'ANSA riferisce di altri 133 migranti sbarcati nella notte.\n\nA Lampedusa, dove è stato proclamato il lutto cittadino, è arrivato il ministro dell'Interno Matteo Piantedosi. Il ministro ha difeso l'operato del governo e ha detto che l'obiettivo è azzerare le partenze e contrastare i trafficanti. Sky TG24 segnala che la tragedia ha riaperto la discussione sulla tenuta del sistema di soccorso in mare.",
+   "why_it_matters": "La tragedia rimette al centro il soccorso in mare e la gestione delle partenze dalla Libia, con pressione su governo, autorità locali e strutture di accoglienza.",
+   "talking_point": "Come si possono conciliare il contrasto alle partenze e la capacità di soccorso lungo la rotta del Mediterraneo centrale?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4e0296497c7aea9db6bf4987a570374106d9291f/skytg24/it/cronaca/video/2026/12/18/1148380_1797619481302_thumb_494.0000001_1797621647601.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -389,8 +383,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2080e35d01a38e99d98c934f256d4f02d2bb8380/skytg24/it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio/manovra.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nDopo una nottata di votazioni è stato dato il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (FI) e Saverio Romano (Nm) a riferire in Assemblea. Il testo approda in Aula domenica alle 16. La commissione Bilancio alla Camera ha lavorato sul pacchetto di riformulazioni di emendamenti. Si va dalla riapertura della rottamazione quinquies per gli enti…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -403,8 +396,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7f8aac2cf303f16eb1ba96dc29a1bd0ce7aca889/skytg24/it/economia/2026/12/19/manovra-2027-novita-emendamenti-commissione-bilancio/Commissione_Bilancio.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nArriva il via libera della commissione Bilancio della Camera alla legge di Bilancio. Dopo una nottata di votazioni e una serrata maratona di 17 ore, contrassegnata da polemiche, sospensioni e continue mediazioni politiche, è stato conferito il mandato ai relatori - Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (Fi) e Saverio Romano (Nm) - a riferire in Assemblea, dove…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -417,8 +409,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/b0f8d9aa21370bb2498cf9a41579eeaf.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Punti chiave\nIl punto\nDopo una nottata di votazioni, è arrivato il via libera della commissione Bilancio della Camera alla manovra, che domani approderà in Aula alle 16. Tra le misure contenute quella sul silenzio-assenso per il condono, su cui interviene sui social la premier Meloni. 'Nessun condono e nessuna sanatoria per nuovi abusi', ma 'ordine dove altri hanno fatto finta di non vedere',…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -500,12 +491,12 @@
    ],
    "section": "politica",
    "score": 4.75,
-   "headline": "Manovra, via libera della commissione Bilancio: domani approda in Aula",
-   "teaser": "Dopo una nottata di votazioni è stato dato il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (FI) e Saverio Romano (Nm) a riferire in Assemblea. Il testo approda in Aula domenica alle 16. La commissione Bilancio alla Camera ha lavorato sul pacchetto di riformulazioni di emendamenti. Si va dalla riapertura della rottamazione quinquies per gli enti locali ai fondi per i precari del Cnr e degli altri enti di ricerca con 15 milioni a regime presi dal fondino delle opposizioni fino alla possibilità di innalzare fino a 20 euro l'importo massimo del contributo d'accesso a Venezia. Sì al fondo per l'assistenza post-ospedaliera dei pazienti grandemente ustionati, come i ragazzi della tragedia di Crans-Montana. Prevista l'estensione ai minori in affido e adottati del fondo Valore. Via libera all'emendamento sul condono: il silenzio assenso scatterà dopo 12 mesi nelle situazioni più semplici e dopo 24 per le più complesse, salvo il rischio idrogeologico e di incolumità per le persone. Nel caso si richieda un parere per vincoli, come quelli paesaggistici, gli enti preposti, come le soprintendenze, hanno 12 mesi effettivi dalla richiesta per fornirlo. La giornata è stata segnata dal tema anche per la possibilità di presentare nuove domande per il terzo condono edilizio del 2003 . Tuttavia in serata la proposta di emendamento di Fratelli d'Italia, a prima firma di Imma Vietri, è stata ritirata.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra, sì della commissione Bilancio: domenica il testo in Aula alla Camera",
+   "teaser": "Dopo 17 ore di lavori arriva il mandato ai relatori. Tra le novità Quota 64, il taglio Irpef per gli under 30 e una tregua fiscale sulle liti pendenti.",
+   "body": "La commissione Bilancio della Camera ha dato il via libera alla manovra al termine di una notte di votazioni. La maratona è durata 17 ore, tra polemiche, sospensioni e mediazioni politiche. I relatori Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (FI) e Saverio Romano (Nm) hanno ricevuto il mandato a riferire in Assemblea, dove il testo arriva domenica alle 16.\n\nSul lavoro è previsto un taglio dell'Irpef del 30% per gli under 30 al primo posto fisso. Vale nel 2027, per redditi fino a 40mila euro, e resta anche a chi cambia azienda. Sulle pensioni, Quota 64 consente l'uscita entro fine anno a chi ha 64 anni di età e almeno 39 anni di contributi, 38 per le donne.\n\nTra le altre misure ci sono una nuova tregua fiscale per le liti pendenti, la riapertura della rottamazione quinquies per gli enti locali e 15 milioni a regime per i precari del Cnr e degli altri enti di ricerca.\n\nRestano i punti di scontro. La norma sull'idroelettrico ha suscitato forti polemiche con Regioni, imprese ed enti locali, e si discute del silenzio-assenso sulle pratiche di condono. Bonelli segnala inoltre 635 milioni in più per il Ponte nel periodo 2033-35.",
+   "why_it_matters": "Le misure incidono su assunzioni dei giovani, uscite pensionistiche, contenzioso fiscale e concessioni energetiche, quindi sui piani di imprese, famiglie ed enti locali.",
+   "talking_point": "Il taglio Irpef per gli under 30, che resta anche cambiando azienda, vi aiuterà ad attrarre giovani o renderà più difficile trattenerli?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/2080e35d01a38e99d98c934f256d4f02d2bb8380/skytg24/it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio/manovra.jfif",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -530,8 +521,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2d6cbc6d54b96853c1cc3af39535ab94fd84843c/skytg24/it/politica/video/2026/12/19/1148463_1797677536925_thumb_494.0000001_1797678019156.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Uno Stato serio può dirti di sì o può dirti di no. Quello che non può fare è lasciarti 40 anni senza una risposta. Noi mettiamo ordine dove altri hanno fatto finta di non vedere. E questo si chiama certezza del diritto, si chiama avere uno Stato serio\", ha detto la presidente del Consiglio Giorgia Meloni, pubblicando un video su X sull'intervento sul condono previsto nella manovra"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -553,8 +543,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/19/1797679552795_Giorgia_Meloni_e_la_commissione_Bilancio_della_Camera.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Arriva l'osservatorio sul fenomeno \"Hikikomori\"\nArriva l'Osservatorio nazionale per contrastare il fenomeno del ritiro sociale dei giovani noto come \"hikikomori\". Lo prevede un emendamento riformulato alla manovra approvato dalla commissione Bilancio della Camera. L'obiettivo è \"promuovere misure volte a prevenire e contrastare il fenomeno\", percorsi di supporto e sostegno ai giovani e alle loro…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -567,8 +556,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/22/03f48e8ebb7da788616828acad9910e1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Oltre 4 milioni di pratiche ferme da decenni, anche da quarant'anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria per nuovi abusi. Ma strumenti per dare una risposta a chi aspetta da decenni, con regole precise e tutele per la sicurezza e il territorio. Mettiamo ordine dove altri hanno fatto finta di non vedere. Si…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -601,12 +589,12 @@
    ],
    "section": "politica",
    "score": 4.7483,
-   "headline": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'",
-   "teaser": "La premier: 'Una misura per la certezza del diritto, oltre 4 milioni di pratiche ferme da decenni'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Condono, Meloni: nessuna sanatoria per nuovi abusi. Resta il silenzio-assenso",
+   "teaser": "La premier difende la norma della manovra sulle pratiche edilizie ferme da decenni. Salta invece la riapertura del condono del 2003.",
+   "body": "La presidente del Consiglio Giorgia Meloni è intervenuta con un video su X per difendere la norma sul condono edilizio contenuta nella manovra. La misura, sostiene, non introduce sanatorie per nuovi abusi, ma serve a dare una risposta a chi la attende da decenni, con regole precise e tutele per la sicurezza e il territorio.\n\nSecondo la premier le pratiche ferme sono oltre 4 milioni, alcune da quarant'anni. Meloni parla di «certezza del diritto» e rivendica di aver affrontato un problema che i governi precedenti avrebbero ignorato.\n\nIl testo uscito dalla commissione Bilancio della Camera conferma il silenzio-assenso sulle pratiche, ma non allarga il condono. RaiNews riferisce che è saltata la riapertura di quello del 2003 e che sono stati ritirati i cinque emendamenti contro i quali le opposizioni avevano alzato le barricate. Dal silenzio-assenso è indicato un gettito fino a 8,63 miliardi.\n\nTra le altre modifiche alla manovra, Sky TG24 segnala la riformulazione del contributo di banche e assicurazioni e un aumento delle risorse per la sanità, accompagnato però dalle critiche dei medici.\n\nIl passaggio successivo è l'esame dell'Aula della Camera, che comincia domenica.",
+   "why_it_matters": "Sbloccare milioni di pratiche edilizie può incidere su compravendite, valore degli immobili, lavoro degli uffici comunali ed entrate pubbliche.",
+   "talking_point": "Se il silenzio-assenso chiudesse davvero le pratiche arretrate, quali effetti vedreste su mercato immobiliare, credito e Comuni?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/2d6cbc6d54b96853c1cc3af39535ab94fd84843c/skytg24/it/politica/video/2026/12/19/1148463_1797677536925_thumb_494.0000001_1797678019156.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -631,8 +619,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/1c471987a3ead253e1a72cbb46c932316214b7c1/skytg24/it/cronaca/2026/12/19/aggredisce-ragazza-universita-milano-carcere/coltello-milano.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Rimane in carcere il giovane torinese di 27 anni arrestato dalla polizia per aver cercato di aggredire una ragazza di 21 anni fuori dalla sede dell'Università Statale di via Noto a Milano. Lo stesso giovane venerdì ha anche telefonato alle forze dell'ordine dicendo di volerla uccidere. Il 27enne aveva manifestato anche in uno scritto trovato nel suo computer l'intenzione di uccidere la ragazza…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -655,8 +642,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/19/1797681609062_Immagine__.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Resta nel carcere milanese di San Vittore Diego Tavano, il 27enne arrestato giovedì 17 dicembre per atti persecutori dopo aver aggredito una studentessa di 21 anni nei pressi della sede di via Noto dell'Università Statale di Milano. Il gip Dario Salerno non ha convalidato l'arresto, ma ha accolto la richiesta della Procura di applicare la misura della custodia cautelare in carcere, ritenendo il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -669,8 +655,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/4/4/ae46047a8d8b2d43eb05a3eb44363166.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il giudice Dario Salerno non ha\nconvalidato l'arresto per Diego Tavano, il 27enne che giovedì ha\naggredito una studentessa di 21 anni all'Università Statale di\nMilano, raccontando poi di voler ucciderla in quanto, quando\nsono arrivati gli agenti della Questura, \"la condotta delittuosa\nera ormai cessata\" e quindi non si era più in presenza della\nflagranza di reato.\n                                …"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -723,12 +708,12 @@
    ],
    "section": "cronaca",
    "score": 4.6877,
-   "headline": "Cerca di aggredire ragazza all'università a Milano, disposto il carcere per il 27enne",
-   "teaser": "Il giovane è stato arrestato ieri dalla polizia per aver cercato di aggredire una ragazza di 21 anni fuori dalla sede della Statale di via Noto. Il gip non ha convalidato l'arresto in flagranza per atti persecutori ma ha disposto la custodia cautelare in carcere",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Studentessa aggredita alla Statale di Milano, il 27enne resta in carcere",
+   "teaser": "Il gip non convalida l'arresto perché mancava la flagranza, ma dispone la custodia cautelare e l'osservazione psichiatrica, parlando di un'escalation allarmante.",
+   "body": "Resta in carcere a San Vittore il ventisettenne torinese accusato di atti persecutori dopo l'aggressione a una studentessa di 21 anni, avvenuta nei pressi della sede di via Noto dell'Università Statale di Milano.\n\nIl gip Dario Salerno non ha convalidato l'arresto: all'arrivo degli agenti la condotta era già terminata e quindi non c'era più la flagranza. Il giudice ha però accolto la richiesta della Procura di applicare la custodia cautelare in carcere e ha disposto l'osservazione psichiatrica.\n\nNel provvedimento il gip considera dimostrata una serie ripetuta di comportamenti molesti e violenti e descrive un'escalation allarmante. A suo giudizio l'incapacità dell'indagato di controllare gli impulsi rende molto probabili gravi delitti contro la giovane.\n\nIl ventisettenne, iscritto al Politecnico di Torino, avrebbe detto alla polizia di voler uccidere la ragazza. La stessa intenzione compare in uno scritto trovato nel suo computer.\n\nLe fonti non coincidono del tutto sui tempi: RaiNews e ANSA collocano i fatti a giovedì, mentre un sommario di Sky TG24 parla di arresto avvenuto «ieri», cioè venerdì.",
+   "why_it_matters": "Il caso riguarda la protezione delle vittime di stalking e la sicurezza intorno agli atenei, e mostra che la custodia cautelare può scattare anche senza convalida dell'arresto.",
+   "talking_point": "Nella vostra organizzazione esiste un canale riservato per segnalare molestie o stalking, e chi interviene quando arriva una segnalazione?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/1c471987a3ead253e1a72cbb46c932316214b7c1/skytg24/it/cronaca/2026/12/19/aggredisce-ragazza-universita-milano-carcere/coltello-milano.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -771,5 +756,6 @@
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://www.agi.it/estero/rss": "ok (20)"
- }
+ },
+ "written_at": "2026-12-19T17:37:29.466347+00:00"
 }
