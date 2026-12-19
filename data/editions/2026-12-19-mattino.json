@@ -1,0 +1,1706 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T05:36:10.856150+00:00",
+ "local_time": "06:36",
+ "top": [
+  "7ca4e78236",
+  "512b11a3b8",
+  "3ffa8fe470",
+  "5c6b7c0c21",
+  "5b84857911"
+ ],
+ "sections": {
+  "economia": [
+   "35e2e2c0e1"
+  ],
+  "politica": [
+   "80da17d99f",
+   "1693304b0e"
+  ],
+  "esteri": [
+   "54ae1bab5f",
+   "d5e1b6af7a"
+  ],
+  "cronaca": [
+   "a2bfcb8803"
+  ],
+  "scienza": [
+   "b9afb0d827"
+  ],
+  "tecnologia": [
+   "1d948ebde8"
+  ],
+  "cultura": [
+   "ea319d7475"
+  ],
+  "sport": [
+   "3a1b189d8e"
+  ]
+ },
+ "stories": [
+  {
+   "id": "512b11a3b8",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, via libera in commissione al condono: c'è silenzio assenso",
+     "summary": "Sono molte le modifiche che riguardano la Manovra 2027, con il cantiere che è ancora apertissimo. Intanto, proseguono i lavori della Commissione Bilancio della Camera che in serata ha dato il via libera all'emendamento sul condono: il silenzio assenso scatterà dopo 12 mesi nelle situazioni più semplici e dopo 24 per le più complesse, salvo il rischio idrogeologico e di incolumità per le persone. Nel caso si richieda un parere per vincoli, come quelli paesaggistici, gli enti preposti, come le soprintendenze, hanno 12 mesi effettivi dalla richiesta per fornirlo. La giornata è stata segnata dal tema anche per la possibilità di presentare nuove domande per il terzo condono edilizio del 2003 . Tuttavia in serata la proposta di emendamento di Fratelli d'Italia, a prima firma di Imma Vietri, è stata ritirata. Il teste in origine riapriva i termini per le istanze \"dichiarate inammissibili, respinte o non presentate\" a causa di norme regionali successivamente dichiarate incostituzionali. Il testo puntava a sciogliere il nodo della Campania che all'epoca si oppose alla sanatoria varata dal governo Berlusconi. La nuova finestra per presentare le domande sarebbe stata dal primo marzo al primo giugno 2027. Ieri, dalla exit tax ai giovani , fino alle cure dentistiche, sono arrivate diverse altre novità che impatteranno sulla Legge di bilancio.",
+     "url": "https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio",
+     "published": "2026-12-19T05:36:13.855736+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6c8b906d496d66d7b8d1cc1e471f05e08fe6ec63/skytg24/it/economia/approfondimenti/manovra-2026-irpef-fisco-tasse/01_ansa_giorgetti_meloni_manovra_fisco.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSono molte le modifiche che riguardano la Manovra 2027, con il cantiere che è ancora apertissimo. Intanto, proseguono i lavori della Commissione Bilancio della Camera che in serata ha dato il via libera all'emendamento sul condono: il silenzio assenso scatterà dopo 12 mesi nelle situazioni più semplici e dopo 24 per le più complesse, salvo il rischio idrogeologico e di incolumità per…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+     "summary": "Faro del Quirinale. Via libera della commissione Bilancio della Camera all'emendamento dei relatori che riscrive l'articolo 78 della manovra sull'idroelettrico",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+     "published": "2026-12-19T04:24:08+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/2/12/ffe63576c3608c2bde5206859b9ef61b.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Punti chiave\nIl punto\nVia libera della commissione Bilancio della Camera all'emendamento dei relatori che riscrive l'articolo 78 della manovra sull'idroelettrico. Confermati gli 800 milioni nel 2028-2030 per gli impianti. Il nuovo testo - che è stato oggetto di confronto con l'Ue - prevede che parte dei fondi siano trasferiti alle Regioni e alle Province autonome e riduce dal 50-80% al 15-25% la…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Manovra: salta la riapertura del condono 2003. Ok sul silenzio assenso, gettito fino a 8,63 miliardi",
+     "summary": "La maggioranza ritira i cinque emendamenti sui quali le opposizioni erano scese sul piede di guerra. Le pratiche ancora pendenti dalle ultime tre sanatorie potranno essere chiuse dopo 12 o 24 mesi senza una risposta dei Comuni",
+     "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "published": "2026-12-19T04:13:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Condono",
+      "Manovra",
+      "legge di bilancio",
+      "Emendamenti",
+      "Roma",
+      "Giorgia Meloni",
+      "Giancarlo Giorgetti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/07/1796603995112_rainewsTECNAVIAPHOTOGENERALE.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Via libera a emendamento grandi ustionati\nVia libera della commissione Bilancio della Camera a un emendamento riformulato dal governo alla manovra del Pd identico a uno della Lega. La proposta di modifica prevede un fondo al ministero della Salute per l'assistenza post-ospedaliera ai pazienti grandemente ustionati, come i ragazzi della tragedia di Crans-Montana, con una dotazione di 10 milioni a…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Condono edilizio, salta il blitz della maggioranza: ritirato l'emendamento sul 2003. Via l...",
+     "summary": "AGI - Salta il tentativo della maggioranza di estendere a tutto il Paese la riapertura dei termini del condono edilizio 2003 , una misura inizialmente prevista per la sola Campania. Dopo oltre due ore di riunioni e trattative, sia nell'ufficio di presidenza, che tra il governo e le opposizioni il testo, a firma Imma Vietri di FdI, è stato ritirato. La commissione Bilancio della Camera ha invece approvato il testo formulato dal governo per lo smaltimento di circa 4,2 milioni di pratiche pendenti sui condoni del 1985, 1994 e 2003 . Le opposizioni: «Abbiamo impedito il condono Meloni» Le opposizioni rivendicano di aver sventato il blitz dell'ultimo minuto. \"Grazie al muro del Partito democratico e delle opposizioni abbiamo impedito il condono Meloni. Grave comunque che ci abbiano provato\", incalza la capogruppo Pd Chiara Braga. \"Gli zombie possono tornare a riposare. Il blitz è stato sventato. Resta in piedi il maxi-condono da 4,2 milioni di pratiche, con il silenzio-assenso anche nelle aree vincolate \", aggiunge Marco Grimaldi di Avs. Per il M5s: \"L'Esecutivo ha voluto un colpo di spugna pericolosissimo\". La posizione del governo e la replica della maggioranza Per il governo il sottosegretario al Mef Federico Freni precisa: \"Votiamo il testo dei relatori sul condono e il fascicolo degli emendamenti. Non c'è nessun parere. Ci sta l'emendamento del condono e basta\". Dalla maggioranza Paolo Trancassioni replica: \" Uno Stato che dal 1985 non dà risposte ai cittadini è uno Stato che ha fallito . Di fronte a questo fallimento, il Governo Meloni ha avuto il coraggio di affrontare il problema e di lavorare per individuare una soluzione\". Il testo approvato Il testo del governo approvato prevede dodici mesi per chiudere le pratiche di condono edilizio, ventiquattro se servono verifiche statiche o sismiche oppure pareri sui vincoli. Scaduti i termini senza una decisione del Comune, salvo le esclusioni previste, il titolo in sanatoria si forma per silenzio-assenso. I termini decorrono dal giorno in cui l'interessato conferma al Comune, con Pec o raccomandata, di voler definire la pratica. Per aderire c'è tempo fino al 31 dicembre 2027, anche per gli eredi. Nel testo approvato, gli interessati dovranno comunicare al Comune competente entro il 31 dicembre 2027, il perdurante interesse alla definizione della pratica. Il contributo straordinario sarà pari al 50% dell'oblazione rivalutata per il condono del 1985, al 30% per quello del 1994 e al 20% per quello del 2003. Il gettito - stimato in 8,6 miliardi qualora tutta la platea potenziale aderisse - sarà ripartito in parti uguali tra Stato e Comuni. Il testo è frutto di una mediazione all'interno dell'esecutivo , con il ministro della Cultura Alessandro Giuli che ha chiesto di esplicitare dei precisi paletti in merito alla garanzia dei tempi garantiti per le Sovrintendenze per espletare il loro operato di controllo nei casi previsti. Tra i cinque testi in materia di condono ritirati dalla maggioranza, una delle proposte prevedeva una sanatoria per le opere abusive minori realizzate entro il 30 settembre 2025, tra cui portici, tettoie, balconi e logge. Un altro prevedeva la possibilità di ripresentare entro 180 giorni le domande respinte per la presenza di vincoli, anche in caso di diniego definitivo.",
+     "url": "https://www.agi.it/politica/news/2026-12-18/condono-edilizio-emendamento-ritirato-40504474/",
+     "published": "2026-12-18T21:16:44+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/18/210611416-27e71881-2f77-4b1e-87e5-96f979c5f717.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Che cosa prevede la norma sui condoni pendenti",
+     "summary": "AGI - Dodici mesi per chiudere le pratiche di condono edilizio, ventiquattro se servono verifiche statiche o sismiche oppure pareri sui vincoli. Scaduti i termini senza una decisione del Comune, salvo le esclusioni previste, il titolo in sanatoria si forma per silenzio-assenso . Sono i principali punti dell'emendamento alla manovra per le domande ancora pendenti dei condoni del 1985, 1994 e 2003 approvato nella serata in commissione Bilancio alla Camera. I termini decorrono dal giorno in cui l'interessato conferma al Comune, con Pec o raccomandata, di voler definire la pratica. Per aderire c'è tempo fino al 31 dicembre 2027, anche per gli eredi . I pareri della Soprintendenza e le responsabilità dei Comuni Quando occorre un parere, il Comune deve richiederlo entro dieci mesi. Da quel momento la Soprintendenza o l'altro ente competente ha dodici mesi effettivi per rispondere, trascorsi i quali il silenzio vale come assenso . Se il Comune non invia la richiesta in tempo, deve restituire al cittadino il contributo straordinario con gli interessi. Per i responsabili il danno amministrativo-contabile è almeno pari al triplo della somma restituita. Le esclusioni dal silenzio-assenso e le polizze antisismiche Il silenzio-assenso è escluso, tra l'altro, per gli interventi in aree vincolate a tutela dal rischio idrogeologico o dei rischi sismici, anche quando il vincolo è successivo all'opera. Per gli edifici nelle zone sismiche 1 e 2 è obbligatoria una polizza di almeno un anno contro i danni da terremoto , calcolata sul valore di ricostruzione a nuovo. Il mancato rinnovo peserà sull'assegnazione di futuri aiuti pubblici, compresi quelli per calamità. Una volta formato il titolo, il privato può chiederne l'attestazione al Comune. Se non la riceve entro 30 giorni, può sostituirla con una propria dichiarazione, anche ai fini del rogito . Il gettito previsto: oltre 8,6 miliardi di euro La relazione stima un contributo straordinario medio di 2.023 euro a pratica . Se l'adesione riguardasse tutte le 4,26 milioni di domande pendenti, il gettito sarebbe di 8,63 miliardi di euro, da dividere a metà tra Stato e Comuni .",
+     "url": "https://www.agi.it/politica/news/2026-12-18/condono-edilizio-pratiche-silenzio-assenso--40504640/",
+     "published": "2026-12-18T21:14:54+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/11/09/114242502-bb28a895-c2d0-41d5-882c-6bfe967082a9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Manovra: salta la riapertura del condono, restano le critiche sull’idroelettrico",
+     "summary": "Ritirato l’emendamento scritto da FdI con un ritorno alla sanatoria del 2003. La quota di energia che le aziende dovranno vendere a prezzi calmierati scende al 15-25%",
+     "url": "https://www.rainews.it/video/2026/12/manovra-legge-bilancio-camera-deputati-condono-sanatoria-2003-idroelettrico-energia-calmierata-video-4037bc9b-513c-4d5b-95c7-3a635cb227e7.html",
+     "published": "2026-12-18T19:24:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia e finanza",
+      "Condono",
+      "energia",
+      "Manovra",
+      "sanatoria",
+      "Roma",
+      "Camera dei Deputati",
+      "Fratelli d'Italia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/18/1797619749421__.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
+     "summary": "Ritirato l'emendamento alla manovra che avrebbe esteso i confini della sanatoria",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html",
+     "published": "2026-12-18T18:31:20+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Stop al condono in Campania, salta l’emendamento sulla sanatoria 2003",
+     "summary": "La riapertura del condono salta dopo il muro delle opposizioni e le polemiche in commissione Bilancio alla Camera",
+     "url": "https://www.ilsole24ore.com/art/condono-campania-il-traguardo-via-libera-cultura-AJKLtGqC",
+     "published": "2026-12-18T13:36:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/napoli-AdobeStock_559846927-U50856706534gLC-1440x752@IlSole24Ore-Web.jpeg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra, rush finale alla Camera. Ok al condono con il silenzio-assenso, passa la norma sulle dighe",
+     "summary": "Seduta notturna fiume in commissione Bilancio per il voto sugli emendamenti. Salta la stretta sugli acquisti IA della pubblica amministrazione",
+     "url": "https://www.repubblica.it/economia/2026/12/18/diretta/manovra_voto_camera_condono_campania_ia_governo_meloni-425806965/",
+     "published": "2026-12-18T11:59:11+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+     "summary": "La norma solo per il prossimo anno. Votazioni procedono spedite",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html",
+     "published": "2026-12-19T03:06:06+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 6.8983,
+   "headline": "Manovra: salta la riapertura del condono 2003. Ok sul silenzio assenso, gettito fino a 8,63 miliardi",
+   "teaser": "La maggioranza ritira i cinque emendamenti sui quali le opposizioni erano scese sul piede di guerra. Le pratiche ancora pendenti dalle ultime tre sanatorie potranno essere chiuse dopo 12 o 24 mesi senza una risposta dei Comuni",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/6c8b906d496d66d7b8d1cc1e471f05e08fe6ec63/skytg24/it/economia/approfondimenti/manovra-2026-irpef-fisco-tasse/01_ansa_giorgetti_meloni_manovra_fisco.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Il Sole 24 Ore",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "5c6b7c0c21",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bankitalia conferma stime crescita Pil, +0,9% nel 2026. Sale l’inflazione attesa",
+     "summary": "L’istituto di via Nazionale ha indicato nelle sue previsioni che la crescita del costo della vita è prevista al 3,4% nella media dell'anno in corso e al 2,8% nel 2027. I consumi delle famiglie inoltre \"hanno mostrato finora una buona tenuta nonostante la diminuzione del reddito disponibile in termini reali determinata dal rincaro dell'energia”. A pesare sul quadro ci sono poi “timori su guerra e tenuta settore IA”",
+     "url": "https://tg24.sky.it/economia/2026/12/18/bankitalia-crescita-pil-inflazione",
+     "published": "2026-12-19T05:36:13.855799+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0a7aed668916d9a177d15252a33d0a11584953c9/skytg24/it/economia/2026/12/18/bankitalia-crescita-pil-inflazione/01_ipa_banca_d_italia_bankitalia.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Banca d'Italia ha pubblicato le nuove proiezioni macroeconomiche, confermando le previsioni dello scorso ottobre sulla crescita dell'economia italiana. Dall’analisi emerge come nello scenario di base, a parità di giornate lavorative, il Pil è dato in aumento dello 0,9% nel 2026, dello 0,7% nel 2027, dello 0,9% nel 2028 e dello 0,8 per cento nel 2029. Escludendo la correzione per le giornate…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bankitalia conferma la crescita, ma cresce l'inflazione, 'incertezza elevata'",
+     "summary": "Il Pil 2026 a +0,9%. Tengono i consumi. Timori sulle guerre e sulla tenuta dell'IA",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html",
+     "published": "2026-12-18T18:58:23+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/4/22/a278a38f51d6e9b53954f7ccf45fa867.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Banca d'Italia conferma le stime di crescita per l'economia nel 2026 e 2027 diffuse nell'ottobre scorso ma, come già la Bce, ritocca al rialzo quelle per l'inflazione visto l'andamento dei prezzi dell'energia. Si tratta comunque, avvisa il nostro istituto centrale, di numeri soggetti a una \"incertezza elevata\" dovuta a due fattori principali: la guerra in Medio Oriente che potrebbe tornare…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Bankitalia conferma le stime sul Pil, rivista al rialzo l'inflazione",
+     "summary": "AGI - L'economia italiana continua a crescere, ma il caro energia e le tensioni geopolitiche pesano sulle prospettive dei prossimi anni. Secondo le proiezioni macroeconomiche elaborate dalla Banca d'Italia per il quadriennio 2026-2029 , il Pil dovrebbe aumentare dello 0,9% nel 2026, dello 0,7% nel 2027, dello 0,9% nel 2028 e dello 0,8% nel 2029. Senza la correzione per il numero delle giornate lavorative, la crescita sarebbe dell'1% nel 2026, dello 0,7% sia nel 2027 sia nel 2028 e dello 0,9% nel 2029. Rispetto alle stime pubblicate lo scorso ottobre, la previsione di crescita del Pil è stata rivista marginalmente al rialzo per il 2028. Il quadro economico resta tuttavia caratterizzato da un'incertezza \"elevata, in connessione con l'evoluzione del conflitto mediorientale e con gli sviluppi dell'intelligenza artificiale\". Secondo l'istituto di Via Nazionale, a sostenere l'attività economica sarà il buon andamento delle esportazioni, mentre la domanda interna risentirà degli elevati prezzi delle materie prime energetiche e dell'aumento dei tassi di interesse. I consumi, particolarmente penalizzati nel 2027, dovrebbero recuperare vigore nel biennio successivo. Gli investimenti, sostenuti nel 2026 dal completamento dei progetti del Piano nazionale di ripresa e resilienza (Pnrr) , dovrebbero invece rallentare nel prossimo triennio. L'inflazione al 3,4% nel 2026, sotto il 2% dal 2028 Bankitalia stima che l'inflazione al consumo si attesterà in media al 3,4% nel 2026 e al 2,8% nel 2027 , sospinta principalmente dai rincari energetici, per poi scendere sotto il 2% nel biennio 2028-2029. Rispetto alle previsioni di ottobre, le stime sull'inflazione sono state riviste al rialzo di 0,2 punti percentuali per il 2026 e di 0,4 punti per il 2027, soprattutto a causa dell'aumento dei prezzi dell'energia. Secondo la Banca d'Italia, gli effetti della trasmissione dei rincari energetici ai prezzi degli altri beni e dei servizi si manifesteranno gradualmente e saranno relativamente contenuti. L'inflazione di fondo, calcolata escludendo le componenti energetica e alimentare, si attesterebbe al 2% nel 2026, al 2,2% nel 2027, al 2,1% nel 2028 e all'1,9% nel 2029. \"I consumi hanno mostrato finora una buona tenuta nonostante la diminuzione del reddito disponibile in termini reali determinata dal rincaro dell'energia, i cui effetti dovrebbero accentuarsi a partire dal trimestre in corso e protrarsi per gran parte del prossimo anno\", osserva Bankitalia. La spesa delle famiglie dovrebbe aumentare dell'1% nel 2026, per poi rallentare allo 0,3% nel 2027 e tornare a crescere dell'1% sia nel 2028 sia nel 2029. Il tasso di risparmio delle famiglie, diminuito nel corso del 2026, dovrebbe invece tornare gradualmente a salire nel triennio successivo. I rischi legati alla guerra secondo Bankitalia Tra i principali fattori di incertezza per l'economia italiana figura l'evoluzione del conflitto mediorientale, con le possibili conseguenze sui prezzi delle materie prime e sugli approvvigionamenti energetici. \"Una recrudescenza delle tensioni mediorientali, con marcate difficoltà di approvvigionamento di prodotti energetici dal Golfo Persico, potrebbe determinare ulteriori pressioni al rialzo sull'inflazione e ricadute negative per la crescita\", avverte la Banca d'Italia. Gli esperti di Via Nazionale hanno elaborato diversi scenari alternativi per valutare le conseguenze di un andamento dei prezzi dell'energia differente rispetto a quello ipotizzato nelle proiezioni di base. Nello scenario più severo, caratterizzato da rincari particolarmente marcati dei beni energetici, la crescita del Pil sarebbe inferiore di quasi 2,5 punti percentuali cumulativamente nel triennio 2027-2029 rispetto allo scenario di base . L'inflazione risulterebbe invece superiore di oltre quattro punti percentuali, con gli effetti maggiori concentrati nel 2027. In uno scenario avverso, ma meno estremo, le conseguenze sull'attività economica e sull'inflazione sarebbero analoghe, seppure di minore intensità. Nel caso più favorevole, che presuppone prezzi energetici inferiori rispetto alle previsioni di base, la crescita sarebbe maggiore di 0,6 punti percentuali e l'inflazione inferiore di 0,7 punti, cumulativamente nel triennio. L'incognita dell'intelligenza artificiale Un ulteriore elemento di incertezza è rappresentato dagli sviluppi dell'intelligenza artificiale e dalle aspettative dei mercati finanziari sulla redditività degli investimenti nel settore. Secondo Bankitalia, l'attività economica potrebbe risentire degli effetti di eventuali forti correzioni sui mercati finanziari, anche in seguito a un ridimensionamento delle aspettative sui rendimenti degli investimenti nell'AI. Una simile dinamica potrebbe inoltre esercitare pressioni al ribasso sull'inflazione. Prospettive più favorevoli per l'economia potrebbero invece derivare da una più rapida diffusione dell'intelligenza artificiale nei processi produttivi, accompagnata da maggiori investimenti. Le previsioni della Banca d'Italia indicano infine un ulteriore miglioramento del mercato del lavoro, anche se a ritmi più contenuti rispetto agli anni precedenti e inferiori a quelli della crescita economica. Sia le ore lavorate sia il numero degli occupati, stimati in aumento di circa l'1% nel 2026, dovrebbero crescere dello 0,6% medio annuo nel triennio 2027-2029. Il tasso di disoccupazione dovrebbe invece scendere poco al di sotto del 6% nel corso del prossimo triennio.",
+     "url": "https://www.agi.it/economia/news/2026-12-18/bankitalia-pil-inflazione-crescita-2027-40503406/",
+     "published": "2026-12-18T18:02:09+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/18/175351475-5d7ecda7-3409-444c-9b35-44d29d6c3bd0.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Bankitalia conferma: crescita del Pil 2026 all’1% (+0,9% corretto per giorni lavorativi)",
+     "summary": "Nello scenario di base, a parità di giornate lavorative, il PIL dell’Italia aumenterà dello 0,9% nel 2026, dello 0,7% nel 2027, dello 0,9% nel 2028 e dello 0,8% nel 2029....",
+     "url": "https://www.ilsole24ore.com/art/bankitalia-conferma-crescita-pil-2026-all-1percento-09percento-corretto-giorni-lavorativi-AJAj1QqC",
+     "published": "2026-12-18T17:01:28+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/2bd517aab8a54fc6da74bfce070c128a-U21326483136liC-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "AR del 19/12/2026",
+     "summary": "",
+     "url": "https://www.rainews.it/rubriche/ar/video/2026/12/AR-del-19122026-e0a9b42b-80ce-4932-ba31-5a499a486226.html",
+     "published": "2026-12-19T04:24:04+00:00",
+     "section": null,
+     "categories": [
+      "Rubriche"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/5248_ar_ONLINE_19122026_0545.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Economia24 del 18/12/2026",
+     "summary": "",
+     "url": "https://www.rainews.it/rubriche/economia24/video/2026/12/Economia24-del-18122026-424b99ee-b5f8-4cbd-8e60-d960e06a391f.html",
+     "published": "2026-12-18T17:24:10+00:00",
+     "section": "economia",
+     "categories": [
+      "Rubriche"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/5258_economia24_ONLINE_18122026_1700.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 5.7877,
+   "headline": "Bankitalia conferma stime crescita Pil, +0,9% nel 2026. Sale l’inflazione attesa",
+   "teaser": "L’istituto di via Nazionale ha indicato nelle sue previsioni che la crescita del costo della vita è prevista al 3,4% nella media dell'anno in corso e al 2,8% nel 2027. I consumi delle famiglie inoltre \"hanno mostrato finora una buona tenuta nonostante la diminuzione del reddito disponibile in termini reali determinata dal rincaro dell'energia”. A pesare sul quadro ci sono poi “timori su guerra e tenuta settore IA”",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/0a7aed668916d9a177d15252a33d0a11584953c9/skytg24/it/economia/2026/12/18/bankitalia-crescita-pil-inflazione/01_ipa_banca_d_italia_bankitalia.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "Il Sole 24 Ore",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "35e2e2c0e1",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Stellantis tocca il minimo storico in Borsa, poi chiude in rialzo del 2%. Analisti cauti",
+     "summary": "Seduta nervosa per il titolo a Piazza Affari: ha accusato una forte corrente di vendite fino a cali del 5% al nuovo minimo storico di 2,48 euro, per poi chiudere in miglioramento in rialzo del 2,4% a quota 2,7 euro. Gli analisti continuano a manifestare preoccupazioni sul ritorno a una generazione di cassa positiva nel 2027 e parlano di \"rischi significativi\" di un taglio delle stime. Ieri il gruppo aveva smentito le voci su un possibile aumento di capitale",
+     "url": "https://tg24.sky.it/economia/2026/12/18/stellantis-azioni-borsa-ultime-notizie",
+     "published": "2026-12-19T05:36:13.855664+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e3734f9a2552d51a758ec5136c376ea3b204d54d/skytg24/it/economia/2021/01/18/stellantis-fca-psa-fusione/stellantis_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Seduta molto nervosa per Stellantis a Piazza Affari: il titolo in corso di giornata ha accusato una forte corrente di vendite fino a cali del 5% al nuovo minimo storico di 2,48 euro, per poi chiudere in progressivo miglioramento in rialzo del 2,4% a quota 2,7 euro. Gli analisti, come quelli di Intermonte, continuano a manifestare preoccupazioni sul ritorno a una generazione di cassa positiva nel…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+     "summary": "Dubbi sul ritorno alla cassa positiva nel 2027. Sindacati, 'intervenga Meloni'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+     "published": "2026-12-18T17:47:31+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/11/25/06935edda42c50ccd0826a5a9142221e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Le incertezze sul percorso di risanamento di Stellantis continuano a pesare sul titolo a Piazza Affari, dove la seduta si è chiusa con un recupero dopo aver toccato un nuovo minimo storico. Restano forti le preoccupazioni degli analisti sulla capacità del gruppo di tornare a generare cassa nel 2027, tra volumi deboli, pressione sui costi e necessità di smaltire le scorte. La smentita sulle…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Stellantis tocca il minimo storico in Borsa, poi chiude in rialzo del 2%",
+     "summary": "Il titolo in corso di seduta accusa cali fino al 5%, quindi progressivo recupero",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html",
+     "published": "2026-12-18T16:58:37+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/9/1/7c45b34391850ad97be0466b69d84ba3.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Seduta molto nervosa per Stellantis\na Piazza Affari: il titolo in corso di giornata ha accusato una\nforte corrente di vendite fino a cali del 5% al nuovo minimo\nstorico di 2,48 euro, per poi chiudere in progressivo\nmiglioramento in rialzo del 2,4% a quota 2,7 euro.\n                                    \nGli analisti, come quelli di Intermonte, continuano a\nmanifestare preoccupazioni sul ritorno a…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.4377,
+   "headline": "Stellantis tocca il minimo storico in Borsa, poi chiude in rialzo del 2%. Analisti cauti",
+   "teaser": "Seduta nervosa per il titolo a Piazza Affari: ha accusato una forte corrente di vendite fino a cali del 5% al nuovo minimo storico di 2,48 euro, per poi chiudere in miglioramento in rialzo del 2,4% a quota 2,7 euro. Gli analisti continuano a manifestare preoccupazioni sul ritorno a una generazione di cassa positiva nel 2027 e parlano di \"rischi significativi\" di un taglio delle stime. Ieri il gruppo aveva smentito le voci su un possibile aumento di capitale",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/e3734f9a2552d51a758ec5136c376ea3b204d54d/skytg24/it/economia/2021/01/18/stellantis-fca-psa-fusione/stellantis_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "80da17d99f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Campo largo, contatti continui Conte-Schlein",
+     "summary": "In Italia resta da sciogliere il nodo aiuti a Kiev, Salvini insiste sullo stop all'invio di armi. In cerca di sintesi anche il Campo Largo. Continui contatti Conte-Schlein Con ospiti Virman Cusenza, Giornalista; Emilia Patta, Il Sole 24 Ore",
+     "url": "https://tg24.sky.it/politica/video/2026/12/18/campo-largo-contatti-continui-conte-schlein-1148249",
+     "published": "2026-12-19T05:36:13.857631+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/da4fdef9169f352c87a9cff6f59ad5f16fc9abe0/skytg24/it/politica/video/2026/12/18/1148249_1797594812586_thumb_494.0000001_1797595339622.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In Italia resta da sciogliere il nodo aiuti a Kiev, Salvini insiste sullo stop all'invio di armi. In cerca di sintesi anche il Campo Largo. Continui contatti Conte-Schlein Con ospiti Virman Cusenza, Giornalista; Emilia Patta, Il Sole 24 Ore"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Strage a Lampedusa e nodo armi a Kiev: la puntata di oggi",
+     "summary": "​Ancora una strage di migranti nelle acque di Lampedusa, con molti bambini tra le vittime. Intanto, sul fronte politico, prosegue il braccio di ferro sul rinnovo degli aiuti militari a Kiev. Matteo Salvini insiste sullo stop all'invio di armi, mentre anche il Campo Largo cerca una sintesi attraverso continui contatti tra Giuseppe Conte ed Elly Schlein. Ospiti Lorenza Ghidini, direttrice di Radio Popolare e Alessandro Gonzato de Il Giornale",
+     "url": "https://tg24.sky.it/politica/video/2026/12/18/strage-a-lampedusa-e-nodo-armi-a-kiev-la-puntata-di-oggi-1148350",
+     "published": "2026-12-19T05:36:13.856058+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d94c4cf8008841fad395d8d3fa4b159105acc862/skytg24/it/politica/video/2026/12/18/1148350_1797610734400_thumb_494.0000001_1797611102444.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ancora una strage di migranti nelle acque di Lampedusa, con molti bambini tra le vittime. Intanto, sul fronte politico, prosegue il braccio di ferro sul rinnovo degli aiuti militari a Kiev. Matteo Salvini insiste sullo stop all'invio di armi, mentre anche il Campo Largo cerca una sintesi attraverso continui contatti tra Giuseppe Conte ed Elly Schlein. Ospiti Lorenza Ghidini, direttrice di Radio…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Nodo Ucraina, Schlein: \"Serve fare uno sforzo tutti insieme\"",
+     "summary": "\"Unità vuol dire venirsi incontro e mediare e trovare una posizione comune, che non potrà essere la posizione di partenza di nessuno ma in cui tutti si possono riconoscere. Noi questo sforzo lo stiamo facendo e naturalmente bisogna che lo facciamo tutti insieme\". Così la leader del Pd Elly Schlein a Palermo rispondendo ai crosti sul \"nodo Ucraina\" da sciogliere nel centrosinistra",
+     "url": "https://tg24.sky.it/politica/video/2026/12/18/ucraina-schlein-campo-largo-centrosinistra-1148369",
+     "published": "2026-12-19T05:36:13.855765+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/69218cd9f5cbfa9a9bbf4421c5006d59f2b69df6/skytg24/it/politica/video/2026/12/18/1148369_1797614851520_thumb_494.0000001_1797615037964.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Unità vuol dire venirsi incontro e mediare e trovare una posizione comune, che non potrà essere la posizione di partenza di nessuno ma in cui tutti si possono riconoscere. Noi questo sforzo lo stiamo facendo e naturalmente bisogna che lo facciamo tutti insieme\". Così la leader del Pd Elly Schlein a Palermo rispondendo ai crosti sul \"nodo Ucraina\" da sciogliere nel centrosinistra"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Schlein e Conte prove di sintesi, nel centrodestra scontro rinviato",
+     "summary": "Acque agitate nei due schieramenti per quanto riguarda il sostegno all'Ucraina. Se nella maggioranza il compromesso sul decreto cornice sposta l'invio delle armi a dopo il voto, nel campo largo Schlein e Conte lavorano alacremente per trovare una sintesi e superare il nodo del programma",
+     "url": "https://tg24.sky.it/politica/video/2026/12/18/ucraina-schlein-e-conte-prove-di-sintesi-nel-centrodestra-scontro-rinviato-1148379",
+     "published": "2026-12-19T05:36:13.855459+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b7c038c2d16efb4533a473c04a1c0654d7301a12/skytg24/it/politica/video/2026/12/18/1148379_1797618594913_thumb_494.0000001_1797618982044.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Campo largo, Schlein: \"Ucraina? Noi stiamo facendo sforzo, bisogna farlo tutti insieme\"",
+     "summary": "Secondo quanto trapela da fonti Pd-M5s ci sono \"contatti continui tra Schlein e Conte per arrivare a sintesi\". I due leader si sono sentiti ieri in tarda serata e anche oggi, per andare ancora avanti nel confronto. Avs: \"Nostra proposta non supera lo stallo, ma avanti per unità. Senza un accordo sul programma niente primarie\"",
+     "url": "https://tg24.sky.it/politica/2026/12/18/conte-schlein-campo-largo-ultime-notizie",
+     "published": "2026-12-19T05:36:13.855315+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/68576873d9f9932fc0719b325b16afb0dc86375e/skytg24/it/politica/2025/05/05/sondaggi-partiti-politici-supermedia-youtrend/a36d84f9a706f302e5fa6c8dc5c66447.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini",
+     "summary": "La dem: “Tutti devono fare uno sforzo”. Avs: “No alle primarie senza programma”. L’ex deputato del Pd: congelare il nodo Kiev",
+     "url": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
+     "published": "2026-12-19T00:00:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Centrosinistra, ricerca dell'intesa continua. Schlein: \"Non permetterò che l'unità venga meno\"",
+     "summary": "(Adnkronos) - La leader Dem rassicura gli elettori, dopo la nota congiunta con Conte, ma sul programma resta lo stallo. Avs frena sulle primarie, mentre Bettini propone di rinviare la decisione a dopo il voto",
+     "url": "https://www.adnkronos.com/politica/centrosinistra-ricerca-intesa-programmi_6V6Li1EV4AszkhTcqzy2aP",
+     "published": "2026-12-18T23:49:00+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2256ef0a4936-74c0d3e38956-1000/format/medium/giuseppeconte_ellyschlein_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Pd e M5s trattano a oltranza su Kiev, Schlein richiama ad uno \"sforzo unitario\"",
+     "summary": "Scambio di proposte tra i due leader. Avs: \"Senza programma unitario niente primarie\"",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/pd-e-m5s-trattano-a-oltranza-su-kiev-schlein-richiama-ad-uno-sforzo-unitario_92a962ca-301d-4f67-b88c-e3ceaf730023.html",
+     "published": "2026-12-18T19:46:17+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Schlein, nodo Ucraina? Noi stiamo facendo uno sforzo, bisogna farlo tutti insieme",
+     "summary": "Vuol dire trovare una posizione comune che non potrà essere quella di partenza di nessuno",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/schlein-nodo-ucraina-noi-stiamo-facendo-uno-sforzo-bisogna-farlo_b62e4ef5-1c63-4fe1-9c8f-9c5e2f0aeca4.html",
+     "published": "2026-12-18T17:23:44+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 4.5755,
+   "headline": "Campo largo, Schlein: \"Ucraina? Noi stiamo facendo sforzo, bisogna farlo tutti insieme\"",
+   "teaser": "Secondo quanto trapela da fonti Pd-M5s ci sono \"contatti continui tra Schlein e Conte per arrivare a sintesi\". I due leader si sono sentiti ieri in tarda serata e anche oggi, per andare ancora avanti nel confronto. Avs: \"Nostra proposta non supera lo stallo, ma avanti per unità. Senza un accordo sul programma niente primarie\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/da4fdef9169f352c87a9cff6f59ad5f16fc9abe0/skytg24/it/politica/video/2026/12/18/1148249_1797594812586_thumb_494.0000001_1797595339622.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "Adnkronos",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "1693304b0e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milleproroghe 2027, dall'aumento delle multe alla carta d'identità cartacea: la bozza",
+     "summary": "Mentre il governo e la maggioranza sono ancora al lavoro per trovare la quadra per la Legge di Bilancio 2027 , ha iniziato a circolare la prima bozza del decreto Milleproroghe : si tratta di un testo di 17 articoli, che va a toccare diversi temi. Il Milleproroghe è il tradizionale provvedimento di fine anno, che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza al termine di questo 2026: il testo definitivo è atteso in Consiglio dei ministri il 22 dicembre.",
+     "url": "https://tg24.sky.it/politica/2026/12/18/decreto-milleproroghe-2027-bozza-cosa-prevede",
+     "published": "2026-12-19T05:36:13.855967+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nMentre il governo e la maggioranza sono ancora al lavoro per trovare la quadra per la Legge di Bilancio 2027, ha iniziato a circolare la prima bozza del decreto Milleproroghe: si tratta di un testo di 17 articoli, che va a toccare diversi temi. Il Milleproroghe è il tradizionale provvedimento di fine anno, che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Nel 2027 scudo penale per i medici e stop all'aumento delle multe stradali. Resta la carta d'identità cartacea",
+     "summary": "Milleproroghe: Gualtieri commissario per altri 3 anni",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html",
+     "published": "2026-12-18T18:13:28+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/6/17/4b25d990e01b2ab89d637e289e8005d8.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Non scatterà nemmeno nel 2027 l'aumento delle multe stradali. L'ennesimo rinvio arriva con il decreto Milleproroghe, atteso in Consiglio dei ministri martedì 22 dicembre, che posticipa l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza: dalla carta di identità cartacea allo scudo penale dei medici, dagli incarichi dei commissari fino ai sub. Nella bozza del…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La carta d’identità cartacea resta valida nel 2027. Multe, stop agli aumenti: ecco il Milleproroghe",
+     "summary": "Pronta la bozza del tradizionale decreto prenatalizio atteso per martedì a palazzo Chigi. Prorogato anche lo scudo penale per i medici, mentre gli italiani all’estero avranno più tempo per scegliere dove votare",
+     "url": "https://www.repubblica.it/economia/2026/12/18/news/carta_identita_cartacea_2027_multe_stop_aumenti_decreto_milleproroghe-425808061/",
+     "published": "2026-12-18T16:39:53+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bozza decreto Milleproroghe, 17 articoli dal Pnrr alla carta d'identità cartacea",
+     "summary": "Stop anche nel 2027 all'aumento delle multe stradali",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_26439588-07a4-4d2e-89ca-9284c56fa194.html",
+     "published": "2026-12-18T11:45:32+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2022/9/29/3ed403031765c0bafbceab82480022a9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un testo in 17 articoli con proroghe\nche vanno dagli incarichi dirigenziali a tempo negli enti locali\nper il Pnrr alla durata di diversi commissari, dalla validità\ndella carta d'identità cartacea al completamento delle opere dei\nGiochi del Mediterraneo di Taranto. E' la bozza del decreto\nMilleproroghe il tradizionale provvedimento di fine anno che\nrinvia l'entrata in vigore di norme o prolunga la…"
+    }
+   ],
+   "section": "politica",
+   "score": 3.5,
+   "headline": "La carta d’identità cartacea resta valida nel 2027. Multe, stop agli aumenti: ecco il Milleproroghe",
+   "teaser": "Pronta la bozza del tradizionale decreto prenatalizio atteso per martedì a palazzo Chigi. Prorogato anche lo scudo penale per i medici, mentre gli italiani all’estero avranno più tempo per scegliere dove votare",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "3ffa8fe470",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Omicidio Rogoredo, Cinturrino sarà processato con il rito abbreviato",
+     "summary": "La gup di Milano, Nora Lisa Passoni, ha ammesso l'abbreviato secco e fissato la prima udienza per il 19 febbraio 2027 quando è in programma l'esame dell'imputato che ha sempre parlato di \"tragica fatalità\" legata alla morte del pusher 28enne Abderrahim Mansouri. Fissata anche una seconda udienza per il 2 aprile",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/omicidio-rogoredo-cinturrino-rito-abbreviato",
+     "published": "2026-12-19T05:36:13.855401+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2aff02f955c30e07bdb201aee119815a80e42023/skytg24/it/cronaca/2026/12/18/omicidio-rogoredo-cinturrino-rito-abbreviato/cinturrino_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Carmelo Cinturrino sarà processato con il rito abbreviato. È questa la decisione presa dai legali dell'ex poliziotto, gli avvocati Marco Bianucci e Davide Giugno, dopo che la gup di Milano, Nora Lisa Passoni, ha deciso di respingere la richiesta di abbreviato condizionato e quella legata all'esperimento giudiziale per ricreare la dinamica di quanto accaduto la sera del 26 gennaio scorso nel…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Caso Mansouri, concesso rito abbreviato a Cinturrino",
+     "summary": "La giudice dell'udienza preliminare ha concesso il rito abbreviato a Carmelo Cinturrino, l'ex poliziotto accusato di omicidio volontario aggravato per la morte di Abderrahim Mansouri, ma ha respinto le tre richieste istruttorie della difesa. L'ex agente sarà interrogato il 19 febbraio, mentre la discussione è fissata per il 2 aprile",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/caso-mansouri-rito-abbreviato-cinturrino-1148384",
+     "published": "2026-12-19T05:36:13.855230+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/53bc27962d89c8e30cc94b50051d2034c3c19e93/skytg24/it/cronaca/video/2026/12/18/1148384_1797622489214_thumb_494.0000001_1797624302115.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La giudice dell'udienza preliminare ha concesso il rito abbreviato a Carmelo Cinturrino, l'ex poliziotto accusato di omicidio volontario aggravato per la morte di Abderrahim Mansouri, ma ha respinto le tre richieste istruttorie della difesa. L'ex agente sarà interrogato il 19 febbraio, mentre la discussione è fissata per il 2 aprile"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Omicidio Thompson, Mangione condannato a 35 anni e 5 mesi nel processo per stalking",
+     "summary": "Il 28enne, dichiaratosi colpevole di stalking e cyberstalking legati all'omicidio del Ceo di UnitedHealthcare avvenuto a Manhattan nel 2024, rischiava l'ergastolo. Durante l'udienza ha chiesto scusa",
+     "url": "https://tg24.sky.it/mondo/2026/12/18/luigi-mangione-sentenza-omicidio-brian-thompson",
+     "published": "2026-12-19T05:36:13.855160+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1a1848b0f2387b0c2eb52e7fcd4beb0c647f2ee8/skytg24/it/mondo/2026/12/18/luigi-mangione-sentenza-omicidio-brian-thompson/luigi-mangione-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un lungo periodo di detenzione in carcere. Più lungo di quello a cui puntavano i suoi difensori ma inferiore a quello chiesto dall'accusa. È stato condannato a 35 anni e 5 mesi di detenzione in una struttura federale più altri 5 anni di libertà vigilata Luigi Mangione, il 28enne accusato dell’omicidio di Brian Thompson, amministratore delegato di UnitedHealthcare, ucciso a colpi d'arma da fuoco…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Omicidio Thompson, Luigi Mangione condannato a 35 anni",
+     "summary": "Aveva ucciso a colpi di pistola il Ceo di UnitedHealthcare (uno dei maggiori gruppi assicurativo sanitari degli Stati Uniti) Brian Thompson a Manhattan il 4 dicembre scorso. Luigi Mangione è stato condannato ad oltre 35 anni di carcere e a 5 anni di libertà vigilata",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/omicidio-thompson-luigi-mangione-condanna-1148420",
+     "published": "2026-12-19T05:36:13.854794+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/18ec6e17c0940da5e718d9cb48b4d3c4b2ef3d77/skytg24/it/mondo/video/2026/12/19/1148420_1797636550262_thumb_494.0000001_1797636653925.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "New York, Luigi Mangione condannato a 35 anni: \"Non sono un eroe, chiedo scusa a tutti\"",
+     "summary": "Il 28enne uccise l'ad delle assicurazioni sanitarie Brian Thompson. La condanna federale è per stalking aggravato dalla morte della vittima, il processo statale per omicidio inizia il 9 febbraio",
+     "url": "https://www.rainews.it/articoli/2026/12/new-york-luigi-mangione-condannato-a-35-anni-io-non-sono-un-eroe-chiedo-scusa-a-tutti-bdbbf8ff-ece8-4b3c-a2cc-7a694d7f9292.html",
+     "published": "2026-12-18T22:26:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca giudiziaria",
+      "condannato",
+      "omicidio",
+      "New York",
+      "Manhattan",
+      "Luigi Mangione"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/08/14/1786721071058_rainewsfcbfdeecbdfeaecdcbd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Omicidio del ceo Thompson, Luigi Mangione condannato a oltre 35 anni. La giudice: \"Due sto...",
+     "summary": "AGI - Luigi Mangione è stato condannato a 35 anni e cinque mesi di carcere (pari a 425 mesi totali) per l'uccisione di Brian Thompson , ceo di una grossa compagnia di polizze sanitarie. La sentenza è stata emessa dalla corte federale di New York, la città dove l'omicidio era stato commesso il 4 dicembre di due anni fa. Le parole della giudice Margaret Garnett La giudice della corte federale di New York Margaret Garnett ha parlato di \"storia piena di sofferenza\" e di \"due storie tragiche\" , riferendosi a quella della vittima, il ceo Brian Thompson, e del suo assassino, Luigi Mangione. La stessa giudice ha dichiarato che la pena dovrà essere scontata almeno all'85 per cento, corrispondente a circa 30 anni e un mese. Ma la vicenda giudiziaria non si esaurisce con questa condanna per stalking finalizzato alla morte di Thompson: Mangione è atteso a febbraio da un secondo processo, a livello statale, con l'accusa di omicidio. Le scuse di Mangione alla famiglia della vittima Prima della sentenza, Luigi Mangione aveva preso la parola in aula dicendo di essere stato fortunato a \"nascere in una famiglia numerosa e piena d'amore\" , per poi aggiungere che è molto difficile sapere quanto il suo crimine abbia pesato sui familiari. \"Mi dispiace moltissimo per questo\" , ha dichiarato. Mentre Mangione chiedeva scusa alla famiglia della vittima e alla propria, il padre seguiva a testa bassa. Le sorelle e la madre erano in lacrime. L'imputato si è assunto tutte le responsabilità per l'omicidio. \"La narrazione secondo cui io potrei essere un eroe e Brian Thompson un cattivo è completamente capovolta\" , ha detto. Prima di cominciare il suo intervento, Mangione si era rivolto a Mark Thompson, fratello della vittima. \"Ha ragione. Quello che ho fatto non ha richiesto forza. È stato un gesto nato dalla debolezza\".",
+     "url": "https://www.agi.it/estero/news/2026-12-18/luigi-mangione-condannato-omicidio-thompson-40504891/",
+     "published": "2026-12-18T22:16:25+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/18/213353562-8ff5da5f-231b-4179-86e7-78f0721e4de8.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Luigi Mangione condannato a 35 anni e mezzo di carcere: uccise l'amministratore delegato di UnitedHealthcare",
+     "summary": "(Adnkronos) - Il 28enne, reo confesso dell'omicidio di Brian Thompson, si era scusato con i familiari della vittima, durante l'udienza al tribunale federale di Manhattan. A febbraio dovrà rispondere di altri nove capi d'imputazione a livello statale",
+     "url": "https://www.adnkronos.com/internazionale/esteri/luigi-mangione-processo-omicidio-ad-brian-thompson-oggi_XfqH6lg6BATUoUNvfA7vV",
+     "published": "2026-12-18T21:47:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2256c14ebea9-044a9a0c09fa-1000/format/medium/mangione_luigi_udienza_fg_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Mangione condannato a oltre 35 anni di carcere",
+     "summary": "Il 28enne ha ucciso l’amministratore delegato del colosso delle polizze sanitarie UnitedHealthcare Brian Thompson. Le scuse in aula: “Io non sono l’eroe e lui non è il cattivo”. A febbraio dovrà affrontare un altro processo per l’omicidio",
+     "url": "https://www.repubblica.it/esteri/2026/12/18/news/mangione_condannato_a_oltre_35_anni_di_carcere-425809158/",
+     "published": "2026-12-18T21:34:13+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Luigi Mangione condannato a 35 anni di carcere",
+     "summary": "Giudice: 'Due famiglie distrutte'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-condannato-a-35-anni-di-carcere_626885bf-cf42-4e23-9631-1fb060f1840f.html",
+     "published": "2026-12-18T21:30:53+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+     "summary": "'Il mio un gesto debole, sbagliato dire che io sono un eroe e Thompson il cattivo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_6b7c486c-b09f-4ccb-b091-b6949090bbc9.html",
+     "published": "2026-12-18T20:48:14+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Caso Cinturrino, gup in camera di consiglio su richiesta abbreviato",
+     "summary": "Difesa ribadisce, 'tragica fatalità'. Legali famiglia vittima, \"ha ucciso una persona\"",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/caso-cinturrino-gup-in-camera-di-consiglio-su-richiesta-abbreviato_a9703dd8-3e35-48da-a54d-102825a48fdd.html",
+     "published": "2026-12-18T17:19:22+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 6.7189,
+   "headline": "Omicidio Thompson, Luigi Mangione condannato a 35 anni",
+   "teaser": "Aveva ucciso a colpi di pistola il Ceo di UnitedHealthcare (uno dei maggiori gruppi assicurativo sanitari degli Stati Uniti) Brian Thompson a Manhattan il 4 dicembre scorso. Luigi Mangione è stato condannato ad oltre 35 anni di carcere e a 5 anni di libertà vigilata",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2aff02f955c30e07bdb201aee119815a80e42023/skytg24/it/cronaca/2026/12/18/omicidio-rogoredo-cinturrino-rito-abbreviato/cinturrino_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "AGI",
+    "Adnkronos",
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "54ae1bab5f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra in Ucraina, Zelensky: Tregua di Natale diventi cessate il fuoco permanente",
+     "summary": "L’Europa ha finito di aprire tutti i negoziati con l’Ucraina per il suo futuro accesso nell’Unione. Nel frattempo, il presidente Zelensky conferma la tregua di Natale e ringrazia per la consegna di droni intercettori",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/18/guerra-in-ucraina-zelensky-tregua-di-natale-diventi-cessate-il-fuoco-permanente-1148366",
+     "published": "2026-12-19T05:36:13.855842+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3b69b4848b419ec14b2061ddc43802347c2bcce5/skytg24/it/mondo/video/2026/12/18/1148366_1797612795686_thumb_494.0000001_1797612889305.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L’Europa ha finito di aprire tutti i negoziati con l’Ucraina per il suo futuro accesso nell’Unione. Nel frattempo, il presidente Zelensky conferma la tregua di Natale e ringrazia per la consegna di droni intercettori"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, tre mercantili colpiti da droni nel Mar Nero in Romania",
+     "summary": "Un nuovo ciclo di negoziati per porre fine al conflitto russo-ucraino potrebbe svolgersi ad Abu Dhabi dopo le festività di Capodanno, se Washington insistesse. Lo ha dichiarato il presidente ucraino precisando che Kiev ha proposto alla controparte statunitense di proseguire i negoziati nella capitale emiratina. Esplosioni nella notte vicino al ponte di Crimea, l'unico collegamento via terra tra la Russia continentale e la penisola occupata da Mosca nel 2014. Cremlino: \"Nuovo atto di escalation\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-19T05:36:13.854987+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c48b06ed5e60ca57d60e48f16d1bb253313d72ef/skytg24/it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta/mar-nero-romania-getty.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nI droni hanno colpito tre navi mercantili al largo della costa romena del Mar Nero, lasciando una nave in fiamme e il suo capitano disperso. Lo hanno detto le autorità romene. Gli attacchi sono avvenuti in due ondate, una nel pomeriggio e altre due nel tardo pomeriggio nei pressi del porto di Sulina, vicino al confine ucraino, ha dichiarato in una conferenza stampa il capo dei servizi…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Escalation nel Mar Nero, droni colpiscono navi mercantili al largo della Romania",
+     "summary": "A pochi giorni dall'inizio della tregua per le festività, nuovamente colpito il Ponte di Crimea",
+     "url": "https://www.rainews.it/video/2026/12/escalation-nel-mar-nero-droni-colpiscono-navi-mercantili-al-largo-della-romania-3e240279-2703-4ba5-9e48-8682677825dd.html",
+     "published": "2026-12-19T00:44:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Guerra",
+      "Ucraina"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/19/1797640596708_ranframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Due navi mercantili sono state bombardate con dei droni nel Mar Nero, in acque territoriali rumene - denuncia il ministro degli interni di Bucarest. In Ucraina, a pochi giorni dall'inizio della tregua per le festività, nuovamente colpito il Ponte di Crimea, che collega la penisola alla Russia. L'inviata a Mosca Marina Lalovic"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
+     "summary": "'Può funzionare se anche la Russia lo vuole'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
+     "published": "2026-12-18T14:57:15+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.6,
+   "headline": "Guerra in Ucraina, Zelensky: Tregua di Natale diventi cessate il fuoco permanente",
+   "teaser": "L’Europa ha finito di aprire tutti i negoziati con l’Ucraina per il suo futuro accesso nell’Unione. Nel frattempo, il presidente Zelensky conferma la tregua di Natale e ringrazia per la consegna di droni intercettori",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/3b69b4848b419ec14b2061ddc43802347c2bcce5/skytg24/it/mondo/video/2026/12/18/1148366_1797612795686_thumb_494.0000001_1797612889305.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "d5e1b6af7a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Caso Epstein, cosa può succedere adesso? Sky Cube 18/12",
+     "summary": "Il Congresso cancella il veto di Trump sulla legge che impone la diffusione di nuove informazioni sul caso Epstein. La legge entra dunque in vigore nonostante lo stop presidenziale e Trump, che sottolinea di non aver nulla da nascondere, annuncia battaglia. Nello Sky Cube Raffaella Cesaroni, Liliana Faccioli Pintozzi e Mario Del Pero, professore di Storia Internazionale",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/18/jeffrey-epstein-cosa-succede-adesso-1148345",
+     "published": "2026-12-19T05:36:13.856026+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/69de2c9127ac85e7dfee3946ee8d9e154f098bf3/skytg24/it/mondo/video/2026/12/18/1148345_1797610842912_thumb_494_1797611180394.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Congresso cancella il veto di Trump sulla legge che impone la diffusione di nuove informazioni sul caso Epstein. La legge entra dunque in vigore nonostante lo stop presidenziale e Trump, che sottolinea di non aver nulla da nascondere, annuncia battaglia. Nello Sky Cube Raffaella Cesaroni, Liliana Faccioli Pintozzi e Mario Del Pero, professore di Storia Internazionale"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto",
+     "summary": "L’amministrazione farà ricorso per impedire la pubblicazione delle carte segrete. I repubblicani però potrebbero continuare a sfidarlo al Congresso anche su altri temi",
+     "url": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/",
+     "published": "2026-12-19T00:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Trump ed Epstein, storia di un'amicizia pericolosa",
+     "summary": "Dalle intimità di Mar-a-Lago alle liti in tribunale su una villa. Il finanziere pedofilo: \"Posso farlo cadere\", il presidente: \"Nulla da nascondere\"",
+     "url": "https://www.rainews.it/video/2026/12/trump-e-epstein-storia-di-un-amicizia-pericolosa-lo-prete-new-york-9fff5b91-07da-40f6-a970-b6411c977c00.html",
+     "published": "2026-12-18T19:34:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "ricostruzione",
+      "scandalo Epstein",
+      "Epstein files",
+      "carte Epstein",
+      "caso epstein",
+      "palm beach",
+      "florida",
+      "Stati Uniti",
+      "Mar - a - Lago",
+      "New York",
+      "Jeffrey Epstein",
+      "Donald Trump",
+      "Marco Valerio Lo Prete"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/18/1797622475770_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Conosco Jeff da 15 anni, è un tipo fantastico\": Trump lo disse nel 2002 al New York Magazine che dedicava un lungo articolo a Jeffrey Epstein. \"È molto divertente stare in sua compagnia\", raccontava, parlando anche di una comune passione per le belle donne.\nI due si conoscono alla fine degli anni '80, Trump ha comprato da poco la sua residenza di Mar-a-Lago in Florida e Epstein passa tanto tempo…"
+    }
+   ],
+   "section": "esteri",
+   "score": 3.3377,
+   "headline": "Trump ed Epstein, storia di un'amicizia pericolosa",
+   "teaser": "Dalle intimità di Mar-a-Lago alle liti in tribunale su una villa. Il finanziere pedofilo: \"Posso farlo cadere\", il presidente: \"Nulla da nascondere\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/69de2c9127ac85e7dfee3946ee8d9e154f098bf3/skytg24/it/mondo/video/2026/12/18/1148345_1797610842912_thumb_494_1797611180394.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "7ca4e78236",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, gommone di migranti affonda: almeno 15 morti",
+     "summary": "Un gommone con a bordo circa 50 migranti partito da Zuwara, in Libia, ha urtato contro gli scogli di Cala Maluk a Lampedusa nella notte, provocando almeno 15 morti, 8 donne e 7 bambini. In seguito all'impatto, l'imbarcazione è affondata e sul luogo della tragedia sono subito intervenute motovedette della Guardia costiera e un elicottero. Secondo quanto si apprende, 32 migranti sono stati tratti in salvo, ma alcune persone risultano ancora disperse. Sul posto il sindaco Filippo Mannino ha parlato di strazio; la portavoce di Sea-Watch, Giorgia Linardi, ha detto che tutti i minori a bordo risultano morti o dispersi.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/lampedusa-gommone-affondato-morti-1148337",
+     "published": "2026-12-19T05:36:13.856560+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/66af12278573bc7f7a4e0361ecaec295765a2940/skytg24/it/cronaca/video/2026/12/18/1148337_1797606045435_thumb_494.0000001_1797606418079.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un gommone con a bordo circa 50 migranti partito da Zuwara, in Libia, ha urtato contro gli scogli di Cala Maluk a Lampedusa nella notte, provocando almeno 15 morti, 8 donne e 7 bambini. In seguito all'impatto, l'imbarcazione è affondata e sul luogo della tragedia sono subito intervenute motovedette della Guardia costiera e un elicottero. Secondo quanto si apprende, 32 migranti sono stati tratti…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, gommone migranti contro gli scogli: 15 morti. Oggi Piantedosi sull'isola",
+     "summary": "Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, nella notte tra il 17 e 18 dicembre. Tra le vittime 8 donne e 7 bambini, tra i 5 e i 10 anni. Sarebbero state 49 le persone a bordo. Una 30ina i superstiti, mentre due migranti risulterebbero ancora dispersi. Aperto un fascicolo per naufragio colposo. Intanto, altri 26 migranti sono sbarcati a Lampedusa, soccorsi da Frontex. Alcuni di loro parlano di un disperso caduto in mare",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti",
+     "published": "2026-12-19T05:36:13.854905+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/edb526b478af174d2d839487f62992d6f3569009/skytg24/it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti/lampedusa_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono almeno 15 le vittime del naufragio di migranti avvenuto nella notte tra il 17 e il 18 dicembre a Lampedusa, dove un gommone ha urtato la scogliera di Cala Maluk. I morti sono 8 donne e 7 bambini, tra i 5 e i 10 anni. Altri 32 migranti sono stati soccorsi e trasferiti nell'hotspot di Contrada Imbricola per ricevere assistenza medica e psicologica. Due persone risultano disperse. Il gommone…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Donne e bambini morti a Lampedusa,la strage del mare alle porte d’Europa",
+     "summary": "Un barcone con a bordo 49 migranti si schianta contro uno scoglio: 15 vittime. L’aumento enorme di partenze sull’isola viene letto in una sola maniera: i libici vogliono più soldi",
+     "url": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_strage_migranti_donne_e_bambini_morti-425809133/",
+     "published": "2026-12-19T00:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Migranti, naufragio a Lampedusa: gommone contro gli scogli, 16 morti. Piantedosi oggi sull'isola",
+     "summary": "(Adnkronos) - Il ministro dell'Interno è atteso per fare il punto con le autorità locali, dopo la strage di Cala Maluk. La premier Meloni: \"Dal 2023 sbarchi ridotti dell'80%\"",
+     "url": "https://www.adnkronos.com/cronaca/naufragio-lampedusa-oggi-piantedosi-isola-ultime-notizie_6haBbW69Q8djNmI3WIxlYF",
+     "published": "2026-12-18T23:05:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2256dd27f08f-c1fff9e6a6cc-1000/format/medium/guardiacostiera_notte_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il ministro dell'Interno è atteso per fare il punto con le autorità locali, dopo la strage di Cala Maluk. La premier Meloni: \"Dal 2023 sbarchi ridotti dell'80%\"\nSarà a Lampedusa oggi, sabato 19 dicembre, il ministro dell'Interno Matteo Piantedosi. Dopo il naufragio, costato la vita a 16 migranti, farà il punto sulla situazione con le autorità locali e con le forze impegnate nei soccorsi. Già…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
+     "summary": "I più piccoli avevano tra i 5 e i 10 anni. Indaga Agrigento. Zuppi: 'Non possiamo abituarci'. Piantedosi atteso sull'isola",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
+     "published": "2026-12-18T21:23:38+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Naufragio a Lampedusa: quindici morti tra donne e bambini, le ricerche e l'inchiesta",
+     "summary": "Un gommone partito dalla Libia con quarantanove migranti si è capovolto davanti a Cala Maluk: la procura di Agrigento indaga per naufragio colposo",
+     "url": "https://www.rainews.it/video/2026/12/naufragio-a-lampedusa-quindici-morti-tra-donne-e-bambini-ricerche-e-inchiesta-cdf7b4ea-3e6e-493d-966e-e4897e65a7be.html",
+     "published": "2026-12-18T19:23:00+00:00",
+     "section": null,
+     "categories": [
+      "Immigrazione",
+      "naufragio",
+      "tragedia",
+      "gommone",
+      "Morti",
+      "migranti",
+      "Immigrazione",
+      "Lampedusa"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/18/1797621985673_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Lampedusa, gommone carico di migranti si schianta sugli scogli: morti sette bambini e 8 do...",
+     "summary": "AGI - Sono 15 le vittime, otto donne e sette bambini di un naufragio , avvenuto nella notte tra 17 e 18 dicembre a Lampedusa , dove un gommone carico di migranti ha urtato contro la scogliera di Cala Maluk durante l'avvicinamento alla costa. I bambini sono di età compresa tra cinque e dieci anni. I cadaveri sono stati recuperati nelle acque tra Cala Maluk e Cala Francese nel corso della mattinata di venerdì, ai quali si aggiungono le quattro vittime recuperate all'arrivo dei soccorsi. Sei corpi sono stati individuati e recuperati dai militari della guardia di finanza a Cala Francese. Sono 32 i superstiti, tre dei quali trasferiti al poliambulatorio dell'isola. Sul gommone, partito mercoledì mattina da Zuwara, in Libia , intorno alle 7 di mercoledì, viaggiavano 49 persone, tra loro etiopi, ghanesi, nigeriani, sudanesi e somali. Per la traversata i migranti avevano pagato somme comprese tra 700 e 6 mila euro a persona, secondo quanto riferito dai sopravvissuti. All'appello mancherebbero ancora tre migranti. Proseguono le ricerche in mare con le motovedette e un elicottero della guardia costiera. \"A mezzanotte siamo stati informati dell'arrivo - ricostruisce Imad Dalil , responsabile hotspot Croce rossa italiana Lampedusa - di uno sbarco presso una delle cale dell'isola. Immediatamente sono state salvate 32 persone e trasferite presso l'hotspot di contrada Embriacola, dove il nostro team sanitario ha offerto la primissima assistenza. Nelle ore successive sono state rinvenute 14 salme di cui otto donne e sei bambini\". Le 32 persone sono \"costantemente monitorate dalla nostra equipe multidisciplinare che sta offrendo loro tutto il supporto psicologico necessario. Attualmente presso l'hotspot sono presenti 419 persone ed è previsto un trasferimento di circa 130 persone questa sera verso Porto Empedocle\" . Oim: da gennaio più di 1.200 migranti morti nel Mediterraneo Da inizio anno, secondo i dati Oim, \"oltre 1.200 migranti hanno perso la vita nel Mediterraneo centrale. Salvare vite in mare deve restare una priorità\". Così l'Ufficio di coordinamento per il Mediterraneo dell'Organizzazione Internazionale per le migrazioni. L'agenzia delle Nazioni Unite per le migrazioni parla di \"tragico naufragio nella notte a Lampedusa\", ribadendo che le ultime informazioni \"indicano 14 morti (8 donne e 6 bambini) e almeno 3 dispersi\". Migranti, il 17 dicembre a Lampedusa 337 arrivi con nove sbarchi Nella sola giornata del 17 dicembre a Lampedusa sono approdati 337 migranti , con nove sbarchi. Le motovedette della guardia costiera e della guardia di finanza hanno soccorso gruppi composti da 23 a 99 persone, originarie di Egitto, Somalia, Bangladesh, Etiopia, Pakistan, Siria, Eritrea e Sudan. Un gommone di otto metri, sul quale viaggiavano 32 migranti, tra cui dieci donne e tre minori, ha raggiunto autonomamente il molo Papa Francesco dopo avere urtato le barriere frangiflutti. Una donna è stata trasferita al poliambulatorio per sospetta ipotermia. Le imbarcazioni erano tutte partite dalla Libia, dalle località di Zawiya, Tripoli, Zuwara e Abu Kammash. I migranti sono stati accompagnati all'hotspot di contrada Imbriacola, che all'alba era vuoto. Save the Children: \"Ancora vittime, l'Europa si svegli\" \"Il naufragio avvenuto questa notte a Lampedusa, a pochi metri dalla salvezza, proprio nel giorno in cui il mondo celebra la Giornata internazionale dei migranti, è una coincidenza tragica che mette a nudo la contraddizione intollerabile tra i principi che proclamiamo e i diritti che, nei fatti, continuiamo a negare . Non possiamo continuare a contare le vittime e i dispersi senza chiamare in causa le responsabilità politiche di chi continua a privilegiare la difesa dei confini rispetto alla protezione delle vite umane\". Lo ha detto Daniela Fatarella , direttrice generale di Save the children . L'Organizzazione sottolinea che sono quasi 36 mila le persone morte o disperse nel Mediterraneo dal 2014, di cui oltre 1.500 minori, e più di 27mila solo nel Mediterraneo centrale. \" Ogni nuovo naufragio è anche il fallimento di un'Europa a e dei suoi Stati membri che continuano a investire energie nel cercare di rendere invalicabili le proprie frontiere, senza garantire la sicurezza di chi prova ad attraversarle, soprattutto delle persone più vulnerabili, tra cui i minori. Servono scelte concrete: un sistema europeo strutturato di ricerca e soccorso in mare, vie di accesso sicure e regolari e la garanzia che ogni bambino e adolescente in fuga sia prima di tutto riconosciuto come un minore da proteggere. La tutela della vita umana non può essere oggetto di compromesso politico. E salvare vite non può essere considerato un'opzione , quando è un obbligo inderogabile degli Stati\", conclude. Migranti, il Viminale: \"Nel 2026 sbarchi diminuiti del 54%\" Intanto, il ministero dell'interno ha definito \"positivi\" i risultati sul fronte del contrasto all'immigrazione irregolare. È quanto emerso dai lavori del Comitato nazionale per l'ordine e la sicurezza pubblica, presieduto nel pomeriggio del 17 dicembre al Viminale dal ministro dell'Interno Matteo Piantedosi , al quale hanno preso parte i vertici delle Forze di polizia e dell'intelligence. Quest'anno, fa sapere il Viminale, gli sbarchi sono ulteriormente diminuiti del 54%, con una flessione complessiva da inizio legislatura che raggiunge l'81%. Parallelamente sono aumentati i rimpatri, raddoppiati rispetto al 2023. Solo nel 2026 sono stati ricondotti nel loro Paese d'origine circa 9mila stranieri pericolosi per la sicurezza.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-18/migranti-morti-lampedusa-40487654/",
+     "published": "2026-12-18T17:16:17+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/18/121357267-2b4b6aa6-71b2-4b45-acd2-baa42de9c84d.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Migranti, nel Mediterraneo in 12 anni oltre 35mila vittime",
+     "summary": "15 morti e una persona ancora dispersa: questo è il bilancio del naufragio che ha coinvolto un gommone di migranti venerdì 18 dicembre al largo dell’isola di Lampedusa ....",
+     "url": "https://www.ilsole24ore.com/art/migranti-mediterraneo-12-anni-oltre-35mila-vittime-AJbH1XqC",
+     "published": "2026-12-18T17:05:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/ilsolematera_20261218173545164_d2f4ec35176b7501ea271fedddce001f-U10810241643bkC-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Le tragedie del mare, nel 2013 oltre 360 morti a Lampedusa",
+     "summary": "L'isola teatro di diversi naufragi di migranti",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/le-tragedie-del-mare-nel-2013-oltre-360-morti-a-lampedusa_86e3950e-303d-4dbd-a18a-042da4705be5.html",
+     "published": "2026-12-18T15:17:14+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Lampedusa, gommone di migranti contro una scogliera: strage di donne e bambini",
+     "summary": "Erano quasi in salvo, ma le speranze di un destino migliore si sono infrante su una scogliera vicino alle coste di Lampedusa. Le vittime di questa ennesima tragedia del Mediterraneo...",
+     "url": "https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC",
+     "published": "2026-12-18T12:52:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/LP_25041405-U82255102245GPf-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Migranti, donne e bambini annegano davanti a Lampedusa",
+     "summary": "Sono bambini e donne le vittime dell'ennesimo naufragio avvenuto davanti a Lampedusa, alla fine di un anno che registra un calo negli arrivi ma un netto aumento dei morti, quasi 2300 secondo l'agenzia Onu OIM",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/migranti-donne-e-bambini-annegano-davanti-a-lampedusa-1148339",
+     "published": "2026-12-19T05:36:13.856474+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/12b208f34830c493b462b0ad95d40292c9abae43/skytg24/it/cronaca/video/2026/12/18/1148339_1797607006379_thumb_494.0000001_1797607381069.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Migranti, Oim: da gennaio oltre 1200 morti nel Mediterraneo",
+     "summary": "Secondo i dati resi noti dal Viminale nel 2026 sono arrivati via mare sulle coste italiane, circa 30mila migranti, il 54% in meno rispetto allo scorso anno. Ma, nello stesso lasso di tempo, a sentire l'Organizzazione Internazionale per le Migrazioni, è aumentato il tasso di mortalità",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/migranti-morti-mediterraneo-oim-1148380",
+     "published": "2026-12-19T05:36:13.855371+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4e0296497c7aea9db6bf4987a570374106d9291f/skytg24/it/cronaca/video/2026/12/18/1148380_1797619481302_thumb_494.0000001_1797621647601.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 7.8377,
+   "headline": "Lampedusa, gommone carico di migranti si schianta sugli scogli: morti sette bambini e 8 do...",
+   "teaser": "AGI - Sono 15 le vittime, otto donne e sette bambini di un naufragio , avvenuto nella notte tra 17 e 18 dicembre a Lampedusa , dove un gommone carico di migranti ha urtato contro la scogliera di Cala Maluk durante l'avvicinamento alla costa. I bambini sono di età compresa tra cinque e dieci anni. I cadaveri sono stati recuperati nelle acque tra Cala Maluk e Cala Francese nel corso della mattinata di venerdì, ai quali si aggiungono le quattro vittime recuperate all'arrivo dei soccorsi. Sei corpi sono stati individuati e recuperati dai militari della guardia di finanza a Cala Francese. Sono 32 i superstiti, tre dei quali trasferiti al poliambulatorio dell'isola. Sul gommone, partito mercoledì mattina da Zuwara, in Libia , intorno alle 7 di mercoledì, viaggiavano 49 persone, tra loro etiopi, ghanesi, nigeriani, sudanesi e somali. Per la traversata i migranti avevano pagato somme comprese tra 700 e 6 mila euro a persona, secondo quanto riferito dai sopravvissuti. All'appello mancherebbero ancora tre migranti. Proseguono le ricerche in mare con le motovedette e un elicottero della guardia costiera. \"A mezzanotte siamo stati informati dell'arrivo - ricostruisce Imad Dalil , responsabile hotspot Croce rossa italiana Lampedusa - di uno sbarco presso una delle cale dell'isola. Immediatamente sono state salvate 32 persone e trasferite presso l'hotspot di contrada Embriacola, dove il nostro team sanitario ha offerto la primissima assistenza. Nelle ore successive sono state rinvenute 14 salme di cui otto donne e sei bambini\". Le 32 persone sono \"costantemente monitorate dalla nostra equipe multidisciplinare che sta offrendo loro tutto il supporto psicologico necessario. Attualmente presso l'hotspot sono presenti 419 persone ed è previsto un trasferimento di circa 130 persone questa sera verso Porto Empedocle\" . Oim: da gennaio più di 1.200 migranti morti nel Mediterraneo Da inizio anno, secondo i dati Oim, \"oltre 1.200 migranti hanno perso la vita nel Mediterraneo centrale. Salvare vite in mare deve restare una priorità\". Così l'Ufficio di coordinamento per il Mediterraneo dell'Organizzazione Internazionale per le migrazioni. L'agenzia delle Nazioni Unite per le migrazioni parla di \"tragico naufragio nella notte a Lampedusa\", ribadendo che le ultime informazioni \"indicano 14 morti (8 donne e 6 bambini) e almeno 3 dispersi\". Migranti, il 17 dicembre a Lampedusa 337 arrivi con nove sbarchi Nella sola giornata del 17 dicembre a Lampedusa sono approdati 337 migranti , con nove sbarchi. Le motovedette della guardia costiera e della guardia di finanza hanno soccorso gruppi composti da 23 a 99 persone, originarie di Egitto, Somalia, Bangladesh, Etiopia, Pakistan, Siria, Eritrea e Sudan. Un gommone di otto metri, sul quale viaggiavano 32 migranti, tra cui dieci donne e tre minori, ha raggiunto autonomamente il molo Papa Francesco dopo avere urtato le barriere frangiflutti. Una donna è stata trasferita al poliambulatorio per sospetta ipotermia. Le imbarcazioni erano tutte partite dalla Libia, dalle località di Zawiya, Tripoli, Zuwara e Abu Kammash. I migranti sono stati accompagnati all'hotspot di contrada Imbriacola, che all'alba era vuoto. Save the Children: \"Ancora vittime, l'Europa si svegli\" \"Il naufragio avvenuto questa notte a Lampedusa, a pochi metri dalla salvezza, proprio nel giorno in cui il mondo celebra la Giornata internazionale dei migranti, è una coincidenza tragica che mette a nudo la contraddizione intollerabile tra i principi che proclamiamo e i diritti che, nei fatti, continuiamo a negare . Non possiamo continuare a contare le vittime e i dispersi senza chiamare in causa le responsabilità politiche di chi continua a privilegiare la difesa dei confini rispetto alla protezione delle vite umane\". Lo ha detto Daniela Fatarella , direttrice generale di Save the children . L'Organizzazione sottolinea che sono quasi 36 mila le persone morte o disperse nel Mediterraneo dal 2014, di cui oltre 1.500 minori, e più di 27mila solo nel Mediterraneo centrale. \" Ogni nuovo naufragio è anche il fallimento di un'Europa a e dei suoi Stati membri che continuano a investire energie nel cercare di rendere invalicabili le proprie frontiere, senza garantire la sicurezza di chi prova ad attraversarle, soprattutto delle persone più vulnerabili, tra cui i minori. Servono scelte concrete: un sistema europeo strutturato di ricerca e soccorso in mare, vie di accesso sicure e regolari e la garanzia che ogni bambino e adolescente in fuga sia prima di tutto riconosciuto come un minore da proteggere. La tutela della vita umana non può essere oggetto di compromesso politico. E salvare vite non può essere considerato un'opzione , quando è un obbligo inderogabile degli Stati\", conclude. Migranti, il Viminale: \"Nel 2026 sbarchi diminuiti del 54%\" Intanto, il ministero dell'interno ha definito \"positivi\" i risultati sul fronte del contrasto all'immigrazione irregolare. È quanto emerso dai lavori del Comitato nazionale per l'ordine e la sicurezza pubblica, presieduto nel pomeriggio del 17 dicembre al Viminale dal ministro dell'Interno Matteo Piantedosi , al quale hanno preso parte i vertici delle Forze di polizia e dell'intelligence. Quest'anno, fa sapere il Viminale, gli sbarchi sono ulteriormente diminuiti del 54%, con una flessione complessiva da inizio legislatura che raggiunge l'81%. Parallelamente sono aumentati i rimpatri, raddoppiati rispetto al 2023. Solo nel 2026 sono stati ricondotti nel loro Paese d'origine circa 9mila stranieri pericolosi per la sicurezza.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/66af12278573bc7f7a4e0361ecaec295765a2940/skytg24/it/cronaca/video/2026/12/18/1148337_1797606045435_thumb_494.0000001_1797606418079.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "Adnkronos",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "5b84857911",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Corteo Askatasuna, a Torino tensioni con la polizia",
+     "summary": "A Torino, il corteo a un anno dallo sgombero del centro sociale Askatasuna ha vissuto momenti di tensione con lancio di razzi e fuochi d'artificio verso la polizia, che ha risposto con i gas lacrimogeni. Il racconto di Massimo Postiglione per Sky TG24",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/corteo-askatasuna-torino-tensioni-1148394",
+     "published": "2026-12-19T05:36:13.855137+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/13cf9943e8ae214433ffbf0327b47994ce844fa2/skytg24/it/cronaca/video/2026/12/18/1148394_1797627503905_thumb_494.0000001_1797628698641.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A Torino, il corteo a un anno dallo sgombero del centro sociale Askatasuna ha vissuto momenti di tensione con lancio di razzi e fuochi d'artificio verso la polizia, che ha risposto con i gas lacrimogeni. Il racconto di Massimo Postiglione per Sky TG24"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Torino, tensione al corteo di Askatasuna: lanciati lacrimogeni e razzi",
+     "summary": "Nel capoluogo piemontese corteo per l'anniversario dello sgombero del centro sociale, avvenuto nel dicembre dello scorso anno. Si sono verificati lanci di bombe carta, razzi, e fuochi pirotecnici contro le forze dell'ordine che presidiavano le vie adiacenti all'edificio di corso Regina Margherita 47. La polizia ha risposto con lacrimogeni per disperdere gli autonomi che travisati hanno cercato di avvicinarsi alle grate delle forze dell’ordine. 8 agenti lievemente feriti",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri",
+     "published": "2026-12-19T05:36:13.855082+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/80031e1aa96771449f24343130a2ebfb417676f1/skytg24/it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri/torino_askatasuna_ansa3.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tensioni a Torino durante il corteo per l'anniversario dello sgombero del centro sociale Askatasuna, avvenuto nel dicembre dello scorso anno. Si sono verificati lanci di bombe carta, razzi, e fuochi pirotecnici contro le forze dell'ordine che presidiavano le vie adiacenti all'edificio di corso Regina Margherita 47. La polizia ha risposto con lacrimogeni per disperdere gli autonomi che travisati…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Torino, scontri a corteo anniversario sgombero Askatasuna",
+     "summary": "Scontri durante la manifestazione organizzata a Torino per ricordare lo sgombero del centro sociale Askatasuna avvenuto un anno fa. Un corteo di 500 persone ha cercato di avvicinarsi allo stabile ed è stato respinto dalle forze dell'ordine",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/torino-scontri-a-corteo-anniversario-sgombero-askatasuna-1148416",
+     "published": "2026-12-19T05:36:13.855014+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1d061e2e308a7de303f51277a96d9d443b11a1aa/skytg24/it/cronaca/video/2026/12/18/1148416_1797633887445_thumb_494.0000001_1797634076232.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Scontri durante la manifestazione organizzata a Torino per ricordare lo sgombero del centro sociale Askatasuna avvenuto un anno fa. Un corteo di 500 persone ha cercato di avvicinarsi allo stabile ed è stato respinto dalle forze dell'ordine"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Torino, 20 minuti di lacrimogeni e razzi al corteo per Askatasuna",
+     "summary": "Si è concluso sotto una leggera ma fitta pioggia in piazza Santa Giulia, da dove era partito, il corteo promosso dagli autonomi del centro sociale Askatasuna a un anno dallo...",
+     "url": "https://www.ilsole24ore.com/art/torino-20-minuti-lacrimogeni-e-razzi-corteo-askatasuna-AJDe1wqC",
+     "published": "2026-12-18T20:36:42+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/mxte3uvsb3fwh1qhis7-U42363257571aUk-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna",
+     "summary": "I disordini sono scoppiati dopo che il corteo aveva attraversato le vie del quartiere Vanchiglia, all'altezza di via Buniva.",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
+     "published": "2026-12-18T20:06:52+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Corteo Askatasuna a Torino, scontri tra manifestanti e polizia: lancio di bombe carta, razzi e lacrimogeni",
+     "summary": "(Adnkronos) - Momenti di tensione a un anno dallo sgombero del centro sociale. Otto agenti contusi",
+     "url": "https://www.adnkronos.com/cronaca/corteo-askatasuna-torino-scontri_7A6rqGHtFrwFzPqko83EG9",
+     "published": "2026-12-18T19:49:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22569c6adc49-a49e87dd5d14-1000/format/medium/corteo_aska_due_adn.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Askatasuna, partito il corteo a un anno dallo sgombero",
+     "summary": "Alcune centinaia di manifestanti a Torino, percorso non preavvisato",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/askatasuna-partito-il-corteo-a-un-anno-dallo-sgombero_ddb8239d-1a3e-4d60-8c7d-061ab0beba4e.html",
+     "published": "2026-12-18T18:33:11+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Prefetto Torino, misure prevenzione per manifestazione Askatasuna",
+     "summary": "A un anno dallo sgombero del centro sociale a Torino",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/prefetto-torino-misure-prevenzione-per-manifestazione-askatasuna_f072fb71-e1d0-462f-8fe3-26214f4d1e4c.html",
+     "published": "2026-12-18T13:30:10+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.65,
+   "headline": "Corteo Askatasuna a Torino, scontri tra manifestanti e polizia: lancio di bombe carta, razzi e lacrimogeni",
+   "teaser": "(Adnkronos) - Momenti di tensione a un anno dallo sgombero del centro sociale. Otto agenti contusi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/13cf9943e8ae214433ffbf0327b47994ce844fa2/skytg24/it/cronaca/video/2026/12/18/1148394_1797627503905_thumb_494.0000001_1797628698641.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "Il Sole 24 Ore",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "b9afb0d827",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Rinviato il lancio del nuovo satellite meteo europeo",
+     "summary": "Metop-Sg-B1 fermo per un problema tecnico al sistema di terra. Si attende la nuova data",
+     "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/18/rinviato-il-lancio-del-nuovo-satellite-meteo-europeo_07cff579-0b4f-4238-ade9-534bea467b15.html",
+     "published": "2026-12-18T13:25:18+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/c975bde7701c9a99d8f95711aace75d9.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Rinviato per un problema tecnico il lancio del satellite meteorologico europeo Metop-Sg-B1. Nel Centro spaziale europeo di Kourou (Guyana francese) il conto alla rovescia è stato bloccato nell'ultimo minuto, quando è stato rilevato un problema al sistema di terra. Lo rende noto l'Agenzia Spaziale Europea.\nIl lancio del satellite meteorologico MetOp Second Generation-B1 era previsto alle 1,36 del…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Verso un sistema satellitare europeo per comunicazioni sicure nelle regioni polari",
+     "summary": "Contratto Esa-Tas per lo studio della nuova architettura satellitare",
+     "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/18/verso-un-sistema-satellitare-europeo-per-comunicazioni-sicure-nelle-regioni-polari_ea74506a-f2d4-44be-8e46-55528d6e813d.html",
+     "published": "2026-12-18T12:40:15+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/3f6318c3a3cce9fc3f4f1273564b29a4.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Thales Alenia Space (joint venture tra Thales 67% e Leonardo 33%) ha firmato un contratto con l'Agenzia Spaziale Europa (Esa) per studiare il nuovo sistema satellitare Heras (High-altitude Elliptical Resilient Access satellite System), volto a fornire servizi di comunicazione sicuri e resilienti nelle regioni polari. Lo rende noto Thales Alenia Space, sottolineando come \"questo tipo di…"
+    }
+   ],
+   "section": "scienza",
+   "score": 1.0298,
+   "headline": "Rinviato il lancio del nuovo satellite meteo europeo",
+   "teaser": "Metop-Sg-B1 fermo per un problema tecnico al sistema di terra. Si attende la nuova data",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/c975bde7701c9a99d8f95711aace75d9.jpeg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA"
+   ]
+  },
+  {
+   "id": "1d948ebde8",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Wall Street, record per Anthropic: supera i 2.000 miliardi di capitalizzazione",
+     "summary": "Nuova corsa agli acquisti sul titolo del creatore di Claude: a trenta giorni dalla quotazione, il gruppo AI consolida la sua ascesa in Borsa",
+     "url": "https://www.rainews.it/articoli/2026/12/wall-street-record-per-anthropic-supera-i-2000-miliardi-di-capitalizzazione--0e1cb7d8-7c88-49f8-ab86-a99e0e0b855a.html",
+     "published": "2026-12-19T03:43:00+00:00",
+     "section": "tecnologia",
+     "categories": [
+      "Intelligenza artificiale",
+      "USA",
+      "Anthropic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/19/1795068880558_vlcsnap.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Anthropic, creatore di Claude, ha chiuso per la prima volta sopra la soglia simbolica dei 2.000 miliardi di dollari di capitalizzazione a Wall Street, a un mese dallo sbarco in Borsa da record. Il titolo Anthropic è balzato di oltre il 12,78% a 155,07 dollari alla Borsa di New York, con un guadagno di circa 200 miliardi di dollari in una sola seduta.Il gruppo si colloca ora al settimo posto al…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.0562,
+   "headline": "Wall Street, record per Anthropic: supera i 2.000 miliardi di capitalizzazione",
+   "teaser": "Nuova corsa agli acquisti sul titolo del creatore di Claude: a trenta giorni dalla quotazione, il gruppo AI consolida la sua ascesa in Borsa",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/11/19/1795068880558_vlcsnap.jpg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "ea319d7475",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Warner Music Italy acquisisce licenza distribuzione del catalogo CD e Vinile di Celentano",
+     "summary": "Dal 15 gennaio al via un grande progetto discografico diviso in due fasi, con 15 titoli ciascuna tra i lavori più significativi della sua discografia. Il progetto sarà completato da una serie di pubblicazioni speciali a tiratura limitata",
+     "url": "https://tg24.sky.it/spettacolo/musica/2026/12/18/warner-music-celentano",
+     "published": "2026-12-19T05:36:13.857570+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/61d27534c2f6aa82a131d1fd986de78a41cd765e/skytg24/it/spettacolo/musica/approfondimenti/adriano-celentano-frasi-canzoni/celentano_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Warner Music Italy annuncia l'acquisizione della licenza di distribuzione dell'intero catalogo fisico (CD e Vinile) di Adriano Celentano, l'artista che ha segnato la scena culturale italiana e internazionale con le sue opere musicali, cinematografie e televisive sempre in anticipo sui tempi. L'accordo prevede la ripubblicazione discografica di 30 album e nuove edizioni in vinile. A partire dal 15…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Warner Music Italy acquisisce la licenza di distribuzione del catalogo fisico di Celentano",
+     "summary": "Dal 15 gennaio al via un grande progetto discografico diviso in due fasi",
+     "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/18/warner-music-italy-acquisisce-licenza-distribuzione-del-catalogo-fisico-di-celentano_d8722f71-868b-4864-abb3-f9ceb782dc6d.html",
+     "published": "2026-12-18T17:51:52+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/c1af0ef0c73cbbdf8b3d3e630c5d94b2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Adriano Celentano torna protagonista del mercato discografico con un'operazione che punta a riportare sugli scaffali, e soprattutto sui giradischi, una parte fondamentale della storia della musica italiana. Warner Music Italy ha annunciato l'acquisizione della licenza di distribuzione dell'intero catalogo fisico del Molleggiato, che comprende cd e vinili. Un accordo che prevede la ripubblicazione…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Warner Music Italy acquisisce la distribuzione del catalogo fisico di Adriano Celentano",
+     "summary": "Warner Music Italy annuncia ufficialmente l’acquisizione della licenza di distribuzione dell’intero catalogo fisico (CD e vinile) di Adriano Celentano. L’accordo inaugura una ripubblicazione discografica, con 30 album riproposti per esaudire...",
+     "url": "https://www.ilsole24ore.com/art/warner-music-italy-acquisisce-distribuzione-catalogo-fisico-adriano-celentano-AJO0x8pC",
+     "published": "2026-12-18T11:25:01+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/celentano-U28510028565cIe-1440x752@IlSole24Ore-Web.png",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cultura",
+   "score": 3.5377,
+   "headline": "Warner Music Italy acquisisce la licenza di distribuzione del catalogo fisico di Celentano",
+   "teaser": "Dal 15 gennaio al via un grande progetto discografico diviso in due fasi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/61d27534c2f6aa82a131d1fd986de78a41cd765e/skytg24/it/spettacolo/musica/approfondimenti/adriano-celentano-frasi-canzoni/celentano_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "3a1b189d8e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Serie A, Frosinone-Lazio 2-6. Video, gol e highlights",
+     "summary": "Goleada della Lazio a Frosinone nella partita che ha aperto la 16a giornata del campionato italiano di calcio di Serie A. Per i primi in classifica segnano Dele Bashiru, Isaksen, due volte Rovella, Zaccagni e Frattesi. Tardivi i due gol dei padroni di casa, firmati da Raimondo e Schmid",
+     "url": "https://tg24.sky.it/sport/video/2026/12/18/serie-a-frosinone-lazio-2-6-gol-highlights-1148385",
+     "published": "2026-12-19T05:36:13.855345+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e5481df1a959afe3fe4f996c078cbae6fc9cdb21/skytg24/it/sport/video/2026/12/18/serie-a-frosinone-lazio-2-6-gol-highlights-1148385/frosinone-lazio-serie-a-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Goleada della Lazio a Frosinone nella partita che ha aperto la 16a giornata del campionato italiano di calcio di Serie A. Per i primi in classifica segnano Dele Bashiru, Isaksen, due volte Rovella, Zaccagni e Frattesi. Tardivi i due gol dei padroni di casa, firmati da Raimondo e Schmid"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Serie A, Lecce-Inter 1-5. Video, gol e highlights",
+     "summary": "L'Inter vince nettamente in casa del Lecce nella 16a giornata del campionato italiano di calcio di Serie A. Nerazzurri avanti di tre reti già nel primo tempo, con Esposito e doppietta di Barella. Geubbels accorcia le distanze in avvio di ripresa, Thuram e Bonny chiudono i conti",
+     "url": "https://tg24.sky.it/sport/video/2026/12/18/serie-a-lecce-inter-1-5-gol-highlights-1148402",
+     "published": "2026-12-19T05:36:13.855044+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/871e95e2a231d34baf7803d478cc5d83bc173012/skytg24/it/sport/video/2026/12/18/serie-a-lecce-inter-1-5-gol-highlights-1148402/lecce-inter-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'Inter vince nettamente in casa del Lecce nella 16a giornata del campionato italiano di calcio di Serie A. Nerazzurri avanti di tre reti già nel primo tempo, con Esposito e doppietta di Barella. Geubbels accorcia le distanze in avvio di ripresa, Thuram e Bonny chiudono i conti"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Manita in faccia al Lecce, l'Inter continua la rincorsa alla Lazio",
+     "summary": "Al Via del Mare finisce 5-1 per i nerazzurri che tornano a -5, doppietta di Barella",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/manita-in-faccia-al-lecce-linter-continua-la-rincorsa-alla-lazio_6d239ba1-9ee6-4f88-8a8b-6e7e6c28ef2d.html",
+     "published": "2026-12-18T22:19:34+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/e3b2c0a59c22881b2f4996280a4e6aaf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A Lecce l'Inter vince 5-1 nel secondo anticipo della 16esima giornata di Serie A\nLA SEQUENZA DEI GOL\nAll'83' Lecce-INTER 1-5! Rete di Bonny! Ripartenza dei nerazzurri, Dimarco imbuca per Bonny che di prima batte Falcone!\nAl 64' Lecce-INTER 1-4! Rete di Thuram! Errore di Ngom che regala palla a Pio Esposito, il quale davanti a Falcone di tacco serve alle sue spalle Thuram. Il francese non può…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Le pagelle di Lecce-Inter: la partita perfetta di Barella, le incertezze di Falcone",
+     "summary": "Promossi e bocciati della gara del Via del mare",
+     "url": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/18/news/pagelle_lecce_inter-425809184/",
+     "published": "2026-12-18T22:10:35+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "Serie A",
+      "Inter",
+      "Lecce"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Serie A, Lecce-Inter 1-5: Barella show e Chivu torna a vincere",
+     "summary": "(Adnkronos) - I salentini sono stati battuti dai nerazzurri nella 16esima giornata di campionato",
+     "url": "https://www.adnkronos.com/sport/diretta-lecce-inter-oggi-serie-a-risultato-live_4MVF6ShrIRZYrdm8NlTQft",
+     "published": "2026-12-18T18:48:00+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2256b0f78985-c0232756a2f2-1000/format/medium/inter_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 3.1138,
+   "headline": "Serie A, Lecce-Inter 1-5. Video, gol e highlights",
+   "teaser": "L'Inter vince nettamente in casa del Lecce nella 16a giornata del campionato italiano di calcio di Serie A. Nerazzurri avanti di tre reti già nel primo tempo, con Esposito e doppietta di Barella. Geubbels accorcia le distanze in avvio di ripresa, Thuram e Bonny chiudono i conti",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/e5481df1a959afe3fe4f996c078cbae6fc9cdb21/skytg24/it/sport/video/2026/12/18/serie-a-frosinone-lazio-2-6-gol-highlights-1148385/frosinone-lazio-serie-a-ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "a2bfcb8803",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Aggredita dal pitbull di famiglia a Latina, morta donna di 52 anni",
+     "summary": "La vittima si trovava da sola in casa, nella zona di Borgo Faiti, quando è stata attaccata dal cane di famiglia. Trovata esanime da un familiare, è stata trasportata d'urgenza in ospedale ma non è riuscita a superare la notte. Sul caso indagano i carabinieri della Compagnia di Latina, intervenuti insieme ai veterinari dell’Asl",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/pitbull-aggressione-morta-latina",
+     "published": "2026-12-19T05:36:13.857311+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a002049af21fe13109b09a0218600e7ce0c45c23/skytg24/it/cronaca/2026/12/18/pitbull-aggressione-morta-latina/ospedale_latina_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una donna di 52 anni è morta a Latina dopo essere stata aggredita dal cane di famiglia nella sua abitazione a Latina. La vittima è stata attaccata dal suo pitbull in casa, nella zona di Borgo Faiti, mentre si trovava da sola. Un familiare l’ha trovata esanime e ha chiamato i soccorsi: la donna è stata trasportata d’urgenza all’ospedale Santa Maria Goretti della città laziale ma non è riuscita a…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
+     "summary": "La donna deceduta in ospedale, l'animale aveva già attaccato il marito due anni fa",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html",
+     "published": "2026-12-18T21:39:37+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/5/3/e3dc002aad8f2e74cffae4cdf8aa50b7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una donna di 52 anni è morta questa notte all'ospedale Santa Maria Goretti di Latina dopo essere stata attaccata dal cane di famiglia nella sua abitazione nella zona di Borgo Faiti, dove si trovava da sola. La donna è stata trovata esanime da un familiare, il quale ha allarmato i soccorsi, ma non ce l'ha fatta a superare la notte nella struttura sanitaria del capoluogo pontino. Sul caso indagano…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "52enne aggredita e uccisa dal cane di famiglia",
+     "summary": "Era sola in casa quando l'animale, un pitbull, l'ha azzannata agli arti e al collo, provocandole ferite gravissime. Un paio di anni fa il cane aveva morso anche il marito a un braccio",
+     "url": "https://www.rainews.it/video/2026/12/52enne-aggredita-e-uccisa-dal-cane-di-famiglia-latina-b7fbbcb6-a7b1-4397-a1fa-3654ee7c045e.html",
+     "published": "2026-12-18T19:39:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "sbranata",
+      "Latina"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/18/1797623028336_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Era sola in casa quando l'animale, un pitbull, l'ha azzannata agli arti e al collo, provocandole ferite gravissime. Un paio di anni fa il cane aveva morso anche il marito a un braccio"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Donna sbranata e uccisa dal suo pitbull a Latina",
+     "summary": "AGI - Una donna di 52 anni è stata sbranata da un pitbull nella sua abitazione a Latina . E' accaduto la scorsa notte. Quando è avvenuta l'aggressione, in casa c'era solo la donna. Poi è rincasato il figlio, che ha trovato la madre gravemente ferita. Trasportata al pronto soccorso del Goretti da Ares 118 Lazio poco dopo la mezzanotte, la donna aveva gravi ferite multiple su tutto il corpo (braccia, avambraccio, collo, mento, mani, gambe). Le sue condizioni erano disperate e, malgrado i tentativi dei medici di salvarle la vita, non ce l'ha fatta. Il servizio veterinario della Asl di Latina è intervenuto immediatamente per prendere in consegna il cane e portarlo in un canile. Ora è sotto stretta osservazione sanitaria e si valuta visita comportamentale.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-18/donna-uccisa-pitbull-latina-40497130/",
+     "published": "2026-12-18T13:59:53+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2019/05/08/064833493-1ade4e6e-b291-4410-8faa-5c914cdd24e7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6,
+   "headline": "Aggredita dal pitbull di famiglia a Latina, morta donna di 52 anni",
+   "teaser": "La vittima si trovava da sola in casa, nella zona di Borgo Faiti, quando è stata attaccata dal cane di famiglia. Trovata esanime da un familiare, è stata trasportata d'urgenza in ospedale ma non è riuscita a superare la notte. Sul caso indagano i carabinieri della Compagnia di Latina, intervenuti insieme ai veterinari dell’Asl",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a002049af21fe13109b09a0218600e7ce0c45c23/skytg24/it/cronaca/2026/12/18/pitbull-aggressione-morta-latina/ospedale_latina_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano sale con l'Europa, bene Fincantieri e Tim",
+   "source": "ANSA",
+   "published": "2026-12-18T17:45:57+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il gas in lieve rialzo (+0,8%) a 70,3 euro al Megawattora",
+   "source": "ANSA",
+   "published": "2026-12-18T17:12:17+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude stabile a 100 punti base",
+   "source": "ANSA",
+   "published": "2026-12-18T17:12:01+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa conclude in aumento, Londra +0,8%",
+   "source": "ANSA",
+   "published": "2026-12-18T16:46:16+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Milano (+0,6%) tiene con l'Europa dopo l'avvio di Wall street",
+   "source": "ANSA",
+   "published": "2026-12-18T14:49:52+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Il petrolio poco mosso a New York a 81,50 dollari",
+   "source": "ANSA",
+   "published": "2026-12-18T14:15:19+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 941,
+  "facts": 276,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (52)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (20)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (34)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (128)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (165)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (22)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (36)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (31)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (10)"
+ }
+}
