@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Sabato 19 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Sabato 19 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="512b11a3b8">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/6c8b906d496d66d7b8d1cc1e471f05e08fe6ec63/skytg24/it/economia/approfondimenti/manovra-2026-irpef-fisco-tasse/01_ansa_giorgetti_meloni_manovra_fisco.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra, passa il silenzio-assenso sui condoni pendenti. Ritirata la riapertura del 2003</h3>
+            <p class="teaser">La commissione Bilancio della Camera approva le nuove regole per le vecchie pratiche di sanatoria. Cambia anche la norma sull&#39;idroelettrico.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La commissione Bilancio della Camera ha approvato l&#39;emendamento alla manovra 2027 che introduce il silenzio-assenso sulle domande di condono edilizio ancora in attesa di risposta. Riguarda le sanatorie del 1985, 1994 e 2003: secondo AGI sono circa 4,2 milioni di pratiche.</p><p>Il Comune avrà 12 mesi per decidere nei casi semplici e 24 in quelli più complessi, per esempio quando servono verifiche statiche o sismiche oppure pareri sui vincoli. Scaduti i termini, il titolo in sanatoria si considera concesso, salvo le esclusioni previste, tra cui il rischio idrogeologico e quello per l&#39;incolumità delle persone. RaiNews indica un gettito fino a 8,63 miliardi.</p><p>È invece saltato il tentativo della maggioranza di riaprire in tutta Italia i termini del condono 2003, misura pensata all&#39;inizio per la sola Campania. Il testo, a firma Imma Vietri (FdI), è stato ritirato dopo oltre due ore di trattative e la forte protesta delle opposizioni. ANSA segnala anche l&#39;attenzione del Quirinale.</p><p>Via libera pure alla riscrittura dell&#39;articolo 78 sull&#39;idroelettrico, discussa con l&#39;Ue. Restano 800 milioni nel 2028-2030 per gli impianti, parte dei fondi andrà a Regioni e Province autonome e la quota di energia da vendere a prezzi calmierati scende dal 50-80% al 15-25%. Approvato inoltre un fondo per l&#39;assistenza ai grandi ustionati. I lavori sulla manovra proseguono.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le nuove regole toccano milioni di proprietari di immobili, gli uffici tecnici dei Comuni e le aziende che producono energia idroelettrica.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se il silenzio vale come assenso, i Comuni riusciranno a esaminare le pratiche in tempo? E che effetto può avere sulle compravendite immobiliari?</div>
+      <a class="readmore" href="https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/politica/news/2026-12-18/condono-edilizio-emendamento-ritirato-40504474/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.agi.it/politica/news/2026-12-18/condono-edilizio-pratiche-silenzio-assenso--40504640/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/manovra-legge-bilancio-camera-deputati-condono-sanatoria-2003-idroelettrico-energia-calmierata-video-4037bc9b-513c-4d5b-95c7-3a635cb227e7.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/condono-campania-il-traguardo-via-libera-cultura-AJKLtGqC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.repubblica.it/economia/2026/12/18/diretta/manovra_voto_camera_condono_campania_ia_governo_meloni-425806965/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="5c6b7c0c21">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0a7aed668916d9a177d15252a33d0a11584953c9/skytg24/it/economia/2026/12/18/bankitalia-crescita-pil-inflazione/01_ipa_banca_d_italia_bankitalia.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Bankitalia conferma il Pil 2026 a +0,9% e alza le stime sull&#39;inflazione</h3>
+            <p class="teaser">I prezzi sono attesi in aumento del 3,4% quest&#39;anno e del 2,8% nel 2027. Pesano energia, guerra in Medio Oriente e dubbi sulla tenuta dell&#39;intelligenza artificiale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La Banca d&#39;Italia ha pubblicato le nuove proiezioni per il periodo 2026-2029 e ha confermato le stime di crescita diffuse a ottobre per quest&#39;anno e il prossimo. Nello scenario di base il Pil aumenta dello 0,9% nel 2026, dello 0,7% nel 2027, dello 0,9% nel 2028 e dello 0,8% nel 2029. Senza la correzione per il numero di giornate lavorative, la crescita del 2026 sarebbe dell&#39;1%.</p><p>Cambia invece il quadro dei prezzi. Come aveva già fatto la Bce, l&#39;istituto ha rivisto al rialzo l&#39;inflazione a causa dell&#39;andamento dell&#39;energia: 3,4% nella media del 2026 e 2,8% nel 2027.</p><p>I consumi delle famiglie, osserva Bankitalia, finora hanno tenuto bene, anche se il rincaro dell&#39;energia ha ridotto il reddito disponibile in termini reali, cioè quello che si può effettivamente comprare con le proprie entrate.</p><p>L&#39;istituto avverte che i numeri sono soggetti a una &#34;incertezza elevata&#34;. I timori principali riguardano la guerra in Medio Oriente e la tenuta del settore dell&#39;intelligenza artificiale.</p>
+      
+      <div class="box why"><b>Perché conta</b>Crescita sotto l&#39;1% e prezzi più alti riducono il potere d&#39;acquisto e complicano bilanci familiari, piani aziendali e trattative salariali.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con l&#39;inflazione attesa al 2,8% anche nel 2027, quanta parte dei maggiori costi energetici riuscite a trasferire sui prezzi senza perdere clienti?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/18/bankitalia-crescita-pil-inflazione" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/economia/news/2026-12-18/bankitalia-pil-inflazione-crescita-2027-40503406/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/bankitalia-conferma-crescita-pil-2026-all-1percento-09percento-corretto-giorni-lavorativi-AJAj1QqC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.rainews.it/rubriche/ar/video/2026/12/AR-del-19122026-e0a9b42b-80ce-4932-ba31-5a499a486226.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/rubriche/economia24/video/2026/12/Economia24-del-18122026-424b99ee-b5f8-4cbd-8e60-d960e06a391f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="80da17d99f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/da4fdef9169f352c87a9cff6f59ad5f16fc9abe0/skytg24/it/politica/video/2026/12/18/1148249_1797594812586_thumb_494.0000001_1797595339622.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Armi a Kiev, Schlein e Conte cercano un&#39;intesa nel campo largo</h3>
+            <p class="teaser">Contatti continui tra i leader di Pd e M5s, ma un accordo ancora non c&#39;è. Nella maggioranza Salvini insiste sullo stop all&#39;invio di armi.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il sostegno militare all&#39;Ucraina divide entrambi gli schieramenti. Nel campo largo, Elly Schlein e Giuseppe Conte si sentono di continuo per trovare una sintesi da inserire nel programma comune. Lo riferiscono fonti di Pd e M5s, secondo cui i due leader hanno parlato più volte nelle ultime ore.</p><p>Da Palermo la segretaria del Pd ha detto che serve una posizione comune diversa da quella di partenza di ciascuno, ma in cui tutti possano riconoscersi, e ha chiesto che lo sforzo sia condiviso. Avs ammette che la propria proposta non ha superato lo stallo e avverte che senza un&#39;intesa sul programma non ci saranno primarie.</p><p>Secondo la Repubblica le posizioni restano distanti e serve tempo. Il quotidiano cita anche un&#39;ipotesi attribuita all&#39;ex deputato del Pd Bettini: congelare per ora la questione Kiev.</p><p>Nel centrodestra Matteo Salvini continua a chiedere lo stop all&#39;invio di armi. Secondo Sky TG24, il compromesso sul decreto cornice rinvia lo scontro, spostando l&#39;invio a dopo il voto.</p>
+      
+      <div class="box why"><b>Perché conta</b>Dall&#39;esito dipendono la linea italiana sugli aiuti a Kiev e la possibilità per il centrosinistra di presentarsi con un programma condiviso.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>In una trattativa tra alleati, quando conviene rinviare il punto più divisivo e quando invece rinviarlo indebolisce tutto l&#39;accordo?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/18/campo-largo-contatti-continui-conte-schlein-1148249" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/18/campo-largo-contatti-continui-conte-schlein-1148249" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/18/strage-a-lampedusa-e-nodo-armi-a-kiev-la-puntata-di-oggi-1148350" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/18/ucraina-schlein-campo-largo-centrosinistra-1148369" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/18/ucraina-schlein-e-conte-prove-di-sintesi-nel-centrodestra-scontro-rinviato-1148379" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/18/conte-schlein-campo-largo-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/politica/centrosinistra-ricerca-intesa-programmi_6V6Li1EV4AszkhTcqzy2aP" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/18/pd-e-m5s-trattano-a-oltranza-su-kiev-schlein-richiama-ad-uno-sforzo-unitario_92a962ca-301d-4f67-b88c-e3ceaf730023.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/18/schlein-nodo-ucraina-noi-stiamo-facendo-uno-sforzo-bisogna-farlo_b62e4ef5-1c63-4fe1-9c8f-9c5e2f0aeca4.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="1693304b0e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Milleproroghe, la bozza: multe ferme e carta d&#39;identità cartacea ancora valida</h3>
+            <p class="teaser">Il testo di 17 articoli è atteso in Consiglio dei ministri il 22 dicembre. Prorogato anche lo scudo penale per i medici.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Circola la prima bozza del decreto Milleproroghe, il provvedimento di fine anno che rinvia l&#39;entrata in vigore di alcune norme o allunga la validità di quelle in scadenza. Il testo ha 17 articoli ed è atteso in Consiglio dei ministri il 22 dicembre, quindi può ancora cambiare.</p><p>Per i cittadini ci sono due novità principali. L&#39;aumento delle multe stradali viene rinviato ancora una volta e non scatterà nemmeno nel 2027. La carta d&#39;identità cartacea resta valida anche il prossimo anno.</p><p>La bozza prolunga poi lo scudo penale per i medici e, secondo la Repubblica, dà più tempo agli italiani all&#39;estero per scegliere dove votare.</p><p>Altre proroghe riguardano la pubblica amministrazione: gli incarichi dirigenziali a tempo negli enti locali legati al Pnrr, la durata di diversi commissari e il completamento delle opere per i Giochi del Mediterraneo di Taranto. Tra i commissari confermati c&#39;è Gualtieri, per altri tre anni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il decreto incide su automobilisti, medici, enti locali e su chi ha ancora il documento d&#39;identità di carta.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto pesa sulla programmazione di aziende ed enti un sistema in cui molte scadenze vengono confermate o rinviate solo a fine dicembre?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/18/decreto-milleproroghe-2027-bozza-cosa-prevede" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/18/decreto-milleproroghe-2027-bozza-cosa-prevede" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/economia/2026/12/18/news/carta_identita_cartacea_2027_multe_stop_aumenti_decreto_milleproroghe-425808061/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_26439588-07a4-4d2e-89ca-9284c56fa194.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="3ffa8fe470">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2aff02f955c30e07bdb201aee119815a80e42023/skytg24/it/cronaca/2026/12/18/omicidio-rogoredo-cinturrino-rito-abbreviato/cinturrino_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Luigi Mangione condannato a 35 anni e 5 mesi a New York</h3>
+            <p class="teaser">La sentenza federale riguarda lo stalking legato all&#39;uccisione del ceo di UnitedHealthcare, Brian Thompson. Il processo statale per omicidio comincia il 9 febbraio.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La corte federale di New York ha condannato Luigi Mangione a 35 anni e 5 mesi di carcere, seguiti da 5 anni di libertà vigilata. Il 28enne si era dichiarato colpevole di stalking e cyberstalking legati all&#39;uccisione di Brian Thompson, amministratore delegato di UnitedHealthcare, uno dei maggiori gruppi di assicurazione sanitaria degli Stati Uniti.</p><p>Thompson era stato ucciso a colpi di pistola a Manhattan il 4 dicembre 2024. Mangione rischiava l&#39;ergastolo: la pena è più alta di quella a cui puntavano i difensori, ma più bassa di quella chiesta dall&#39;accusa.</p><p>In aula l&#39;imputato ha chiesto scusa e ha detto di non essere un eroe. La giudice Margaret Garnett ha parlato di &#34;due storie tragiche&#34; e di una vicenda piena di sofferenza.</p><p>Il caso giudiziario non è chiuso. La condanna federale riguarda lo stalking aggravato dalla morte della vittima, mentre il processo statale per omicidio inizierà il 9 febbraio.</p>
+      
+      <div class="box why"><b>Perché conta</b>La sentenza chiude il fronte federale di un caso che ha colpito il vertice di un grande gruppo della sanità privata americana.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Dopo il caso Thompson, come dovrebbe cambiare l&#39;equilibrio tra sicurezza personale dei dirigenti e apertura dell&#39;azienda verso clienti e pubblico?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/18/omicidio-rogoredo-cinturrino-rito-abbreviato" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/18/omicidio-rogoredo-cinturrino-rito-abbreviato" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/18/caso-mansouri-rito-abbreviato-cinturrino-1148384" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/18/luigi-mangione-sentenza-omicidio-brian-thompson" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/19/omicidio-thompson-luigi-mangione-condanna-1148420" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/new-york-luigi-mangione-condannato-a-35-anni-io-non-sono-un-eroe-chiedo-scusa-a-tutti-bdbbf8ff-ece8-4b3c-a2cc-7a694d7f9292.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-18/luigi-mangione-condannato-omicidio-thompson-40504891/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/internazionale/esteri/luigi-mangione-processo-omicidio-ad-brian-thompson-oggi_XfqH6lg6BATUoUNvfA7vV" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/esteri/2026/12/18/news/mangione_condannato_a_oltre_35_anni_di_carcere-425809158/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-condannato-a-35-anni-di-carcere_626885bf-cf42-4e23-9631-1fb060f1840f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_6b7c486c-b09f-4ccb-b091-b6949090bbc9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/18/caso-cinturrino-gup-in-camera-di-consiglio-su-richiesta-abbreviato_a9703dd8-3e35-48da-a54d-102825a48fdd.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="54ae1bab5f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/3b69b4848b419ec14b2061ddc43802347c2bcce5/skytg24/it/mondo/video/2026/12/18/1148366_1797612795686_thumb_494.0000001_1797612889305.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Droni contro navi mercantili al largo della Romania, capitano disperso</h3>
+            <p class="teaser">Secondo le autorità romene le navi colpite sono tre. Zelensky conferma la tregua di Natale e spera che diventi un cessate il fuoco permanente.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Alcuni droni hanno colpito navi mercantili nel Mar Nero, al largo della Romania, vicino al porto di Sulina e al confine ucraino. Una nave è in fiamme e il suo capitano risulta disperso. Sky TG24, che cita le autorità romene, parla di tre navi colpite in due ondate. RaiNews ne indica due e riferisce che, secondo il ministro dell&#39;Interno di Bucarest, si trovavano in acque territoriali romene.</p><p>Nella notte ci sono state esplosioni anche vicino al ponte di Crimea, che collega la Russia alla penisola occupata da Mosca nel 2014. Il Cremlino ha parlato di un nuovo atto di escalation.</p><p>Tutto questo accade a pochi giorni dalla tregua per le festività. Il presidente ucraino Zelensky l&#39;ha confermata e la considera una buona occasione per arrivare a un cessate il fuoco permanente, ma solo se lo vuole anche la Russia.</p><p>Un nuovo ciclo di negoziati potrebbe tenersi ad Abu Dhabi dopo Capodanno, se Washington insisterà. Intanto, riferisce Sky TG24, l&#39;Unione europea ha completato l&#39;apertura di tutti i negoziati per il futuro ingresso dell&#39;Ucraina.</p>
+      
+      <div class="box why"><b>Perché conta</b>Gli attacchi vicino a un Paese dell&#39;Ue mettono a rischio la navigazione commerciale nel Mar Nero proprio alla vigilia della tregua.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se il Mar Nero diventa più rischioso, quali effetti vi aspettate su noli, assicurazioni e tempi di consegna delle merci?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/18/guerra-in-ucraina-zelensky-tregua-di-natale-diventi-cessate-il-fuoco-permanente-1148366" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/18/guerra-in-ucraina-zelensky-tregua-di-natale-diventi-cessate-il-fuoco-permanente-1148366" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/escalation-nel-mar-nero-droni-colpiscono-navi-mercantili-al-largo-della-romania-3e240279-2703-4ba5-9e48-8682677825dd.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="d5e1b6af7a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/69de2c9127ac85e7dfee3946ee8d9e154f098bf3/skytg24/it/mondo/video/2026/12/18/1148345_1797610842912_thumb_494_1797611180394.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Caso Epstein, il Congresso supera il veto di Trump sui documenti</h3>
+            <p class="teaser">La legge che impone di diffondere nuove informazioni entra in vigore nonostante lo stop del presidente. L&#39;amministrazione prepara il ricorso.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il Congresso degli Stati Uniti ha annullato il veto di Trump sulla legge che obbliga a diffondere nuove informazioni sul caso Epstein. La norma entra quindi in vigore nonostante l&#39;opposizione del presidente.</p><p>Trump sostiene di non avere nulla da nascondere, ma annuncia battaglia. Secondo la Repubblica, l&#39;amministrazione farà ricorso per impedire la pubblicazione delle carte riservate. Il quotidiano aggiunge che i repubblicani potrebbero continuare a sfidare il presidente al Congresso anche su altri temi.</p><p>RaiNews ricostruisce il rapporto tra i due. Si conobbero alla fine degli anni Ottanta, quando Trump aveva da poco comprato la residenza di Mar-a-Lago, in Florida. Nel 2002, in un lungo articolo del New York Magazine, Trump descriveva Jeffrey Epstein in termini molto positivi. La ricostruzione cita anche liti in tribunale per una villa.</p><p>Le fonti disponibili non indicano quali documenti saranno diffusi né in quali tempi.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il voto mostra che il Congresso è disposto a opporsi al presidente e apre uno scontro tra poteri destinato ai tribunali.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quando un&#39;organizzazione resiste alla pubblicazione di documenti scomodi, il danno maggiore viene dal contenuto o dalla resistenza stessa?</div>
+      <a class="readmore" href="https://www.rainews.it/video/2026/12/trump-e-epstein-storia-di-un-amicizia-pericolosa-lo-prete-new-york-9fff5b91-07da-40f6-a970-b6411c977c00.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/18/jeffrey-epstein-cosa-succede-adesso-1148345" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2026/12/trump-e-epstein-storia-di-un-amicizia-pericolosa-lo-prete-new-york-9fff5b91-07da-40f6-a970-b6411c977c00.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="7ca4e78236">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/66af12278573bc7f7a4e0361ecaec295765a2940/skytg24/it/cronaca/video/2026/12/18/1148337_1797606045435_thumb_494.0000001_1797606418079.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">7 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Naufragio a Lampedusa, gommone contro gli scogli: morti donne e bambini</h3>
+            <p class="teaser">Le vittime sono almeno 15, 16 secondo Adnkronos. La procura di Agrigento indaga per naufragio colposo, oggi il ministro Piantedosi sull&#39;isola.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 19/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Un gommone partito da Zuwara, in Libia, ha urtato gli scogli di Cala Maluk, a Lampedusa, nella notte tra il 17 e il 18 dicembre ed è affondato. A bordo c&#39;erano 49 persone, secondo le ricostruzioni.</p><p>Quasi tutte le fonti riportano almeno 15 morti: 8 donne e 7 bambini tra i 5 e i 10 anni. L&#39;ultimo aggiornamento di Adnkronos parla invece di 16 vittime. I superstiti sono 32 e hanno ricevuto assistenza medica e psicologica nell&#39;hotspot dell&#39;isola. Due persone risultano disperse. Sul posto sono intervenuti le motovedette della Guardia costiera e un elicottero.</p><p>La procura di Agrigento ha aperto un fascicolo per naufragio colposo. Il ministro dell&#39;Interno Matteo Piantedosi è atteso oggi a Lampedusa per fare il punto con le autorità locali e con chi ha partecipato ai soccorsi.</p><p>La premier Meloni ha dichiarato che dal 2023 gli sbarchi sono diminuiti dell&#39;80%. Zuppi ha invitato a non abituarsi a queste tragedie. Intanto altri 26 migranti, soccorsi da Frontex, sono arrivati sull&#39;isola: alcuni raccontano di un&#39;altra persona caduta in mare e dispersa.</p>
+      
+      <div class="box why"><b>Perché conta</b>La strage riporta al centro del dibattito i soccorsi in mare, le partenze dalla Libia e la gestione europea delle migrazioni.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il calo degli sbarchi e il numero delle vittime raccontano due aspetti diversi: quali indicatori servono per valutare davvero una politica migratoria?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/video/2026/12/18/lampedusa-gommone-affondato-morti-1148337" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/18/lampedusa-gommone-affondato-morti-1148337" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_strage_migranti_donne_e_bambini_morti-425809133/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/cronaca/naufragio-lampedusa-oggi-piantedosi-isola-ultime-notizie_6haBbW69Q8djNmI3WIxlYF" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/naufragio-a-lampedusa-quindici-morti-tra-donne-e-bambini-ricerche-e-inchiesta-cdf7b4ea-3e6e-493d-966e-e4897e65a7be.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2026-12-18/migranti-morti-lampedusa-40487654/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/migranti-mediterraneo-12-anni-oltre-35mila-vittime-AJbH1XqC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/18/le-tragedie-del-mare-nel-2013-oltre-360-morti-a-lampedusa_86e3950e-303d-4dbd-a18a-042da4705be5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://tg24.sky.it/cronaca/video/2026/12/18/migranti-donne-e-bambini-annegano-davanti-a-lampedusa-1148339" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/18/migranti-morti-mediterraneo-oim-1148380" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="25272a8a5a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2080e35d01a38e99d98c934f256d4f02d2bb8380/skytg24/it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio/manovra.jfif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra, via libera della commissione Bilancio: domani approda in Aula</h3>
+            <p class="teaser">Dopo una nottata di votazioni è stato dato il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D&#39;Attis (FI) e Saverio Romano (Nm) a riferire in Assemblea. Il testo approda in Aula domenica alle 16. La commissione Bilancio alla Camera ha lavorato sul pacchetto di riformulazioni di emendamenti. Si va dalla riapertura della rottamazione quinquies per gli enti locali ai fondi per i precari del Cnr e degli altri enti di ricerca con 15 milioni a regime presi dal fondino delle opposizioni fino alla possibilità di innalzare fino a 20 euro l&#39;importo massimo del contributo d&#39;accesso a Venezia. Sì al fondo per l&#39;assistenza post-ospedaliera dei pazienti grandemente ustionati, come i ragazzi della tragedia di Crans-Montana. Prevista l&#39;estensione ai minori in affido e adottati del fondo Valore. Via libera all&#39;emendamento sul condono: il silenzio assenso scatterà dopo 12 mesi nelle situazioni più semplici e dopo 24 per le più complesse, salvo il rischio idrogeologico e di incolumità per le persone. Nel caso si richieda un parere per vincoli, come quelli paesaggistici, gli enti preposti, come le soprintendenze, hanno 12 mesi effettivi dalla richiesta per fornirlo. La giornata è stata segnata dal tema anche per la possibilità di presentare nuove domande per il terzo condono edilizio del 2003 . Tuttavia in serata la proposta di emendamento di Fratelli d&#39;Italia, a prima firma di Imma Vietri, è stata ritirata.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Dopo una nottata di votazioni è stato dato il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D&#39;Attis (FI) e Saverio Romano (Nm) a riferire in Assemblea. Il testo approda in Aula domenica alle 16. La commissione Bilancio alla Camera ha lavorato sul…</p><p>Sky TG24: Arriva il via libera della commissione Bilancio della Camera alla legge di Bilancio. Dopo una nottata di votazioni e una serrata maratona di 17 ore, contrassegnata da polemiche, sospensioni e continue mediazioni politiche, è stato conferito il mandato ai relatori - Angelo Rossi…</p><p>ANSA: Il testo a Montecitorio domenica alle 16. Bonelli: &#39;635 milioni in più al Ponte nel 2033-35&#39;. Arriva una nuova tregua fiscale per le liti pendenti</p><p>RaiNews: Forti polemiche con le Regioni, imprese ed enti locali sulla norma sull&#39;idroelettrico. Altro tema caldo, Quota64: ok alla pensione entro fine anno per chi ha almeno 39 anni di contributi - per le donne 38 - e 64 anni d&#39;età</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/2026/12/19/manovra-2027-novita-emendamenti-commissione-bilancio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/definito-il-testo-della-legge-di-bilancio-per-lapprodo-in-aula-intesa-anche-sul-condono-dde3b742-6c66-4634-b040-65495897656a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_95d96b4e-62d3-40b8-acc2-b8df7f80eab0.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_3f5c5b3d-decd-44e4-bb6e-a1f9abfe02ae.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/video/2026/12/19/manovra-borghi-legge-bilancio-per-consenso-veloce-1148465" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/economia/news/2026-12-19/manovra-pensione-condono-misure-40506903/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="b65b36b4fa">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2d6cbc6d54b96853c1cc3af39535ab94fd84843c/skytg24/it/politica/video/2026/12/19/1148463_1797677536925_thumb_494.0000001_1797678019156.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Meloni: &#39;Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere&#39;</h3>
+            <p class="teaser">La premier: &#39;Una misura per la certezza del diritto, oltre 4 milioni di pratiche ferme da decenni&#39;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Uno Stato serio può dirti di sì o può dirti di no. Quello che non può fare è lasciarti 40 anni senza una risposta. Noi mettiamo ordine dove altri hanno fatto finta di non vedere. E questo si chiama certezza del diritto, si chiama avere uno Stato serio&#34;, ha detto la presidente…</p><p>RaiNews: Ok sul silenzio-assenso: gettito fino a 8,63 miliardi, ritirati i 5 emendamenti su cui le opposizioni avevano alzato le barricate. Taglio dell&#39;Irpef del 30% per gli under 30 alla prima assunzione. Accordo sulle pensioni per Quota64</p><p>ANSA: La premier: &#39;Una misura per la certezza del diritto, oltre 4 milioni di pratiche ferme da decenni&#39;</p><p>Il Sole 24 Ore: “Oltre 4 milioni di pratiche ferme da decenni, anche da quarant’anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria...</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/19/manovra-2027-meloni-non-ce-condono-per-nuovi-abusi-1148463" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/meloni-nessun-condono-nuovi-abusi-solo-ordine-dove-altri-finsero-non-vedere-AJ8X0NrC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://tg24.sky.it/economia/video/2026/12/19/manovra-dal-condono-alle-pensioni-ecco-le-modifiche-1148471" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="8ad0b10678">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/78c4f7d11a693bee8b0f3d6e778699b46033e81b/skytg24/it/cronaca/2026/12/19/torino-icidente-carignano-oggi/incidente-stradale-carignano.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Torino, tre ragazzi tra 16 e 19 anni morti in un incidente stradale</h3>
+            <p class="teaser">Il tragico schianto nella notte a Carignano. I tre viaggiavano su un&#39;automobile insieme a una quarta persona, rimasta ferita</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il tragico schianto nella notte a Carignano. I tre viaggiavano su un&#39;automobile insieme a una quarta persona, rimasta ferita</p><p>ANSA: Auto ribaltata in una rotonda, due i feriti. In un secondo schianto morta una 52enne</p><p>Adnkronos: (Adnkronos) - L&#39;incidente forse per l&#39;alta velocità. Uno dei due 18enni soccorsi e trasportati in ospedale è in condizioni più gravi</p><p>RaiNews: Viaggiavano in 5 a bordo di un&#39;auto che si è ribaltata finendo contro un muro. Le vittime avevano 19, 18 e 16 anni, un altro è in codice rosso</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/19/torino-icidente-carignano-oggi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/cronaca/incidente-stradale-carignano-chi-sono-le-vittime_615mwa9kHGiqMcwYou1fJd" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/incidente-stradale-carignano-provincia-torino-morti-tre-giovanissimi-alessandro-fresilli-2f0f1389-33e9-4a54-b900-df8d78b4594e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2026-12-19/schianto-torinese-ragazzi-morti-40507921/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/rubriche/sullastrada/video/2026/12/Sulla-Strada-del-19122026-89b1e791-2431-4970-b78a-5a4fd778fba3.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="5a7bbce4f1">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4e0296497c7aea9db6bf4987a570374106d9291f/skytg24/it/cronaca/video/2026/12/18/1148380_1797619481302_thumb_494.0000001_1797621647601.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Lampedusa, strage migranti: trovati altri corpi, 19 morti. Piantedosi: &#34;Fermare partenze&#34;</h3>
+            <p class="teaser">Dopo il naufragio avvenuto nella notte fra giovedì e venerdì, ieri erano stati trovati i corpi senza vita di 15 persone: 8 donne e 7 bambini. Oggi recuperati altri quattro cadaveri: due persone adulte e due minorenni, probabilmente anche loro erano sul gommone partito dalla Libia che ha urtato gli scogli. A bordo, forse, c’erano più migranti rispetto alle prime ricostruzioni: i sopravvissuti, infatti, parlano di altri dispersi. A Lampedusa, dov&#39;è arrivato il ministro Piantedosi, oggi lutto cittadino. Ancora sbarchi</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, nella notte tra il 17 e 18 dicembre. Tra le vittime 8 donne e 7 bambini, tra i 5 e i 10 anni. Sarebbero state 49 le persone a bordo. Una 30ina i superstiti, mentre due migranti risulterebbero ancora…</p><p>Sky TG24: Si torna a discutere sulla tenuta del sistema di soccorso in mare, dopo l’ultima tragedia a Lampedusa in cui sono morte almeno 8 donne e 7 bambini tra i 5 e i 10 anni. Il loro gommone era partito dalla Libia. È solo uno dei molti episodi che confermano come la rotta del…</p><p>Sky TG24: Si aggrava il bilancio del naufragio di migranti avvenuto nella notte tra giovedì e venerdì a Cala Maluk, a Lampedusa. Dopo i 15 corpi recuperati venerdì, oggi sono stati trovati altri cadaveri. Secondo i racconti dei 32 superstiti, sul gommone partito da Zuwara, in Libia,…</p><p>Sky TG24: Dopo il naufragio avvenuto nella notte fra giovedì e venerdì, ieri erano stati trovati i corpi senza vita di 15 persone: 8 donne e 7 bambini. Oggi recuperati altri quattro cadaveri: due persone adulte e due minorenni, probabilmente anche loro erano sul gommone partito dalla…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/19/strage-migranti-lampedusa-corpi-1148531" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-oggi-recuperati-altri-quattro-corpi.-piantedosi-sullisola-non_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2026-12-19/lampedusa-morti-bambini-40508996/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/piantedosi-nessuna-sottovalutazione-momento-di-dolore-per-le-vittime-e-stata-una-tragedia-7ad2a3b8-e86e-4498-a0f6-f666f1d21b89.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-foto-choc-con-cadaveri-identificati-da-lettere-alfabeto_1e7162fe-5a81-4b0b-aa34-5cf5723dbc64.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-tre-migranti-mancano-allappello_21c1d2e2-bd13-4982-8715-c46a33c8fb77.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti-d5b6a1b0-522e-43d2-b8cd-a953ddbcf1ed.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-oggi-lutto-cittadino-alle-pelagie_3034083c-7896-43c2-924d-25c3c6efa93f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/18/migranti-morti-mediterraneo-oim-1148380" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/19/lampedusa-piantedosi-soluzione-e-frenare-le-partenze-1148488" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="65b13ee370">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/1c471987a3ead253e1a72cbb46c932316214b7c1/skytg24/it/cronaca/2026/12/19/aggredisce-ragazza-universita-milano-carcere/coltello-milano.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cerca di aggredire ragazza all&#39;università a Milano, disposto il carcere per il 27enne</h3>
+            <p class="teaser">Il giovane è stato arrestato ieri dalla polizia per aver cercato di aggredire una ragazza di 21 anni fuori dalla sede della Statale di via Noto. Il gip non ha convalidato l&#39;arresto in flagranza per atti persecutori ma ha disposto la custodia cautelare in carcere</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il giovane è stato arrestato ieri dalla polizia per aver cercato di aggredire una ragazza di 21 anni fuori dalla sede della Statale di via Noto. Il gip non ha convalidato l&#39;arresto in flagranza per atti persecutori ma ha disposto la custodia cautelare in carcere</p><p>RaiNews: Arresto non convalidato per assenza di flagranza, ma il giudice ha disposto la custodia cautelare in carcere e l&#39;osservazione psichiatrica</p><p>ANSA: Per il gip &#39;dimostrata la pluralità reiterata di condotte moleste e violente&#39;</p><p>RaiNews: Custodia cautelare osservazione psichiatrica per Diego Tavano, il 27enne torinese fermato giovedì dopo aver aggredito una studentessa di 21 anni</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/stalking-agguato-a-universita-statale-milano-27enne-diego-tavano-resta-in-carcere-il-gip-allarmante-escalation-d658675d-f5bc-44b7-90e6-767da8b4bb93.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/19/aggredisce-ragazza-universita-milano-carcere" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/stalking-agguato-a-universita-statale-milano-27enne-diego-tavano-resta-in-carcere-il-gip-allarmante-escalation-d658675d-f5bc-44b7-90e6-767da8b4bb93.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-ragazza-alluniversita-piena-dimostrazione-atti-persecutori_19adc309-9585-4815-b27f-cc678bce5d2b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/stalking-universita-milano-arrestato-diego-tavano-pericoloso-resta-in-carcere-6e42d31a-a19c-4f36-8742-09e80274ad38.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-una-ragazza-alluniversita-a-milano-disposto-il-carcere_57df6f3c-290f-4b6f-8dc3-4e622b3c4c5e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-19/diego-tavano-carcere-stalking-studentessa--40511029/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 200 · 876 articoli da 21/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-19-sera.html">19/12 sera</a><a href="../edizioni/2026-12-19-mattino.html">19/12 mattino</a><a href="../edizioni/2026-12-18-sera.html">18/12 sera</a><a href="../edizioni/2026-12-18-mattino.html">18/12 mattino</a><a href="../edizioni/2026-12-17-sera.html">17/12 sera</a><a href="../edizioni/2026-12-17-mattino.html">17/12 mattino</a><a href="../edizioni/2026-12-16-sera.html">16/12 sera</a><a href="../edizioni/2026-12-16-mattino.html">16/12 mattino</a><a href="../edizioni/2026-12-15-sera.html">15/12 sera</a><a href="../edizioni/2026-12-15-mattino.html">15/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
