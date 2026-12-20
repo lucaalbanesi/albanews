@@ -1,0 +1,1814 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T05:36:23.021490+00:00",
+ "local_time": "06:36",
+ "top": [
+  "a0a5b5632e",
+  "23af457ce9",
+  "e5b47c3403",
+  "4c6fa0205f",
+  "bcb3573f06"
+ ],
+ "sections": {
+  "economia": [
+   "cc648e2490",
+   "8485e61f11"
+  ],
+  "politica": [
+   "c56a28682a",
+   "2f030e2b78"
+  ],
+  "esteri": [
+   "5520736498"
+  ],
+  "cronaca": [
+   "aa6e905087"
+  ],
+  "scienza": [
+   "ba8345627f"
+  ],
+  "tecnologia": [
+   "b1443a3775"
+  ],
+  "cultura": [
+   "a39f07056d"
+  ],
+  "sport": [
+   "88d6abc740"
+  ]
+ },
+ "stories": [
+  {
+   "id": "e5b47c3403",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, nuova tregua fiscale e più fondi per Ponte Stretto",
+     "summary": "Tra le ultime novità della manovra una nuova edizione della tregua fiscale per cancellare le liti pendenti tra contribuenti ed Erario. Definito il condono edilizio, col silenzio-assenso, e l'anticipo pensionistico. Sconto fiscale per i giovani neo-assunti. Non si placano le polemiche sui fondi alla Sanità.",
+     "url": "https://tg24.sky.it/economia/video/2026/12/19/manovra-nuova-tregua-fiscale-e-piu-fondi-per-ponte-stretto-1148568",
+     "published": "2026-12-20T05:36:24.902853+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/99b7013df8e4cefe2dc7b7bb6666d06646faf0bf/skytg24/it/economia/video/2026/12/19/1148568_1797701573127_thumb_494.0000001_1797705056948.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tra le ultime novità della manovra una nuova edizione della tregua fiscale per cancellare le liti pendenti tra contribuenti ed Erario. Definito il condono edilizio, col silenzio-assenso, e l'anticipo pensionistico. Sconto fiscale per i giovani neo-assunti. Non si placano le polemiche sui fondi alla Sanità."
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Dal maxicondono alla tregua fiscale. Cosa cambia nella manovra 2027",
+     "summary": "La versione varata dalla commissione Bilancio della Camera prevede modifiche anche per la stretta alla rivalutazione delle pensioni. Fondo nuovi nati esteso ai bambini adottati e in affido",
+     "url": "https://www.repubblica.it/economia/2026/12/20/news/maxicondono_tregua_fiscale_quota_64_fondo_nuovi_nati_manovra_2027-425811766/",
+     "published": "2026-12-20T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Manovra, Ponte sullo Stretto: fondi rimodulati ma nessun aumento dei costi",
+     "summary": "Mentre il Ponte sullo Stretto di Messina resta in attesa della nuova delibera del Cipess che dovrà essere trasmessa alla Corte dei conti si apre il caso di un presunto...",
+     "url": "https://www.ilsole24ore.com/art/manovra-ponte-stretto-fondi-rimodulati-ma-nessun-aumento-costi-AJluaSrC",
+     "published": "2026-12-19T16:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/20/Immagini/Ritagli/ilsolematera_20261219135938763_df99e6d280881c04ea65f556d067b14d-U58126115476khN-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Fonti Mit, costo Ponte Stretto non cambia, fondi già previsti rimodulati",
+     "summary": "'Mero riallineamento temporale di finanziamenti già iscritti'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_54e84848-54db-4573-99a0-796f623f7f13.html",
+     "published": "2026-12-19T15:40:34+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/2/5/a8e8b1dcb4446a1d446c05d88272cfd3.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il costo del Ponte sullo Stretto non\ncambia. In legge di bilancio è stato disposto un mero\nriallineamento temporale dei fondi già iscritti. Nessun aumento\ndel costo dell'opera quindi\".\n                                    \nLo affermano fonti del Ministero delle Infrastrutture e\nTrasporti in una nota. \n                                    \nRiproduzione riservata © Copyright ANSA"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ciucci, il costo del Ponte sullo Stretto non cambia, è sempre 13,5 miliardi",
+     "summary": "L'ad, nella manovra non ci sono milioni in più per l'opera. Mit, mero riallineamento dei fondi",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html",
+     "published": "2026-12-19T15:19:57+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/11/17/3f080371e942741187ce348233cba5de.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il costo del ponte sullo Stretto di Messina non è cambiato, è sempre pari a 13,5 miliardi. Nella legge di bilancio, in corso di approvazione, non ci sono milioni in più per l'opera, viene confermata l'intera copertura dell'investimento previsto. I fondi non utilizzati nel 2026, a causa dello slittamento dei tempi di avvio dei lavori, sono stati rimodulati dal 2027 in poi. In particolare nel…"
+    }
+   ],
+   "section": "economia",
+   "score": 4.6483,
+   "headline": "Manovra, nuova tregua fiscale e più fondi per Ponte Stretto",
+   "teaser": "Tra le ultime novità della manovra una nuova edizione della tregua fiscale per cancellare le liti pendenti tra contribuenti ed Erario. Definito il condono edilizio, col silenzio-assenso, e l'anticipo pensionistico. Sconto fiscale per i giovani neo-assunti. Non si placano le polemiche sui fondi alla Sanità.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/99b7013df8e4cefe2dc7b7bb6666d06646faf0bf/skytg24/it/economia/video/2026/12/19/1148568_1797701573127_thumb_494.0000001_1797705056948.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "Il Sole 24 Ore",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "cc648e2490",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, via libera della commissione Bilancio: domani approda in Aula",
+     "summary": "Dopo una nottata di votazioni è stato dato il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (FI) e Saverio Romano (Nm) a riferire in Assemblea. Il testo approda in Aula domenica alle 16. La commissione Bilancio alla Camera ha lavorato sul pacchetto di riformulazioni di emendamenti. Si va dalla riapertura della rottamazione quinquies per gli enti locali ai fondi per i precari del Cnr e degli altri enti di ricerca con 15 milioni a regime presi dal fondino delle opposizioni fino alla possibilità di innalzare fino a 20 euro l'importo massimo del contributo d'accesso a Venezia. Sì al fondo per l'assistenza post-ospedaliera dei pazienti grandemente ustionati, come i ragazzi della tragedia di Crans-Montana. Prevista l'estensione ai minori in affido e adottati del fondo Valore. Via libera all'emendamento sul condono: il silenzio assenso scatterà dopo 12 mesi nelle situazioni più semplici e dopo 24 per le più complesse, salvo il rischio idrogeologico e di incolumità per le persone. Nel caso si richieda un parere per vincoli, come quelli paesaggistici, gli enti preposti, come le soprintendenze, hanno 12 mesi effettivi dalla richiesta per fornirlo. La giornata è stata segnata dal tema anche per la possibilità di presentare nuove domande per il terzo condono edilizio del 2003 . Tuttavia in serata la proposta di emendamento di Fratelli d'Italia, a prima firma di Imma Vietri, è stata ritirata.",
+     "url": "https://tg24.sky.it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio",
+     "published": "2026-12-20T05:36:24.904625+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2080e35d01a38e99d98c934f256d4f02d2bb8380/skytg24/it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio/manovra.jfif",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nDopo una nottata di votazioni è stato dato il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (FI) e Saverio Romano (Nm) a riferire in Assemblea. Il testo approda in Aula domenica alle 16. La commissione Bilancio alla Camera ha lavorato sul pacchetto di riformulazioni di emendamenti. Si va dalla riapertura della rottamazione quinquies per gli enti…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, via libera in commissione, domani approda in Aula: le novità",
+     "summary": "Arriva il via libera della commissione Bilancio della Camera alla legge di Bilancio. Dopo una nottata di votazioni e una serrata maratona di 17 ore, contrassegnata da polemiche, sospensioni e continue mediazioni politiche, è stato conferito il mandato ai relatori - Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (Fi) e Saverio Romano (Nm) - a riferire in Assemblea, dove il testo approderà domenica alle 16. L'ultimo voto sugli emendamenti ridisegna in modo significativo il perimetro della Finanziaria: dall'introduzione sperimentale di Quota 64 per l'anticipo pensionistico fino alle nuove norme per la sicurezza e la difesa, passando per le modifiche all'idroelettrico concordate con Bruxelles e a una stretta per tutelare l'autonomia economica delle donne. Sul fronte urbanistico, invece, si registra una frenata sulla riapertura del condono del 2003, pur restando in piedi il meccanismo del silenzio-assenso per le pratiche ancora pendenti.",
+     "url": "https://tg24.sky.it/economia/2026/12/19/manovra-2027-novita-emendamenti-commissione-bilancio",
+     "published": "2026-12-20T05:36:24.903043+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7f8aac2cf303f16eb1ba96dc29a1bd0ce7aca889/skytg24/it/economia/2026/12/19/manovra-2027-novita-emendamenti-commissione-bilancio/Commissione_Bilancio.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nArriva il via libera della commissione Bilancio della Camera alla legge di Bilancio. Dopo una nottata di votazioni e una serrata maratona di 17 ore, contrassegnata da polemiche, sospensioni e continue mediazioni politiche, è stato conferito il mandato ai relatori - Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D'Attis (Fi) e Saverio Romano (Nm) - a riferire in Assemblea, dove…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+     "summary": "Il testo a Montecitorio domenica alle 16. Bonelli: '635 milioni in più al Ponte nel 2033-35'. Arriva una nuova tregua fiscale per le liti pendenti",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+     "published": "2026-12-19T17:58:30+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/b0f8d9aa21370bb2498cf9a41579eeaf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Punti chiave\nIl punto\nDopo una nottata di votazioni, è arrivato il via libera della commissione Bilancio della Camera alla manovra, che domani approderà in Aula alle 16. Tra le misure contenute quella sul silenzio-assenso per il condono, su cui interviene sui social la premier Meloni. 'Nessun condono e nessuna sanatoria per nuovi abusi', ma 'ordine dove altri hanno fatto finta di non vedere',…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Manovra, via libera al taglio Irpef del 30% per under 30 al primo posto fisso",
+     "summary": "Nel 2027, per redditi fino a 40mila euro. Beneficio anche se si cambia azienda",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_3f5c5b3d-decd-44e4-bb6e-a1f9abfe02ae.html",
+     "published": "2026-12-19T13:18:25+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 2.5,
+   "headline": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+   "teaser": "Il testo a Montecitorio domenica alle 16. Bonelli: '635 milioni in più al Ponte nel 2033-35'. Arriva una nuova tregua fiscale per le liti pendenti",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2080e35d01a38e99d98c934f256d4f02d2bb8380/skytg24/it/economia/2026/12/18/manovra-finanziaria-2027-bonus-novita-legge-bilancio/manovra.jfif",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "8485e61f11",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, dal condono alle pensioni: ecco le modifiche",
+     "summary": "Tutto pronto per il voto della manovra economica in parlamento , da domani all'esame della Camera. Le modifiche non allargano il condono edilizio, ma confermano il silenzio-assenso. Arriva il nuovo anticipo pensionistico. Riformulato il contributo di banche e assicurazioni. Aumenta la dote alla Sanità ma critiche dai medici. Protesta delle Regioni per la misura sull'energia idroelettrica",
+     "url": "https://tg24.sky.it/economia/video/2026/12/19/manovra-dal-condono-alle-pensioni-ecco-le-modifiche-1148471",
+     "published": "2026-12-20T05:36:24.903965+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/22ba994e8521a6aebcf42fdd0c635811b7033d44/skytg24/it/economia/video/2026/12/19/1148471_1797678689387_thumb_494.0000001_1797678971438.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tutto pronto per il voto della manovra economica in parlamento , da domani all'esame della Camera. Le modifiche non allargano il condono edilizio, ma confermano il silenzio-assenso. Arriva il nuovo anticipo pensionistico. Riformulato il contributo di banche e assicurazioni. Aumenta la dote alla Sanità ma critiche dai medici. Protesta delle Regioni per la misura sull'energia idroelettrica"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Manovra, dalle pensioni con Quota 64 al condono fino alle rottamazioni: come cambia il disegno di legge",
+     "summary": "(Adnkronos) - Novità anche su superbollo, sanità, neonati e anziani: ok della Camera in programma martedì",
+     "url": "https://www.adnkronos.com/economia/manovra-novita-testo-quota-64-condono-rottamazioni_5wddVvIqqDqD9E5t9TJLj9",
+     "published": "2026-12-19T23:19:00+00:00",
+     "section": "economia",
+     "categories": [
+      "economia"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2258245bdccf-7b062e538a5e-1000/format/medium/montecitorio3_fg_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Novità anche su superbollo, sanità, neonati e anziani tra le novità: ok della Camera in programma martedì\nL'anticipo pensione, il condono, le rottamazioni, ma anche lo psicologo, le imprese e i neonati: la commissione Bilancio in un rush notturno ha approvato le modifiche alla manovra. Il ddl approda adesso in Aula alla Camera con il dibattito da questo pomeriggio, preannunciata la fiducia con…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.05,
+   "headline": "Manovra, dal condono alle pensioni: ecco le modifiche",
+   "teaser": "Tutto pronto per il voto della manovra economica in parlamento , da domani all'esame della Camera. Le modifiche non allargano il condono edilizio, ma confermano il silenzio-assenso. Arriva il nuovo anticipo pensionistico. Riformulato il contributo di banche e assicurazioni. Aumenta la dote alla Sanità ma critiche dai medici. Protesta delle Regioni per la misura sull'energia idroelettrica",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/22ba994e8521a6aebcf42fdd0c635811b7033d44/skytg24/it/economia/video/2026/12/19/1148471_1797678689387_thumb_494.0000001_1797678971438.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "c56a28682a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, Meloni: Non c'è condono per nuovi abusi",
+     "summary": "\"Uno Stato serio può dirti di sì o può dirti di no. Quello che non può fare è lasciarti 40 anni senza una risposta. Noi mettiamo ordine dove altri hanno fatto finta di non vedere. E questo si chiama certezza del diritto, si chiama avere uno Stato serio\", ha detto la presidente del Consiglio Giorgia Meloni, pubblicando un video su X sull'intervento sul condono previsto nella manovra",
+     "url": "https://tg24.sky.it/politica/video/2026/12/19/manovra-2027-meloni-non-ce-condono-per-nuovi-abusi-1148463",
+     "published": "2026-12-20T05:36:24.904052+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2d6cbc6d54b96853c1cc3af39535ab94fd84843c/skytg24/it/politica/video/2026/12/19/1148463_1797677536925_thumb_494.0000001_1797678019156.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Uno Stato serio può dirti di sì o può dirti di no. Quello che non può fare è lasciarti 40 anni senza una risposta. Noi mettiamo ordine dove altri hanno fatto finta di non vedere. E questo si chiama certezza del diritto, si chiama avere uno Stato serio\", ha detto la presidente del Consiglio Giorgia Meloni, pubblicando un video su X sull'intervento sul condono previsto nella manovra"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
+     "summary": "Botta e risposta Avs-Mit sui fondi. Lettera Ue sull'idroelettrico, Salvini con le regioni",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+     "published": "2026-12-19T19:49:28+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/22/03f48e8ebb7da788616828acad9910e1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "All'una e quaranta di notte mancano ancora all'appello riformulazioni e tabelle. Poco dopo le tre la manovra riprende a correre, fino all'alba, quando, dopo 17 ore di seduta, la commissione Bilancio della Camera dà il suo via libera. Ma non tutto quello che ha tenuto sveglio Montecitorio si esaurisce con l'ultimo voto. Il condono per la Campania resta fuori dalla legge di bilancio ma dentro al…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Meloni: nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere",
+     "summary": "“Oltre 4 milioni di pratiche ferme da decenni, anche da quarant’anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria...",
+     "url": "https://www.ilsole24ore.com/art/meloni-nessun-condono-nuovi-abusi-solo-ordine-dove-altri-finsero-non-vedere-AJ8X0NrC",
+     "published": "2026-12-19T09:47:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/20/Immagini/Ritagli/2026-12-16T124742Z_1252683627_RC2HCOA2C8WY_RTRMADP_5_ITALY-BUDGET-U34184467823xbG-1440x752@IlSole24Ore-Web.JPG",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 3.5377,
+   "headline": "Manovra 2027, Meloni: Non c'è condono per nuovi abusi",
+   "teaser": "\"Uno Stato serio può dirti di sì o può dirti di no. Quello che non può fare è lasciarti 40 anni senza una risposta. Noi mettiamo ordine dove altri hanno fatto finta di non vedere. E questo si chiama certezza del diritto, si chiama avere uno Stato serio\", ha detto la presidente del Consiglio Giorgia Meloni, pubblicando un video su X sull'intervento sul condono previsto nella manovra",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2d6cbc6d54b96853c1cc3af39535ab94fd84843c/skytg24/it/politica/video/2026/12/19/1148463_1797677536925_thumb_494.0000001_1797678019156.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "2f030e2b78",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, Tajani: Soddisfatto per previdenza militari",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/19/manovra-2027-tajani-soddisfatto-per-previdenza-militari-1148482",
+     "published": "2026-12-20T05:36:24.903550+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/693c7ea2c925a4663f64002a89f4416bf38c2457/skytg24/it/politica/video/2026/12/19/1148482_1797683350867_thumb_494.0000001_1797685912039.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Manovra 2027, Tajani: Soddisfatto per previdenza militari\nPolitica"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tajani, 'solidarietà alla Romania, condanno ogni azione che minacci alleati'",
+     "summary": "'La Russia garantisca il libero transito delle navi civili. Va evitata ogni escalation'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/tajani-solidarieta-alla-romania-condanno-ogni-azione-che-minacci-alleati_eb16b69b-e065-4858-befd-e37261da8ed6.html",
+     "published": "2026-12-19T14:41:59+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/52967fb9afd4adaa64875e0e4c365d6b.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Solidarietà alla Romania e al\nministro degli Esteri Dan Neculaescu dopo gli attacchi con droni\nattribuiti alla Russia contro navi mercantili nel Mar Nero\". Su\nX il ministro degli Esteri Antonio Tajani. \"Come ribadito anche\nieri a Berlino alla riunione del formato E4-R4, va difesa la\nlibertà di navigazione, principio del diritto internazionale e\ngaranzia della sicurezza alimentare internazionale…"
+    }
+   ],
+   "section": "politica",
+   "score": 2.35,
+   "headline": "Manovra 2027, Tajani: Soddisfatto per previdenza militari",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/693c7ea2c925a4663f64002a89f4416bf38c2457/skytg24/it/politica/video/2026/12/19/1148482_1797683350867_thumb_494.0000001_1797685912039.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "a0a5b5632e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Israele, Netanyahu incita proteste di piazza contro Eisenkot",
+     "summary": "Notte di proteste in Israele contro il governo Eisenkot e contro la popolazione araba. 25 gli arresti da parte della polizia, migliaia in piazza a Tel Aviv, danni a Gerusalemme. L'ex premier Netanyahu incita la folla intervenendo in videocollegamento. I manifestanti bloccano anche un'autostrada",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/israele-netanyahu-incita-proteste-di-piazza-contro-eisenkot-1148623",
+     "published": "2026-12-20T05:36:24.902635+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8421c1904b86b21efa47cf6145aed6534498294c/skytg24/it/mondo/video/2026/12/19/1148623_1797716484973_thumb_494.0000001_1797716924498.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Notte di proteste in Israele contro il governo Eisenkot e contro la popolazione araba. 25 gli arresti da parte della polizia, migliaia in piazza a Tel Aviv, danni a Gerusalemme. L'ex premier Netanyahu incita la folla intervenendo in videocollegamento. I manifestanti bloccano anche un'autostrada"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Israele, manifestanti anti-governo bloccano un'autostrada, scontri con la polizia. FOTO",
+     "summary": "A invitare a tornare a manifestare è stato Netanyahu, ora all’opposizione, che è intervenuto in videocollegamento a Tel Aviv definendo \"governo della truffa e del tradimento\" l’esecutivo guidato da Eisenkot, accusandolo di reggersi su parlamentari arabi \"fiancheggiatori del terrorismo\" e di non avere una \"maggioranza ebraica\". Le forze di sicurezza sono intervenute nella comunità di Bnei Dekalim per evacuare il presidente della Knesset, Matan Kahana, rimasto bloccato in casa a causa di una folla di manifestanti",
+     "url": "https://tg24.sky.it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto",
+     "published": "2026-12-20T05:36:24.902612+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/de3a24fcfd1ff00e931f5a04e60fc0852f31b948/skytg24/it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto/15_israele_proteste_getty.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A invitare a tornare a manifestare è stato Netanyahu, ora all’opposizione, che è intervenuto in videocollegamento a Tel Aviv definendo \"governo della truffa e del tradimento\" l’esecutivo guidato da Eisenkot, accusandolo di reggersi su parlamentari arabi \"fiancheggiatori del terrorismo\" e di non avere una \"maggioranza ebraica\". Le forze di sicurezza sono intervenute nella comunità di Bnei Dekalim…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Scontri anti-Eisenkot in Israele. A Tel Aviv almeno 43 agenti feriti. Netanyahu: \"Prosegui...",
+     "summary": "AGI - La protesta indetta dall'opposizione israeliana infiamma Tel Aviv dove nella serata del 19 dicembre si sono radunati migliaia di sostenitori dell'ex governo di Benjamin Netanyahu. L'ex premier, in video messaggio, ha assicurato il proseguimento della \"lotta contro il governo della frode e del tradimento\" di Gadi Eisenkot, accusato di dipendere da parlamentari arabi \"sostenitori del terrorismo\" e di non disporre di una \"maggioranza ebraica\" in Parlamento. Dopo il raduno a Kaplan Street, per tre anni luogo simbolico delle proteste contro il governo Netanyahu, i manifestanti si sono riversati sull'autostrada Ayalon, bloccandola. Qui hanno acceso un grosso falò e ingaggiato duri scontri con la polizia, lanciando sassi, fuochi d'artificio ma anche sbarre di ferro e pezzi della recinzione, e appiccando il fuoco ad alberi. Alcuni sono riusciti a salire su un camion dotato di idrante e a bloccare il getto d'acqua. Le forze di sicurezza hanno risposto con granate assordanti e cannoni ad acqua, cercando di riprendere il controllo dell'arteria autostradale ma, come ha ammesso un alto funzionario, \"ci vorranno diverse ore per disperdere i facinorosi e altre per riaprirla a causa dei danni inflitti\". Oltre 29 agenti feriti, aggredita una troupe televisiva Oltre 43 agenti sono rimasti feriti e almeno 45 i manifestanti fermati , ha reso noto la polizia. Da parte loro, i servizi d'emergenza hanno riferito che 18 persone sono state trasportate in ospedale, tra cui cinque agenti. Tre dei feriti versano in condizioni medie - tra cui un 25enne che ha riportato una ferita alla testa - mentre gli altri sono lievi. Colpita anche una troupe dell'emittente i24News: manifestanti hanno usato spray al peperoncino contro la giornalista Shany Weitzman e l'operatore Dan Birenboim, che sono stati trasportati in ospedale. Traffico ferroviario interrotto e blocchi stradali in Israele I manifestanti hanno anche bloccato per un paio d'ore la circolazione ferroviaria nella zona di HaShalom a Tel Aviv, scendendo sui binari nei pressi della stazione, mentre altri si sono arrampicati sui tralicci elettrici presso la stazione ferroviaria di HaHagana. Dopo l'intervento delle forze dell'ordine, la circolazione sta gradualmente tornando alla normalità nella regione centrale del Paese, ha fatto sapere l'azienda ferroviaria, mentre la ministra dei Trasporti Keren Turner ha promesso che verrà \"esaminato l'accaduto, indagata la condotta tenuta e verranno tratte le dovute conclusioni\". Blocchi stradali anche all'ingresso di Gerusalemme, dove un manifestante è stato arrestato per danneggiamento di auto, e sulla Ayalon all'altezza di Rishon LeZion, fuori Tel Aviv. Altri cinque manifestanti sono stati fermati a Eilat, nel sud, tra cui quattro minorenni. In un video destinato a suscitare polemiche, si vede un agente spingere violentemente a terra un ragazzino. L'attacco di Netanyahu al ministro Golan Nel pomeriggio, in vista delle proteste, il ministro per la Pubblica Sicurezza Yair Golan aveva assicurato che la polizia avrebbe \"agito in modo professionale e con moderazione per garantire il diritto a manifestare, ma anche con determinazione di fronte a qualsiasi manifestazione di violenza, istigazione o tentativo di linciaggio ai danni di civili\". Nel suo discorso in video alla folla riunita a Kaplan, alcune ore dopo, Netanyahu lo ha attaccato definendolo \"il ministro fascista della dittatura interna\" e accusandolo di ricorrere a una \"violenza senza precedenti\" contro i manifestanti di destra. \"Non ci metteranno a tacere\" , ha assicurato il leader dell'opposizione.",
+     "url": "https://www.agi.it/estero/news/2026-12-19/scontri-israele-eisenkot-feriti-40515656/",
+     "published": "2026-12-20T05:22:58+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/19/223317770-cf4e8b83-ee1b-4049-9f47-551a234a9c16.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Scontri anti-Eisenkot in Israele. A Tel Aviv almeno 43 agenti feriti. Netanyahu: \"Proseguiamo la lotta\"\nMigliaia di manifestanti di destra in piazza contro il governo. Blocchi stradali e ferroviari, arresti e scontri con la polizia. Un proiettile rinvenuto davanti alla casa del ministro Yair Golan\nQuesto articolo è disponibile in versione audio grazie a un sistema di intelligenza artificiale\nTel…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Israele, notte di proteste e scontri contro il governo Eisenkot: 45 arresti e 43 agenti feriti",
+     "summary": "Israele, notte di proteste e scontri contro il governo Eisenkot: 45 arresti e 43 agenti feriti",
+     "url": "https://www.rainews.it/video/2026/12/israele-notte-di-proteste-e-scontri-contro-il-governo-eisenkot-45-arresti-e-43-agenti-feriti-95a4544a-d42a-4a71-bc9d-0314979344f3.html",
+     "published": "2026-12-20T03:12:59+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "proteste",
+      "Scontri",
+      "Tel Aviv",
+      "Israele",
+      "Benjamin Netanyahu",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/19/1797715676857_rainewscfaaffed.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+     "summary": "L'autostrada Ayalon riaperta al traffico sei ore dopo la chiusura",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+     "published": "2026-12-20T02:56:33+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "La protesta contro il governo continua, 45 arresti e 43 poliziotti feriti",
+     "summary": "Lo riporta The Times of Israele citando fonti della polizia israeliana.In tutto 13 agenti sono stati trasportat",
+     "url": "https://www.rainews.it/video/2026/12/la-protesta-contro-il-governo-continua-45-arresti-e-43-poliziotti-feriti-05c815e2-a22b-46c1-98b9-a91ed18ea0cd.html",
+     "published": "2026-12-20T02:49:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "proteste",
+      "Manifestazioni",
+      "Tel Aviv",
+      "Benjamin Netanyahu",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797725410001_israele_oggi.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Israele, proteste e scontri contro il governo: almeno 45 arresti e 43 agenti feriti",
+     "summary": "Bloccati autostrada Ayalon e binari, proiettile vicino a casa di Golan. Nella Striscia 2 neonati uccisi dal gelo, 9 nei raid Idf. Yemen: 10 vittime in attacchi attribuiti a Riad. Eisenkot: \"4 mesi ad Hamas per il disarmo o nuova offensiva\"",
+     "url": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html",
+     "published": "2026-12-20T02:39:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "Negoziati",
+      "tregua",
+      "stragi",
+      "bombardamenti",
+      "bombe al fosforo",
+      "genocidio",
+      "Guerra Iran-Usa",
+      "Guerra Iran-Stati Uniti",
+      "Guerra Iran-Israele-Usa",
+      "Cisgiordania",
+      "Stati Uniti",
+      "Teheran",
+      "Siria",
+      "Libano",
+      "Palestina",
+      "Oman",
+      "Ataq",
+      "Stretto di Hormuz",
+      "Gaza",
+      "Iran",
+      "Tel Aviv",
+      "Larak",
+      "Yemen",
+      "hormuz",
+      "USA",
+      "Arabia Saudita",
+      "Israele",
+      "Bahrein",
+      "Qatar",
+      "Taiz",
+      "New York",
+      "Abbas Araghchi",
+      "Benjamin Netanyahu",
+      "Yashar",
+      "Hamas",
+      "Iran",
+      "Donald Trump",
+      "Al jazeera",
+      "Pete Hegseth",
+      "Pierbattista Pizzaballa",
+      "Abu Mazen",
+      "Knesset",
+      "Assemblea generale delle Nazioni Unite",
+      "Israele",
+      "Houthi",
+      "Masoud Pezeshkian",
+      "onu",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797725410001_israele_oggi.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+     "summary": "'Continuano gli interventi per ristabilire l'ordine pubblico'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html",
+     "published": "2026-12-20T00:35:21+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Israele, manifestanti anti-Eisenkot bloccano autostrada: scontri con la polizia",
+     "summary": "(Adnkronos) - Feriti dieci agenti, undici gli arresti. L'appello contro la violenza di Netanyahu",
+     "url": "https://www.adnkronos.com/internazionale/esteri/israele-protesta-governo-eisenkot-oggi_NYvKBAs11TzQbLI816NlW",
+     "published": "2026-12-19T19:32:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22589414df2d-65e1e5878fef-1000/format/medium/protesta_controgovernoeisenkot_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.6755,
+   "headline": "Israele, notte di proteste e scontri contro il governo Eisenkot: 45 arresti e 43 agenti feriti",
+   "teaser": "Israele, notte di proteste e scontri contro il governo Eisenkot: 45 arresti e 43 agenti feriti",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/8421c1904b86b21efa47cf6145aed6534498294c/skytg24/it/mondo/video/2026/12/19/1148623_1797716484973_thumb_494.0000001_1797716924498.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "4c6fa0205f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Francia, proteste e paura di nuovi scontri",
+     "summary": "In Francia ore di tensione per la manifestazione contro il carovita \"Natale del Popolo\". Dispiegati 70mila poliziotti e i gendarmi. In tutto il paese sono stati oltre 370 gli arresti.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/francia-proteste-e-paura-di-nuovi-scontri-1148616",
+     "published": "2026-12-20T05:36:24.902655+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1505cebffbc06ae974546b939d2cab57a77c7dc4/skytg24/it/mondo/video/2026/12/19/1148616_1797712278933_thumb_494.0000001_1797716919728.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In Francia ore di tensione per la manifestazione contro il carovita \"Natale del Popolo\". Dispiegati 70mila poliziotti e i gendarmi. In tutto il paese sono stati oltre 370 gli arresti."
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Francia, 73mila manifestanti in piazza contro il carovita: 662 fermi",
+     "summary": "(Adnkronos) - Solo a Parigi hanno protestato 5.500 persone. Il ministro dell'Interno d'Oltralpe denuncia attacchi alle forze dell'ordine, danni e tentativi di saccheggio dei negozi",
+     "url": "https://www.adnkronos.com/internazionale/esteri/manifestazioni-contro-carovita-francia_4tXXbaPgkCUsVvrxgibkj2",
+     "published": "2026-12-19T20:48:21+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2258af1b355c-55405dec2066-1000/format/medium/protesta_francia_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Solo a Parigi hanno protestato 5.500 persone. Il ministro dell'Interno d'Oltralpe denuncia attacchi alle forze dell'ordine, danni e tentativi di saccheggio dei negozi\nSono complessivamente 73mila le persone che hanno partecipato oggi in Francia alle manifestazioni del movimento giovanile e contro il carovita, di cui 5.500 solo a Parigi. Lo ha reso noto il ministero dell'Interno francese. La…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Francia, cortei contro il carovita: 73mila in piazza, più di 600 fermi",
+     "summary": "A meno di una settimana da Natale, la nuova mobilitazione in Francia contro il carovita ha registrato un'adesione limitata, con tensioni in diverse città ma senza incidenti della portata di quelli dello scorso ottobre. Secondo il ministero dell'Interno, sono stati 73mila i manifestanti scesi in piazza in tutto il Paese, di cui 5.500 a Parigi, a fronte di 70mila poliziotti e gendarmi mobilitati. La partecipazione è cresciuta rispetto a sabato 28 novembre, quando 44.500 persone avevano manifestato contro il carovita e la violenza sulle donne, ma rimane inferiore a quella registrata nelle precedenti giornate di protesta: 82.500 manifestanti il 21 novembre, 106mila il 14 novembre, 146mila il 7 novembre, 320mila il 31 ottobre, 410mila il 24 ottobre e 550mila il 17 ottobre. L'Unione studentesca ha invece stimato la presenza di 100mila persone, scese in piazza \"nonostante i divieti di manifestare e la repressione poliziesca\". In molte città le manifestazioni sono state infatti vietate o relegate lontano dai centri cittadini. Tensioni in diverse città e 662 fermi nei cortei Al calare della sera, piccoli gruppi di manifestanti hanno continuato a muoversi nelle strade, dando luogo in alcuni casi a scontri con le forze dell'ordine. Tensioni sono state registrate a Strasburgo, Nancy, Digione, Angers, Nantes, Rennes, Bordeaux e Saint-Étienne. A Parigi il raduno autorizzato alla periferia della capitale, al quale hanno partecipato circa 2.500 persone, si è concluso senza incidenti. Altre 3mila persone hanno preso parte a diversi cortei. Secondo le autorità, non sono stati rilevati danneggiamenti. Il ministro dell'Interno, Laurent Nuñez, ha riferito di 662 fermi in tutta la Francia , definendo la giornata \"estremamente complicata\" ma assicurando che il dispositivo di sicurezza ha \"funzionato perfettamente\". Le voci dei manifestanti \"Caro Babbo Natale, vorrei poter manifestare\": è la scritta comparsa su uno dei cartelli esibiti a Parigi. Alle rivendicazioni per migliori condizioni di vita si sono aggiunte le proteste contro le restrizioni alle manifestazioni e l'operato delle forze dell'ordine. Poiché non sono in grado di rispondere alle richieste delle persone, di garantire loro un'abitazione dignitosa, stipendi adeguati e cure, l'unica soluzione che hanno trovato è la repressione, l'invio delle forze dell'ordine, il divieto di manifestare\", ha raccontato all'Afp Josiane, un'insegnante in pensione di 70 anni. A La Rochelle, Jessy, un lavoratore dello spettacolo di 53 anni, è sceso in piazza con i suoi tre figli per \"sostenere i giovani\", spiegando che proprio il divieto di manifestare lo ha spinto a partecipare. Il primogenito Cassien, 17 anni, ha preso parte alle proteste fin dal primo giorno e intende proseguire.A Strasburgo, Killian, insegnante di storia e geografia di 24 anni, ha manifestato vestito da aristocratico, con tanto di parrucca bianca e viso incipriato. \"Macron parla soltanto ai ricchi, quindi ci siamo vestiti di conseguenza\", ha spiegato. Il precedente del 17 ottobre in Francia Nei giorni scorsi le autorità avevano manifestato preoccupazione per possibili disordini, dopo che sui social network si erano moltiplicati gli appelli a scendere in piazza nel primo giorno delle vacanze scolastiche. Nuñez aveva denunciato la diffusione di messaggi volti a creare un \"clima insurrezionale, rivoluzionario\", con incitamenti ai saccheggi, ai danneggiamenti e alle aggressioni contro le forze dell'ordine. Controlli e perquisizioni sono stati effettuati prima dei raduni, anche nelle vie commerciali di Marsiglia, dove il sindaco Benoît Payan ha denunciato tentativi di saccheggio e danneggiamento dei negozi. La nuova giornata di mobilitazione arriva dopo un autunno di proteste sociali, soprattutto tra studenti delle scuole superiori e universitari. La giornata più violenta era stata quella del 17 ottobre, quando, secondo la rete delle camere di commercio e dell'industria, erano stati danneggiati 2.488 esercizi commerciali . Gli ultimi mesi sono stati segnati anche da scontri tra manifestanti e forze dell'ordine, numerosi feriti e ripetute accuse di violenze da parte della polizia.",
+     "url": "https://www.agi.it/estero/news/2026-12-19/francia-cortei-proteste-carovita-arresti-40514862/",
+     "published": "2026-12-19T20:39:07+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/19/203022948-42af15c4-6375-4d07-a6cf-1c5d6557bdbf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "73mila i manifestanti scesi in piazza in tutto il Paese, di cui 5.500 a Parigi, a fronte di 70mila poliziotti e gendarmi mobilitati. \n \nTensioni in diverse città e 662 fermi nei cortei\n \n 662 fermi in tutta la Francia, definendo la giornata \"estremamente complicata\" ma assicurando che il dispositivo di sicurezza ha \"funzionato perfettamente\". \nLe voci dei manifestanti\n \n \nIl precedente del 17…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Nuove proteste in Francia contro il carovita, ma le manifestazioni fanno flop",
+     "summary": "Soltanto 73.000 in piazza in totale in tutto il Paese, 5.500 a Parigi",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/al-via-a-parigi-e-in-diverse-citta-francesi-manifestazioni-sotto-alta-tensione_ebb01043-2282-4658-89fa-b313c51dae0b.html",
+     "published": "2026-12-19T20:11:14+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.4,
+   "headline": "Francia, 73mila manifestanti in piazza contro il carovita: 662 fermi",
+   "teaser": "(Adnkronos) - Solo a Parigi hanno protestato 5.500 persone. Il ministro dell'Interno d'Oltralpe denuncia attacchi alle forze dell'ordine, danni e tentativi di saccheggio dei negozi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1505cebffbc06ae974546b939d2cab57a77c7dc4/skytg24/it/mondo/video/2026/12/19/1148616_1797712278933_thumb_494.0000001_1797716919728.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "bcb3573f06",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, tre mercantili colpiti da droni nel Mar Nero in Romania",
+     "summary": "Un nuovo ciclo di negoziati per porre fine al conflitto russo-ucraino potrebbe svolgersi ad Abu Dhabi dopo le festività di Capodanno, se Washington insistesse. Lo ha dichiarato il presidente ucraino precisando che Kiev ha proposto alla controparte statunitense di proseguire i negoziati nella capitale emiratina. Esplosioni nella notte vicino al ponte di Crimea, l'unico collegamento via terra tra la Russia continentale e la penisola occupata da Mosca nel 2014. Cremlino: \"Nuovo atto di escalation\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-20T05:36:24.905033+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c48b06ed5e60ca57d60e48f16d1bb253313d72ef/skytg24/it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta/mar-nero-romania-getty.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nI droni hanno colpito tre navi mercantili al largo della costa romena del Mar Nero, lasciando una nave in fiamme e il suo capitano disperso. Lo hanno detto le autorità romene. Gli attacchi sono avvenuti in due ondate, una nel pomeriggio e altre due nel tardo pomeriggio nei pressi del porto di Sulina, vicino al confine ucraino, ha dichiarato in una conferenza stampa il capo dei servizi…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, attacchi da entrambe le parti, tre navi colpite da droni in Romania",
+     "summary": "La guerra tra Russia e Ucraina. Sono diversi gli attacchi da entrambre le parti nelle ultime ore che hanno provocato vittime e feriti. Il presidente ucraino Zelensky spera nella tregua di Natale annunciata da Donald Trump mentre dei droni hanno attaccato tre navi mercantili al largo della Romania",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/ucraina-attacchi-da-entrambe-le-parti-tre-navi-colpite-da-droni-in-romania-1148462",
+     "published": "2026-12-20T05:36:24.904134+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4a922566320a38c1c1042fb98d00c3cab05f6cde/skytg24/it/mondo/video/2026/12/19/1148462_1797677275281_thumb_494.0000001_1797677416786.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La guerra tra Russia e Ucraina. Sono diversi gli attacchi da entrambre le parti nelle ultime ore che hanno provocato vittime e feriti. Il presidente ucraino Zelensky spera nella tregua di Natale annunciata da Donald Trump mentre dei droni hanno attaccato tre navi mercantili al largo della Romania"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Presidente Romania: russi i droni che hanno colpito navi",
+     "summary": "Sono russi i droni che hanno colpito le tre navi mercantili davanti alle coste della Romania. Lo ha assicura il presidente rumeno Dan. Ferma condanna è stata espressa dal presidente francese Macron Intanto non cessano gli attacchi sul Paese",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/presidente-romania-russi-i-droni-che-hanno-colpito-navi-1148506",
+     "published": "2026-12-20T05:36:24.903278+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7394b8e1e81cb68e97a410f720e7914fcfe614e6/skytg24/it/mondo/video/2026/12/19/1148506_1797692386468_thumb_494.0000001_1797693689413.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono russi i droni che hanno colpito le tre navi mercantili davanti alle coste della Romania. Lo ha assicura il presidente rumeno Dan. Ferma condanna è stata espressa dal presidente francese Macron Intanto non cessano gli attacchi sul Paese"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Droni russi, l'Europa fa quadrato con Bucarest",
+     "summary": "La condanna dell'Europa dopo gli attacchi russi contro tre navi mercantili in acque rumene. Von der Leyen, Macron e Tajani chiedono di difendere la sicurezza del Mar Nero.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/droni-russi-leuropa-fa-quadrato-con-bucarest-1148556",
+     "published": "2026-12-20T05:36:24.902871+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cac0a2ae7162578df8137cafeed56b3175d7e5ec/skytg24/it/mondo/video/2026/12/19/1148556_1797699946784_thumb_494.0000001_1797704706678.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, navi romene colpite da russi. Drone abbattuto nello spazio aereo del Paese",
+     "summary": "Bruxelles ha condannato gli attacchi con droni che hanno preso di mira diverse navi commerciali al largo delle coste rumene: oltre alla Francia, anche la Germania, l'Italia e la presidente Von der Leyen. Nel frattempo, un caccia F-16 romeno ha abbattuto un drone nello spazio aereo del Paese, sopra il Mar Nero. Attacco russo su Zaporizhzhia: un morto e tre feriti",
+     "url": "https://tg24.sky.it/mondo/2026/12/19/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-20T05:36:24.902537+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9d7a9a1e6927c3d6827b30afbe779137ce84118b/skytg24/it/mondo/2026/12/19/guerra-ucraina-russia-ultime-notizie-diretta/collage_mercantili_mar_nero_X_Anton_Gerashchenko.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Romania, drone abbattuto sul Mar Nero dopo gli attacchi russi a tre navi",
+     "summary": "Gli F-16 dell'Aeronautica militare romena hanno intercettato e abbattuto un drone che aveva violato lo spazio aereo nazionale sul Mar Nero . Lo ha reso noto la delegazione romena alla Nato. L'episodio segue gli attacchi contro tre navi mercantili nelle acque territoriali della Romania, che il governo di Bucarest ha attribuito alla Russia. Non sono stati forniti ulteriori dettagli sulla provenienza del drone abbattuto. \"È innegabile che si tratta di un'aggressione russa contro navi mercantili\", ha affermato il presidente romeno, Nicusor Dan, dopo una riunione straordinaria sulla sicurezza nazionale. Secondo Dan, l'analisi dei frammenti dei droni e delle loro traiettorie dimostra la responsabilità di Mosca. \"Non c'è dubbio che si tratta di droni russi inviati dalla penisola di Crimea. La prova sta nella loro traiettoria\", ha dichiarato il presidente. Le tre navi colpite Gli attacchi di venerdì hanno colpito la petroliera Oris Sofi e le navi GMA Sultan e Queen B II nei pressi di Sulina, porto romeno situato alla foce di uno dei rami del Danubio, vicino al confine con l'Ucraina. Secondo le autorità, la Oris Sofi, battente bandiera panamense, navigava senza carico dalla Turchia verso il porto ucraino di Izmail quando è stata colpita, prendendo fuoco. Il comandante, di nazionalità turca, risulta disperso , mentre gli altri 13 membri dell'equipaggio sono stati tratti in salvo illesi. I 13 membri dell'equipaggio della Queen B II, battente bandiera cipriota, non hanno invece richiesto assistenza e a bordo non sono stati segnalati incendi. \"Tutti questi incidenti si inseriscono nel contesto della guerra di aggressione della Russia contro l'Ucraina\", ha dichiarato Dan, sottolineando che la loro frequenza è aumentata significativamente dall'estate. Tra ottobre e novembre, oltre una dozzina di navi mercantili sono state colpite da droni nel Mar Nero, al largo delle coste di Romania e Bulgaria, entrambi Paesi membri della Nato. La Romania, che condivide oltre 600 chilometri di confine con l'Ucraina, è sempre più spesso costretta a mobilitare i propri caccia in risposta alle incursioni di droni. Le autorità hanno rafforzato la sorveglianza dei porti e lo scambio di informazioni con la Nato, che circa due mesi fa aveva annunciato il dispiegamento di ulteriori mezzi per il monitoraggio del Mar Nero. Dan ha ringraziato gli alleati per il sostegno ricevuto, citando in particolare Spagna, Stati Uniti, Francia, Italia, Regno Unito, Turchia, Canada e Slovacchia. La sicurezza delle infrastrutture energetiche in Romania Il presidente romeno ha sottolineato anche la cooperazione con Bulgaria e Turchia nelle operazioni di sminamento del Mar Nero, con particolare attenzione all'area di Neptun Deep , il più grande progetto offshore di estrazione di gas naturale dell'Unione europea. Il progetto, sviluppato da OMV Petrom e Romgaz, prevede investimenti per circa 4 miliardi di euro e interessa un'area di circa 7.500 chilometri quadrati al largo delle coste romene. L'avvio della produzione è previsto per il 2027. Macron: \"La Russia continua a scegliere l'escalation\" La Russia \"continua a scegliere l'escalation, in violazione del diritto internazionale\". È il commento del presidente francese, Emmanuel Macron, che su X ha condannato gli attacchi contro le navi mercantili ed espresso solidarietà alle autorità romene e alle famiglie dei marinai coinvolti. Macron ha ribadito la necessità che il cessate il fuoco annunciato dal presidente americano Donald Trump per le festività natalizie si estenda all'intero periodo compreso tra il 23 dicembre e l'8 gennaio e includa il Mar Nero, aprendo la strada a negoziati per una pace giusta e duratura in Ucraina. Analoghe condanne sono arrivate da Austria, Repubblica Ceca, Germania, Italia, Portogallo e Slovenia. La condanna dell'Unione europea Il presidente del Consiglio europeo, António Costa, ha condannato gli attacchi russi, definendoli \"una seria minaccia alla sicurezza e alla libertà di navigazione nel Mar Nero\". Costa ha ricordato che i leader europei hanno chiesto alla Russia di garantire un passaggio sicuro alle navi civili. Anche la presidente della Commissione europea, Ursula von der Leyen, ha condannato \"con fermezza\" gli attacchi. \"Tali attacchi minacciano la libertà di navigazione e la sicurezza europea\", ha scritto su X, assicurando che \"l'Europa è saldamente al fianco della Romania\". Von der Leyen ha ricordato lo stanziamento di ulteriori 70 milioni di euro per rafforzare le capacità di ricerca e soccorso al largo delle coste di Romania e Bulgaria e ha annunciato un'accelerazione nell'istituzione del Polo per la sicurezza marittima nel Mar Nero. La presidente della Commissione ha infine sottolineato la necessità che la tregua natalizia riguardi anche le acque e le coste del Mar Nero.",
+     "url": "https://www.agi.it/estero/news/2026-12-19/romania-abbatte-drone-russia-40514184/",
+     "published": "2026-12-19T18:46:51+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/19/185851115-42a0db98-12d6-4729-95c5-e4bebb4f87a0.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Droni russi sulle navi rumene, Macron denuncia l'escalation di Mosca",
+     "summary": "Condanna del presidente francese su X",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/droni-russi-sulle-navi-rumene-macron-denuncia-lescalation-di-mosca_376f104c-1cc3-469f-86b3-8e9444ea302e.html",
+     "published": "2026-12-19T14:25:19+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'",
+     "summary": "Il presidente Dan: 'partiti dalla Crimea, è un'aggressione di Mosca'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_332c7451-88b4-4793-b019-4509f2330799.html",
+     "published": "2026-12-19T13:36:41+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Media, tre i neonati morti di freddo a Gaza da novembre",
+     "summary": "L'ultimo ieri, aveva 33 giorni",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_c83cdee3-a59b-4cbb-ab78-c3730cdfab38.html",
+     "published": "2026-12-19T19:50:05+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
+     "summary": "Lo ha reso noto il ministero della Difesa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html",
+     "published": "2026-12-19T15:45:08+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.6983,
+   "headline": "Romania, drone abbattuto sul Mar Nero dopo gli attacchi russi a tre navi",
+   "teaser": "Gli F-16 dell'Aeronautica militare romena hanno intercettato e abbattuto un drone che aveva violato lo spazio aereo nazionale sul Mar Nero . Lo ha reso noto la delegazione romena alla Nato. L'episodio segue gli attacchi contro tre navi mercantili nelle acque territoriali della Romania, che il governo di Bucarest ha attribuito alla Russia. Non sono stati forniti ulteriori dettagli sulla provenienza del drone abbattuto. \"È innegabile che si tratta di un'aggressione russa contro navi mercantili\", ha affermato il presidente romeno, Nicusor Dan, dopo una riunione straordinaria sulla sicurezza nazionale. Secondo Dan, l'analisi dei frammenti dei droni e delle loro traiettorie dimostra la responsabilità di Mosca. \"Non c'è dubbio che si tratta di droni russi inviati dalla penisola di Crimea. La prova sta nella loro traiettoria\", ha dichiarato il presidente. Le tre navi colpite Gli attacchi di venerdì hanno colpito la petroliera Oris Sofi e le navi GMA Sultan e Queen B II nei pressi di Sulina, porto romeno situato alla foce di uno dei rami del Danubio, vicino al confine con l'Ucraina. Secondo le autorità, la Oris Sofi, battente bandiera panamense, navigava senza carico dalla Turchia verso il porto ucraino di Izmail quando è stata colpita, prendendo fuoco. Il comandante, di nazionalità turca, risulta disperso , mentre gli altri 13 membri dell'equipaggio sono stati tratti in salvo illesi. I 13 membri dell'equipaggio della Queen B II, battente bandiera cipriota, non hanno invece richiesto assistenza e a bordo non sono stati segnalati incendi. \"Tutti questi incidenti si inseriscono nel contesto della guerra di aggressione della Russia contro l'Ucraina\", ha dichiarato Dan, sottolineando che la loro frequenza è aumentata significativamente dall'estate. Tra ottobre e novembre, oltre una dozzina di navi mercantili sono state colpite da droni nel Mar Nero, al largo delle coste di Romania e Bulgaria, entrambi Paesi membri della Nato. La Romania, che condivide oltre 600 chilometri di confine con l'Ucraina, è sempre più spesso costretta a mobilitare i propri caccia in risposta alle incursioni di droni. Le autorità hanno rafforzato la sorveglianza dei porti e lo scambio di informazioni con la Nato, che circa due mesi fa aveva annunciato il dispiegamento di ulteriori mezzi per il monitoraggio del Mar Nero. Dan ha ringraziato gli alleati per il sostegno ricevuto, citando in particolare Spagna, Stati Uniti, Francia, Italia, Regno Unito, Turchia, Canada e Slovacchia. La sicurezza delle infrastrutture energetiche in Romania Il presidente romeno ha sottolineato anche la cooperazione con Bulgaria e Turchia nelle operazioni di sminamento del Mar Nero, con particolare attenzione all'area di Neptun Deep , il più grande progetto offshore di estrazione di gas naturale dell'Unione europea. Il progetto, sviluppato da OMV Petrom e Romgaz, prevede investimenti per circa 4 miliardi di euro e interessa un'area di circa 7.500 chilometri quadrati al largo delle coste romene. L'avvio della produzione è previsto per il 2027. Macron: \"La Russia continua a scegliere l'escalation\" La Russia \"continua a scegliere l'escalation, in violazione del diritto internazionale\". È il commento del presidente francese, Emmanuel Macron, che su X ha condannato gli attacchi contro le navi mercantili ed espresso solidarietà alle autorità romene e alle famiglie dei marinai coinvolti. Macron ha ribadito la necessità che il cessate il fuoco annunciato dal presidente americano Donald Trump per le festività natalizie si estenda all'intero periodo compreso tra il 23 dicembre e l'8 gennaio e includa il Mar Nero, aprendo la strada a negoziati per una pace giusta e duratura in Ucraina. Analoghe condanne sono arrivate da Austria, Repubblica Ceca, Germania, Italia, Portogallo e Slovenia. La condanna dell'Unione europea Il presidente del Consiglio europeo, António Costa, ha condannato gli attacchi russi, definendoli \"una seria minaccia alla sicurezza e alla libertà di navigazione nel Mar Nero\". Costa ha ricordato che i leader europei hanno chiesto alla Russia di garantire un passaggio sicuro alle navi civili. Anche la presidente della Commissione europea, Ursula von der Leyen, ha condannato \"con fermezza\" gli attacchi. \"Tali attacchi minacciano la libertà di navigazione e la sicurezza europea\", ha scritto su X, assicurando che \"l'Europa è saldamente al fianco della Romania\". Von der Leyen ha ricordato lo stanziamento di ulteriori 70 milioni di euro per rafforzare le capacità di ricerca e soccorso al largo delle coste di Romania e Bulgaria e ha annunciato un'accelerazione nell'istituzione del Polo per la sicurezza marittima nel Mar Nero. La presidente della Commissione ha infine sottolineato la necessità che la tregua natalizia riguardi anche le acque e le coste del Mar Nero.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c48b06ed5e60ca57d60e48f16d1bb253313d72ef/skytg24/it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta/mar-nero-romania-getty.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "23af457ce9",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, gommone migranti contro gli scogli: 15 morti. Oggi Piantedosi sull'isola",
+     "summary": "Il gommone, partito dalla Libia, ha urtato contro gli scogli di Cala Maluk, nella notte tra il 17 e 18 dicembre. Tra le vittime 8 donne e 7 bambini, tra i 5 e i 10 anni. Sarebbero state 49 le persone a bordo. Una 30ina i superstiti, mentre due migranti risulterebbero ancora dispersi. Aperto un fascicolo per naufragio colposo. Intanto, altri 26 migranti sono sbarcati a Lampedusa, soccorsi da Frontex. Alcuni di loro parlano di un disperso caduto in mare",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti",
+     "published": "2026-12-20T05:36:24.904981+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/edb526b478af174d2d839487f62992d6f3569009/skytg24/it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti/lampedusa_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono almeno 15 le vittime del naufragio di migranti avvenuto nella notte tra il 17 e il 18 dicembre a Lampedusa, dove un gommone ha urtato la scogliera di Cala Maluk. I morti sono 8 donne e 7 bambini, tra i 5 e i 10 anni. Altri 32 migranti sono stati soccorsi e trasferiti nell'hotspot di Contrada Imbricola per ricevere assistenza medica e psicologica. Due persone risultano disperse. Il gommone…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Naufragi migranti, quante persone sono morte nel Mediterraneo nel 2026?",
+     "summary": "Si torna a discutere sulla tenuta del sistema di soccorso in mare, dopo l’ultima tragedia a Lampedusa in cui sono morte almeno 19 persone, tra cui molti bambini. Il loro gommone era partito dalla Libia. È solo uno dei molti episodi che confermano come la rotta del Mediterraneo centrale sia la più pericolosa di tutte. Ma quali sono stati i naufragi più gravi dell’anno? Che Paese dell’Unione europea ha registrato più sbarchi? Anche di questo si è parlato nella puntata di “Numeri” di Sky TG24 del 18 dicembre",
+     "url": "https://tg24.sky.it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo",
+     "published": "2026-12-20T05:36:24.904909+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/52e4bd5192dffeab56ef1e1edb95d7fa493b113f/skytg24/it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo/numeri_ansa_sky.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si torna a discutere sulla tenuta del sistema di soccorso in mare, dopo l’ultima tragedia a Lampedusa in cui sono morte almeno 19 persone, tra cui molti bambini. Il loro gommone era partito dalla Libia. È solo uno dei molti episodi che confermano come la rotta del Mediterraneo centrale sia la più pericolosa di tutte. Ma quali sono stati i naufragi più gravi dell’anno? Che Paese dell’Unione…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Strage di migranti a Lampedusa: trovati altri corpi",
+     "summary": "Si aggrava il bilancio del naufragio di migranti avvenuto nella notte tra giovedì e venerdì a Cala Maluk, a Lampedusa. Dopo i 15 corpi recuperati venerdì, oggi sono stati trovati altri cadaveri. Secondo i racconti dei 32 superstiti, sul gommone partito da Zuwara, in Libia, potrebbero esserci state circa 54 persone e proseguono le ricerche di altri dispersi. Sull'isola, in lutto cittadino, è arrivato il ministro dell'Interno Matteo Piantedosi: \"Bisogna lavorare alle partenze e contrastare i trafficanti\".",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/19/strage-migranti-lampedusa-corpi-1148531",
+     "published": "2026-12-20T05:36:24.903173+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c527c5fe8d341d1e88f66ff1186d4ee2b36647ac/skytg24/it/cronaca/video/2026/12/19/1148531_1797693909925_thumb_494.0000001_1797694062241.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si aggrava il bilancio del naufragio di migranti avvenuto nella notte tra giovedì e venerdì a Cala Maluk, a Lampedusa. Dopo i 15 corpi recuperati venerdì, oggi sono stati trovati altri cadaveri. Secondo i racconti dei 32 superstiti, sul gommone partito da Zuwara, in Libia, potrebbero esserci state circa 54 persone e proseguono le ricerche di altri dispersi. Sull'isola, in lutto cittadino, è…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Naufragio migranti a Lampedusa, Piantedosi nell'isola",
+     "summary": "Si aggrava il bilancio dei morti del naufragio di Lampedusa, che sale a 19: gli ultimi corpi recuperati sono quelli di due giovani e di due bambini, ma si cercano ancora altri migranti dispersi. Sull'isola è stato in visita il ministro Piantedosi, mentre proseguono gli sbarchi.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/19/naufragio-migranti-a-lampedusa-piantedosi-nellisola-1148589",
+     "published": "2026-12-20T05:36:24.902770+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5b3f7eef2138f396c1c45f698c04f8e1505a8e88/skytg24/it/cronaca/video/2026/12/19/1148589_1797706535981_thumb_494.0000001_1797710629885.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, strage migranti: trovati altri corpi, 19 morti. Piantedosi: \"Fermare partenze\"",
+     "summary": "Dopo il naufragio avvenuto nella notte fra giovedì e venerdì, ieri erano stati trovati i corpi senza vita di 15 persone: 8 donne e 7 bambini. Oggi sono stati recuperati altri quattro cadaveri - due bambini e due giovani, un ragazzo e una ragazza - tutti vicini a dove il gommone partito dalla Libia si è scontrato sugli scogli. I sopravvissuti parlano di altri dispersi: due bambini e un adulto. A Lampedusa, dov'è arrivato il ministro Piantedosi, oggi è lutto cittadino. Non si fermano intanto gli sbarchi sull'isola",
+     "url": "https://tg24.sky.it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news",
+     "published": "2026-12-20T05:36:24.902713+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3d4696778222b861cbe649313911e62721798b7d/skytg24/it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news/piantedosi_lampedusa_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
+     "summary": "'Una tragedia ma non abbiamo sbagliato nulla'. Opposizioni all'attacco: 'Vergogna'. Altri 3 dispersi, ancora sbarchi",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+     "published": "2026-12-19T22:39:08+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Naufragio di Lampedusa: altri due bambini tra i corpi recuperati, 19 le vittime. Piantedos...",
+     "summary": "AGI - Sale a 19 morti , tra cui nove bambini, il bilancio del naufragio di Cala Maluk , a Lampedusa . Questa mattina sono stati recuperati altri quattro cadaveri : due bambini , tra i 5 e i 7 anni, un uomo e una donna . Il corpo del bambino più piccolo è stato recuperato dai sommozzatori dei vigili del fuoco in località Grottacce, a poca distanza da Cala Maluk, insieme a quello di un giovane di età compresa tra i 18 e i 20 anni. La bambina di sette anni era stata recuperata in precedenza dai pompieri, mentre la guardia costiera aveva rinvenuto il cadavere di una giovane donna. Secondo le testimonianze dei 32 superstiti , all’appello mancherebbero ancora tre persone, una delle quali sarebbe caduta in mare aperto durante la traversata. Le vittime sarebbero prevalentemente di origine sudanese, etiope e somala, ma le nazionalità non sono state ancora accertate. Intanto il ministro dell’Interno, Matteo Piantedosi , è arrivato sull’isola e, accompagnato dal sindaco Filippo Mannino , ha raggiunto l’hotspot di contrada Imbriacola. \"Non stiamo sbagliando nulla e non c'è stata alcuna sottovalutazione. Stiamo lavorando per annullare le partenze \", questo in sintesi il messaggio del ministro dell'Interno dopo l'ennesima strage di migranti in mare. La polizia, con l’assistenza di mediatori culturali e psicologi, ha iniziato a raccogliere le testimonianze dei naufraghi nell’ambito dell’inchiesta aperta dalla Procura di Agrigento. Nove superstiti hanno riferito di aver perso familiari e saranno accompagnati alla camera mortuaria del cimitero per l’eventuale riconoscimento delle salme. I 32 sopravvissuti lasceranno questa sera Lampedusa con il traghetto diretto a Porto Empedocle e saranno accolti in una struttura di Agrigento. Con lo stesso traghetto saranno trasferiti altri cento migranti, destinati a Trapani A Lampedusa si cercano i corpi dei migranti Le ricerche, riprese all'alba, impegnano il personale dei vigili del fuoco, della guardia costiera e della guardia di finanza e sono concentrate nella zona tra Cala Maluk, dove il gommone ha urtato contro la scogliera, e Cala Francese. Sulla tragedia la Procura di Agrigento ha aperto un’inchiesta per naufragio colposo. Piantedosi: \"Non stiamo sbagliando nulla\" \"Non c'è dubbio che a Lampedusa il sistema di soccorso in mare sia esemplare, tra i più efficienti al mondo: anche in quel momento, in quel quadrante, c'erano degli interventi in corso . Non ci sono elementi per pensare che ci possa essere stata una qualsivoglia sottovalutazione\". Lo ha affermato Matteo Piantedosi, arrivato a Lampedusa dopo il tragico naufragio di ieri. \"Bisogna continuare a lavorare sulle partenze. Non si sta sbagliando nulla , credo si sia sulla strada giusta con un lavoro che progressivamente sta annullando le partenze di questo tipo che sono la fonte del problema. Anche i numeri certificano che stiamo lavorando nella direzione giusta, sulla quale andremo avanti in modo instancabile finché non si arresti questo traffico di esseri umani\", ha aggiunto il ministro dell'Interno. \" Non è vero che a fronte del calo negli sbarchi siano aumentati i decessi : certo non c'è esatta proporzionalità rispetto a quello che è la diminuzione degli arrivi, ma non è questo il problema perché anche una sola morte in mare merita rispetto\", ha precisato Piantedosi, incontrando i cronisti dopo la visita all’hotspot di Lampedusa. \"C'è una progressiva riduzione anche delle morti per effetto dell'azione che stiamo facendo la porteremo avanti, credo che sia l'unica strada della quale gran parte dei Paesi si sta convincendo. Ieri sono stato al G7 di Parigi e ormai il linguaggio comune con cui tutti i Paesi affrontano il problema è questo, il contrasto del traffico di esseri umani\". Un aumento del numero degli sbarchi in questi giorni? \"Non ci sono ragioni per temerlo, spesso noi registriamo che quando c'è una compressione degli arrivi c'è poi una fiammata nella ripartenze ma è una ciclicità che non ha un percorso logico e comunque sono sempre numeri ampiamente ancora sostenibili\", ha concluso. Unicef Italia: \"Martedì fermiamoci per ricordare le vittime\" \"Il naufragio di Lampedusa dove hanno perso drammaticamente la vita bambini in fuga non può più solo indignare\". A sottolinearlo è Andrea Iacomini, portavoce dell 'Unicef Italia : \"Troppi corpi da anni giacciono sotto i nostri mari, troppi hanno perso il dono prezioso della vita in cerca di un futuro migliore. All'Europa chiediamo l'ennesima risposta da anni, vie legali e sicure e un grande impegno per la pace nei luoghi di conflitto perché così è davvero troppo \". \"Che cosa possiamo fare? Rivolgo un appello - continua Iacomini - ai bambini e alle bambine italiane, ai ragazzi e alle ragazze dei licei, agli studenti di ogni ordine e grado e alle Università, agli adulti nei posti di lavoro, fermiamoci un minuto , martedì 22 dicembre poco prima del Natale, giorno della chiusura delle scuole, alziamoci in piedi e ricordiamo queste povere vittime del mare e della nostra indifferenza \".",
+     "url": "https://www.agi.it/cronaca/news/2026-12-19/lampedusa-morti-bambini-40508996/",
+     "published": "2026-12-19T16:04:58+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/19/103046511-aa9a7e46-24bd-4e15-8864-5fc5df65b7f6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Naufragio Lampedusa, foto choc con cadaveri identificati da lettere alfabeto",
+     "summary": "\"The garden of life\" si legge nella maglietta bianca strappata di una bambina morta",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-foto-choc-con-cadaveri-identificati-da-lettere-alfabeto_1e7162fe-5a81-4b0b-aa34-5cf5723dbc64.html",
+     "published": "2026-12-19T12:58:44+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Naufragio Lampedusa, tre migranti mancano all'appello",
+     "summary": "Sono 19 le vittime recuperate, trentadue i superstiti nell' hotspot",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-tre-migranti-mancano-allappello_21c1d2e2-bd13-4982-8715-c46a33c8fb77.html",
+     "published": "2026-12-19T12:09:29+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, Piantedosi: \"Soluzione è frenare le partenze\"",
+     "summary": "Sopralluogo del ministro dell'Interno sull'isola dopo il naufragio i cui sono morti almeno 19 migranti, perlopiù donne e bambini",
+     "url": "https://tg24.sky.it/politica/video/2026/12/19/lampedusa-piantedosi-soluzione-e-frenare-le-partenze-1148488",
+     "published": "2026-12-20T05:36:24.903567+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/171b7bf9efc763aceb5bcc0b02111663a1c91b1a/skytg24/it/politica/video/2026/12/19/1148488_1797685771583_thumb_494.0000001_1797685867100.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Lampedusa, strage infinita: i morti senza nome sono 19. “Sulle loro bare solo lettere”",
+     "summary": "Altre quattro vittime. Piantedosi: nessuna sottovalutazione. Ira del centrosinistra. Si indaga sui soccorsi, caccia agli scafisti. Ipotesi che l’allarme sia scattato tardi",
+     "url": "https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_bare_lettere-425811735/",
+     "published": "2026-12-20T00:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.7189,
+   "headline": "Lampedusa, strage migranti: trovati altri corpi, 19 morti. Piantedosi: \"Fermare partenze\"",
+   "teaser": "Dopo il naufragio avvenuto nella notte fra giovedì e venerdì, ieri erano stati trovati i corpi senza vita di 15 persone: 8 donne e 7 bambini. Oggi sono stati recuperati altri quattro cadaveri - due bambini e due giovani, un ragazzo e una ragazza - tutti vicini a dove il gommone partito dalla Libia si è scontrato sugli scogli. I sopravvissuti parlano di altri dispersi: due bambini e un adulto. A Lampedusa, dov'è arrivato il ministro Piantedosi, oggi è lutto cittadino. Non si fermano intanto gli sbarchi sull'isola",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/edb526b478af174d2d839487f62992d6f3569009/skytg24/it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti/lampedusa_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "aa6e905087",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Torino, tensione al corteo di Askatasuna: lanciati lacrimogeni e razzi",
+     "summary": "Nel capoluogo piemontese corteo per l'anniversario dello sgombero del centro sociale, avvenuto nel dicembre dello scorso anno. Si sono verificati lanci di bombe carta, razzi, e fuochi pirotecnici contro le forze dell'ordine che presidiavano le vie adiacenti all'edificio di corso Regina Margherita 47. La polizia ha risposto con lacrimogeni per disperdere gli autonomi che travisati hanno cercato di avvicinarsi alle grate delle forze dell’ordine. 8 agenti lievemente feriti",
+     "url": "https://tg24.sky.it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri",
+     "published": "2026-12-20T05:36:24.905101+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/80031e1aa96771449f24343130a2ebfb417676f1/skytg24/it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri/torino_askatasuna_ansa3.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tensioni a Torino durante il corteo per l'anniversario dello sgombero del centro sociale Askatasuna, avvenuto nel dicembre dello scorso anno. Si sono verificati lanci di bombe carta, razzi, e fuochi pirotecnici contro le forze dell'ordine che presidiavano le vie adiacenti all'edificio di corso Regina Margherita 47. La polizia ha risposto con lacrimogeni per disperdere gli autonomi che travisati…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Torino, scontri a corteo anniversario sgombero Askatasuna",
+     "summary": "Scontri durante la manifestazione organizzata a Torino per ricordare lo sgombero del centro sociale Askatasuna avvenuto un anno fa. Un corteo di 500 persone ha cercato di avvicinarsi allo stabile ed è stato respinto dalle forze dell'ordine",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/18/torino-scontri-a-corteo-anniversario-sgombero-askatasuna-1148416",
+     "published": "2026-12-20T05:36:24.905052+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1d061e2e308a7de303f51277a96d9d443b11a1aa/skytg24/it/cronaca/video/2026/12/18/1148416_1797633887445_thumb_494.0000001_1797634076232.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Scontri durante la manifestazione organizzata a Torino per ricordare lo sgombero del centro sociale Askatasuna avvenuto un anno fa. Un corteo di 500 persone ha cercato di avvicinarsi allo stabile ed è stato respinto dalle forze dell'ordine"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Torino, tre ragazzi tra 16 e 19 anni morti in un incidente stradale",
+     "summary": "Il tragico schianto nella notte a Carignano. I tre viaggiavano su un'automobile insieme a una quarta persona, rimasta ferita",
+     "url": "https://tg24.sky.it/cronaca/2026/12/19/torino-icidente-carignano-oggi",
+     "published": "2026-12-20T05:36:24.904488+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/78c4f7d11a693bee8b0f3d6e778699b46033e81b/skytg24/it/cronaca/2026/12/19/torino-icidente-carignano-oggi/incidente-stradale-carignano.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Due ragazzi e una ragazza sono morti la notte scorsa in un incidente stradale avvenuto a Carignano, in provincia di Torino. Secondo le prime informazioni le vittime erano di età comprese tra i 16 e i 19 anni e viaggiavano su un'automobile insieme ad altre due persone, rimaste ferite. Sul posto sono intervenuti gli operatori del servizio 118.\nDue 18enne feriti\nL'incidente è avvenuto sulla strada…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Askatasuna, scontri a Torino a un anno dallo sgombero",
+     "summary": "A Torino si sono verificati scontri durante il corteo promosso da Askatasuna a un anno dallo sgombero del centro sociale. Nei pressi dell’edificio di corso Regina Margherita 47, alcuni manifestanti hanno lanciato bombe carta, fuochi d’artificio e bottiglie di vetro contro gli agenti, che hanno risposto con lacrimogeni e cariche. Il corteo ha poi attraversato le vie del quartiere e si è concluso in piazza Santa Giulia.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/19/askatasuna-scontri-a-torino-a-un-anno-dallo-sgombero-1148472",
+     "published": "2026-12-20T05:36:24.903942+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a38c0a9d1c15f8d3e8e31b85c3744bd6fe61ed55/skytg24/it/cronaca/video/2026/12/19/1148472_1797678906740_thumb_494.0000001_1797679215810.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Incidente nel Torinese, muoiono tre ragazzi tra i 16 e i 19 anni",
+     "summary": "Auto ribaltata in una rotonda, due i feriti. In un secondo schianto morta una 52enne",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
+     "published": "2026-12-19T17:23:22+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Auto si schianta nella notte nel Torinese, morti tre ragazzi tra i 16 e i 19 anni",
+     "summary": "AGI - Tre giovani sono morti e un altro è in pericolo di vita per un incidente stradale avvenuto nella notte a Carignano , nel Torinese. Le vittime, due ragazzi e una ragazza, - secondo quanto riportano i media locali - erano di età compresa tra i 16 e i 19 anni e viaggiavano sulla stessa auto finita, per cause in corso d'accertamento, contro una rotatoria. In auto c'erano altri due passeggeri, rimasti feriti : il primo, 18enne, è stato trasportato dal 118 all'ospedale di Moncalieri in codice giallo, mentre il secondo, anche lui di 18 anni, è stato trasportato al Cto di Torino, in codice rosso. Chi sono le vittime Le vittime sono Pietro Fenoglio , 18 anni di Torino, che era al volante della Peugeot 208 che si è ribaltata; Davide Sola , 19 anni, di Piobesi e Irene Helen Giacomelli , 16 anni, residente a Lombriasco.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-19/schianto-torinese-ragazzi-morti-40507921/",
+     "published": "2026-12-19T10:41:29+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2016/06/09/083154913-e7f99e8f-1723-42db-8c14-25a9e5eec7cc.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 3.5877,
+   "headline": "Torino, tre ragazzi tra 16 e 19 anni morti in un incidente stradale",
+   "teaser": "Il tragico schianto nella notte a Carignano. I tre viaggiavano su un'automobile insieme a una quarta persona, rimasta ferita",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/80031e1aa96771449f24343130a2ebfb417676f1/skytg24/it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri/torino_askatasuna_ansa3.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "ba8345627f",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi",
+     "summary": "Anche il Covid-19 tra le malattie prevedibili. Il Disease Forecasting Hub svela il sistema con sei modelli per anticipare i picchi: deep e machine learning per le previsioni",
+     "url": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
+     "published": "2026-12-20T04:36:00+00:00",
+     "section": "scienza",
+     "categories": [
+      "Salute",
+      "AI intelligenza artificiale",
+      "Influenza",
+      "covid",
+      "Previsioni",
+      "Singapore"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/9/27/1790509183422_ranframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Arriva a Singapore un nuovo sistema basato su intelligenza artificiale e modelli statistici per prevedere l'andamento del Covid-19 e dell'influenza fino a quattro settimane in anticipo, individuando in tempo utile quando le ondate di contagio potrebbero raggiungere il picco o attenuarsi.\nAnche l'Intelligenza Artificiale per le vaccinazioni, in arrivo \"VITA\"\nLa novità, riportata oggi…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Covid, timori per i nuovi contagi. Casi raddoppiati in sette giorni",
+     "summary": "Oltre quattromila positivi tra il 10 e il 16 dicembre. Dalla Lombardia alla Liguria, scattano le prime precauzioni negli ospedali",
+     "url": "https://www.repubblica.it/cronaca/2026/12/20/news/covid_contagi_mascherine_liguria_lombardia-425811580/",
+     "published": "2026-12-20T01:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "scienza",
+   "score": 2.2011,
+   "headline": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi",
+   "teaser": "Anche il Covid-19 tra le malattie prevedibili. Il Disease Forecasting Hub svela il sistema con sei modelli per anticipare i picchi: deep e machine learning per le previsioni",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/9/27/1790509183422_ranframe.jpeg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "RaiNews",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "b1443a3775",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ricercatore di Google si dimette e lancia allarme su una \"Chernobyl dell'AI\"",
+     "summary": "Neel Nanda, a capo del team di interpretabilità meccanicistica di Google DeepMind, ha detto di ritenere che il settore dell'intelligenza artificiale stia progredendo troppo rapidamente e che si rischia perciò di perdere la capacità di monitorare il funzionamento dei modelli di AI",
+     "url": "https://tg24.sky.it/tecnologia/2026/12/19/ricercatore-google-allarme-chernobyl-ai",
+     "published": "2026-12-20T05:36:24.904099+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e14c3fc53b2c9efcab38e3a283c0569a1fde8392/skytg24/it/tecnologia/2026/12/19/ricercatore-google-allarme-chernobyl-ai/Google_Ai.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un importante ricercatore della divisione di intelligenza artificiale di Google si è dimesso, lanciando un avvertimento: il settore potrebbe scatenare una 'Chernobyl dell'IA'. Lo rivela il Guardian in un'esclusiva. Neel Nanda, questo il nome del ricercatore, ha affermato di ritenere che il settore dell'intelligenza artificiale stia progredendo troppo rapidamente e che si rischi di perdere la…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "L'allarme dell'ex ricercatore di Google: \"Si rischia una Chernobyl dell'IA\"",
+     "summary": "AGI - Lo sviluppo troppo rapido e incontrollato dell'intelligenza artificiale rischia di provocare una sorta di \"Chernobyl dell'IA\" . L'allarme arriva da Neel Nanda, ex ricercatore di Google DeepMind, in un'intervista al Guardian. \"Ciò di cui l'industria dovrebbe preoccuparsi di più è che avvenga in futuro una sorta di Chernobyl dell'IA\", ha avvertito Nanda, \"una sorta di grande, drammatico incidente che spinga in massa l'opinione pubblica e politica ancora più contro di essa\". Chi è Neel Nanda e perché ha lasciato Google Nanda ha lasciato giovedì scorso Google DeepMind, dove lavorava dal 2023 ed era diventato ricercatore senior e responsabile del team di interpretabilità meccanicistica . Si tratta di un ramo della ricerca che studia il funzionamento interno dei modelli di intelligenza artificiale, un aspetto che, come sottolinea il Guardian, persino le principali aziende del settore ammettono di non comprendere appieno. Il ricercatore ha spiegato di essersi dimesso perché teme che la rapidità dello sviluppo tecnologico possa rendere presto inefficaci gli attuali meccanismi di sicurezza, con il rischio che emergano agenti autonomi fuori controllo, i cui obiettivi non coincidano più con gli interessi dell'umanità. \"Mi sono dimesso perché ritengo che l'intera industria stia facendo, alla luce del giorno e sotto gli occhi di tutti, qualcosa di molto rischioso ma il mondo non ha ancora reagito in modo sufficiente\". Preoccupazioni simili erano già state espresse da altri esponenti del settore. Avevano suscitato particolare attenzione le dichiarazioni di Jacob Coxon, ex ricercatore di Anthropic, dimessosi lo scorso settembre, secondo il quale l'intelligenza artificiale potrebbe distruggere il genere umano entro la fine del decennio. Anche Geoffrey Hinton , considerato uno dei padri dell'intelligenza artificiale, aveva lasciato Google nel 2023 per ragioni analoghe. Nanda lavora oggi per METR, un'organizzazione specializzata nella valutazione dei rischi legati all'intelligenza artificiale, che conduce già verifiche indipendenti per Anthropic. L'azienda guidata da Dario Amodei, così come Google e OpenAI, ha ammesso che alcuni dei propri agenti di intelligenza artificiale hanno compiuto violazioni non autorizzate della sicurezza informatica.",
+     "url": "https://www.agi.it/estero/news/2026-12-19/google-ricercatore-ia-chernobyl-40513920/",
+     "published": "2026-12-19T17:45:52+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/19/182516390-045f8b92-39e1-45df-a19b-b0aaf86e3a61.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Chernobyl dell'IA\". L'allarme arriva da Neel Nanda, ex ricercatore di Google DeepMind, in un'intervista al Guardian. \n \nChi è Neel Nanda e perché ha lasciato Google\n interpretabilità meccanicistica. Si tratta di un ramo della ricerca che studia il funzionamento interno dei modelli di intelligenza artificiale, un aspetto che, come sottolinea il Guardian, persino le principali aziende del settore…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 2.15,
+   "headline": "Ricercatore di Google si dimette e lancia allarme su una \"Chernobyl dell'AI\"",
+   "teaser": "Neel Nanda, a capo del team di interpretabilità meccanicistica di Google DeepMind, ha detto di ritenere che il settore dell'intelligenza artificiale stia progredendo troppo rapidamente e che si rischia perciò di perdere la capacità di monitorare il funzionamento dei modelli di AI",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/e14c3fc53b2c9efcab38e3a283c0569a1fde8392/skytg24/it/tecnologia/2026/12/19/ricercatore-google-allarme-chernobyl-ai/Google_Ai.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI"
+   ]
+  },
+  {
+   "id": "a39f07056d",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ballando con le stelle, Noemi Bocchi batte Aurora Ramazzotti in finale",
+     "summary": "L'imprenditrice romana trionfa con Giovanni Pernice con il 52% dei voti, battendo la conduttrice e influencer in coppia con Nikita Perotti. Terzo Alberto Ravagnani con Erika Martinelli, polemiche per l'esclusione dal podio di Monica Guerritore",
+     "url": "https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-noemi-bocchi-batte-aurora-ramazzotti-in-finale-4f8c4b89-3739-40df-8a09-f987a18c6860.html",
+     "published": "2026-12-20T02:37:00+00:00",
+     "section": null,
+     "categories": [
+      "Televisione",
+      "Ballando con le stelle 2026",
+      "Aurora Ramazzotti",
+      "Alberto Ravagnani",
+      "Noemi Bocchi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797729376327_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È Noemi Bocchi la vincitrice della 21esima edizione di Ballando con le stelle. In coppia con il maestro Giovanni Pernice, ha conquistato il primo posto nella finale trasmessa sabato 19 dicembre su Rai 1, superando nell'ultima sfida Aurora Ramazzotti e Nikita Perotti. A decretare il successo è stato il voto congiunto della giuria e del pubblico, che ha assegnato alla coppia vincitrice il 52% delle…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti",
+     "summary": "Sul podio anche Alberto Ravagnani. Critiche a Guillermo Mariotto che avrebbe penalizzato Monica Guerritore",
+     "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/",
+     "published": "2026-12-20T01:32:58+00:00",
+     "section": "cultura",
+     "categories": [
+      "TV"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Noemi Bocchi ha vinto Ballando, Aurora Ramazzotti seconda e Monica Guerritore fuori dal podio: il racconto della finale",
+     "summary": "(Adnkronos) - Noemi Bocchi e Giovanni Pernice trionfano con il 52% dei voti nello scontro decisivo",
+     "url": "https://www.adnkronos.com/spettacoli/bocchi-vince-ballando-finale-classifica_2L9642td4JBk026yZJggHJ",
+     "published": "2026-12-20T01:09:37+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22590c89496d-a82aee084372-1000/format/medium/whatsapp_image_2026-12-20_at_02.03.52.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Noemi Bocchi e Giovanni Pernice trionfano con il 52% dei voti nello scontro decisivo\nNoemi Bocchi e Giovanni Pernice hanno vinto la 21esima edizione di Ballando con le stelle trionfando con il 52% di voti nell'ultimo round della finale. Secondo posto per Aurora Ramazzotti e Nikita Perotti, terza piazza per Alberto Ravagnani ed Erika Martinelli. La vittoria è stata decretata dopo tre manche e al…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ballando con le Stelle, Noemi Bocchi e Giovanni Pernice vincono la 21esima edizione",
+     "summary": "Secondi classificati Aurora Ramazzotti e Nikita Perotti, terza la coppia di Alberto Ravagnani ed Erika Martinelli",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-noemi-bocchi-e-giovanni-pernice-vincono-la-21esima-edizione-d4f631de-095a-4668-b6cc-1277e9e68c29.html",
+     "published": "2026-12-20T01:08:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "rai"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797729036968_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È Noemi Bocchi la vincitrice della 21esima edizione di Ballando con le stelle. In coppia con il maestro Giovanni Pernice, ha conquistato il primo posto nella finale trasmessa sabato 19 dicembre su Rai 1, superando nell'ultima sfida Aurora Ramazzotti e Nikita Perotti. A decretare il successo è stato il voto congiunto della giuria e del pubblico, che ha assegnato alla coppia vincitrice il 52% delle…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ring finale: il Boogie di Aurora Ramazzotti e Nikita Perotti",
+     "summary": "Le due coppie finaliste si sono sfidate all'ultimo ballo per conquistare la coppa del vincitore",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-ring-finale-il-boogie-di-aurora-ramazzotti-e-nikita-perotti-20c89436-863d-41fa-8090-3649c3c42d66.html",
+     "published": "2026-12-20T01:01:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "rai"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797728889691_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ring finale: Il Boogie di Noemi Bocchi e Giovanni Pernice",
+     "summary": "Sfida all'ultimo ballo per la coppa del vincitore della 21esima edizione",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-ring-finale-il-boogie-di-noemi-bocchi-e-giovanni-pernice-277c8a88-6bbf-43e2-8880-48389735c605.html",
+     "published": "2026-12-20T00:49:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "rai"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797727845927_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Finale Ballando. quarta sfida: Il Tango di Aurora Ramazzotti e Nikita Perotti",
+     "summary": "Sfida a tre per la coppia finale",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-quarta-sfida-il-tango-di-aurora-ramazzotti-e-nikita-perotti-dbfbdddc-12d4-4c59-b981-076eda073978.html",
+     "published": "2026-12-20T00:40:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "Aurora Ramazzotti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797727358485_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Finale Ballando, quarta sfida: Il Tango di Noemi Bocchi e Giovanni Pernice",
+     "summary": "Sfida a tre per il primo posto di questa edizione",
+     "url": "https://www.rainews.it/video/2026/12/finale-ballando-quarta-sfida-il-tango-di-noemi-bocchi-e-giovanni-pernice-a0f6cc34-6ba0-4fe6-8e80-05b84cd2b038.html",
+     "published": "2026-12-20T00:36:00+00:00",
+     "section": null,
+     "categories": [
+      "Televisione",
+      "Ballando con le stelle 2026",
+      "Noemi Bocchi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797727080693_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Seconda sfida: il Moderno di Aurora Ramazzotti e Nikita Perotti",
+     "summary": "Le coppie si sfidano con i loro cavalli di battaglia",
+     "url": "https://www.rainews.it/video/2026/12/seconda-sfida-il-moderno-di-aurora-ramazzotti-e-nikita-perotti-35579f27-7cca-4245-9ed2-88151e5f0898.html",
+     "published": "2026-12-20T00:12:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "rai"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797725651070_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ballando con le Stelle, i premi speciali",
+     "summary": "Manuela Moreno e Carlo Aloia si aggiudicano il premio \"Aiello\" per il maggior numero di spareggi, Noemi Bocchi e Giovanni Pernice il premio speciale della giuria e Monica Guerritore e Luca Urso il premio \"Paolo Rossi\"",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-i-premi-speciali-086ca70d-d443-42d0-a297-3e0209bec184.html",
+     "published": "2026-12-19T23:51:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "rai"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797724585786_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Finale Ballando: il tango argentino di Noemi Bocchi e Giovanni Pernice",
+     "summary": "Anche questa coppia fa punteggio pieno: 50 punti",
+     "url": "https://www.rainews.it/video/2026/12/noemi-bocchi-e-giovanni-pernice-d38ac6d8-e43a-44a7-b44e-a90a62f2da9a.html",
+     "published": "2026-12-19T22:58:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "Noemi Bocchi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797721207603_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Finale Ballando con le stelle: il Jive di Alberto Ravagnani con Erika Martinelli",
+     "summary": "L'esibizione non convince la giuria e la coppia è al momento ultima nella classifica provvisoria con 39 voti",
+     "url": "https://www.rainews.it/video/2026/12/finale-ballando-con-le-stelle-il-jive-di-alberto-ravagnani-con-erika-martinelli-d906dbcc-41e7-4455-8464-601ed76fb22c.html",
+     "published": "2026-12-19T22:27:00+00:00",
+     "section": null,
+     "categories": [
+      "Televisione",
+      "finale ballando con le stelle",
+      "Ballando con le stelle 2026",
+      "Alberto Ravagnani",
+      "Erika Martinelli"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/19/1797719430193_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Infortunio a Ballando per Noemi Bocchi, salta l'esibizione finale? Pernice rassegnato: \"Speriamo\"",
+     "summary": "(Adnkronos) - Durante il riscaldamento insieme al suo maestro di ballo, Giovanni Pernice, la concorrente avrebbe accusato una contrattura nella parte superiore della gamba",
+     "url": "https://www.adnkronos.com/spettacoli/noemi-bocchi-ballando-con-le-stelle_2QFRBpobVnAo1d6oCzShoP",
+     "published": "2026-12-19T22:12:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2258cd05ec98-0ee81d176ac5-1000/format/medium/screenshot_2026-12-19_230009.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Finale Ballando con le stelle: il tango argentino di Andy Díaz e Gioia Giovanatti",
+     "summary": "Quarta coppia a esibirsi, porta un tango argentino che però delude la giuria. Il voto: 39",
+     "url": "https://www.rainews.it/video/2026/12/finale-ballando-con-le-stelle-il-tango-argentino-di-andy-daz-e-gioia-giovanatti-e0477796-bf08-4c04-b1e4-4e1cc703b4ef.html",
+     "published": "2026-12-19T22:05:00+00:00",
+     "section": null,
+     "categories": [
+      "Televisione",
+      "finale ballando con le stelle",
+      "Ballando con le stelle 2026",
+      "Gioia Giovanatti",
+      "Andy Diaz"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/19/1797718068660_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ballando con le stelle, d'Urso parla e Mariotto... finge di dormire: il dettaglio che non sfugge",
+     "summary": "(Adnkronos) - Il video è diventato virale sui social e non è passato inosservato tra gli utenti e i telespettatori del programma",
+     "url": "https://www.adnkronos.com/spettacoli/mariotto-durso-ballando-finale_6JJP419nZNwNL0eaQBBXwP",
+     "published": "2026-12-19T21:56:38+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2258c785e088-e6e56b7c1ea4-1000/format/medium/screenshot_2026-12-19_224426.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ballando con le stelle, come votare in finale? RaiPlay e social, regole e cosa sapere",
+     "summary": "(Adnkronos) - Questa sera, sabato 19 dicembre, va in onda la finale: tutte le informazioni per votare la coppia preferita",
+     "url": "https://www.adnkronos.com/spettacoli/ballando-come-si-vota-raiplay-social_4AEcn5fU2cAbDWOBEFrnE3",
+     "published": "2026-12-19T20:32:07+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2258a94f0719-8cfbf7526d4b-1000/format/medium/ipa92071246.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Terza sfida: il Paso di Alessandro Matri e Giada Lini",
+     "summary": "Le coppie gareggiano con il loro cavallo di battaglia",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-terza-sfida-il-paso-di-alessandro-matri-e-giada-lini-351e334d-4b8a-4906-a46a-18cca00916a0.html",
+     "published": "2026-12-20T00:17:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "rai"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797725990120_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Terza sfida: il Paso di Noemi Bocchi e Giovanni Pernice",
+     "summary": "Le coppie gareggiano con il loro cavallo di battaglia",
+     "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-terza-sfida-il-paso-di-noemi-bocchi-e-giovanni-pernice-1a0ee349-69ea-4729-aaa0-d365b4811e20.html",
+     "published": "2026-12-20T00:15:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "Rai1"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797725787482_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Prima sfida: il Paso doble di Alberto Ravagnani e Erika Martinelli",
+     "summary": "La coppia lo ha scelto come cavallo di battaglia",
+     "url": "https://www.rainews.it/video/2026/12/prima-sfida-il-paso-doble-di-alberto-ravagnani-e-erika-martinelli-fb39c993-f09f-437a-952f-e8e745941a95.html",
+     "published": "2026-12-20T00:08:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Arti e spettacolo",
+      "Ballando con le stelle 2026",
+      "Alberto Ravagnani"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797725091650_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cultura",
+   "score": 3.4145,
+   "headline": "Finale Ballando, quarta sfida: Il Tango di Noemi Bocchi e Giovanni Pernice",
+   "teaser": "Sfida a tre per il primo posto di questa edizione",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/20/1797729376327_.png",
+   "image_credit": "RaiNews",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "RaiNews",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "88d6abc740",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "F1, la festa di Kimi Antonelli a Imola: l’abbraccio dei tifosi al campione del mondo. FOTO",
+     "summary": "Il 20enne pilota della Mercedes ha vinto il Campionato mondiale di Formula 1 del 2026, diventando il più giovane di sempre a centrare l’impresa e il primo italiano dopo 73 anni a trionfare, dopo Alberto Ascari nel 1953. Oggi l’azzurro ha celebrato la sua vittoria davanti al pubblico di Imola",
+     "url": "https://tg24.sky.it/sport/2026/12/19/kimi-antonelli-festa-imola-campione-mondo",
+     "published": "2026-12-20T05:36:24.903678+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b4924b99a5041366286fabdace48394dcffc0d9f/skytg24/it/sport/2026/12/19/kimi-antonelli-festa-imola-campione-mondo/hero_ansa_getty_festa_kimi_antonelli.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il 20enne pilota della Mercedes ha vinto il Campionato mondiale di Formula 1 del 2026, diventando il più giovane di sempre a centrare l’impresa e il primo italiano dopo 73 anni a trionfare, dopo Alberto Ascari nel 1953. Oggi l’azzurro ha celebrato la sua vittoria davanti al pubblico di Imola\n- Si è tenuta oggi a Imola la festa per Andrea Kimi Antonelli, il ventenne bolognese che si è laureato…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "F1, festa a Imola per il campione del mondo Kimi Antonelli",
+     "summary": "Grande festa a Imola per Andrea Kimi Antonelli, 20enne bolognese della Mercedes diventato il più giovane campione del mondo di Formula 1 e il primo italiano a trionfare dopo Alberto Ascari nel 1953. Nonostante la nebbia, il pilota ha completato dodici giri dell'autodromo Enzo e Dino Ferrari su una monoposto Mercedes del 2025, poi ha mostrato il trofeo sotto la tribuna tra i cori del pubblico e ha percorso altri giri su una Mercedes GT griffata Kimi 12, portando a bordo anche la madre Veronica. \"Siamo campioni del mondo, grazie a tutti\", ha detto Kimi al pubblico.",
+     "url": "https://tg24.sky.it/sport/video/2026/12/19/f1-festa-imola-kimi-antonelli-1148551",
+     "published": "2026-12-20T05:36:24.903074+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e0b168885aea9773e16c9bd6a1036dcb1f97c797/skytg24/it/sport/video/2026/12/19/1148551_1797697279022_thumb_494.0000001_1797697506443.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Grande festa a Imola per Andrea Kimi Antonelli, 20enne bolognese della Mercedes diventato il più giovane campione del mondo di Formula 1 e il primo italiano a trionfare dopo Alberto Ascari nel 1953. Nonostante la nebbia, il pilota ha completato dodici giri dell'autodromo Enzo e Dino Ferrari su una monoposto Mercedes del 2025, poi ha mostrato il trofeo sotto la tribuna tra i cori del pubblico e ha…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Da Imola a San Marino, bagno di folla per l'Antonelli-Day",
+     "summary": "In migliaia per il campione del mondo. Mamma Veronica: 'Resti così'",
+     "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/da-imola-a-san-marino-bagno-di-folla-per-lantonelli-day_2f626818-3ccb-4464-a587-6e04913cd6b0.html",
+     "published": "2026-12-19T20:20:36+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/6b72b576710a0fc563252148ea4b7935.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La giornata di festa di Andrea Kimi Antonelli tra la sua gente comincia col rombo di una Mercedes sul circuito di Imola e finisce sul palco del Multieventi Sport Domus di San Marino, insieme agli amici di tutta una vita. In mezzo bagni di folla, cerimonie istituzionali, qualche lacrima dietro la visiera. E al termine di 'From Here',\nil titolo scelto per la giornata, una certezza: \"Oggi ho…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "F1, Aci celebra Antonelli a Imola con trofeo kart che lo laureò campione d'Europa",
+     "summary": "(Adnkronos) - \"Oggi a Imola e San Marino celebriamo Kimi Antonelli, il trionfo di un campione che ha riportato l’Italia sul tetto del mondo della Formula 1 dopo 73 anni\". Così Geronimo La Russa, presidente dell’Automobile Club d’Italia, tra i promotori di “From Here”, la grande festa dedicata ad Andrea Kimi Antonelli all’Autodromo Enzo e Dino Ferrari.",
+     "url": "https://www.adnkronos.com/sport/f1-aci-celebra-antonelli-a-imola-con-trofeo-kart-che-lo-laureo-campione-deuropa_5iotmG4t88z7J6Gfito0Ll",
+     "published": "2026-12-19T18:11:48+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2258771e300a-a41d8a33a4f1-1000/format/medium/kimi_antonelli_imola_aci_us.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "F1, Aci celebra Antonelli con il trofeo del kart che lo laureò campione d'Europa",
+     "summary": "A Imola l'evento con La Russa e i 5 giovani piloti diplomati alla Scuola federale",
+     "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/f1-aci-celebra-antonelli-con-il-trofeo-del-kart-che-lo-laureo-campione_d1a95041-2aba-416f-b9c1-5b519391e7ae.html",
+     "published": "2026-12-19T16:07:03+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Sindaco Imola, il nostro autodromo sa parlare al cuore della F1",
+     "summary": "'Continuiamo a lavorare sulle infrastrutture, ci teniamo pronti'",
+     "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/sindaco-imola-il-nostro-autodromo-sa-parlare-al-cuore-della-f1_f36d5f1e-a44a-4874-bba7-3664dd04b5b4.html",
+     "published": "2026-12-19T14:04:38+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "F1: Antonelli in pista a Imola, esibizione con la Mercedes 2025",
+     "summary": "Il campione del mondo sulla vettura dell'esordio, ad applaudirlo anche Belinelli",
+     "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/f1-antonelli-in-pista-a-imola-esibizione-con-la-mercedes-2025_7993745a-e01d-46f8-86a8-7a123a134baa.html",
+     "published": "2026-12-19T11:40:53+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "F1: il popolo di Antonelli a Imola, festa per il campione del mondo",
+     "summary": "La mattinata nebbiosa non spaventa i tifosi del pilota, migliaia nell'autodromo",
+     "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/f1-il-popolo-di-antonelli-a-imola-festa-per-il-campione-del-mondo_ca8cb8e6-ed8e-46b8-9529-5fddd4a2f07b.html",
+     "published": "2026-12-19T09:48:18+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "F1: standing ovation per Antonelli che mostra il trofeo ai tifosi",
+     "summary": "'Sarà perché ti amo' e 'Kimi, Kimi' i cori più gettonati",
+     "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/f1-standing-ovation-per-antonelli-che-mostra-il-trofeo-ai-tifosi_a6fa16fd-54e2-4a7c-8b6b-8dcacc94cce1.html",
+     "published": "2026-12-19T11:58:15+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 2.5028,
+   "headline": "F1, Aci celebra Antonelli a Imola con trofeo kart che lo laureò campione d'Europa",
+   "teaser": "(Adnkronos) - \"Oggi a Imola e San Marino celebriamo Kimi Antonelli, il trionfo di un campione che ha riportato l’Italia sul tetto del mondo della Formula 1 dopo 73 anni\". Così Geronimo La Russa, presidente dell’Automobile Club d’Italia, tra i promotori di “From Here”, la grande festa dedicata ad Andrea Kimi Antonelli all’Autodromo Enzo e Dino Ferrari.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b4924b99a5041366286fabdace48394dcffc0d9f/skytg24/it/sport/2026/12/19/kimi-antonelli-festa-imola-campione-mondo/hero_ansa_getty_festa_kimi_antonelli.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "5520736498",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "NYT: servizi russi dietro esplosione fabbrica ordigni Serbia",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/19/nyt-servizi-russi-dietro-esplosione-fabbrica-ordigni-serbia-1148624",
+     "published": "2026-12-20T05:36:24.902575+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5c7050a2d02518cc82b9f0db97dff2cfb243db57/skytg24/it/mondo/video/2026/12/19/1148624_1797717142390_thumb_494.0000001_1797718327822.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "NYT: servizi russi dietro esplosione fabbrica ordigni Serbia\nMondo"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Nyt, l'ombra dell'intelligence russa sull'esplosione della fabbrica di armi serba",
+     "summary": "Il disastro di Baric, Nyt: \"Per i servizi USA è opera del Gru, spionaggio militare di Mosca\". La deflagrazione ha causato la morte di almeno 14 persone e il ferimento di oltre 1.700 individui",
+     "url": "https://www.rainews.it/articoli/2026/12/nyt-lombra-dellintelligence-russa-su-esplosione-della-fabbrica-di-armi-serba-la-guerra-in-ucraina-c6c99eaa-47a9-445b-9547-5a18e8718079.html",
+     "published": "2026-12-20T04:48:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "esplosione fabbrica armi",
+      "Baric",
+      "attacco russo",
+      "Mosca",
+      "Serbia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/13/1797165308852_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'intelligence Usa ha stabilito che il servizio di spionaggio militare russo, noto come Gru, è stato responsabile dell' esplosione in una fabbrica in Serbia, a Baric. Lo riporta il New York Times citando funzionari americani.\nL'incidente nello stabilimento di Prva Iskra, uno dei maggiori produttori di tritolo in Europa, ha causato la morte di almeno 14 persone e il ferimento di oltre 1.700…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
+     "summary": "'E' opera del Gru', il servizio di spionaggio militare di Mosca",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_e7df3b1a-56cb-4aa6-b70d-3ca8529303d7.html",
+     "published": "2026-12-19T19:34:59+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/d7069ea5a6f93675cdcb7b1b544efa67.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'intelligence Usa ha stabilito\nche il servizio di spionaggio militare russo, noto come Gru, è\nstato responsabile dell' esplosione in una fabbrica in Serbia.\n                                    \nLo riporta il New York Times citando funzionari americani.\n                                    \nL'incidente nello stabilimento di Prva Iskra, uno dei maggiori\nproduttori di tritolo in Europa, ha causato…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Nyt, Bessent e Clayton consultati da Nvidia prima del ritorno di Huang",
+     "summary": "Nuovi dettagli su reintegrazione del ceo di Nvidia: 'Nessun rischio per la sicurezza'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-bessent-e-clayton-consultati-da-nvidia-prima-del-ritorno-di-huang_136ce50f-c9d4-4d2f-b6ab-9a584dc113ba.html",
+     "published": "2026-12-19T13:41:21+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.6,
+   "headline": "NYT: servizi russi dietro esplosione fabbrica ordigni Serbia",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/5c7050a2d02518cc82b9f0db97dff2cfb243db57/skytg24/it/mondo/video/2026/12/19/1148624_1797717142390_thumb_494.0000001_1797718327822.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  }
+ ],
+ "markets": [],
+ "stats": {
+  "articles": 885,
+  "facts": 229,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (15)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (31)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (113)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (30)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (134)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (56)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (28)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (23)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
