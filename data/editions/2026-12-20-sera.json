@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-20",
  "generated_at": "2026-12-20T17:36:10.164255+00:00",
  "local_time": "18:36",
@@ -31,8 +31,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fece40cc4698e78172c3fa72259d9e0671c12a40/skytg24/it/mondo/2026/12/20/papa-leone-xiv-angelus/Screenshot_2026-12-20_122311.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pace e armonia sono gli auguri di Papa Leone XIV nella quarta domenica di Avvento. Affacciato su piazza San Pietro per l’Angelus, il Pontefice ha invitato i fedeli, di fronte “a ogni dubbio e perplessità”, ad ascoltare “la voce dell’Angelo: viene il Messia, il Figlio dell’Altissimo, Colui che regnerà per sempre”. “Nella manifestazione del mistero nascosto - ha proseguito il Papa - ci è data la…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -45,8 +44,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/37d9e21daabf7bc518cad3eafb1c2b3cd6d15221/skytg24/it/mondo/video/2026/12/20/1148685_1797765363551_thumb_494.0000001_1797765602794.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "“Le parole del Vangelo sono oggi rivolte a tutti noi: non temete, viene il Signore!”, ha detto il Pontefice ai fedeli radunati in San Pietro per l’Angelus della quarta domenica di Avvento. Leone, nel pomeriggio, sarà in visita pastorale nella parrocchia di San Roberto Bellarmino nel quartiere romano dei Parioli. L’inviato speciale del presidente russo Vladimir Putin, Kirill Dmitriev, è stato in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -59,8 +57,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3b001bfc09b32d24961e820b7dbb0fb9a9999640/skytg24/it/cronaca/video/2026/12/20/1148689_1797766386220_thumb_494.0000001_1797766749868.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Angelus di Papa Leone XIV: \"Addolorato per i morti nel naufragio a Lampedusa\"\nCronaca"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -336,12 +333,12 @@
    ],
    "section": "cronaca",
    "score": 7.9588,
-   "headline": "Roma, Mattarella a sorpresa alla messa di Papa Leone a San Bellarmino. Il Pontefice: \"Il benessere non è privilegio da difendere\"",
-   "teaser": "(Adnkronos) - Il Capo dello Stato è stato accompagnato dalla figlia Laura nella parrocchia nel cuore del quartiere Parioli",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Papa Leone XIV: la tregua di Natale apra alla pace",
+   "teaser": "All'Angelus il Pontefice prega per le vittime di Lampedusa e auspica un cessate il fuoco. Nel pomeriggio visita una parrocchia ai Parioli, dove arriva a sorpresa Mattarella.",
+   "body": "Nell'Angelus della quarta domenica di Avvento, in piazza San Pietro, Papa Leone XIV ha centrato il suo messaggio su pace e speranza. Ai fedeli ha detto che Dio «non si rassegna al male» e li ha invitati a non avere paura, anche davanti a dubbi e incertezze.\n\nIl Pontefice ha toccato anche due temi di attualità. Ha espresso dolore per i morti del naufragio di Lampedusa e ha auspicato che la tregua di Natale possa aprire la strada a un cessate il fuoco e a una pace giusta.\n\nNel pomeriggio Leone XIV si è spostato nel quartiere romano dei Parioli per una visita pastorale alla parrocchia di San Roberto Bellarmino, dove ha incontrato anche i bambini del catechismo. Alla messa si è presentato il presidente della Repubblica Sergio Mattarella, la cui presenza non era prevista: i fedeli lo hanno accolto con un lungo applauso.\n\nLe fonti segnalano inoltre che Kirill Dmitriev, inviato speciale del presidente russo Vladimir Putin, è stato in visita in Vaticano. Nei testi disponibili non ci sono dettagli sui contenuti dei colloqui.",
+   "why_it_matters": "L'appello sulla tregua e la visita dell'inviato di Putin tengono la Santa Sede dentro il dibattito diplomatico sulla guerra.",
+   "talking_point": "Quanto può incidere oggi un attore senza potere economico o militare, come il Vaticano, nell'aprire un negoziato che altri non riescono a sbloccare?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ac4de161e29a0b3bd3c7c25dff9fd93a7d9dc7bf/skytg24/it/mondo/2026/12/20/russia-kirill-dmitriev-vaticano/dmitriev_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -369,8 +366,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5b3f7eef2138f396c1c45f698c04f8e1505a8e88/skytg24/it/cronaca/video/2026/12/19/1148589_1797706535981_thumb_494.0000001_1797710629885.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si aggrava il bilancio dei morti del naufragio di Lampedusa, che sale a 19: gli ultimi corpi recuperati sono quelli di due giovani e di due bambini, ma si cercano ancora altri migranti dispersi. Sull'isola è stato in visita il ministro Piantedosi, mentre proseguono gli sbarchi."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -383,8 +379,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3d4696778222b861cbe649313911e62721798b7d/skytg24/it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news/piantedosi_lampedusa_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Almeno 19 morti, tra cui nove bambini e nove donne, e un numero imprecisato di dispersi. Si aggrava il bilancio del naufragio di Cala Maluk, avvenuto nella notte fra giovedì e venerdì vicino alle coste di Lampedusa. Le vittime dell’ennesima strage di migranti nel Mediterraneo erano su un gommone di 8 metri partito da Zuwara, Libia, che ha urtato gli scogli mentre si avvicinava alla costa ed è…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -397,8 +392,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2abb3c5cd6aac98e18b516bb3182176e890d6808/skytg24/it/cronaca/2026/12/20/strage-migranti-lampedusa-superstiti-testimonianze/migranti_lampedusa_anasa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Proseguono le indagini sul naufragio di Cala Maluk che, avvenuto nella notte fra giovedì e venerdì sulle coste di Lampedusa, ha causato la morte di 19 migranti, tra cui bambini. Il procuratore di Agrigento, Giovanni Di Leo, raccoglierà personalmente le testimonianze dei 32 superstiti. Nel frattempo, continuano gli sbarchi sull'isola. Una delle donne sbarcate a seguito di un'evacuazione medica…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -554,12 +548,12 @@
    ],
    "section": "cronaca",
    "score": 5.8551,
-   "headline": "Naufragio a Lampedusa: i superstiti si trovano ancora in hotspot, sospese le ricerche dei dispersi",
-   "teaser": "Nuovo sbarco, soccorsi quarantotto migranti, fra cui 7 donne e 4 minori salpati da Zuwara in Libia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Naufragio di Lampedusa, i morti salgono a 19",
+   "teaser": "Recuperati altri quattro corpi, due di bambini. Ricerche dei dispersi sospese per maltempo, mentre la Procura di Agrigento si prepara ad ascoltare i 32 superstiti.",
+   "body": "È salito ad almeno 19 morti il bilancio del naufragio di Cala Maluk, a Lampedusa, avvenuto nella notte fra giovedì e venerdì. Tra le vittime ci sono nove bambini e nove donne. Ai 15 corpi trovati inizialmente se ne sono aggiunti altri quattro: due bambini, un ragazzo e una ragazza.\n\nIl gommone, lungo 8 metri, era partito da Zuwara, in Libia, e ha urtato gli scogli mentre si avvicinava alla costa. I sopravvissuti parlano di altri tre dispersi, due bambini e un adulto, ma i vigili del fuoco hanno sospeso le ricerche per il maltempo.\n\nIl procuratore di Agrigento, Giovanni Di Leo, raccoglierà di persona le testimonianze dei 32 superstiti. Sull'isola, dove è stato proclamato il lutto cittadino, è stato in visita il ministro Piantedosi, che ha indicato la necessità di fermare le partenze.\n\nSul piano politico le posizioni restano distanti: il governo rivendica la propria linea, mentre opposizioni e Chiesa italiana parlano di una strage annunciata.\n\nGli sbarchi intanto continuano. Una donna evacuata per ragioni mediche dalla nave ong Ocean Viking è morta all'ospedale Civico di Palermo.",
+   "why_it_matters": "La strage riapre lo scontro sulla gestione delle partenze e dei soccorsi e mette sotto pressione istituzioni e strutture dell'isola.",
+   "talking_point": "Quando un rischio è noto e si ripete, come si distingue l'emergenza dal problema strutturale, e chi deve risponderne?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5b3f7eef2138f396c1c45f698c04f8e1505a8e88/skytg24/it/cronaca/video/2026/12/19/1148589_1797706535981_thumb_494.0000001_1797710629885.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -585,8 +579,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4b27630ea44bc7612206bf3bd00816cbfe069117/skytg24/it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze/Frosinone.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tragedia questa notte a Vallerotonda, comune di circa 1.400 abitanti, vicno a Cassino, nel sud della provincia di Frosinone, sui monti delle Mainarde al confine tra Lazio e Molise. Due amiche di 24 e 25 anni sono morte all'interno dell'auto con la quale erano appena rientrate in paese e che avevano parcheggiato da qualche istante: il muro di contenimento adiacente al parcheggio è crollato e le ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -599,8 +592,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6fc4e998aa8da7a9eebfc1661c840921210d5d34/skytg24/it/cronaca/video/2026/12/20/1148669_1797756842062_thumb_494.0000001_1797757077512.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tragedia durante la notte a Vallerotonda, in provincia di Frosinone dove un muro di contenimento è crollato e ha travolto un'auto nella quale si trovavano due giovani di 24 e 25 anni. Ascoltiamo l'intervento di Gianni Di Meo, il sindaco di Vallerotonda interventuto al nostro telegiornale"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -613,8 +605,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7c427b4cbef55769d6c5c50613490c6cac3b1bd6/skytg24/it/cronaca/video/2026/12/20/1148672_1797758361502_thumb_494.0000001_1797759041319.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le due amiche di 24 e 25 anni sono morte all'interno dell'auto parcheggiata vicino al muro di contenimento adiacente al parcheggio che è crollato schiacciandole. L’area è stata posta sotto sequestro dalla procura di Cassino che ha avviato gli accertamenti, coordinati dal procuratore capo Carlo Fucci, con le indagini affidate ai carabinieri, allo scopo di ricostruire la dinamica della tragedia al…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -752,12 +743,12 @@
    ],
    "section": "cronaca",
    "score": 5.8377,
-   "headline": "Cassino, crolla muro di contenimento: morte due ragazze nell'auto parcheggiata",
-   "teaser": "La tragedia è avvenuta a Vallerotonda, nel cassinate, la provincia è quella di Frosinone. Le due amiche di 24 e 25 anni hanno perso la vita all'interno dell'auto parcheggiata vicino al muro di contenimento adiacente al parcheggio, che è crollato schiacciandole. L’area è stata posta sotto sequestro dalla procura di Cassino che ha avviato gli accertamenti, con le indagini affidate ai carabinieri allo scopo di ricostruire la dinamica della tragedia e individuare eventuali responsabilità",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Vallerotonda, crolla un muro: morte due ragazze in auto",
+   "teaser": "Le vittime, due amiche di 24 e 25 anni, avevano appena parcheggiato. La Procura di Cassino ha sequestrato l'area e indaga su eventuali responsabilità.",
+   "body": "Due amiche di 24 e 25 anni sono morte nella notte a Vallerotonda, in provincia di Frosinone, travolte dal crollo di un muro di contenimento. Erano appena rientrate in paese e si trovavano ancora dentro l'auto, parcheggiata da pochi istanti, quando la struttura accanto al parcheggio ha ceduto schiacciando il veicolo.\n\nVallerotonda è un comune di circa 1.400 abitanti vicino a Cassino, sui monti delle Mainarde, al confine tra Lazio e Molise. Il sindaco Giovanni Di Meo ha proclamato il lutto cittadino, definendo l'accaduto «una tragedia indescrivibile» e ricordando che in paese tutti conoscevano le due giovani.\n\nLa Procura di Cassino ha messo sotto sequestro l'area e ha avviato gli accertamenti, coordinati dal procuratore capo Carlo Fucci. Le indagini sono affidate ai carabinieri e devono ricostruire la dinamica del crollo e stabilire se ci siano responsabilità.\n\nLe cause del cedimento non sono indicate nelle fonti disponibili.",
+   "why_it_matters": "Il crollo richiama l'attenzione sulla sicurezza e sui controlli delle opere di contenimento vicine a spazi usati ogni giorno.",
+   "talking_point": "Nella vostra organizzazione chi verifica lo stato di strutture e infrastrutture che nessuno guarda finché non cedono?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4b27630ea44bc7612206bf3bd00816cbfe069117/skytg24/it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze/Frosinone.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -783,8 +774,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c039ebc0cf1b3ebb49262cee0915090cf2a7ced3/skytg24/it/mondo/video/2026/12/20/1148683_1797764905464_thumb_494.0000001_1797765064836.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ancora una notte di attacchi in Ucraina. Tre morti a Zaporizhzhia, almeno dodici feriti a Kharkiv, cinque sono bambini. Due le vittime, secondo le autorità russe, nella regione di Belgorod. E la tensione supera i confini: la Romania accusa Mosca per le navi colpite nel Mar Nero, il New York Times vede la mano dei servizi russi dietro l'esplosione nella fabbrica di armi in Serbia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -797,8 +787,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/faa75e3af777eddf6da2e8d1a62400b5ff498908/skytg24/it/mondo/video/2026/12/20/1148761_1797783454558_thumb_494.0000001_1797783962869.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Crimea isolata e al buio. Kiev colpisce ancora il ponte di Kerch e annuncia: trasporti bloccati. In Ucraina, nelle ultime ventiquattro ore, i raid russi hanno fatto quattro morti e sessantacinque feriti, secondo il presidente Zelensky. E Mosca respinge le accuse sull'esplosione nella fabbrica di armi in Serbia."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -811,8 +800,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2a0181fc0502b80b12b4ce86dd44f890f482d74e/skytg24/it/mondo/2026/12/20/guerra-ucraina-russia-ultime-notizie-diretta/ponte_crimea.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nIl ponte di Kerch, che collega la Crimea alla Russia metropolitana, è stato di nuovo colpito da un attacco Ucraino: lo rivelano le autorità russe.\nSecondo il presidente della Romania Dan, ad attaccare le navi mercantili romene nel Mar Nero sono stati droni russi lanciati dalla penisola di Crimea. \"Siamo in costante contatto con la Nato sia a livello politico che militare\", ha detto. A…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -881,12 +869,12 @@
    ],
    "section": "esteri",
    "score": 4.7211,
-   "headline": "Guerra Ucraina, droni russi su navi Romania. Colpito ancora il ponte di Crimea LIVE",
-   "teaser": "Secondo il presidente rumeno Dan, ad attaccare le navi mercantili romene nel Mar Nero sono stati droni russi lanciati dalla penisola di Crimea. \"Siamo in costante contatto con la Nato sia a livello politico che militare\", ha detto. Un F-16 romeno ha abbattuto un altro drone sempre nel Mar Nero. Il ponte di Kerch, che collega la Crimea alla Russia metropolitana, è stato di nuovo colpito da un attacco ucraino. New York Times: secondo l'intelligence Usa ci sarebbe la Russia dietro l'esplosione in Serbia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Kiev colpisce ancora il ponte di Kerch, raid russi su Zaporizhzhia",
+   "teaser": "Crimea con trasporti bloccati e interruzioni di corrente. Zelensky parla di quattro morti e 65 feriti in un giorno. La Romania accusa Mosca per le navi colpite nel Mar Nero.",
+   "body": "Si intensificano gli attacchi tra Russia e Ucraina a pochi giorni dall'inizio dell'annunciata tregua di Natale. Kiev ha colpito di nuovo il ponte di Kerch, che collega la Crimea alla Russia. Secondo Sergei Aksyonov, leader filorusso della penisola, sono stati impiegati oltre 200 tra droni e missili. Il traffico ferroviario è stato sospeso e in diverse zone della Crimea occupata manca la corrente. Media di Kiev riferiscono anche di un possibile attacco a un impianto petrolifero.\n\nLa Russia ha lanciato oltre 300 droni sull'Ucraina. I primi bilanci parlano di tre morti a Zaporizhzhia e di almeno dodici feriti a Kharkiv, cinque dei quali bambini. Il presidente Zelensky indica quattro morti e 65 feriti nelle ultime ventiquattro ore. Le autorità russe riportano due vittime nella regione di Belgorod.\n\nLa tensione supera i confini. Il presidente rumeno Dan sostiene che a colpire navi mercantili romene nel Mar Nero siano stati droni russi partiti dalla Crimea e dice di essere in contatto costante con la Nato. Un F-16 romeno ha abbattuto un altro drone.\n\nSecondo il New York Times, l'intelligence americana vede inoltre la Russia dietro l'esplosione in una fabbrica di armi in Serbia. Mosca respinge le accuse.",
+   "why_it_matters": "Gli attacchi a navi mercantili di un Paese Nato aumentano i rischi per i traffici nel Mar Nero e per la sicurezza europea.",
+   "talking_point": "Se il Mar Nero diventa più rischioso per le navi mercantili, quali forniture, rotte e coperture assicurative andrebbero riviste per prime?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c039ebc0cf1b3ebb49262cee0915090cf2a7ced3/skytg24/it/mondo/video/2026/12/20/1148683_1797764905464_thumb_494.0000001_1797765064836.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -911,8 +899,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5ffb28898b5e8207ee00e5b58eec3cb541c9470a/skytg24/it/mondo/2026/12/20/iran-tifosa-volto-scoperto/B9FDDAD90068A4EA6BB30376DF3B39D2.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una tredicenne iraniana ha sfidato il regime di Teheran entrando a volto scoperto in campo durante una partita di calcio per abbracciare un giocatore dell'Esteghlal. La giovane, Arefeh Azimi, ha fatto irruzione sul terreno di gioco allo stadio Shahr-e Qods durante il secondo tempo della partita tra Esteghlal e Fajr Sepasi. E ha abbracciato il suo idolo, il giocatore albanese del team iraniano…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -932,8 +919,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/20/1797783914449_n.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una ragazzina iraniana di 13 anni ha sfidato il regime, entrando in campo a volto scoperto durante una partita di calcio per abbracciare il suo idolo e suscitando grande ammirazione in un paese in cui, per decenni, alle donne è stato vietato assistere agli incontri di calcio maschile.\nÈ successo venerdì scorso. Arefeh Azimi, tifosa dell'Esteghlal, squadra di Teheran attualmente seconda in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -969,12 +955,12 @@
    ],
    "section": "esteri",
    "score": 4.5,
-   "headline": "Iran, tifosa di calcio 13enne invade campo a volto scoperto: folla chiede liberazione",
-   "teaser": "La giovane tifosa dell'Esteghlal ha fatto irruzione sul terreno di gioco allo stadio Shahr-e Qods per abbracciare il suo idolo, il giocatore albanese del team iraniano Jasir Asani. Portata via dagli agenti, dagli spalti è stato chiesto di \"lasciarla andare\". Secondo quanto hanno riferito i media iraniani, non è stata arrestata e alcuni video circolati dopo la partita la mostrerebbero in libertà",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Iran, tredicenne a volto scoperto invade il campo: folla la difende",
+   "teaser": "La giovane tifosa dell'Esteghlal ha abbracciato il suo idolo Jasir Asani. Il pubblico ha chiesto di lasciarla andare. Per i media iraniani non è stata arrestata.",
+   "body": "Una tifosa iraniana di 13 anni è entrata in campo a volto scoperto durante la partita tra Esteghlal e Fajr Sepasi, allo stadio Shahr-e Qods, per abbracciare il suo giocatore preferito, l'ala albanese Jasir Asani. È accaduto venerdì, nel secondo tempo.\n\nLa ragazza ha intimato agli agenti di sicurezza di non toccarla. Secondo RaiNews, Asani e i compagni di squadra l'hanno protetta, impedendone l'arresto. Sky TG24 riferisce che è stata portata via dagli agenti, mentre dagli spalti il pubblico chiedeva di lasciarla andare.\n\nSempre secondo i media iraniani, non è stata arrestata, e alcuni video circolati dopo la partita la mostrerebbero in libertà. Sui social la giovane ha scritto che certi momenti restano nel cuore per sempre.\n\nIl gesto ha suscitato ammirazione in un Paese dove per decenni alle donne è stato vietato assistere alle partite di calcio maschile. Le testate italiane lo leggono come una sfida alle regole del regime.",
+   "why_it_matters": "L'episodio mostra quanto lo sport resti, in Iran, un luogo visibile di confronto sui diritti delle donne.",
+   "talking_point": "Perché un gesto individuale e spontaneo a volte sposta l'attenzione più di una campagna organizzata?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5ffb28898b5e8207ee00e5b58eec3cb541c9470a/skytg24/it/mondo/2026/12/20/iran-tifosa-volto-scoperto/B9FDDAD90068A4EA6BB30376DF3B39D2.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1017,5 +1003,6 @@
   "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (11)"
- }
+ },
+ "written_at": "2026-12-20T17:37:24.651631+00:00"
 }
