@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Domenica 20 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Domenica 20 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="e5b47c3403">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/99b7013df8e4cefe2dc7b7bb6666d06646faf0bf/skytg24/it/economia/video/2026/12/19/1148568_1797701573127_thumb_494.0000001_1797705056948.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra, nuova tregua fiscale e polemica sui fondi del Ponte</h3>
+            <p class="teaser">Il testo uscito dalla commissione Bilancio della Camera apre alla chiusura delle liti fiscali pendenti. Sul Ponte sullo Stretto il ministero parla di fondi spostati nel tempo, non di costi maggiori.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Tra le novità entrate nella manovra 2027 c&#39;è una nuova tregua fiscale, pensata per chiudere le liti ancora aperte tra contribuenti ed Erario. Il testo definisce anche il meccanismo del silenzio-assenso per il condono edilizio, l&#39;anticipo pensionistico e uno sconto fiscale per i giovani neoassunti. Secondo la Repubblica ci sono modifiche anche sulla rivalutazione delle pensioni, mentre il fondo per i nuovi nati si allarga ai bambini adottati e in affido.</p><p>Il punto più discusso riguarda il Ponte sullo Stretto. Angelo Bonelli sostiene che la manovra assegni all&#39;opera 635 milioni in più tra il 2033 e il 2035. Fonti del ministero delle Infrastrutture rispondono che si tratta soltanto di un riallineamento temporale di somme già iscritte a bilancio, senza aumenti di costo.</p><p>Sulla stessa linea l&#39;amministratore delegato Ciucci: il costo resta di 13,5 miliardi e la copertura dell&#39;investimento è confermata per intero. Le risorse non spese nel 2026, spiega, sono state riprogrammate dal 2027 in poi perché l&#39;avvio dei lavori è slittato.</p><p>L&#39;opera attende ancora la nuova delibera del Cipess, che dovrà poi passare alla Corte dei conti. Restano aperte anche le polemiche sulle risorse destinate alla sanità.</p>
+      
+      <div class="box why"><b>Perché conta</b>La tregua fiscale interessa imprese e cittadini con contenziosi aperti, mentre la riprogrammazione dei fondi conferma lo slittamento dei cantieri del Ponte.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se i fondi del Ponte slittano dal 2026 agli anni successivi, quali effetti ci sono per le imprese che contavano sull&#39;avvio dei cantieri?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_54e84848-54db-4573-99a0-796f623f7f13.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/video/2026/12/19/manovra-nuova-tregua-fiscale-e-piu-fondi-per-ponte-stretto-1148568" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/economia/2026/12/20/news/maxicondono_tregua_fiscale_quota_64_fondo_nuovi_nati_manovra_2027-425811766/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ilsole24ore.com/art/manovra-ponte-stretto-fondi-rimodulati-ma-nessun-aumento-costi-AJluaSrC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_54e84848-54db-4573-99a0-796f623f7f13.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="c56a28682a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2d6cbc6d54b96853c1cc3af39535ab94fd84843c/skytg24/it/politica/video/2026/12/19/1148463_1797677536925_thumb_494.0000001_1797678019156.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Meloni difende la norma sul condono: «Nessuna sanatoria per nuovi abusi»</h3>
+            <p class="teaser">La presidente del Consiglio sostiene che la misura serva a chiudere pratiche ferme da decenni. Sulla manovra restano aperti lo scontro sul Ponte e il nodo dell&#39;idroelettrico.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Giorgia Meloni è intervenuta con un video su X per difendere la norma sul condono inserita nella manovra. La presidente del Consiglio esclude che si tratti di una sanatoria per nuovi abusi: l&#39;obiettivo, afferma, è dare una risposta a chi la aspetta da decenni.</p><p>Secondo Meloni ci sono oltre 4 milioni di pratiche ferme, alcune da quarant&#39;anni. Uno Stato serio, è il suo ragionamento, può accogliere o respingere una domanda, ma non lasciarla senza esito. Il governo, dice, sta mettendo «ordine dove altri hanno fatto finta di non vedere».</p><p>L&#39;intervento arriva dopo il via libera della commissione Bilancio della Camera, giunto all&#39;alba al termine di una seduta di 17 ore. Il condono per la Campania è rimasto fuori dalla legge di bilancio.</p><p>Il confronto politico prosegue anche su altri fronti. Alleanza Verdi e Sinistra e il ministero delle Infrastrutture si sono scontrati sui fondi per il Ponte sullo Stretto. Sull&#39;idroelettrico è arrivata una lettera dell&#39;Unione europea, e Salvini si è schierato con le Regioni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Lo sblocco di milioni di pratiche edilizie arretrate riguarda proprietari, Comuni, compravendite immobiliari e professionisti del settore.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto pesa l&#39;incertezza su pratiche ferme da decenni nel valore degli immobili, e gli uffici comunali sono in grado di rispettare le nuove scadenze?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/19/manovra-2027-meloni-non-ce-condono-per-nuovi-abusi-1148463" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/meloni-nessun-condono-nuovi-abusi-solo-ordine-dove-altri-finsero-non-vedere-AJ8X0NrC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="a0a5b5632e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/8421c1904b86b21efa47cf6145aed6534498294c/skytg24/it/mondo/video/2026/12/19/1148623_1797716484973_thumb_494.0000001_1797716924498.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Israele, scontri alla protesta contro Eisenkot: 45 arresti, 43 agenti feriti</h3>
+            <p class="teaser">Migliaia di sostenitori di Netanyahu in piazza a Tel Aviv contro il governo. Bloccati l&#39;autostrada Ayalon e i treni; l&#39;ex premier promette di continuare la lotta.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Migliaia di manifestanti di destra si sono radunati a Tel Aviv nella serata del 19 dicembre contro il governo guidato da Gadi Eisenkot. La protesta è degenerata in scontri: la polizia riferisce di almeno 45 arresti e 43 agenti feriti. Un bilancio precedente parlava di 25 arresti.</p><p>Dopo il raduno a Kaplan Street, la folla ha occupato l&#39;autostrada Ayalon, accendendo un falò e lanciando sassi, fuochi d&#39;artificio e sbarre di ferro. Gli agenti hanno risposto con granate assordanti e cannoni ad acqua. L&#39;arteria è stata riaperta dopo sei ore. Interrotta per un paio d&#39;ore anche la circolazione ferroviaria in una zona della città, mentre altri blocchi si sono registrati all&#39;ingresso di Gerusalemme. Aggredita una troupe di i24News.</p><p>Benjamin Netanyahu, oggi leader dell&#39;opposizione, è intervenuto in video accusando l&#39;esecutivo di dipendere da parlamentari arabi che definisce sostenitori del terrorismo e di non avere una «maggioranza ebraica». Ha attaccato anche il ministro per la Pubblica sicurezza Yair Golan, che prima del corteo aveva promesso una polizia moderata ma ferma contro le violenze. Davanti alla casa di Golan è stato trovato un proiettile.</p><p>A Bnei Dekalim le forze di sicurezza hanno dovuto portare via il presidente della Knesset, Matan Kahana, bloccato in casa dai manifestanti. La ministra dei Trasporti Keren Turner ha annunciato verifiche sull&#39;accaduto.</p>
+      
+      <div class="box why"><b>Perché conta</b>La tensione interna mette sotto pressione il governo israeliano e ha già bloccato strade e ferrovie nell&#39;area di Tel Aviv.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Kaplan Street era il simbolo delle proteste contro Netanyahu, ora lo è di quelle dei suoi sostenitori: cosa dice della stabilità politica israeliana?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/19/israele-netanyahu-incita-proteste-di-piazza-contro-eisenkot-1148623" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/19/israele-netanyahu-incita-proteste-di-piazza-contro-eisenkot-1148623" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-19/scontri-israele-eisenkot-feriti-40515656/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/israele-notte-di-proteste-e-scontri-contro-il-governo-eisenkot-45-arresti-e-43-agenti-feriti-95a4544a-d42a-4a71-bc9d-0314979344f3.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/la-protesta-contro-il-governo-continua-45-arresti-e-43-poliziotti-feriti-05c815e2-a22b-46c1-98b9-a91ed18ea0cd.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/israele-protesta-governo-eisenkot-oggi_NYvKBAs11TzQbLI816NlW" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4c6fa0205f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/1505cebffbc06ae974546b939d2cab57a77c7dc4/skytg24/it/mondo/video/2026/12/19/1148616_1797712278933_thumb_494.0000001_1797716919728.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Francia, 73mila in piazza contro il carovita: 662 fermi</h3>
+            <p class="teaser">Adesione limitata alla mobilitazione prenatalizia, con 70mila agenti schierati e tensioni in varie città. Gli studenti contestano le cifre ufficiali e parlano di 100mila partecipanti.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>In Francia sono scese in piazza contro il carovita 73mila persone, 5.500 delle quali a Parigi, secondo il ministero dell&#39;Interno. L&#39;Unione studentesca ne stima invece 100mila. A presidiare il Paese c&#39;erano 70mila tra poliziotti e gendarmi.</p><p>Il ministro dell&#39;Interno Laurent Nuñez ha comunicato 662 fermi. Ha definito la giornata estremamente complicata, ma ha sostenuto che il dispositivo di sicurezza ha funzionato. Il ministero segnala attacchi alle forze dell&#39;ordine, danni e tentativi di saccheggio, denunciati anche dal sindaco di Marsiglia Benoît Payan. Tensioni si sono registrate tra l&#39;altro a Strasburgo, Nantes, Rennes e Bordeaux, mentre il raduno autorizzato alla periferia di Parigi si è chiuso senza incidenti.</p><p>In molte città i cortei erano stati vietati o spostati lontano dal centro, e proprio le restrizioni sono diventate un nuovo motivo di protesta.</p><p>L&#39;affluenza supera quella del 28 novembre, quando i manifestanti erano 44.500, ma resta lontana dai 550mila del 17 ottobre. Quella era stata anche la giornata più violenta: la rete delle camere di commercio aveva contato 2.488 negozi danneggiati. Il movimento coinvolge soprattutto studenti delle superiori e universitari.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le proteste cadono nei giorni degli acquisti natalizi e mantengono sotto pressione il governo francese e il commercio.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>La partecipazione cala da ottobre, ma il malcontento sul costo della vita resta: è un rischio da considerare per chi ha attività o clienti in Francia?</div>
+      <a class="readmore" href="https://www.adnkronos.com/internazionale/esteri/manifestazioni-contro-carovita-francia_4tXXbaPgkCUsVvrxgibkj2" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/19/francia-proteste-e-paura-di-nuovi-scontri-1148616" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/internazionale/esteri/manifestazioni-contro-carovita-francia_4tXXbaPgkCUsVvrxgibkj2" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-19/francia-cortei-proteste-carovita-arresti-40514862/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/al-via-a-parigi-e-in-diverse-citta-francesi-manifestazioni-sotto-alta-tensione_ebb01043-2282-4658-89fa-b313c51dae0b.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="bcb3573f06">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c48b06ed5e60ca57d60e48f16d1bb253313d72ef/skytg24/it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta/mar-nero-romania-getty.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Tre mercantili colpiti da droni al largo della Romania</h3>
+            <p class="teaser">Bucarest attribuisce gli attacchi alla Russia e un F-16 abbatte un altro drone sul Mar Nero. Condanna europea, mentre si discute di tregua natalizia.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Tre navi mercantili sono state colpite da droni venerdì vicino al porto romeno di Sulina, non lontano dal confine ucraino. La petroliera Oris Sofi, diretta senza carico dalla Turchia al porto ucraino di Izmail, ha preso fuoco: il comandante è disperso, gli altri 13 membri dell&#39;equipaggio sono in salvo. Le altre due navi sono la GMA Sultan e la Queen B II.</p><p>Il presidente romeno Nicusor Dan attribuisce l&#39;attacco a Mosca: traiettorie e frammenti indicherebbero droni partiti dalla Crimea. In seguito gli F-16 romeni hanno abbattuto un altro drone entrato nello spazio aereo nazionale, di cui non è stata precisata la provenienza.</p><p>Emmanuel Macron, António Costa e Ursula von der Leyen hanno condannato gli attacchi, così come Germania e Italia. La presidente della Commissione ha ricordato i 70 milioni di euro aggiuntivi per ricerca e soccorso al largo di Romania e Bulgaria.</p><p>Tra ottobre e novembre oltre una dozzina di mercantili sono stati colpiti nell&#39;area. Macron e von der Leyen chiedono che la tregua natalizia annunciata da Donald Trump comprenda anche il Mar Nero.</p><p>Sul fronte negoziale, il presidente ucraino Zelensky ipotizza un nuovo ciclo di colloqui ad Abu Dhabi dopo Capodanno, se Washington insisterà. Intanto i combattimenti continuano: un attacco russo su Zaporizhzhia ha causato un morto e tre feriti.</p>
+      
+      <div class="box why"><b>Perché conta</b>Gli attacchi avvengono nelle acque di un Paese Nato e minacciano rotte commerciali e progetti energetici come il giacimento di gas Neptun Deep.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Neptun Deep dovrebbe produrre gas dal 2027: quanto può incidere l&#39;insicurezza nel Mar Nero su assicurazioni, trasporti e investimenti energetici europei?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/19/ucraina-attacchi-da-entrambe-le-parti-tre-navi-colpite-da-droni-in-romania-1148462" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/19/presidente-romania-russi-i-droni-che-hanno-colpito-navi-1148506" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/19/droni-russi-leuropa-fa-quadrato-con-bucarest-1148556" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/19/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-19/romania-abbatte-drone-russia-40514184/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/droni-russi-sulle-navi-rumene-macron-denuncia-lescalation-di-mosca_376f104c-1cc3-469f-86b3-8e9444ea302e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_332c7451-88b4-4793-b019-4509f2330799.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_c83cdee3-a59b-4cbb-ab78-c3730cdfab38.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="23af457ce9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/edb526b478af174d2d839487f62992d6f3569009/skytg24/it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti/lampedusa_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Naufragio di Lampedusa, i morti salgono a 19: nove sono bambini</h3>
+            <p class="teaser">Recuperati altri quattro corpi vicino a Cala Maluk, tre persone risultano disperse. Piantedosi sull&#39;isola nega errori nei soccorsi, le opposizioni attaccano.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È salito a 19 morti, tra cui nove bambini, il bilancio del naufragio avvenuto a Lampedusa nella notte tra giovedì e venerdì. Il gommone, partito da Zuwara in Libia, è finito contro gli scogli di Cala Maluk. Ai 15 corpi trovati venerdì se ne sono aggiunti altri quattro: due bambini e due giovani.</p><p>I superstiti sono 32 e, secondo i loro racconti, mancano ancora tre persone, due bambini e un adulto. Le stime su quanti fossero a bordo variano: prima 49, poi circa 54. Le vittime sarebbero in prevalenza di origine sudanese, etiope e somala, ma le nazionalità non sono ancora accertate.</p><p>La Procura di Agrigento indaga per naufragio colposo e la polizia sta raccogliendo le testimonianze.</p><p>Nel giorno del lutto cittadino è arrivato sull&#39;isola il ministro dell&#39;Interno Matteo Piantedosi. A suo giudizio non c&#39;è stata alcuna sottovalutazione e il sistema di soccorso è tra i più efficienti al mondo; la strada resta ridurre le partenze e contrastare i trafficanti. Il ministro sostiene che, con gli sbarchi, stiano diminuendo anche le morti. Le opposizioni lo contestano duramente.</p><p>Unicef Italia chiede all&#39;Europa vie legali e sicure e propone un minuto di raccoglimento martedì 22 dicembre. Gli sbarchi sull&#39;isola intanto proseguono.</p>
+      
+      <div class="box why"><b>Perché conta</b>La tragedia riapre il confronto politico sul soccorso in mare e sulle politiche migratorie italiane ed europee.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Tra contrasto alle partenze e vie legali d&#39;ingresso, quale ruolo possono avere le imprese che cercano lavoratori dall&#39;estero?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/19/strage-migranti-lampedusa-corpi-1148531" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/19/naufragio-migranti-a-lampedusa-piantedosi-nellisola-1148589" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-19/lampedusa-morti-bambini-40508996/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-foto-choc-con-cadaveri-identificati-da-lettere-alfabeto_1e7162fe-5a81-4b0b-aa34-5cf5723dbc64.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-tre-migranti-mancano-allappello_21c1d2e2-bd13-4982-8715-c46a33c8fb77.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/video/2026/12/19/lampedusa-piantedosi-soluzione-e-frenare-le-partenze-1148488" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_bare_lettere-425811735/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="aa6e905087">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/80031e1aa96771449f24343130a2ebfb417676f1/skytg24/it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri/torino_askatasuna_ansa3.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Torino, scontri al corteo per l&#39;anniversario dello sgombero di Askatasuna</h3>
+            <p class="teaser">Bombe carta e razzi contro le forze dell&#39;ordine vicino all&#39;ex centro sociale, la polizia risponde con lacrimogeni e cariche. Otto agenti feriti in modo lieve.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>A Torino ci sono stati scontri durante il corteo organizzato a un anno dallo sgombero del centro sociale Askatasuna. Alla manifestazione hanno preso parte circa 500 persone.</p><p>Le tensioni si sono concentrate vicino all&#39;edificio di corso Regina Margherita 47, presidiato dalle forze dell&#39;ordine. Alcuni manifestanti a volto coperto hanno cercato di avvicinarsi alle grate di protezione, lanciando bombe carta, razzi, fuochi d&#39;artificio e bottiglie di vetro.</p><p>La polizia ha risposto con lacrimogeni e cariche, respingendo il gruppo. Otto agenti hanno riportato ferite lievi.</p><p>Il corteo è poi proseguito nelle vie del quartiere e si è concluso in piazza Santa Giulia.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;episodio mostra che, un anno dopo lo sgombero, la vicenda resta una questione di ordine pubblico per la città.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Che cosa serve perché uno spazio sgomberato torni utile al quartiere, invece di restare un punto di tensione?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/18/torino-corteo-askatasuna-scontri" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/18/torino-scontri-a-corteo-anniversario-sgombero-askatasuna-1148416" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/19/torino-icidente-carignano-oggi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/19/askatasuna-scontri-a-torino-a-un-anno-dallo-sgombero-1148472" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-19/schianto-torinese-ragazzi-morti-40507921/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="a39f07056d">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.rainews.it/dl/img/2026/12/20/1797729376327_.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">03:37 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Noemi Bocchi vince Ballando con le stelle, seconda Aurora Ramazzotti</h3>
+            <p class="teaser">In coppia con Giovanni Pernice conquista la 21esima edizione con il 52% dei voti nella sfida finale. Polemiche per Monica Guerritore fuori dal podio.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 20/12</div>
+    <div class="credit">Foto: RaiNews</div>
+    <div class="body">
+      
+        <p>Noemi Bocchi ha vinto la 21esima edizione di Ballando con le stelle insieme al maestro Giovanni Pernice. Nella finale, andata in onda sabato 19 dicembre su Rai 1, l&#39;imprenditrice romana ha superato Aurora Ramazzotti, in coppia con Nikita Perotti.</p><p>L&#39;ultima sfida si è decisa sulle note di un boogie. Il voto congiunto di giuria e pubblico ha assegnato ai vincitori il 52% delle preferenze. Secondo la Repubblica, per Bocchi il successo arriva dopo un infortunio.</p><p>Al terzo posto si sono classificati Alberto Ravagnani ed Erika Martinelli.</p><p>A far discutere è stata l&#39;esclusione dal podio di Monica Guerritore. Le critiche si sono rivolte in particolare a Guillermo Mariotto, accusato di averla penalizzata.</p>
+      
+      <div class="box why"><b>Perché conta</b>È la finale di uno dei programmi del sabato sera di Rai 1 e alimenta il dibattito sul peso della giuria.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Giuria di esperti o voto del pubblico: anche in azienda, quale combinazione rende una valutazione più credibile agli occhi di tutti?</div>
+      <a class="readmore" href="https://www.adnkronos.com/spettacoli/bocchi-vince-ballando-finale-classifica_2L9642td4JBk026yZJggHJ" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-noemi-bocchi-batte-aurora-ramazzotti-in-finale-4f8c4b89-3739-40df-8a09-f987a18c6860.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/spettacoli/bocchi-vince-ballando-finale-classifica_2L9642td4JBk026yZJggHJ" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-noemi-bocchi-e-giovanni-pernice-vincono-la-21esima-edizione-d4f631de-095a-4668-b6cc-1277e9e68c29.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-ring-finale-il-boogie-di-aurora-ramazzotti-e-nikita-perotti-20c89436-863d-41fa-8090-3649c3c42d66.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-ring-finale-il-boogie-di-noemi-bocchi-e-giovanni-pernice-277c8a88-6bbf-43e2-8880-48389735c605.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-quarta-sfida-il-tango-di-aurora-ramazzotti-e-nikita-perotti-dbfbdddc-12d4-4c59-b981-076eda073978.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/finale-ballando-quarta-sfida-il-tango-di-noemi-bocchi-e-giovanni-pernice-a0f6cc34-6ba0-4fe6-8e80-05b84cd2b038.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/seconda-sfida-il-moderno-di-aurora-ramazzotti-e-nikita-perotti-35579f27-7cca-4245-9ed2-88151e5f0898.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-i-premi-speciali-086ca70d-d443-42d0-a297-3e0209bec184.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/noemi-bocchi-e-giovanni-pernice-d38ac6d8-e43a-44a7-b44e-a90a62f2da9a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/finale-ballando-con-le-stelle-il-jive-di-alberto-ravagnani-con-erika-martinelli-d906dbcc-41e7-4455-8464-601ed76fb22c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/spettacoli/noemi-bocchi-ballando-con-le-stelle_2QFRBpobVnAo1d6oCzShoP" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/finale-ballando-con-le-stelle-il-tango-argentino-di-andy-daz-e-gioia-giovanatti-e0477796-bf08-4c04-b1e4-4e1cc703b4ef.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/spettacoli/mariotto-durso-ballando-finale_6JJP419nZNwNL0eaQBBXwP" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/spettacoli/ballando-come-si-vota-raiplay-social_4AEcn5fU2cAbDWOBEFrnE3" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-terza-sfida-il-paso-di-alessandro-matri-e-giada-lini-351e334d-4b8a-4906-a46a-18cca00916a0.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ballando-con-le-stelle-terza-sfida-il-paso-di-noemi-bocchi-e-giovanni-pernice-1a0ee349-69ea-4729-aaa0-d365b4811e20.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/prima-sfida-il-paso-doble-di-alberto-ravagnani-e-erika-martinelli-fb39c993-f09f-437a-952f-e8e745941a95.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="1997f63472">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c039ebc0cf1b3ebb49262cee0915090cf2a7ced3/skytg24/it/mondo/video/2026/12/20/1148683_1797764905464_thumb_494.0000001_1797765064836.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Guerra Ucraina, droni russi su navi Romania. Colpito ancora il ponte di Crimea LIVE</h3>
+            <p class="teaser">Secondo il presidente rumeno Dan, ad attaccare le navi mercantili romene nel Mar Nero sono stati droni russi lanciati dalla penisola di Crimea. &#34;Siamo in costante contatto con la Nato sia a livello politico che militare&#34;, ha detto. Un F-16 romeno ha abbattuto un altro drone sempre nel Mar Nero. Il ponte di Kerch, che collega la Crimea alla Russia metropolitana, è stato di nuovo colpito da un attacco ucraino. New York Times: secondo l&#39;intelligence Usa ci sarebbe la Russia dietro l&#39;esplosione in Serbia</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Ancora una notte di attacchi in Ucraina. Tre morti a Zaporizhzhia, almeno dodici feriti a Kharkiv, cinque sono bambini. Due le vittime, secondo le autorità russe, nella regione di Belgorod. E la tensione supera i confini: la Romania accusa Mosca per le navi colpite nel Mar Nero,…</p><p>Sky TG24: La Crimea isolata e al buio. Kiev colpisce ancora il ponte di Kerch e annuncia: trasporti bloccati. In Ucraina, nelle ultime ventiquattro ore, i raid russi hanno fatto quattro morti e sessantacinque feriti, secondo il presidente Zelensky. E Mosca respinge le accuse…</p><p>Sky TG24: Secondo il presidente rumeno Dan, ad attaccare le navi mercantili romene nel Mar Nero sono stati droni russi lanciati dalla penisola di Crimea. &#34;Siamo in costante contatto con la Nato sia a livello politico che militare&#34;, ha detto. Un F-16 romeno ha abbattuto un altro drone…</p><p>RaiNews: Kyiv Indipendent cita siti e media indipendenti russi. Interruzioni di corrente in diverse zone della Crimea occupata</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/20/guerra-ucraina-notte-di-raid-kiev-colpisce-ponte-di-kerch-1148683" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/20/guerra-ucraina-notte-di-raid-kiev-colpisce-ponte-di-kerch-1148683" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/20/guerra-ucraina-scambio-di-raid-crimea-isolata-1148761" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/20/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/media-kiev-possibile-attacco-a-impianto-petrolio-in-crimea-oltre-al-ponte-la-guerra-in-ucraina-d4ea36b9-799f-4b22-bccd-30333a0308de.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-20/russia-ucraina-russia-ponte-crimea-zaporizhzhia-40517588/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.agi.it/estero/news/2026-12-20/russia-droni-esca-ucraina-40517961/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9d8b166ecb">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5ffb28898b5e8207ee00e5b58eec3cb541c9470a/skytg24/it/mondo/2026/12/20/iran-tifosa-volto-scoperto/B9FDDAD90068A4EA6BB30376DF3B39D2.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Iran, tifosa di calcio 13enne invade campo a volto scoperto: folla chiede liberazione</h3>
+            <p class="teaser">La giovane tifosa dell&#39;Esteghlal ha fatto irruzione sul terreno di gioco allo stadio Shahr-e Qods per abbracciare il suo idolo, il giocatore albanese del team iraniano Jasir Asani. Portata via dagli agenti, dagli spalti è stato chiesto di &#34;lasciarla andare&#34;. Secondo quanto hanno riferito i media iraniani, non è stata arrestata e alcuni video circolati dopo la partita la mostrerebbero in libertà</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La giovane tifosa dell&#39;Esteghlal ha fatto irruzione sul terreno di gioco allo stadio Shahr-e Qods per abbracciare il suo idolo, il giocatore albanese del team iraniano Jasir Asani. Portata via dagli agenti, dagli spalti è stato chiesto di &#34;lasciarla andare&#34;. Secondo quanto hanno…</p><p>RaiNews: Jasir Asani, ala albanese del club, insieme ai compagni di squadra l&#39;ha protetta impedendo che fosse arrestata. &#34;Certi momenti restano nel cuore per sempre&#34;, scrive la giovane sui social</p><p>Il Sole 24 Ore: Stava assistendo a una partita di calcio della sua squadra del cuore. A un certo punto, travolta dall’entusiasmo, una tifosa 13enne ha sfidato le regole del regime iraniano per correre...</p><p>AGI: AGI - In Iran una tredicenne che è entrata di corsa su un campo di calcio per abbracciare il suo giocatore preferito e che ha intimato agli agenti di sicurezza di non toccarla, ha conquistato un&#39; ondata di ammirazione in un Paese dove per decenni alle donne è stato vietato…</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/iran-il-coraggio-di-arefeh-a-13-anni-e-invade-il-campo-a-volto-scoperto-e-abbraccia-il-suo-idolo-f3250072-c90e-42a8-9ed2-58a9d1f9a263.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/20/iran-tifosa-volto-scoperto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/iran-il-coraggio-di-arefeh-a-13-anni-e-invade-il-campo-a-volto-scoperto-e-abbraccia-il-suo-idolo-f3250072-c90e-42a8-9ed2-58a9d1f9a263.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ilsole24ore.com/art/ragazzi-13enne-bangladesh-si-ribella-nozze-combinate-ora-e-comunita-protetta-AJDfFRsC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-20/iran-arefeh-calcio-stadio-40518635/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="934e3e8a6a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ac4de161e29a0b3bd3c7c25dff9fd93a7d9dc7bf/skytg24/it/mondo/2026/12/20/russia-kirill-dmitriev-vaticano/dmitriev_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">7 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Roma, Mattarella a sorpresa alla messa di Papa Leone a San Bellarmino. Il Pontefice: &#34;Il benessere non è privilegio da difendere&#34;</h3>
+            <p class="teaser">(Adnkronos) - Il Capo dello Stato è stato accompagnato dalla figlia Laura nella parrocchia nel cuore del quartiere Parioli</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: “Le parole del Vangelo sono oggi rivolte a tutti noi: non temete, viene il Signore!”, ha detto il Pontefice ai fedeli radunati in San Pietro per l’Angelus della quarta domenica di Avvento. Leone, nel pomeriggio, sarà in visita pastorale nella parrocchia di San Roberto Bellarmino…</p><p>Sky TG24: Il presidente della Repubblica non era atteso alla celebrazione nella parrocchia di San Roberto Bellarmino. Al suo arrivo è stato accolto dai presenti con un lungo applauso. Leone XIV si trova in visita pastorale nel quartiere romano dove ha incontrato anche i bambini del…</p><p>Sky TG24: Il presidente della Repubblica Sergio Mattarella si è recato a sorpresa nella parrocchia romana di San Roberto Bellarmino, dove il Papa è in visita pastorale e celebrerà la messa. Al suo arrivo, il capo dello Stato è stato accolto da un lungo applauso dei fedeli riuniti nella…</p><p>RaiNews: Si conclude oggi il ciclo di visite nelle parrocchie della Diocesi di Roma in tempo di Avvento. Il Pontefice accolto dal cardinale vicario Reina, che precisa: &#34;Non esistono parrocchie di serie A e parrocchie di serie B&#34;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/20/papa-leone-xiv-angelus" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/20/papa-leone-xiv-angelus" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/20/papa-dio-non-si-rassegna-al-male-viene-a-donarci-pace-1148685" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/langelus-di-papa-leone-xiv-addolorato-per-i-morti-nel-naufragio-a-lampedusa-1148689" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/20/langelus-di-papa-leone-xiv-tregua-di-natale-apra-la-via-a-cessate-il-fuoco-e-pace-giusta-1148690" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/20/papa-leone-sergio-mattarella-parioli-roma" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/roma-mattarella-a-sorpresa-alla-messa-del-papa-1148753" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/il-papa-ultima-visita-parrocchiale-prima-di-natale-a-san-roberto-bellarmino-ai-parioli-203bf519-306d-4342-97d6-22f997ae5168.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-20/mattarella-papa-leone-parrocchia-parioli-roma-40522443/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://roma.repubblica.it/cronaca/2026/12/20/news/papa_leone_parrocchia_san_bellarmino_presidente_mattarella-425813118/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/cronaca/papa-messa-san-bellarmino-sorpresa-mattarella_72UrL12ZhXLrboNlRWVI2p" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/lazio/notizie/2026/12/20/leone-nel-quartiere-bene-di-roma-il-benessere-non-e-privilegio-da-difendere_e93f7ee2-2a21-45f2-9776-0c6999b2b957.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_dc100c92-b0e1-490c-b377-34766784a022.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa_e9aa9caf-c0ca-48db-935f-e06c027c7cb1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/mattarella-sorpresa-messa-papa-AJVlKSsC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.rainews.it/video/2026/12/il-papa-allangelus-accolgo-con-speranza-la-tregua-tra-russia-e-ucraina-dmitriev-in-vaticano-b080db63-4b90-448a-997b-51ee1e54cd08.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/cronaca/2026/12/20/news/papa_leone_lampedusa_migranti-425812728/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2026/12/il-papa-la-tregua-russia-ucraina-apra-a-un-cessate-il-fuoco-definitivo-addolorato-per-lampedusa-e25a8f1f-852a-4fa2-8d04-6580b61ed296.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-addolorato-per-lampedusa-incoraggio-chi-soccorre-migranti-in-pericolo_1fd668bf-f63d-4569-8633-8d1f374906c8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/2026/12/20/russia-kirill-dmitriev-vaticano" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="cf0704671e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5b3f7eef2138f396c1c45f698c04f8e1505a8e88/skytg24/it/cronaca/video/2026/12/19/1148589_1797706535981_thumb_494.0000001_1797710629885.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Naufragio a Lampedusa: i superstiti si trovano ancora in hotspot, sospese le ricerche dei dispersi</h3>
+            <p class="teaser">Nuovo sbarco, soccorsi quarantotto migranti, fra cui 7 donne e 4 minori salpati da Zuwara in Libia</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Si aggrava il bilancio dei morti del naufragio di Lampedusa, che sale a 19: gli ultimi corpi recuperati sono quelli di due giovani e di due bambini, ma si cercano ancora altri migranti dispersi. Sull&#39;isola è stato in visita il ministro Piantedosi, mentre proseguono gli sbarchi.</p><p>Sky TG24: Dopo il naufragio avvenuto nella notte fra giovedì e venerdì, ieri erano stati trovati i corpi senza vita di 15 persone: 8 donne e 7 bambini. Oggi sono stati recuperati altri quattro cadaveri - due bambini e due giovani, un ragazzo e una ragazza - tutti vicini a dove il gommone…</p><p>Sky TG24: Il procuratore di Agrigento raccoglierà personalmente le testimonianze dei 32 superstiti del naufragio di Cala Maluk che ha causato la morte di 19 migranti, tra cui bambini. Nel frattempo, continuano gli sbarchi sull&#39;isola. Una delle donne sbarcate a seguito di un&#39;evacuazione…</p><p>Sky TG24: All&#39;indomani dell&#39;ennesimo naufragio davanti a Lampedusa, costato la vita ad almeno diciannove persone tra cui donne e bambini, il governo rivendica la propria linea, mentre le opposizioni e la Chiesa italiana denunciano una strage annunciata</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/video/2026/12/19/naufragio-migranti-a-lampedusa-piantedosi-nellisola-1148589" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/19/naufragio-migranti-a-lampedusa-piantedosi-nellisola-1148589" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/20/strage-migranti-lampedusa-superstiti-testimonianze" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/naufragio-lampedusa-vvf-ricerche-dispersi-sospese-per-maltempo-1148680" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/20/strage-migranti-chiesa-e-opposizioni-condannano-1148691" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/20/soccorso-gommone-con-48-migranti-nuovo-sbarco-a-lampedusa_32f6dea8-10de-4ba0-a412-cd9579232952.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/19/eventuali-allarmi-e-mancati-soccorsi-linchiesta-sul-naufragio_3ba6c253-5636-4449-b438-9ae41bbdd990.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-bare-delle-19-vittime-accatastate-al-cimitero_ba2fd72c-7e88-4082-be00-0c3e21cd8234.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-20/lampedusa-strage-migranti-ricerche-40519492/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/cronaca/2026/12/20/news/naufragio_lampedusa_tracciati_rotta_gommone_frontex-425812359/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-superstiti-ancora-in-hotspot-ricerche-dispersi-sospese_0b057234-40ef-4702-9553-1344bd0f56da.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/peru-sale-a-22-il-bilancio-delle-vittime-della-frana-a-huancavelica_8521ccb3-e42c-4cf2-bd3b-8b408615a505.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6bbab6e575">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4b27630ea44bc7612206bf3bd00816cbfe069117/skytg24/it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze/Frosinone.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cassino, crolla muro di contenimento: morte due ragazze nell&#39;auto parcheggiata</h3>
+            <p class="teaser">La tragedia è avvenuta a Vallerotonda, nel cassinate, la provincia è quella di Frosinone. Le due amiche di 24 e 25 anni hanno perso la vita all&#39;interno dell&#39;auto parcheggiata vicino al muro di contenimento adiacente al parcheggio, che è crollato schiacciandole. L’area è stata posta sotto sequestro dalla procura di Cassino che ha avviato gli accertamenti, con le indagini affidate ai carabinieri allo scopo di ricostruire la dinamica della tragedia e individuare eventuali responsabilità</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La tragedia è avvenuta a Vallerotonda, nel cassinate, la provincia è quella di Frosinone. Le due amiche di 24 e 25 anni hanno perso la vita all&#39;interno dell&#39;auto parcheggiata vicino al muro di contenimento adiacente al parcheggio, che è crollato schiacciandole. L’area è stata…</p><p>Sky TG24: Tragedia durante la notte a Vallerotonda, in provincia di Frosinone dove un muro di contenimento è crollato e ha travolto un&#39;auto nella quale si trovavano due giovani di 24 e 25 anni. Ascoltiamo l&#39;intervento di Gianni Di Meo, il sindaco di Vallerotonda interventuto al nostro…</p><p>Sky TG24: Le due amiche di 24 e 25 anni sono morte all&#39;interno dell&#39;auto parcheggiata vicino al muro di contenimento adiacente al parcheggio che è crollato schiacciandole. L’area è stata posta sotto sequestro dalla procura di Cassino che ha avviato gli accertamenti, coordinati dal…</p><p>Sky TG24: Nella notte, a Vallerotonda in provincia di Frosinone, due amiche di 24 e 25 anni sono morte all&#39;interno dell&#39;auto a causa del crollo del muro di contenimento adiacente al parcheggio in cui erano appena arrivate. Il sindaco Giovanni Di Meo ha dichiarato: &#34;Proclamo il lutto…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/sindaco-vallerotonda-crollato-muro-di-contenimento-morte-due-ragazze-1148669" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/frosinone-le-fotografie-del-crollo-del-muro-di-contenimento-1148672" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/frosinone-crolla-muro-di-contenimento-morte-due-ragazze-1148678" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/crollo-muro-nel-frusinate-il-sindaco-tragedia-indescrivibile-proclamo-lutto-cittadino-1148679" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/vallerotonda-crolla-un-muro-morte-due-ragazze-1148760" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/20/cassino-crolla-muro-contenimento-due-vittime-1148766" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/crolla-muro-di-contenimento-morte-due-amiche-auto-parcheggiata-frosinone-vallerotonda-bruna-fattenotte-tg2-d9552027-d877-43ff-bcbd-af14df0475d9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-20/frana-frosinone-morti-40517266/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://roma.repubblica.it/cronaca/2026/12/20/news/frana_vallerotonda_morte_arianna_giorgio_ornella_niro_chi_sono-425812378/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://roma.repubblica.it/cronaca/2026/12/20/news/maltempo_frana_auto_parcheggiata_morte_amiche_vallerotonda_frosinone-425812061/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 168 · 807 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-20-sera.html">20/12 sera</a><a href="../edizioni/2026-12-20-mattino.html">20/12 mattino</a><a href="../edizioni/2026-12-19-sera.html">19/12 sera</a><a href="../edizioni/2026-12-19-mattino.html">19/12 mattino</a><a href="../edizioni/2026-12-18-sera.html">18/12 sera</a><a href="../edizioni/2026-12-18-mattino.html">18/12 mattino</a><a href="../edizioni/2026-12-17-sera.html">17/12 sera</a><a href="../edizioni/2026-12-17-mattino.html">17/12 mattino</a><a href="../edizioni/2026-12-16-sera.html">16/12 sera</a><a href="../edizioni/2026-12-16-mattino.html">16/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
