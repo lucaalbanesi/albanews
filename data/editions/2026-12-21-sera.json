@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-21",
  "generated_at": "2026-12-21T17:36:00.679103+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/245103bb17b843ffa3dd51e2a07a6253c93994f7/skytg24/it/cronaca/2026/12/21/ponte-morandi-giudici-castellucci/ansa-ponte_morandi.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nella sentenza di primo grado sul crollo del Ponte Morandi, avvenuto a Genova il 14 agosto 2018 causando 43 morti, i giudici hanno scritto che \"non sono emersi al dibattimento elementi per scusare la condotta\" dell'ex amministratore delegato di Autostrade per l'Italia Giovanni Castellucci.\nCosa hanno scritto i giudici\nNelle motivazioni della sentenza, i giudici hanno sottolineato \"l'inerzia di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -53,8 +52,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2022/07/1600x900_1657196040892.Ponte_Morandi_Rosa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Per l'ex amministratore delegato di Autostrade per l'Italia Giovanni Castellucci “non sono emersi al dibattimento elementi per scusare la sua condotta”. Lo scrivono i giudici nelle motivazioni della sentenza di primo grado sul crollo del Ponte Morandi a Genova, avvenuto il 14 agosto 2018 e che causò 43 morti. I giudici sottolineano che il ruolo di vertice ricoperto da Castellucci “avrebbe imposto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -147,12 +145,12 @@
    ],
    "section": "cronaca",
    "score": 5.85,
-   "headline": "Ponte Morandi, giudici: \"Nessun elemento per scusare la condotta di Castellucci\"",
-   "teaser": "Così scrive la corte nelle motivazioni della sentenza di primo grado sul crollo, avvenuto a Genova il 14 agosto 2018, riguardo alla posizione dell'ex amministratore delegato di Autostrade per l'Italia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ponte Morandi, i giudici: nessuna scusante per la condotta di Castellucci",
+   "teaser": "Depositate le oltre seimila pagine di motivazioni della sentenza di primo grado: per la corte l'ex ad di Autostrade non impose i controlli necessari sul viadotto.",
+   "body": "Sono state depositate le motivazioni della sentenza di primo grado sul crollo del Ponte Morandi di Genova, che il 14 agosto 2018 causò 43 morti. Il documento supera le seimila pagine e dedica un passaggio netto a Giovanni Castellucci, ex amministratore delegato di Autostrade per l'Italia: secondo i giudici dal dibattimento non è emerso nulla che possa scusarne il comportamento.\n\nLa corte, composta da Paolo Lepri, Ferdinando Baldini e Fulvio Polidori, lo descrive come \"inerte\" per otto anni. Al vertice della società e, almeno dal 2010, gestore diretto del rischio, avrebbe dovuto attivarsi perché venissero commissionate verifiche sulle pile del viadotto. Secondo la ricostruzione, da quell'anno era a conoscenza delle problematiche dell'opera, ma non impose i controlli necessari.\n\nCastellucci è stato condannato a 12 anni di reclusione; con lui sono state condannate altre 31 persone. Nelle motivazioni i giudici ritengono inoltre attendibile Gianni Mion.\n\nPer i parenti delle vittime il deposito è un passo importante verso la verità. Possetti auspica che il processo d'appello cominci presto: la sentenza è infatti di primo grado, e il giudizio non è ancora definitivo.",
+   "why_it_matters": "Le motivazioni chiariscono come i giudici valutano la responsabilità personale di un amministratore delegato nella gestione del rischio di un'infrastruttura.",
+   "talking_point": "Nella tua azienda, quando un rischio grave viene segnalato, chi deve ordinare le verifiche e come resta traccia della decisione presa o rinviata?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/245103bb17b843ffa3dd51e2a07a6253c93994f7/skytg24/it/cronaca/2026/12/21/ponte-morandi-giudici-castellucci/ansa-ponte_morandi.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -178,8 +176,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f598dfda389e0c7de472ff7df48d016759d3e12e/skytg24/it/mondo/2026/12/21/papa-leone-ha-incontrato-kimi-antonelli/ansa-papa_antonelli_1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Papa Leone ha incontrato Kimi Antonelli, appena laureatosi campione del mondo di Formula 1 con la Mercedes.\nL'incontro\nUn'udienza privata, quella del Pontefice e di Antonelli, concessa per congratularsi con il giovane campione.\nIl dono\nIl pilota di Formula 1, come mostrano le immagini, ha autografato un casco che ha regalato a Papa Leone XIV.\nIl colloquio\nDurante l'incontro, il Papa e Antonelli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -192,8 +189,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cbf078e631b7f175743964a35f8cb1683913c511/skytg24/it/cronaca/video/2026/12/21/1148941_1797862493514_thumb_494.0000001_1797862758062.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Papa Leone XIV ha ricevuto in Vaticano il campione del mondo di Formula 1 Kimi Antonelli, accompagnato dalla famiglia. Durante l’incontro, il pilota italiano ha donato al Pontefice un casco autografato e ha raccontato come si prepara ad affrontare la nuova stagione, soffermandosi sui test in Bahrain. Tra aneddoti e curiosità sul mondo delle corse, Antonelli ha espresso il desiderio di tornare in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -206,8 +202,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6c635286d770ed5e9ab10b1a0bff401497406af4/skytg24/it/sport/2026/12/21/kimi-antonelli-incontro-papa-meloni-foto/kimi_meloni_papa_ansa2.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Doppia visita istituzionale per il pilota bolognese, che a 20 anni è diventato il più giovane di sempre a vincere il Mondiale e ha riportato il titolo in Italia. Prima tappa a Palazzo Chigi per l'incontro con la premier e uno scambio di regali: Antonelli ha portato a Meloni un paio di scarpe da racing dorate (autografate). Poi l'udienza privata con il Pontefice in Vaticano, a cui il pilota ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -348,12 +343,12 @@
    ],
    "section": "cronaca",
    "score": 5.8189,
-   "headline": "Dal Vaticano a Palazzo Chigi: Kimi Antonelli tra Papa Leone XIV e Giorgia Meloni",
-   "teaser": "Giornata da campione del mondo per Kimi: prima l'udienza da Papa Leone XIV, poi la visita ufficiale a Palazzo Chigi da Giorgia Meloni. Tra fede, istituzioni e passione per la F.1, il pilota italiano ha vissuto a Roma un momento indimenticabile",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Kimi Antonelli, campione di F1, ricevuto dal Papa e da Meloni",
+   "teaser": "Giornata romana per il pilota Mercedes: udienza privata in Vaticano con Leone XIV e visita a Palazzo Chigi, con un casco e un paio di scarpe da gara in dono.",
+   "body": "Kimi Antonelli, da poco campione del mondo di Formula 1 con la Mercedes, è stato ricevuto a Roma da Papa Leone XIV e dalla presidente del Consiglio Giorgia Meloni. Il pilota bolognese, 20 anni, è il più giovane di sempre ad aver vinto il Mondiale e ha riportato il titolo in Italia.\n\nIn Vaticano si è trattato di un'udienza privata, voluta dal Pontefice per congratularsi con lui. Antonelli, accompagnato dalla famiglia, gli ha regalato un casco autografato con una dedica. Il Papa ha parlato della propria passione per le automobili e ha chiesto notizie degli allenamenti in vista della prima gara; il pilota ha raccontato come si prepara alla nuova stagione, soffermandosi sui test in Bahrain.\n\nA Palazzo Chigi c'è stato uno scambio di regali: Antonelli ha portato alla premier un paio di scarpe da gara dorate, anch'esse autografate. Le fonti non concordano sull'ordine degli incontri: per Sky TG24 la prima tappa è stata Palazzo Chigi, per RaiNews il Vaticano.\n\nIl pilota ha detto di voler tornare in Vaticano per far firmare al Papa il casco della sua prima vittoria dell'anno.",
+   "why_it_matters": "Il doppio incontro segna il riconoscimento istituzionale di un titolo mondiale tornato a un pilota italiano, con un campione di appena 20 anni.",
+   "talking_point": "Antonelli ha vinto il Mondiale a 20 anni: quanta responsabilità vera affidiamo ai giovani talenti in azienda, e quanto presto?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f598dfda389e0c7de472ff7df48d016759d3e12e/skytg24/it/mondo/2026/12/21/papa-leone-ha-incontrato-kimi-antonelli/ansa-papa_antonelli_1.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -379,8 +374,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/51d9104e73e2b476b2000049733ccb1ce4f8f118/skytg24/it/politica/2026/12/21/carlo-scognamiglio-morto/01_getty_carlo_scognamiglio.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È morto oggi Carlo Scognamiglio, economista e politico italiano. Nato a Varese nel 1944, aveva 82 anni. Nel corso della sua carriera è stato presidente del Senato dal 1994 al 1996 e ministro della Difesa dal 1998 al 1999 nel governo guidato da Massimo D’Alema. È stato anche professore emerito di Economia applicata alla LUISS Guido Carli di Roma.\nLa carriera di Carlo Scognamiglio\nSenatore di Forza…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -399,8 +393,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/21/1797853460887_rainewscfecebbffeddcb.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È morto Carlo Scognamiglio, 82 anni, economista e politico italiano, presidente del Senato dal 1994 al 1996.\nNato a Varese e laureato in Economia alla Bocconi, è stato professore di Economia applicata alla LUISS Guido Carli di Roma, dopo esserne stato Rettore dal 1984 al 1992. E' stato il più giovane presidente del Senato della storia della Repubblica. Senatore di Forza Italia, assunse lo scranno…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -413,8 +406,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/0909c0885f5ec1ebb59ff05ed931d4cb.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' morto oggi Carlo Scognamiglio Pasini, economista liberale. Nato a Varese nel 1944, aveva 82 anni. E' stato il più giovane presidente del Senato della storia della Repubblica. Senatore di Forza Italia, assunse lo scranno più alto di palazzo Madama a soli 49 anni, e rimase in carica fino al 1996. Lasciò il partito di Silvio Berlusconi il 19 febbraio del 1998 per aderire all'Udr di Francesco…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -449,12 +441,12 @@
    ],
    "section": "politica",
    "score": 5.7483,
-   "headline": "È morto Carlo Scognamiglio, l’ex presidente del Senato aveva 82 anni",
-   "teaser": "Economista e politico, era nato a Varese nel 1944. Nel corso della sua carriera, oltre a guidare Palazzo Madama dal 1994 al 1996, era stato anche ministro della Difesa dal 1998 al 1999 nel governo guidato da Massimo D’Alema",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morto Carlo Scognamiglio, ex presidente del Senato e ministro della Difesa",
+   "teaser": "L'economista aveva 82 anni. Guidò Palazzo Madama dal 1994 al 1996 e la Difesa nel governo D'Alema, promuovendo il superamento della leva obbligatoria.",
+   "body": "È morto a Roma, a 82 anni, Carlo Scognamiglio, economista di area liberale, ex presidente del Senato ed ex ministro della Difesa. Era nato a Varese nel 1944.\n\nLaureato in Economia alla Bocconi nel 1968, è stato rettore della LUISS Guido Carli dal 1984 al 1992 e nello stesso ateneo professore di Economia applicata, poi emerito.\n\nIn politica entrò a Palazzo Madama nel 1992 con il Partito liberale. Passato a Forza Italia, nel 1994 fu eletto presidente del Senato a 49 anni, il più giovane nella storia della Repubblica, e mantenne l'incarico fino al 1996. Nel febbraio 1998 lasciò il partito di Silvio Berlusconi per aderire all'Udr; in seguito fece parte anche del gruppo Misto.\n\nTra il 1998 e il 1999 fu ministro della Difesa nel governo guidato da Massimo D'Alema. In quel ruolo promosse l'abolizione della leva, il passaggio a forze armate professionali e l'apertura del servizio militare alle donne.\n\nTra i messaggi di cordoglio c'è quello di La Russa, che lo ha ricordato come \"un amico e un intellettuale\".",
+   "why_it_matters": "Il suo nome è legato a una riforma che ha cambiato la vita di molti giovani italiani: il passaggio dalla leva obbligatoria all'esercito professionale.",
+   "talking_point": "Scognamiglio passò dall'università alle istituzioni: oggi il percorso tra accademia, impresa e politica è più difficile, e che cosa ci perdiamo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/51d9104e73e2b476b2000049733ccb1ce4f8f118/skytg24/it/politica/2026/12/21/carlo-scognamiglio-morto/01_getty_carlo_scognamiglio.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -480,8 +472,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/68be851b15ff25f776c6b727aebc6d433893ccaf/skytg24/it/cronaca/video/2026/12/21/1148906_1797851184890_thumb_494.0000001_1797851534341.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Crolla muro: morte 2 ragazze. Procura Cassino apre inchiesta\nCronaca"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -502,8 +493,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/21/1797856238326_Schermata__alle_...png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tragedia nella notte tra sabato e domenica a Vallerotonda, comune di circa 1.400 abitanti nel sud della provincia di Frosinone, sui monti delle Mainarde, al confine tra Lazio e Molise. Due amiche di 24 e 25 anni, Arianna Giorgio e Ornella Niro, sono morte schiacciate all'interno dell'auto sulla quale erano appena rientrate in paese. Le giovani stavano ancora chiacchierando nella vettura, una Fiat…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -551,12 +541,12 @@
    ],
    "section": "cronaca",
    "score": 5.6483,
-   "headline": "Vallerotonda, la foto di Google Maps prima della frana: così si indaga sul muro crollato",
-   "teaser": "Nell’istantanea si vede la 500 parcheggiata nello stesso punto in cui si trovava domenica notte. All’interno c’erano Arianna Giorgio e Ornella Niro, morte sul colpo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Vallerotonda, crolla un muro: morte due amiche in auto",
+   "teaser": "Le vittime, di 24 e 25 anni, erano nell'auto parcheggiata nel paese del Frusinate. La Procura di Cassino indaga per omicidio colposo, evacuate diverse famiglie.",
+   "body": "Due amiche di 24 e 25 anni, Arianna Giorgio e Ornella Niro, sono morte a Vallerotonda, in provincia di Frosinone, schiacciate nell'auto in cui si trovavano dal crollo di un muro di contenimento. Secondo l'AGI il cedimento è stato provocato da una frana.\n\nÈ successo nella notte tra sabato e domenica. Le due giovani erano uscite insieme ed erano appena rientrate in paese; stavano ancora parlando a bordo della vettura parcheggiata quando il muro è venuto giù. Ornella era tornata dalla Francia per trascorrere il Natale a casa.\n\nLa Procura di Cassino ha aperto un'inchiesta per omicidio colposo. La parte crollata era di proprietà privata; l'area è stata sequestrata e diverse famiglie hanno dovuto lasciare le proprie abitazioni.\n\nVallerotonda, circa 1.400 abitanti sui monti delle Mainarde, al confine tra Lazio e Molise, ha organizzato una fiaccolata. La famiglia Niro ha affidato all'AGI un messaggio in cui ricorda che entrambe le famiglie hanno perso una figlia e chiede riserbo e rispetto, scegliendo di non rilasciare altre dichiarazioni.",
+   "why_it_matters": "L'inchiesta dovrà chiarire le responsabilità su un muro privato, in un piccolo comune di montagna dove più famiglie sono ora fuori casa.",
+   "talking_point": "Chi controlla davvero lo stato delle opere private che affacciano su spazi pubblici, e come si potrebbe intervenire prima di un crollo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/68be851b15ff25f776c6b727aebc6d433893ccaf/skytg24/it/cronaca/video/2026/12/21/1148906_1797851184890_thumb_494.0000001_1797851534341.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -582,8 +572,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f70ddcf8fd9f4e9036cd5c0f5172c641e46e9f94/skytg24/it/spettacolo/musica/video/2026/12/21/1148894_1797845343916_thumb_494.0000001_1797845382109.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Frankie Valli, morto il cantante dei The Four Seasons\nMusica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -596,8 +585,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/388b772ba7de812e765f7390e5a68230.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Frankie Valli, il frontman della band Four Seasons che per i giovani americani degli anni Sessanta rappresentò l'alternativa made in Usa ai Beatles e ai Rolling Stones, è morto a 92 anni nella sua casa in California. Celebre per l'inconfondibile falsetto, per successi come Sherry e Can't Take My Eyes Off You e per un sound dalle radici nel doo-wop, Valli (all'anagrafe Francesco Stephen…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "bbc",
@@ -610,8 +598,7 @@
      "categories": [],
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "- Published\nFrankie Valli, the Four Seasons singer who inspired the musical Jersey Boys, has died at the age of 92.\nThe Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website, where they described Valli as \"a voice that became part of the soundtrack of generations\".\n\"Our hearts are broken, but we are filled with gratitude for the years…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -660,12 +647,12 @@
    ],
    "section": "esteri",
    "score": 4.6877,
-   "headline": "Frankie Valli, morto il cantante dei The Four Seasons",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Addio a Frankie Valli, voce dei Four Seasons: aveva 92 anni",
+   "teaser": "Il cantante italoamericano, celebre per il falsetto e per \"Can't Take My Eyes Off You\", è morto nella sua casa in California. La sua storia ispirò \"Jersey Boys\".",
+   "body": "È morto a 92 anni, nella sua casa in California, Frankie Valli, frontman dei Four Seasons. Lo hanno annunciato la famiglia e l'organizzazione che cura il gruppo con un comunicato sul sito dell'artista, in cui lo descrivono come una voce entrata nella colonna sonora di intere generazioni.\n\nNato a Newark come Francesco Castelluccio, in una famiglia di origine italiana, Valli raggiunse il successo negli anni Sessanta. Con i Four Seasons rappresentò per i giovani americani un'alternativa nazionale ai Beatles e ai Rolling Stones, con un suono radicato nel doo-wop e un falsetto diventato il suo marchio.\n\nTra i brani più noti ci sono \"Sherry\", \"Can't Take My Eyes Off You\" e \"Oh What a Night\". La sua voce è legata anche al film \"Grease\", mentre nella sua carriera figura pure la serie \"I Soprano\".\n\nLa sua vicenda ha ispirato il musical \"Jersey Boys\". Nel 2024 aveva ricevuto una stella sulla Hollywood Walk of Fame per il lavoro con la band.",
+   "why_it_matters": "Scompare una delle figure simbolo della musica italoamericana, con canzoni che restano riconoscibili a più generazioni di ascoltatori.",
+   "talking_point": "Il falsetto di Valli lo rendeva riconoscibile alla prima nota: qual è il tratto che rende il vostro marchio inconfondibile tra i concorrenti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f70ddcf8fd9f4e9036cd5c0f5172c641e46e9f94/skytg24/it/spettacolo/musica/video/2026/12/21/1148894_1797845343916_thumb_494.0000001_1797845382109.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -745,5 +732,6 @@
   "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-21T17:37:12.948515+00:00"
 }
