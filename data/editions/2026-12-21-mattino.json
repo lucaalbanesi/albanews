@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-21",
  "generated_at": "2026-12-21T05:36:12.764816+00:00",
  "local_time": "06:36",
@@ -52,8 +52,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/77cefa5413f6df1b10042305f145f374c30a19bf/skytg24/it/lifestyle/2022/12/26/capodanno-2023-natale-prenotazioni-turisti/turisti_italia_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLe festività natalizie sono quelle più lunghe prima dell’estate e il momento ideale per concedersi una vacanza. Sono tantissime le famiglie che decidono di concedersi un break e fare un viaggio, molti vanno in visita da parenti e amici per celebrare le feste in compagnia dei propri cari. Se da un lato si è registrato un lieve calo delle partenze rispetto allo scorso anno, dall’altro…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -74,8 +73,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2025/12/21/1766274169795_christmastable.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le guerre, dall'Ucraina all'Iran, e la crisi climatica si abbattono pesantemente sulle tavole degli italiani, costringendo i consumatori a tirare la cinghia e a ridurre i quantitativi di cibo acquistati. Sotto il Natale, giornate di tavole imbandite, gli aumenti si sento anche di più. La spesa alimentare è diventata sempre più costosa, registrando un incremento complessivo del 26,8% rispetto a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -88,8 +86,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/8f8781d1a480ec1e05960c8ea1f5a0b5.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Solo tra la Vigilia di Natale e Santo Stefano gli italiani spenderanno circa 17,3 miliardi di euro tra cibi, bevande, regali, viaggi e ristoranti, in media 645 euro a famiglia. Lo afferma il Codacons, che sottolinea come, a fronte di un taglio della spesa destinata ai doni, si registri un generalizzato incremento dei costi legato ai forti rincari di prezzi e tariffe in diversi settori.\nIn…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -107,12 +104,12 @@
    ],
    "section": "economia",
    "score": 3.6,
-   "headline": "Natale, quasi 6 milioni di italiani in vacanza con spesa media di 420 euro: dove si va",
-   "teaser": "Le festività natalizie sono quelle più lunghe prima dell’estate e il momento ideale per concedersi una vacanza. Sono tantissime le famiglie che decidono di concedersi un break e fare un viaggio, molti vanno in visita da parenti e amici per celebrare le feste in compagnia dei propri cari. Se da un lato si è registrato un lieve calo delle partenze rispetto allo scorso anno, dall’altro la spesa media è salita. Tra alberghi, seconde case o alloggi dai parenti, gli italiani preferiscono restare nei confini nazionali con particolare attenzione alle città d’arte.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Natale più caro: 645 euro a famiglia, cibo su del 27%",
+   "teaser": "Il Codacons stima 17,3 miliardi di spesa tra Vigilia e Santo Stefano. Alimentari e bevande costano il 26,8% in più rispetto al 2022, mentre quasi 6 milioni di italiani partono per le feste.",
+   "body": "Tra la Vigilia di Natale e Santo Stefano gli italiani spenderanno circa 17,3 miliardi di euro, in media 645 euro a famiglia, secondo una stima del Codacons. Il conto comprende cibo, bevande, regali, viaggi e ristoranti. L'associazione dei consumatori osserva che si taglia sui doni, ma il costo complessivo cresce per i rincari di prezzi e tariffe in diversi settori.\n\nIl capitolo più pesante è l'alimentare. Dall'inizio della guerra in Ucraina, nel 2022, cibi e bevande sono aumentati del 26,8%. Il Crc calcola una maggiore spesa di 1.550 euro l'anno; RaiNews parla di circa 1.500 euro per famiglia. Tra le cause indicate ci sono i conflitti, dall'Ucraina all'Iran, e la crisi climatica. Molti consumatori reagiscono comprando quantità minori.\n\nSul fronte delle vacanze, Sky TG24 riferisce che quasi 6 milioni di italiani si metteranno in viaggio, con una spesa media di 420 euro. Le partenze sono in lieve calo rispetto allo scorso anno, mentre la spesa media sale. Molti andranno a trovare parenti e amici; gli altri si dividono tra alberghi e seconde case.\n\nLe cifre vengono da rilevazioni diverse e non sono sommabili: i 645 euro riguardano le famiglie e i soli giorni di festa, i 420 euro chi va in vacanza.",
+   "why_it_matters": "I rincari alimentari riducono il potere d'acquisto e spostano la spesa delle famiglie, con effetti su grande distribuzione, commercio e turismo.",
+   "talking_point": "Se le famiglie tagliano regali e quantità ma spendono di più, quanto della crescita dei ricavi nel largo consumo è volume e quanto solo prezzo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/77cefa5413f6df1b10042305f145f374c30a19bf/skytg24/it/lifestyle/2022/12/26/capodanno-2023-natale-prenotazioni-turisti/turisti_italia_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -136,8 +133,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/109d760ed7000b8117c12987423e263a34f2e626/skytg24/it/lifestyle/2024/09/24/migliori-formaggi-stagionati-classifica/IPA_Agency_FGR3774507_1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Donald Trump contro Parmigiano, Grana e altre denominazioni di origine italiana. Dai formaggi ai vini, sono molti i prodotti DOP che in quanto tali devono provenire da determinate aree geografiche e rispettare regole precise: in particolare prodotti agricoli, caseari e vini che, per le loro caratteristiche, sono dotati del marchio di tutela europeo che li identifica con denominazione di origine…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -150,8 +146,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/1/7/09a17d2fc62731c06f6b27cfb07c2d10.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le nuove norme agricole Usa (il Farm\nBill da poco approvato in Senato e in attesa delle firma di\nDonald Trump), che mettono a rischio importanti denominazioni\nitaliane, sono \"una questione commerciale europea. E abbiamo già\nchiesto all'Europa, anche in una lettera al commissario Ue\nall'agricoltura, Christophe Hansen, un impegno a tutela dei\nprodotti a Denominazione di Origine Protetta e di quelli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -164,18 +159,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/1/29/4a1d04b5c8fd88f6260614b2b21fcea0.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'approvazione del Farm Bill da parte\ndel Congresso degli Stati Uniti apre un nuovo fronte nei\nrapporti commerciali internazionali e pone una questione\nstrategica per il futuro delle produzioni agroalimentari\nitaliane.\n                                    \nLo si legge in una nota del Forum Italiano dell'Export.\n                                    \nIl provvedimento americano, approvato…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.4377,
-   "headline": "Usa contro le denominazioni protette, il Bill Farm espropria i nomi di Grana e Parmigiano",
-   "teaser": "La legge approvata da Camera e Senato mette a rischio i prodotti a denominazione di origine protetta italiani: i nomi di formaggi come Grana, Parmigiano e Asiago ma anche i vini come Barbera e Nero d’Avola potranno essere usati come termini generici per indicare un prodotto non proveniente dall’Italia ma dagli stessi Usa. Una mossa di Donald Trump che mette in difficoltà l’export del Made in Italy e che rischia di confondere i consumatori. Il ministro Lollobrigida: \"Da Ue serve impegno a tutela dei prodotti DOP\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Farm Bill Usa, a rischio i nomi di Parmigiano e Grana",
+   "teaser": "Il Congresso ha approvato norme agricole che permetterebbero di usare come generici i nomi di prodotti italiani tutelati. Manca la firma di Trump; Lollobrigida chiede l'intervento dell'Ue.",
+   "body": "Il Congresso degli Stati Uniti ha approvato il Farm Bill, la nuova legge agricola che secondo le ricostruzioni italiane mette a rischio diverse denominazioni di origine. Il testo, passato alla Camera e al Senato, attende ora la firma di Donald Trump.\n\nIl punto contestato riguarda l'uso dei nomi. Formaggi come Grana, Parmigiano e Asiago, ma anche vini come Barbera e Nero d'Avola, potrebbero essere indicati negli Usa con termini considerati generici, quindi anche per prodotti americani. In Europa, invece, il marchio Dop lega il nome a un'area geografica precisa e a regole di produzione. Il timore è un doppio danno: più difficoltà per l'export italiano e più confusione per chi compra.\n\nIl ministro Lollobrigida definisce la vicenda \"una questione commerciale europea\". Il governo ha già scritto al commissario Ue all'agricoltura, Christophe Hansen, chiedendo un impegno a difesa dei prodotti tutelati. Il ministro intende inoltre rivolgersi direttamente ai consumatori americani.\n\nInterviene anche il Forum Italiano dell'Export. Per il presidente Zurino la concorrenza è libera, ma l'origine non è in vendita. In una nota il Forum parla di un nuovo fronte nei rapporti commerciali internazionali e di una questione strategica per l'agroalimentare italiano.",
+   "why_it_matters": "La perdita di tutela dei nomi negli Usa indebolirebbe il valore dei marchi agroalimentari italiani e aprirebbe un nuovo contenzioso commerciale con l'Europa.",
+   "talking_point": "Se il nome diventa generico, su cosa può puntare un'azienda del Made in Italy per difendere il prezzo: marchio proprio, certificazione o racconto dell'origine?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/109d760ed7000b8117c12987423e263a34f2e626/skytg24/it/lifestyle/2024/09/24/migliori-formaggi-stagionati-classifica/IPA_Agency_FGR3774507_1.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -213,18 +207,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/1e187b677367489f68abbc329aebb17e.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "I racconti del viaggio finito in tragedia cominciano ad arrivare: la partenza mercoledì all'alba dalle coste libiche, ore senza più cibo nè acqua, la paura, il buio, le onde, lo schianto contro gli scogli, la lotta per sopravvivere nell'acqua gelida mentre i compagni di viaggio, annaspando morivano annegati. Il diario di un viaggio drammatico che i 32 superstiti del naufragio di Cala Maluk,…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.0985,
-   "headline": "Eventuali allarmi e mancati soccorsi, l'inchiesta sul naufragio",
-   "teaser": "La paura e la fame nei racconti dei superstiti che saranno sentiti dai pm ad Agrigento",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Pensioni, la mancata rivalutazione costa 12 miliardi in dieci anni",
+   "teaser": "Lo riporta la Repubblica. Secondo simulazioni della Uil, chi aderisse a Quota 64 dopo 38 o 39 anni di contributi perderebbe oltre il 18% dell'assegno.",
+   "body": "La mancata rivalutazione delle pensioni vale 12 miliardi di euro in meno nell'arco di dieci anni. È la cifra riportata da la Repubblica, che dedica un articolo agli effetti delle regole previdenziali.\n\nLo stesso articolo cita simulazioni della Uil su Quota 64. Secondo il sindacato, chi scegliesse questa strada dopo 38 o 39 anni di contributi rinuncerebbe a oltre il 18% della pensione.\n\nQuota 64 compare anche tra le misure della manovra all'esame della Camera, secondo il riepilogo dell'AGI.\n\nIl testo completo dell'articolo è a pagamento: i criteri di calcolo, la platea considerata e gli importi individuali non sono disponibili nelle fonti consultate. Le cifre vanno quindi lette come stime da verificare.",
+   "why_it_matters": "Rivalutazione e uscita anticipata incidono sul reddito dei pensionati e sulle scelte di chi è vicino a lasciare il lavoro.",
+   "talking_point": "Quanti dei nostri colleghi senior valuterebbero l'uscita a 64 anni conoscendo una possibile riduzione dell'assegno superiore al 18%?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/1e187b677367489f68abbc329aebb17e.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -247,8 +240,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/be33e67d2d5769417232f35b24b9861140fa0db9/skytg24/it/cronaca/2026/01/10/migranti-rifugiati-richiedenti-asilo-centri-accoglienza-italia-dati/982909fa5d14daad7729c02f8d074b7a.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Viminale prepara una missione in Ruanda con una delegazione del ministero dell'Interno che si recherà nella capitale Kigali per una serie di bilaterali e sopralluoghi per verificare la possibilità di apertura di un centro per migranti da espellere. La notizia è stata anticipata da Repubblica. I tecnici del ministero potrebbero volare nel Paese, secondo quanto si apprende, a inizio anno nuovo e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -261,8 +253,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b3db47d1bab9a3e922628f5f07dd7f67eadd9f29/skytg24/it/politica/video/2026/12/20/1148751_1797781864780_thumb_494.0000001_1797783963032.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Mentre a Lampedusa è strage di bambini secondo il bilancio dell'ultimo naufragio, il Viminale prepara una missione tecnica in Ruanda per aprire un centro di rimpatrio. Una scelta che infiamma lo scontro politico non solo con l'opposizione e le ong, ma anche con la Chiesa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -290,8 +281,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/9/98e405bfc7f8d1d12f53788008a32bb0.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Italia accelera sull'hub per migranti in Ruanda. Un'apertura sul progetto era arrivata già a inizio dicembre dal ministro dell'Interno Matteo Piantedosi, ma ora si potrebbe passare a una fase più operativa. Il Viminale sta preparando una missione nel Paese con una delegazione di tecnici che volerà a inizio anno nella capitale Kigali per una serie di bilaterali e sopralluoghi finalizzati a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -309,12 +299,12 @@
    ],
    "section": "politica",
    "score": 3.5483,
-   "headline": "Migranti, il Viminale prepara una missione italiana in Ruanda: cosa sappiamo",
-   "teaser": "Una delegazione che si recherà nella capitale Kigali per una serie di sopralluoghi per verificare la possibilità di apertura di un centro per migranti da espellere. I tecnici del ministero potrebbero volare nel Paese a inizio anno nuovo e con il Ruanda sono già stati aperti dei tavoli di confronto",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Migranti, il Viminale prepara una missione tecnica in Ruanda",
+   "teaser": "Una delegazione andrà a Kigali a inizio anno per verificare la fattibilità di un centro per migranti da espellere. Critiche da opposizione, ong e Chiesa.",
+   "body": "Il ministero dell'Interno sta preparando una missione in Ruanda per valutare l'apertura di un centro destinato ai migranti da espellere. La notizia, anticipata da la Repubblica, prevede che una delegazione di tecnici voli a Kigali a inizio anno per incontri bilaterali e sopralluoghi. Tavoli di confronto con il Paese africano sono già aperti.\n\nUn'apertura sul progetto era arrivata all'inizio di dicembre dal ministro dell'Interno Matteo Piantedosi. La missione segnerebbe il passaggio a una fase più operativa, ma per ora si parla di verificare la fattibilità, non di un accordo concluso.\n\nLe reazioni sono dure. Il Pd definisce il piano \"vergognoso\", mentre Gabrielli parla di un altro spreco di denaro. Sky TG24 segnala che lo scontro coinvolge anche le ong e la Chiesa. Il dibattito si intreccia con l'ultimo naufragio a Lampedusa, nel quale sono morti diversi bambini.\n\nSecondo la Repubblica, inoltre, un dossier dei cinque Stati Ue che fanno da apripista sul progetto metterebbe in luce criticità, comprese minacce ai profughi. Il quotidiano riferisce che il governo italiano intende comunque andare avanti.\n\nIl prossimo passaggio è il viaggio della delegazione, di cui non è stata indicata una data precisa.",
+   "why_it_matters": "Il progetto tocca politica migratoria, spesa pubblica e rapporti con i partner europei, e può diventare un tema centrale dello scontro politico.",
+   "talking_point": "Prima di trasferire un'attività critica in un Paese terzo, quali verifiche servono su costi, garanzie legali e reputazione? Il caso Ruanda pone le stesse domande.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/be33e67d2d5769417232f35b24b9861140fa0db9/skytg24/it/cronaca/2026/01/10/migranti-rifugiati-richiedenti-asilo-centri-accoglienza-italia-dati/982909fa5d14daad7729c02f8d074b7a.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -338,8 +328,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0eb691c2ef3c9429658ff1fb8fe568e3370ea85a/skytg24/it/politica/video/2026/12/20/1148819_1797796246740_thumb_494.0000001_1797797112372.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il governo ha messo la fiducia sulla legge di bilancio e la Camera dovrà licenziarla martedì per poi passare velocemente al Senato per il via libera definitivo. Nel centrodestra resta la questione del condono edilizio in Campania e per le opposizioni la legge di stabilità è una beffa per gli italiani."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -352,8 +341,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/36181280803ed74d727d3420e7554fb85d0f3579/skytg24/it/politica/2026/12/20/manovra-2027-camera-deputati-ultime-notizie/manovra_camera_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Manovra per il 2027 è approdata in Aula alla Camera dei Deputati. Nel pomeriggio del 20 dicembre è iniziato a Montecitorio l'esame della Legge di Bilancio. Dopo alcune ore si è conclusa la discussione generale. In serata il governo, con il ministro per i Rapporti con il Parlamento Luca Ciriani, ha posto la fiducia. Domani dalle 18 sono previste le dichiarazioni di voto e poi la \"chiama\" per…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -368,8 +356,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225acca32f9b-2b8c80c179c1-1000/format/medium/montecitorio_2_.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Poi il testo passerà al Senato per il via libera definitivo il 30 dicembre\nLa manovra arriva al rush finale alla Camera. Il governo ha posto la questione di fiducia a Montecitorio sull'art.1 della legge di bilancio. La chiama è prevista per lunedì dalle 20, le dichiarazioni di voto alle 18 e 15. Il voto finale martedì 22 dicembre. Poi il passaggio al Senato per il via libera definitivo il 30…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -406,12 +393,12 @@
    ],
    "section": "politica",
    "score": 3.2483,
-   "headline": "Manovra, il governo pone la fiducia: martedì il voto. Tutte le principali misure, dal condono alle pensioni",
-   "teaser": "(Adnkronos) - Poi il testo passerà al Senato per il via libera definitivo il 30 dicembre",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra 2027, il governo pone la fiducia: martedì il voto finale",
+   "teaser": "Dopo sette correzioni in commissione, la Camera vota stasera la fiducia e martedì 22 il testo. Al Senato il via libera è atteso entro il 30 dicembre.",
+   "body": "Il governo ha posto la questione di fiducia alla Camera sulla legge di bilancio per il 2027. Ad annunciarla, la sera del 20 dicembre, è stato il ministro per i Rapporti con il Parlamento Luca Ciriani.\n\nIl testo era arrivato in Aula nel pomeriggio. Conclusa la discussione generale, è tornato brevemente in commissione Bilancio per sette correzioni: secondo l'AGI c'erano problemi di copertura finanziaria ed errori di stesura.\n\nIl calendario è serrato. Lunedì sono previste le dichiarazioni di voto poco dopo le 18 e la chiama dalle 20. Martedì 22 dicembre è atteso il voto finale di Montecitorio. Il passaggio al Senato è in programma tra il 28 e il 30 dicembre, quando dovrebbe arrivare l'approvazione definitiva.\n\nLa manovra vale 26 miliardi. Tra le misure segnalate dall'AGI ci sono il taglio dell'Irpef per il ceto medio, la flat tax per le partite Iva estesa fino a 100mila euro, una exit tax, Quota 64 e un condono con silenzio-assenso.\n\nResta aperta la partita del condono edilizio del 2003 in Campania: Fratelli d'Italia e Lega avevano ritirato i rispettivi emendamenti, ma il tema è tornato nel confronto interno alla maggioranza. Le opposizioni criticano la gestione dei lavori parlamentari e giudicano la legge una beffa per gli italiani.",
+   "why_it_matters": "La manovra fissa tasse, pensioni e regole per le partite Iva nel 2027, con effetti diretti su famiglie, professionisti e imprese.",
+   "talking_point": "Con la flat tax fino a 100mila euro, come cambia per voi la convenienza tra assumere profili senior e lavorare con consulenti a partita Iva?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0eb691c2ef3c9429658ff1fb8fe568e3370ea85a/skytg24/it/politica/video/2026/12/20/1148819_1797796246740_thumb_494.0000001_1797797112372.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -435,8 +422,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/88cf8a486265ae27c22fc5bea2a7b3cecc20f157/skytg24/it/mondo/2026/12/20/cartoline-natale-famiglie-reali/collage_cartoline_auguri_royals_ig.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Come ogni anno, con l'avvicinarsi delle festività natalizie, arrivano i messaggi di auguri dei reali. I principi di Galles hanno optato per sei foto che li ritraggono insieme ai figli mentre scelgono un albero di Natale nella foresta. Re Carlo III e la consorte Camilla sono stati invece più vicini alla tradizione, così come i reali di Spagna\n- Anche se mancano ancora alcuni giorni a Natale, le…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -456,8 +442,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/21/1797829272916_SnapInsta.ton.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La tradizionale cartolina natalizia della famiglia reale britannica cambia volto. Il principe William e Kate Middleton hanno sorpreso i follower di tutto il mondo pubblicando sui profili ufficiali di Kensington Palace non una singola immagine formale, ma un vero e proprio racconto per immagini accompagnato da un messaggio essenziale: “Auguriamo a tutti un felicissimo Natale!”.\nLe sei fotografie…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -472,8 +457,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225ada507f6f-091c83eddfca-1000/format/medium/natale_royal_family.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le foto, scattate da Patrick Newnham, sono state pubblicate sui social di Kensington Palace\nDopo quella di Harry e Meghan, è arrivata la cartolina di Natale del Principe del Galles, William, e di sua moglie Kate Middleton. Si tratta di una serie di sei foto, pubblicate oggi sugli account social di Kensington Palace, in cui si vede la coppia reale insieme ai tre figli, George, Charlotte e Louis, e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -507,12 +491,12 @@
    ],
    "section": "esteri",
    "score": 5.5483,
-   "headline": "La cartolina di auguri di Natale di William e Kate: nel bosco felici (e informali) insieme ai figli",
-   "teaser": "(Adnkronos) - Le foto, scattate da Patrick Newnham, sono state pubblicate sui social di Kensington Palace",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "William e Kate, sei foto nel bosco per gli auguri",
+   "teaser": "I principi del Galles sostituiscono la cartolina formale con una serie di scatti informali insieme ai tre figli e ai due cani, pubblicata sui social di Kensington Palace.",
+   "body": "Il principe William e Kate Middleton hanno pubblicato domenica 20 dicembre i loro auguri di Natale. Al posto della tradizionale immagine singola hanno scelto sei fotografie ambientate in una foresta, dove la famiglia sceglie un albero di Natale.\n\nNegli scatti, realizzati da Patrick Newnham, compaiono i figli George, Charlotte e Louis e i due cocker spaniel di casa. Le immagini sono uscite sui profili social di Kensington Palace con un messaggio molto breve, che augura a tutti un felicissimo Natale. RaiNews legge la scelta come una rottura rispetto alle pose di corte.\n\nI principi del Galles sono arrivati dopo gli altri. Re Carlo e Camilla avevano iniziato il 5 dicembre con una foto più classica, vestiti di rosso sul balcone di Buckingham Palace. Martedì 15 era toccato a Edoardo e Sophie e, la sera stessa, a Harry e Meghan. Avevano già diffuso i loro auguri anche le case reali di Madrid, Monaco, Copenaghen e Bruxelles.\n\nSky TG24 sottolinea il contrasto tra gli stili: più vicini alla tradizione Carlo e Camilla e i reali di Spagna, più informali William e Kate.",
+   "why_it_matters": "È una notizia di costume, ma mostra come un'istituzione tradizionale adatti la propria comunicazione ai social.",
+   "talking_point": "William e Kate hanno scelto un racconto informale al posto del ritratto ufficiale: quanto può permetterselo un vertice aziendale senza perdere autorevolezza?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/88cf8a486265ae27c22fc5bea2a7b3cecc20f157/skytg24/it/mondo/2026/12/20/cartoline-natale-famiglie-reali/collage_cartoline_auguri_royals_ig.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -538,8 +522,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/53b86ee99aef877b89c9fc84a5729e09e4a22ab5/skytg24/it/mondo/video/2026/12/20/1148718_1797776290074_thumb_494.0000001_1797776858708.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Migliaia di sostenitori di Hezbollah si sono riversati a Beirut riempiendo le piazze principali vicino alla sede del governo nella più grande manifestazione antigovernativa mai organizzata dal gruppo armato libanese in quasi tre settimane di proteste. Un mare di persone che portavano bandiere gialle di Hezbollah e i ritratti di militanti uccisi contro Israele si è radunato nel centro della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -552,8 +535,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5aef444286a11fbd01d1390e53321b4d26aa1e41/skytg24/it/mondo/video/2026/12/20/1148811_1797794004925_thumb_494.0000001_1797794378380.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Proteste e scontri a Beirut nel giorno di una grande manifestazione antigovernativa che ha portato nella capitale oltre 150.000 sostenitori di Hezbollah per contestare le autorità libanesi decise a disarmare il movimento sciita filoiraniano. Subito dopo il grande raduno è avvenuta una sparatoria che ha provocato due vittime e 23 feriti. L'esercito libanese ha reso noto di aver arrestato il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -616,8 +598,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/20/1797776563033_Hezbollah_stages_largest_antigovernment_rally_yet_in_Beirutframe.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "IL PUNTO - Asse Washington-Gerusalemme: Trump ed Eisenkot a colloquio a Mar-a-Lago sulle strategie per l'Iran e Gaza\nÈ atteso oggi un importante faccia a faccia diplomatico tra il presidente degli Stati Uniti Donald Trump e il primo ministro israeliano Gadi Eisenkot, che si incontreranno nella residenza presidenziale di Mar-a-Lago, in Florida. Al centro del vertice ci sono i dossier caldi del…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -708,12 +689,12 @@
    ],
    "section": "esteri",
    "score": 3.75,
-   "headline": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo",
-   "teaser": "A Beirut, Hezbollah chiama in piazza i suoi sostenitori, contro il governo. Tensioni e vittime negli scontri",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Beirut, grande protesta di Hezbollah contro il governo: due morti",
+   "teaser": "Oltre 150.000 sostenitori in piazza contro il piano di disarmo del movimento. Dopo il raduno una sparatoria ha provocato due vittime e 23 feriti; arrestato un sospetto.",
+   "body": "Hezbollah ha portato in piazza a Beirut oltre 150.000 sostenitori, secondo Sky TG24, nella più grande manifestazione antigovernativa mai organizzata dal movimento sciita filoiraniano. La folla ha riempito il centro della capitale, vicino alla sede del governo, con bandiere gialle e ritratti di militanti uccisi negli scontri con Israele. Le proteste durano da quasi tre settimane.\n\nSubito dopo il raduno c'è stata una sparatoria. Il bilancio più alto riportato è di due morti e 23 feriti; fonti precedenti parlavano di una sola vittima e di tre o quattro feriti. Secondo i media citati dall'ANSA, la prima vittima segnalata era un sostenitore di Hezbollah. L'esercito libanese ha annunciato l'arresto del presunto autore.\n\nAl centro dello scontro c'è il disarmo della milizia. Il primo ministro Nawaf Salam ha dichiarato illegali le attività militari di Hezbollah e sta cercando di toglierle le armi, nel quadro di un fragile armistizio con Israele.\n\nLa tensione si inserisce in un contesto regionale delicato. Oggi è atteso a Mar-a-Lago l'incontro tra Donald Trump e il primo ministro israeliano Gadi Eisenkot, con Iran e Gaza tra i dossier. Anche in Israele si registrano proteste e scontri contro l'esecutivo.",
+   "why_it_matters": "La tenuta del governo libanese e dell'armistizio con Israele pesa sulla stabilità del Medio Oriente e quindi sul rischio geopolitico percepito.",
+   "talking_point": "Quali segnali dal Libano dovrebbe osservare chi ha fornitori, clienti o rotte nel Mediterraneo orientale: la piazza, il disarmo o la tenuta dell'armistizio?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/6b5d4cd31b34edb26ca4454310ba84bac87d0e3d/skytg24/it/mondo/video/2026/12/20/1148697_1797768955362_thumb_494.0000001_1797769158464.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -737,8 +718,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c039ebc0cf1b3ebb49262cee0915090cf2a7ced3/skytg24/it/mondo/video/2026/12/20/1148683_1797764905464_thumb_494.0000001_1797765064836.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ancora una notte di attacchi in Ucraina. Tre morti a Zaporizhzhia, almeno dodici feriti a Kharkiv, cinque sono bambini. Due le vittime, secondo le autorità russe, nella regione di Belgorod. E la tensione supera i confini: la Romania accusa Mosca per le navi colpite nel Mar Nero, il New York Times vede la mano dei servizi russi dietro l'esplosione nella fabbrica di armi in Serbia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -751,8 +731,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/faa75e3af777eddf6da2e8d1a62400b5ff498908/skytg24/it/mondo/video/2026/12/20/1148761_1797783454558_thumb_494.0000001_1797783962869.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Crimea isolata e al buio. Kiev colpisce ancora il ponte di Kerch e annuncia: trasporti bloccati. In Ucraina, nelle ultime ventiquattro ore, i raid russi hanno fatto quattro morti e sessantacinque feriti, secondo il presidente Zelensky. E Mosca respinge le accuse sull'esplosione nella fabbrica di armi in Serbia."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -765,8 +744,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2a0181fc0502b80b12b4ce86dd44f890f482d74e/skytg24/it/mondo/2026/12/20/guerra-ucraina-russia-ultime-notizie-diretta/ponte_crimea.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nIl ponte di Kerch, che collega la Crimea alla Russia metropolitana, è stato di nuovo colpito da un attacco Ucraino: lo rivelano le autorità russe.\nSecondo il presidente della Romania Dan, ad attaccare le navi mercantili romene nel Mar Nero sono stati droni russi lanciati dalla penisola di Crimea. \"Siamo in costante contatto con la Nato sia a livello politico che militare\", ha detto. A…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -870,12 +848,12 @@
    ],
    "section": "esteri",
    "score": 3.5211,
-   "headline": "Guerra Ucraina, droni russi su navi Romania. Colpito ancora il ponte di Crimea",
-   "teaser": "Secondo il presidente rumeno Dan, ad attaccare le navi mercantili romene nel Mar Nero sono stati droni russi lanciati dalla penisola di Crimea. \"Siamo in costante contatto con la Nato sia a livello politico che militare\", ha detto. Un F-16 romeno ha abbattuto un altro drone sempre nel Mar Nero. Il ponte di Kerch, che collega la Crimea alla Russia metropolitana, è stato di nuovo colpito da un attacco ucraino. New York Times: secondo l'intelligence Usa ci sarebbe la Russia dietro l'esplosione in Serbia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, colpito di nuovo il ponte di Kerch: Crimea isolata",
+   "teaser": "Traffico sospeso dopo l'attacco di Kiev, mentre i raid russi causano altre vittime. La Romania accusa Mosca per le navi colpite nel Mar Nero.",
+   "body": "L'Ucraina ha colpito ancora il ponte di Kerch, che collega la Crimea alla Russia. L'attacco è stato confermato dalle autorità russe e il traffico resta sospeso. Kiev parla di trasporti bloccati; Sky TG24 descrive una penisola isolata e senza luce.\n\nProseguono intanto i raid russi. Sky TG24 riporta tre morti a Zaporizhzhia e almeno dodici feriti a Kharkiv, tra cui cinque bambini. Il presidente Zelensky indica un bilancio complessivo di quattro morti e 65 feriti in ventiquattro ore. Le autorità russe segnalano invece due vittime nella regione di Belgorod. Tutto questo a pochi giorni dalla tregua di Natale.\n\nLa tensione si allarga oltre i confini ucraini. Secondo il presidente romeno Dan, droni russi partiti dalla Crimea hanno attaccato navi mercantili romene nel Mar Nero. RaiNews riferisce di tre navi colpite con a bordo armi per Kiev. Un F-16 romeno ha abbattuto un altro drone e Bucarest dice di essere in contatto costante con la Nato.\n\nC'è poi il caso della Serbia: per il New York Times, l'intelligence americana sospetta un ruolo russo nell'esplosione in una fabbrica di armi. Mosca respinge le accuse. Il Wall Street Journal, citato da RaiNews, scrive infine che servizi europei nascondono informazioni agli Stati Uniti.",
+   "why_it_matters": "Il coinvolgimento di navi romene aumenta il rischio di escalation con un Paese Nato e mette sotto pressione i traffici nel Mar Nero.",
+   "talking_point": "Se il Mar Nero diventa meno sicuro, quali effetti vi aspettate su noli, assicurazioni e forniture di materie prime?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c039ebc0cf1b3ebb49262cee0915090cf2a7ced3/skytg24/it/mondo/video/2026/12/20/1148683_1797764905464_thumb_494.0000001_1797765064836.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -899,8 +877,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fece40cc4698e78172c3fa72259d9e0671c12a40/skytg24/it/mondo/2026/12/20/papa-leone-xiv-angelus/Screenshot_2026-12-20_122311.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pace e armonia sono gli auguri di Papa Leone XIV nella quarta domenica di Avvento. Affacciato su piazza San Pietro per l’Angelus, il Pontefice ha invitato i fedeli, di fronte “a ogni dubbio e perplessità”, ad ascoltare “la voce dell’Angelo: viene il Messia, il Figlio dell’Altissimo, Colui che regnerà per sempre”. “Nella manifestazione del mistero nascosto - ha proseguito il Papa - ci è data la…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -913,8 +890,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/37d9e21daabf7bc518cad3eafb1c2b3cd6d15221/skytg24/it/mondo/video/2026/12/20/1148685_1797765363551_thumb_494.0000001_1797765602794.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "“Le parole del Vangelo sono oggi rivolte a tutti noi: non temete, viene il Signore!”, ha detto il Pontefice ai fedeli radunati in San Pietro per l’Angelus della quarta domenica di Avvento. Leone, nel pomeriggio, sarà in visita pastorale nella parrocchia di San Roberto Bellarmino nel quartiere romano dei Parioli. L’inviato speciale del presidente russo Vladimir Putin, Kirill Dmitriev, è stato in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -927,8 +903,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3b001bfc09b32d24961e820b7dbb0fb9a9999640/skytg24/it/cronaca/video/2026/12/20/1148689_1797766386220_thumb_494.0000001_1797766749868.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Angelus di Papa Leone XIV: \"Addolorato per i morti nel naufragio a Lampedusa\"\nCronaca"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1083,12 +1058,12 @@
    ],
    "section": "cronaca",
    "score": 5.7711,
-   "headline": "Roma, Mattarella a sorpresa alla messa di Papa Leone a San Bellarmino. Il Pontefice: \"Il benessere non è privilegio da difendere\"",
-   "teaser": "(Adnkronos) - Il Capo dello Stato è stato accompagnato dalla figlia Laura nella parrocchia nel cuore del quartiere Parioli",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Il Papa: la tregua di Natale apra a una pace giusta",
+   "teaser": "All'Angelus Leone XIV chiede un cessate il fuoco e ricorda i morti di Lampedusa. Nel pomeriggio Mattarella partecipa a sorpresa alla sua messa ai Parioli.",
+   "body": "Papa Leone XIV ha dedicato alla pace l'Angelus della quarta domenica di Avvento. Davanti ai fedeli in piazza San Pietro ha auspicato che la tregua di Natale apra la strada a un cessate il fuoco e a una pace giusta. \"Dio non si rassegna al male\", ha detto, invitando a non avere paura e ad affidarsi al messaggio del Vangelo anche di fronte ai dubbi.\n\nIl Pontefice si è detto inoltre addolorato per le vittime del naufragio a Lampedusa.\n\nNel pomeriggio Leone XIV ha visitato la parrocchia di San Roberto Bellarmino, nel quartiere romano dei Parioli, dove ha incontrato i bambini del catechismo e celebrato la messa. Alla funzione si è presentato a sorpresa il presidente della Repubblica Sergio Mattarella, la cui presenza non era prevista. I fedeli lo hanno accolto con un lungo applauso.\n\nLe fonti segnalano anche la visita in Vaticano di Kirill Dmitriev, inviato speciale del presidente russo Vladimir Putin. I contenuti dei colloqui non sono riportati.",
+   "why_it_matters": "L'appello arriva a pochi giorni dalla tregua natalizia e mentre un inviato di Putin è stato in Vaticano, segno del ruolo della Santa Sede nel dialogo.",
+   "talking_point": "La visita di Dmitriev in Vaticano: quanto contano i mediatori neutrali quando i canali ufficiali tra le parti sono bloccati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/fece40cc4698e78172c3fa72259d9e0671c12a40/skytg24/it/mondo/2026/12/20/papa-leone-xiv-angelus/Screenshot_2026-12-20_122311.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1114,8 +1089,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e34d9860b91297b0b427abf5807b3d81a4dad509/skytg24/it/cronaca/2026/12/20/maltempo-meteo-allerte-previsioni-ultime-notizie/maltempo_emilia_ansa.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLa vasta perturbazione atlantica che interessa il continente europeo sferza anche l'Italia, da Nord a Sud, con piogge quasi incessanti dal 19 dicembre, in particolare su Emilia-Romagna, Toscana, Liguria, ma non solo, dove per la quantità d'acqua domenica 20 dicembre si sono verificati smottamenti, frane e piccole esondazioni.\nLa Protezione Civile ha emesso un'allerta arancione per il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1132,8 +1106,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/21/1797829634597_videoframe.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La vasta perturbazione atlantica che interessa il continente europeo sferza anche l'Italia, da Nord a Sud, con piogge quasi incessanti da due giorni, in particolare su Emilia-Romagna, Toscana, Liguria, Friuli Venezia Giulia, dove per la quantità d'acqua si sono verificati smottamenti, frane, piccole esondazioni nella giornata di domenica. \nNel Pordenonense una donna stava attraversando in auto un…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1150,8 +1123,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/20/1797787640867_vlcsnaphms.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Maltempo nell'udinese, canaline in difficoltà per la pioggia intensa\nIl drone in volo su Madesimo: le case coperte di bianco, 3 giornate di neve non-stop\nIl fiume si gonfia minaccioso: le intense precipitazioni ingrossano il torrente Arzino nell'udinese\nMaltempo: Anas, per smottamento senso unico alternato su Ss12 nel Pistoiese\nA causa delle condizioni meteo avverse, Anas ha istituito in via…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1205,12 +1177,12 @@
    ],
    "section": "cronaca",
    "score": 4.5877,
-   "headline": "Italia sferzata dal maltempo: tre regioni in arancione, frane ed evacuazioni da Nord a Sud",
-   "teaser": "Piogge e raffiche sulla Penisola alla vigilia di Natale: fiumi osservati speciali, scuole sbarrate nel Casertano e soccorsi attivi fino ad oggi",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Maltempo, frane da Nord a Sud: allerta arancione in tre regioni",
+   "teaser": "Arancione su settori di Emilia-Romagna, Friuli Venezia Giulia e Campania, gialla in 14 regioni. Una donna è stata salvata in elicottero nel Pordenonese.",
+   "body": "Una vasta perturbazione atlantica continua a colpire l'Italia, con piogge quasi ininterrotte dal 19 dicembre. Domenica si sono verificati smottamenti, frane e piccole esondazioni, soprattutto in Emilia-Romagna, Toscana, Liguria e Friuli Venezia Giulia.\n\nPer oggi, lunedì 21 dicembre, la Protezione Civile ha disposto l'allerta arancione su settori di Friuli Venezia Giulia, Emilia-Romagna e Campania. L'allerta gialla riguarda quattordici regioni. Le previsioni indicano un peggioramento al Sud.\n\nNel Pordenonese una donna che viaggiava in auto è stata salvata con l'elicottero. Nell'Udinese la pioggia ha ingrossato il torrente Arzino. Nel Pistoiese uno smottamento ha costretto Anas a istituire il senso unico alternato sulla statale 12. A Madesimo sono state segnalate tre giornate di neve senza interruzioni.\n\nIn Campania alcune scuole restano chiuse, in particolare nel Casertano. RaiNews riferisce anche di evacuazioni e di fiumi tenuti sotto osservazione.\n\nLa situazione dipende dall'arrivo di correnti umide e instabili da sud-ovest, richiamate dalla perturbazione che interessa l'Europa occidentale.",
+   "why_it_matters": "Frane, strade limitate e scuole chiuse creano disagi a residenti, trasporti e imprese proprio nei giorni degli spostamenti natalizi.",
+   "talking_point": "Avete un piano operativo per sedi, trasporti e personale quando scatta un'allerta arancione, o si decide caso per caso?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/e34d9860b91297b0b427abf5807b3d81a4dad509/skytg24/it/cronaca/2026/12/20/maltempo-meteo-allerte-previsioni-ultime-notizie/maltempo_emilia_ansa.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1235,8 +1207,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ec67ad3547f2e294b9b85bc805684c511a89e821/skytg24/it/salute-e-benessere/2024/02/29/migliori-ospedali-mondo-italia/01-medici-ospedale-ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Crescono in Italia i contagi da Covid, che quest'anno si sta diffondendo in parallelo con l'influenza stagionale. Nell'arco di una settimana le nuove infezioni segnalate sono più che raddoppiate, così come i decessi. Secondo l'ultimo aggiornamento settimanale pubblicato sul sito del Ministero della Salute, tra il 10 e il 16 dicembre sono stati registrati 4.587 nuovi casi, contro i 2.056 della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1255,8 +1226,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/11/29/1795933469789_geraltcoronavirus.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Cresce la diffusione del Covid in Italia, inclusa la nuova variante PJ.2.1 - chiamata anche Perijove o \"variante canadese\" - secondo l'ultimo bollettino pubblicato dal Ministero della Salute, nella settimana dal 10 al 16 dicembre scorso i casi rilevati sono stati 4.587, più che raddoppiati rispetto a quelli della settimana precedente, quando erano stati rilevati 2.056 contagi.\nSaliti anche i…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1269,18 +1239,17 @@
      "categories": [],
      "image": "https://www.ansa.it",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"La stagione influenzale procede\nregolarmente e l'incidenza di infezioni respiratorie acute\naumenta leggermente rispetto alla scorsa settimana. La curva\nepidemica, però, si mantiene al di sotto di quella dell'anno\nprecedente\". La situazione è però \"resa più complessa dalle\npiccole mutazioni riscontrate nel virus influenzale H1N1, quello\nora predominante, e dalla circolazione di diversi lignaggi…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 3.5377,
-   "headline": "Covid, in una settimana casi raddoppiati e trenta decessi: diffusa la variante canadese PJ.2.1",
-   "teaser": "Aumentato il tasso di positività dei tamponi: dal 12,3 al 18,8 per cento in una settimana. Burioni: casi di Covid sono molto più alti, l'influenza è bassissima",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Covid, casi più che raddoppiati in una settimana: 30 decessi",
+   "teaser": "Tra il 10 e il 16 dicembre registrati 4.587 contagi contro 2.056. Circola la variante PJ.2.1 e il 75% degli ospedali è sotto pressione.",
+   "body": "I contagi da Covid in Italia sono più che raddoppiati in una settimana. Il Ministero della Salute ha registrato 4.587 nuovi casi tra il 10 e il 16 dicembre, contro i 2.056 della settimana precedente. I decessi sono stati 30, anch'essi in forte aumento. Sono cresciuti i tamponi eseguiti e il tasso di positività è passato dal 12,3% al 18,8%.\n\nTra i ceppi in circolazione c'è la nuova variante PJ.2.1, detta anche Perijove o \"variante canadese\".\n\nLa diffusione avviene in parallelo con l'influenza stagionale. Secondo l'infettivologo Rezza, del San Raffaele di Milano, la stagione influenzale procede regolarmente e la curva resta sotto quella dell'anno precedente, con infezioni respiratorie in leggero aumento. Il quadro è però complicato dalle piccole mutazioni del virus H1N1, oggi predominante, e dalla presenza di più ceppi. Burioni sottolinea che i casi di Covid sono molto più alti, mentre l'influenza è bassissima.\n\nGli ospedali ne risentono: il 75% è sotto pressione. Un'indagine di Fadoi rileva inoltre che l'81% delle strutture segnala una carenza di medici.",
+   "why_it_matters": "L'aumento dei contagi può pesare su ospedali già a corto di medici e sulle assenze dal lavoro nel periodo delle feste.",
+   "talking_point": "Con i contagi raddoppiati in una settimana, avete previsto flessibilità e coperture per eventuali assenze alla ripresa di gennaio?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ec67ad3547f2e294b9b85bc805684c511a89e821/skytg24/it/salute-e-benessere/2024/02/29/migliori-ospedali-mondo-italia/01-medici-ospedale-ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1304,18 +1273,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3d03509404d1dc4d679ae439f57ac205611bd310/skytg24/it/tecnologia/now/2026/12/20/meliconi-omni-tv-cuffie/WhatsApp_Image_2026-12-20_at_17.53.17.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nAscoltare la televisione senza disturbare chi ci sta accanto, ma soprattutto senza rinunciare alla qualità dell'audio e alla libertà di movimento. Le nuove cuffie wireless Meliconi OMNI TV, puntano sulla versatilità grazie alla doppia tecnologia di connessione, Bluetooth e radiofrequenza. Tra i punti di forza, un'autonomia dichiarata fino a 30 ore, la possibilità di personalizzare il…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 1.0,
-   "headline": "Meliconi OMNI TV, le cuffie che si adattano ad ogni schermo",
-   "teaser": "Ascoltare la televisione senza disturbare chi ci sta accanto, ma soprattutto senza rinunciare alla qualità dell'audio e alla libertà di movimento. Le nuove cuffie wireless Meliconi OMNI TV, puntano sulla versatilità grazie alla doppia tecnologia di connessione, Bluetooth e radiofrequenza. Tra i punti di forza, un'autonomia dichiarata fino a 30 ore, la possibilità di personalizzare il suono e una base che funziona anche da stazione di ricarica. Le abbiamo provate, ecco le nostre impressioni",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Meliconi OMNI TV, cuffie wireless con doppia connessione per la televisione",
+   "teaser": "Bluetooth e radiofrequenza nello stesso modello, autonomia dichiarata fino a 30 ore e base di ricarica. Sky TG24 le ha provate.",
+   "body": "Meliconi propone OMNI TV, cuffie senza fili pensate per ascoltare la televisione senza disturbare chi è vicino. Sky TG24 le ha provate e ne indica nella versatilità la caratteristica principale.\n\nIl modello unisce due tecnologie di collegamento, Bluetooth e radiofrequenza, così da adattarsi a schermi diversi. L'autonomia dichiarata arriva a 30 ore. L'utente può personalizzare il suono e la base funziona anche come stazione di ricarica.\n\nL'obiettivo è combinare qualità dell'audio e libertà di movimento in casa. Il dato sull'autonomia è quello dichiarato; le fonti disponibili non riportano il prezzo né risultati di misurazioni indipendenti.",
+   "why_it_matters": "Per chi guarda la TV in spazi condivisi, la doppia connessione amplia la compatibilità con apparecchi diversi.",
+   "talking_point": "Meliconi punta sulla compatibilità con ogni schermo: nei vostri prodotti conta di più aggiungere funzioni o eliminare problemi di utilizzo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/3d03509404d1dc4d679ae439f57ac205611bd310/skytg24/it/tecnologia/now/2026/12/20/meliconi-omni-tv-cuffie/WhatsApp_Image_2026-12-20_at_17.53.17.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1337,8 +1305,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/07de1360896333efe7572102101ea4cd257f7f3b/skytg24/it/spettacolo/2026/12/20/noemi-bocchi-vincitore-ballando-con-le-stelle-2026/GettyImages-2299800931_1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La ventunesima edizione di Ballando con le Stelle ha la sua regina. Noemi Bocchi e Giovanni Pernice hanno conquistato la coppa: nell'ultimo confronto hanno superato Aurora Ramazzotti e Nikita Perotti con il 52% dei voti. Il terzo gradino del podio è andato ad Alberto Ravagnani ed Erika Martinelli. Per Pernice è il secondo trionfo nelle ultime tre edizioni.\n\"Sono felice, finalmente libera\", ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1358,8 +1325,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/21/1797809137410_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lontano dai riflettori patinati e dalle polemiche mediatiche, c'è una donna che rivendica la propria normalità e non ha paura di mostrare le proprie ferite. All'indomani della vittoria nella ventunesima edizione di “Ballando con le Stelle”, conquistata in coppia con il maestro Giovanni Pernice, Noemi Bocchi si è raccontata a cuore aperto nel salotto di “Domenica In”, ospite di Mara Venier.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1372,8 +1338,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/20/b1424288e50bffdc4f38d7e8a15b7c96.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Se hai scelto di non accettare i cookie di profilazione e tracciamento, puoi aderire all’abbonamento \"Consentless\" a un costo molto accessibile, oppure scegliere un altro abbonamento per accedere ad ANSA.it.\nTi invitiamo a leggere le Condizioni Generali di Servizio, la Cookie Policy e l'Informativa Privacy.\nPuoi leggere tutti i titoli di ANSA.it\ne 10  contenuti ogni 30 giorni\na €16,99/anno\nSe hai…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1404,12 +1369,12 @@
    ],
    "section": "cultura",
    "score": 3.6483,
-   "headline": "Ballando con le Stelle 2026, vince Noemi Bocchi. La classifica finale",
-   "teaser": "Noemi Bocchi vince Ballando con le Stelle 2026. Aurora Ramazzotti seconda, Alberto Ravagnani terzo. Andy Díaz esce subito, Monica Guerritore cade allo scontro diretto tra i fischi dello studio. Torna Carolyn Smith, Bocchi balla dopo un'infiltrazione. Tutto ciò che è successo nella finale di sabato 19 dicembre",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ballando con le Stelle, vincono Noemi Bocchi e Giovanni Pernice",
+   "teaser": "La coppia supera Aurora Ramazzotti e Nikita Perotti con il 52% dei voti. La finale raggiunge il 34,5% di share, miglior risultato degli ultimi dieci anni.",
+   "body": "Noemi Bocchi e Giovanni Pernice hanno vinto la ventunesima edizione di Ballando con le Stelle. Nella finale di sabato 19 dicembre hanno battuto Aurora Ramazzotti e Nikita Perotti con il 52% dei voti. Terzo posto per Alberto Ravagnani ed Erika Martinelli.\n\nBocchi ha ballato dopo un'infiltrazione. Andy Díaz è uscito subito, mentre Monica Guerritore è stata eliminata allo scontro diretto tra i fischi dello studio. Nella serata è tornata anche Carolyn Smith. Per Pernice è la seconda vittoria nelle ultime tre edizioni.\n\nBuoni i numeri per il programma di Milly Carlucci: 34,5% di share e 3 milioni 386 mila telespettatori. L'ANSA lo indica come il miglior risultato per una finale negli ultimi dieci anni.\n\nIl giorno dopo Bocchi, compagna di Francesco Totti, è stata ospite di Mara Venier a Domenica In, dove si è descritta come una persona semplice. Ha paragonato la vittoria a una guerra e, sul futuro, ha spiegato che la televisione è molto impegnativa e che, avendo figli, non è ciò che desidera, senza però escludere sviluppi.",
+   "why_it_matters": "Lo share del 34,5% conferma che i grandi eventi in diretta restano un punto di forza della televisione generalista e della pubblicità.",
+   "talking_point": "Uno show alla ventunesima edizione segna il miglior risultato in dieci anni: rinnovare un prodotto maturo può rendere più che lanciarne uno nuovo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/07de1360896333efe7572102101ea4cd257f7f3b/skytg24/it/spettacolo/2026/12/20/noemi-bocchi-vincitore-ballando-con-le-stelle-2026/GettyImages-2299800931_1.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1433,8 +1398,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7353064543616c1441cbdf4044dd508078800a18/skytg24/it/sport/2026/12/20/serie-a-partite-oggi-risultati-gol-highlights-video/collage_calcio_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si è conclusa la 16esima giornata del campionato di Serie A, iniziata venerdì con i successi in trasferta di Lazio e Inter, contro Frosinone e Lecce, e proseguita ieri con la vittoria del Sassuolo sul Parma, il pareggio tra Milan e Como, e il successo della Juventus all’Olimpico contro la Roma. Oggi nel lunch match il Bologna ha vinto 3-1 in trasferta al Franchi contro la Fiorentina. Nel…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1447,8 +1411,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/20/a773070b5696bf9c345164c6e4668e1c.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Monza non si ferma più: dopo quello della Juventus porta a casa, in trasferta, anche lo scalpo del Venezia, abbandonando la zona retrocessione, in cui i lagunari sono invece gravemente invischiati. L'anno per gli arancioneroverdi termina nei bassifondi della classifica. Il match lo decide il 'Cobra' Varela, capace di colpire nell'unica palla buona a disposizione. Nicola aveva perso all'ultimo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1463,8 +1426,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225a527ba4df-17610ae4c645-1000/format/medium/gustavo_varela.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "I biancorossi passano 2-1 al Penzo. Alla squadra di Abate basta un rigore di Mandragora\nIl Monza saluta il 2026 con un successo in rimonta. La squadra di Juric vince 2-1 contro il Venezia al Penzo e torna a casa con tre punti d'oro. Al vantaggio al 19' di Adams, bravo a infilare di destro sul secondo palo su assist di Busio, rispondono Akinsanmiro poco prima della mezz'ora e il solito Varela, che…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1573,12 +1535,12 @@
    ],
    "section": "sport",
    "score": 2.5332,
-   "headline": "Serie A, Torino-Cagliari 1-0: video, gol e highlights",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Serie A, Atalanta-Napoli 2-2: vincono Bologna, Torino, Monza e Udinese",
+   "teaser": "Si chiude la sedicesima giornata. Il Bologna rimonta la Fiorentina, il Monza espugna Venezia ed esce dalla zona retrocessione, il Torino torna a vincere.",
+   "body": "La sedicesima giornata di Serie A si è chiusa con il 2-2 tra Atalanta e Napoli.\n\nNella partita dell'ora di pranzo il Bologna ha vinto 3-1 in rimonta sul campo della Fiorentina. Dopo il vantaggio di Pellegrino al 12', hanno segnato Darmian, Piccoli su rigore e Odgaard. La squadra di Palladino sale a 25 punti e consolida l'ottavo posto, a due lunghezze dal settimo.\n\nIl Monza ha superato 2-1 il Venezia in trasferta: al gol di Adams hanno risposto Akinsanmiro e Varela. I brianzoli di Juric, che avevano già battuto la Juventus, lasciano la zona retrocessione, dove resta invece il Venezia. Al Torino di Abate è bastato un rigore di Mandragora per battere 1-0 il Cagliari e ritrovare il successo dopo due mesi. L'Udinese ha vinto in casa del Genoa.\n\nNei giorni precedenti la Juventus aveva battuto 3-0 la Roma all'Olimpico. Successi esterni anche per l'Inter a Lecce e per la Lazio a Frosinone. Il Sassuolo ha superato il Parma, mentre Milan e Como hanno pareggiato.\n\nPer diverse squadre, tra cui Bologna, Monza e Venezia, era l'ultima partita del 2026.",
+   "why_it_matters": "I risultati muovono la corsa all'Europa e la lotta salvezza prima della fine dell'anno.",
+   "talking_point": "Il Monza è uscito dalla zona retrocessione vincendo in rimonta: come si costruisce, in una squadra di lavoro, la capacità di reagire a un avvio difficile?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ecee2da3b22321c24c49bd799110efe34d003b11/skytg24/it/sport/video/2026/12/19/1148632_1797717986126_thumb_494.0000001_1797718328567.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1602,8 +1564,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4b27630ea44bc7612206bf3bd00816cbfe069117/skytg24/it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze/Frosinone.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tragedia questa notte a Vallerotonda, comune di circa 1.400 abitanti, vicno a Cassino, nel sud della provincia di Frosinone, sui monti delle Mainarde al confine tra Lazio e Molise. Due amiche di 24 e 25 anni sono morte all'interno dell'auto con la quale erano appena rientrate in paese e che avevano parcheggiato da qualche istante: il muro di contenimento adiacente al parcheggio è crollato e le ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1616,8 +1577,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6fc4e998aa8da7a9eebfc1661c840921210d5d34/skytg24/it/cronaca/video/2026/12/20/1148669_1797756842062_thumb_494.0000001_1797757077512.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tragedia durante la notte a Vallerotonda, in provincia di Frosinone dove un muro di contenimento è crollato e ha travolto un'auto nella quale si trovavano due giovani di 24 e 25 anni. Ascoltiamo l'intervento di Gianni Di Meo, il sindaco di Vallerotonda interventuto al nostro telegiornale"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1630,8 +1590,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7c427b4cbef55769d6c5c50613490c6cac3b1bd6/skytg24/it/cronaca/video/2026/12/20/1148672_1797758361502_thumb_494.0000001_1797759041319.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le due amiche di 24 e 25 anni sono morte all'interno dell'auto parcheggiata vicino al muro di contenimento adiacente al parcheggio che è crollato schiacciandole. L’area è stata posta sotto sequestro dalla procura di Cassino che ha avviato gli accertamenti, coordinati dal procuratore capo Carlo Fucci, con le indagini affidate ai carabinieri, allo scopo di ricostruire la dinamica della tragedia al…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1717,12 +1676,12 @@
    ],
    "section": "cronaca",
    "score": 3.6755,
-   "headline": "Cassino, crolla muro di contenimento: morte due ragazze nell'auto parcheggiata",
-   "teaser": "La tragedia è avvenuta a Vallerotonda, nel cassinate, la provincia è quella di Frosinone. Le due amiche di 24 e 25 anni hanno perso la vita all'interno dell'auto parcheggiata vicino al muro di contenimento adiacente al parcheggio, che è crollato schiacciandole. L’area è stata posta sotto sequestro dalla procura di Cassino che ha avviato gli accertamenti, con le indagini affidate ai carabinieri allo scopo di ricostruire la dinamica della tragedia e individuare eventuali responsabilità",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Vallerotonda, crolla un muro su un'auto: morte due ragazze",
+   "teaser": "Le due amiche, di 24 e 25 anni, avevano appena parcheggiato. La procura di Cassino ha sequestrato l'area e indaga sulle responsabilità; proclamato il lutto cittadino.",
+   "body": "Due amiche di 24 e 25 anni sono morte nella notte a Vallerotonda, comune di circa 1.400 abitanti in provincia di Frosinone, vicino a Cassino. Il muro di contenimento accanto a un parcheggio è crollato sull'auto in cui si trovavano. Le due giovani erano appena rientrate in paese e avevano parcheggiato da pochi istanti.\n\nLa procura di Cassino, guidata da Carlo Fucci, ha disposto il sequestro dell'area e avviato gli accertamenti. Le indagini sono affidate ai carabinieri, che dovranno ricostruire la dinamica e verificare eventuali responsabilità. Le fonti non indicano al momento le cause del crollo.\n\nIl sindaco Giovanni Di Meo ha proclamato il lutto cittadino, parlando di \"una tragedia indescrivibile\" e ricordando che in paese tutti conoscevano le due vittime.",
+   "why_it_matters": "Il crollo richiama l'attenzione sulla sicurezza e sui controlli delle opere di contenimento nei piccoli comuni.",
+   "talking_point": "Chi verifica, e con quale frequenza, lo stato di muri, parcheggi e pertinenze delle sedi che utilizziamo ogni giorno?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4b27630ea44bc7612206bf3bd00816cbfe069117/skytg24/it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze/Frosinone.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1764,5 +1723,6 @@
   "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (11)"
- }
+ },
+ "written_at": "2026-12-21T05:38:28.384677+00:00"
 }
