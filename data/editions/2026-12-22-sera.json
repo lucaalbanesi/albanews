@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-22",
  "generated_at": "2026-12-22T17:38:03.996018+00:00",
  "local_time": "18:38",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Altre dimissioni al ministero della Cultura, dopo la rimozione della capo di Gabinetto Valentina Gemignani. Secondo quanto racconta Repubblica, ieri sera ha lasciato il suo incarico anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova, insieme ad altre sette persone del suo staff. Fonti del dicastero guidato da Alessandro Giuli hanno però precisato: “Non c’è alcun…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/3/5ab9bb767754ad10dcd66703ea746b07.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ancora tegole in via del Collegio Romano. Si è dimessa anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova, secondo quanto riportato dal quotidiano La Repubblica. E il suo staff l'avrebbe seguita, sempre secondo il quotidiano avrebbero lasciato anche sette funzionari.\nSolo ieri era trapelato dal Corriere della sera che il ministro Alessandro Giuli aveva sollevato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -63,8 +61,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225e26f2cb0e-c56491bc3c4c-1000/format/medium/donato.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A quanto apprende l'AdnKronos, potrebbe essere il dirigente del Mic a essere scelto per prendere il posto di Valentina Gemignani\nÈ Donato Luciano, a quanto apprende l'Adnkronos, il dirigente del Mic in pole position per diventare capo di gabinetto del Collegio Romano, dopo la rimozione di Valentina Gemignani, cui sono seguite le dimissioni della direttrice generale di Gabinetto, Caterina Bova, e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -100,12 +97,12 @@
    ],
    "section": "politica",
    "score": 5.5483,
-   "headline": "Terremoto alla Cultura, lascia anche la direttrice generale di Gabinetto del ministero",
-   "teaser": "Ancora tegole in via del Collegio Romano. Si è dimessa anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova . E il suo staff l’avrebbe seguita: avrebbero lasciato...",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ministero della Cultura, dopo la capo di gabinetto lasciano altre otto persone",
+   "teaser": "Dopo la rimozione di Valentina Gemignani si dimettono la direttrice generale di Gabinetto Caterina Bova e sette collaboratori. Il M5S chiede che il ministro Giuli riferisca in Parlamento.",
+   "body": "Nuove uscite al ministero della Cultura. Dopo la rimozione della capo di gabinetto Valentina Gemignani, ha lasciato l'incarico anche la direttrice generale di Gabinetto, Caterina Bova. Secondo quanto riportato da Repubblica e ripreso da ANSA e Sky TG24, con lei se ne sarebbero andati altri sette componenti del suo staff, per un totale di otto dimissioni.\n\nLa vicenda arriva dopo che, come era emerso dal Corriere della Sera, il ministro Alessandro Giuli aveva sollevato dall'incarico Gemignani.\n\nLe letture divergono. Il Movimento 5 Stelle parla di \"caos senza precedenti\" e chiede che Giuli venga a riferire in Parlamento. Fonti del ministero respingono questa ricostruzione: secondo loro si tratta del normale avvicendamento tra il personale di fiducia della ex capo di gabinetto e quello di chi le succederà.\n\nSul successore, l'Adnkronos riferisce che in pole position ci sarebbe Donato Luciano, dirigente interno al ministero. La nomina non risulta ancora ufficiale.",
+   "why_it_matters": "Il ricambio ai vertici amministrativi del ministero può rallentare dossier e decisioni su fondi e istituzioni culturali.",
+   "talking_point": "Quando cambia un capo di gabinetto, quanto conta la continuità dello staff tecnico rispetto alla fiducia personale del vertice?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -131,8 +128,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ef11773a024bdb5f62c43124d8440e400ac77cc7/skytg24/it/politica/video/2026/12/22/1149080_1797930822873_thumb_494.0000001_1797932498294.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico\" e \"tutt'altro che scontato, per il quale abbiamo lavorato con pazienza, determinazione e generosità. Abbiamo costruito un programma dell'alleanza progressista\". Così la leader del Pd dopo l'intesa raggiunta nel Campo largo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -145,8 +141,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/11f9f5c14f9af242baa250f5d10b74f27b6e5e79/skytg24/it/politica/video/2026/12/22/1149100_1797933387388_thumb_494.0000001_1797934028855.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dopo una riunione durata tutta la notte, il Campo largo ha trovato l’accordo sul programma della coalizione. Sull’Ucraina il nodo è stato sciolto utilizzando la definizione generica di “sostegno” a Kiev, senza riferimenti alle armi. Intesa anche sulla patrimoniale, trasformata in \"un contributo minimo integrativo per gli ultra-ricchi”. Per la segretaria del Pd, Elly Schlein, si tratta di un…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -159,8 +154,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a54431917c6240ded8145566169a68ce44830996/skytg24/it/politica/video/2026/12/22/1149118_1797937738941_thumb_494.0000001_1797938014192.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'intesa sul programma del Campo largo tra i temi al centro della puntata di Start. Ospiti Francesco Del Vigo, Vicedirettore del Giornale e Gabriella Cerami, de La Repubblica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -250,12 +244,12 @@
    ],
    "section": "politica",
    "score": 4.7755,
-   "headline": "Schlein: \"Programma campo largo grande risultato\"",
-   "teaser": "\"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico\" e \"tutt'altro che scontato, per il quale abbiamo lavorato con pazienza, determinazione e generosità. Abbiamo costruito un programma dell'alleanza progressista\". Così la leader del Pd dopo l'intesa raggiunta nel Campo largo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Campo largo, raggiunto l'accordo sul programma comune della coalizione",
+   "teaser": "Dopo una riunione notturna l'alleanza progressista ha chiuso il programma: sostegno generico all'Ucraina e un contributo per gli ultra-ricchi al posto della patrimoniale. +Europa critica.",
+   "body": "Il Campo largo ha trovato l'intesa su un programma unitario. L'accordo è arrivato dopo una riunione andata avanti per tutta la notte e dopo giorni di confronto tra la segretaria del Pd Elly Schlein e Giuseppe Conte, con uno scambio di bozze. Il tavolo dei capigruppo si era interrotto il 12 dicembre, con accuse reciproche, proprio sulla questione di Kiev.\n\nI punti più delicati riguardavano Ucraina e fisco. Sull'Ucraina la soluzione è una formula generica di \"sostegno\" a Kiev, senza specificarne le modalità e senza riferimenti alle armi. Sulla patrimoniale l'intesa la trasforma in un \"contributo minimo integrativo per gli ultra-ricchi\".\n\nSchlein, in un video su Instagram, ha parlato di \"un grande risultato politico\", tutt'altro che scontato, e di una coalizione che condivide una visione del Paese e che ora punta a battere la destra.\n\nNon tutti però sono soddisfatti: +Europa si smarca e definisce \"inaccettabile\" quello che considera un rinvio sulla questione di Kiev. Il programma servirà da base per la sfida al centrodestra.",
+   "why_it_matters": "Un programma comune rende più definita l'alternativa di governo, con possibili effetti su fisco e politica estera.",
+   "talking_point": "Un contributo sui grandi patrimoni al posto della patrimoniale: come leggerebbero questa formula investitori e imprese?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ef11773a024bdb5f62c43124d8440e400ac77cc7/skytg24/it/politica/video/2026/12/22/1149080_1797930822873_thumb_494.0000001_1797932498294.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -280,8 +274,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/35852e97718f41c1b65dbbeb2b581948b3048c10/skytg24/it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo/lampedusa_morti-migranti_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si aggrava il bilancio delle vittime del naufragio avvenuto nella notte tra giovedì e venerdì scorsi a Lampedusa, quando un gommone si è schiantato contro gli scogli. Il corpo senza vita di un bimbo di circa 3 anni è stato recuperato stamani, intorno alle 11, nelle acque tra cala Maluk e Grottacce da una motovedetta della Guardia costiera. Salgono quindi a 20 le vittime del naufragio. Intanto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -294,8 +287,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9c53b60502412f399fa22f30b50176dbe5af8382/skytg24/it/cronaca/video/2026/12/22/1149196_1797957839648_thumb_494.0000001_1797958144925.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ad Agrigento proseguono le audizioni dei 32 superstiti del naufragio di Cala Maluk, a Lampedusa, costato la vita a 24 persone di cui 20 salme recuperate e tra loro 10 bambini. Il procuratore Di Leo e la polizia stanno raccogliendo le testimonianze per ricostruire la traversata dalla Libia e accertare eventuali omissioni nei soccorsi. L'inchiesta aperta dalla Procura è per naufragio colposo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -313,8 +305,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/22/1797942219328_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Questa mattina è stato recuperato un altro corpo in mare a Lampedusa. Sale dunque a 20 il numero delle vittime accertate per il naufragio del gommone che si è schiantato sugli scogli dell'isola siciliana nella notte tra sabato e domenica. Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane, e sono…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -348,12 +339,12 @@
    ],
    "section": "cronaca",
    "score": 4.6483,
-   "headline": "Lampedusa, naufragio migranti: recuperato il corpo di un bambino. Vittime salgono a 20",
-   "teaser": "Il corpo senza vita di un bimbo di circa 3 anni è stato recuperato stamani, intorno alle 11, nelle acque tra cala Maluk e Grottacce da una motovedetta della Guardia costiera. Rimangono alcuni dispersi, mentre i superstiti sono 32. Prosegue l'inchiesta per naufragio colposo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Lampedusa, recuperato il corpo di un bambino: venti vittime accertate",
+   "teaser": "La Guardia costiera ha ritrovato il corpo di un bimbo di circa tre anni. Sale a 20 il bilancio del naufragio di Cala Maluk; i superstiti sono 32.",
+   "body": "Si aggrava il bilancio del naufragio di Cala Maluk, a Lampedusa. In mattinata, intorno alle 11, una motovedetta della Guardia costiera ha recuperato in mare, tra cala Maluk e Grottacce, il corpo di un bambino di circa tre anni. Le vittime accertate salgono così a 20, e secondo Sky TG24 tra loro ci sono 10 bambini.\n\nIl gommone, partito dalla Libia, si era schiantato contro gli scogli dell'isola. Le fonti non concordano su alcuni dettagli: la notte del naufragio è indicata tra giovedì e venerdì da Sky TG24 e AGI, tra sabato e domenica da RaiNews. Anche il numero dei dispersi varia: due per ANSA, quattro secondo le testimonianze riportate da AGI; Sky TG24 parla di 24 morti complessivi. I superstiti sono 32.\n\nLa procura di Agrigento ha aperto un'inchiesta per naufragio colposo. Il procuratore Di Leo e la polizia stanno ascoltando i sopravvissuti per ricostruire la traversata e verificare eventuali omissioni nei soccorsi. Si cercano anche gli scafisti. Resta da chiarire, scrive RaiNews, perché il gommone non sia stato soccorso e se fosse tra le nove imbarcazioni segnalate da Frontex alle autorità italiane.",
+   "why_it_matters": "L'inchiesta sui mancati soccorsi riapre il tema delle responsabilità nel coordinamento tra Frontex e autorità italiane.",
+   "talking_point": "Come si misura l'efficacia dei sistemi di allerta quando una segnalazione non si traduce in un intervento?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/35852e97718f41c1b65dbbeb2b581948b3048c10/skytg24/it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo/lampedusa_morti-migranti_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -378,8 +369,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/1d312e382691356a8fc391b69faf5f0fc364d152/skytg24/it/sport/2020/11/26/maradona-morte-ultime-notizie/Maradona_GettyImages.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il verdetto arriva dopo più di 6 anni dalla morte di Diego Armando Maradona, avvenuta il 25 novembre 2020 in un'abitazione di un complesso residenziale privato a Tigre. Al termine del processo bis presso il tribunale di San Isidro, alle porte di Buenos Aires, Leopoldo Luque è stato condannato a 10 anni di carcere. Per il neurochirurgo e medico personale di Maradona, considerato il principale…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -397,8 +387,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/22/1797955555674_images.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Tribunale penale orale n. 7 di San Isidro ha condannato sei imputati per la morte di Diego Maradona. Al neurochirurgo Leopoldo Luque - principale indagato del processo - 10 anni di carcere per il suo ruolo nella morte di Diego Armando Maradona, avvenuta il 25 novembre 2020 in un'abitazione di un complesso residenziale privato a Tigre a nord di Buenos Aires.\nA maggioranza, e davanti a un'aula…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -411,8 +400,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2016/10/10/8eb7d96726e2c6661bd5af71bce4f962.0",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Ho promesso a mio padre e ho promesso ai miei figli che avrei continuato a lottare e che Diego avrebbe avuto giustizia. Adesso è un momento difficile ma bisogna continuare a lottare per avere piena giustizia, arriveremo fino ai veri mandanti di questa morte\". Lo ha affermato oggi Diego Maradona Jr pochi minuti dopo la lettura delle sentenze di condanna allo staff medico nel processo per la morte…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -480,12 +468,12 @@
    ],
    "section": "sport",
    "score": 4.6348,
-   "headline": "Morte di Maradona: fu omicidio. Condannati 6 operatori sanitari, 10 anni al neurochirurgo Luque",
-   "teaser": "El pibe de oro morì il 25 novembre 2020 a Tigre, tifosi e sostenitori festeggiano davanti al tribunale, commozione alla lettura della sentenza tra i familiari del fuoriclasse argentino. Il legale del medico: Sentenza “assurda e del tutto inaspettata”",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morte di Maradona, condannati sei sanitari: dieci anni al neurochirurgo Luque",
+   "teaser": "Il tribunale di San Isidro ha condannato i sei imputati per la morte di Maradona. Pena di 10 anni per Leopoldo Luque, tra 8 e 9 per gli altri principali imputati.",
+   "body": "Oltre sei anni dopo la morte di Diego Armando Maradona, avvenuta il 25 novembre 2020 in una casa di un complesso residenziale a Tigre, a nord di Buenos Aires, è arrivata la sentenza del processo bis. Il Tribunale penale orale n. 7 di San Isidro ha condannato i sei imputati, tutti operatori sanitari.\n\nLa pena più alta, 10 anni di carcere, è per il neurochirurgo e medico personale Leopoldo Luque, considerato il principale imputato. I giudici Alberto Gaig, Pablo Rolon e Alberto Ortolani lo hanno riconosciuto colpevole di omicidio semplice con dolo eventuale per omissione. Nove anni sono stati inflitti alla psichiatra Agustina Cosachov, otto allo psicologo Diaz e alla coordinatrice medica Nancy Forlini.\n\nLa lettura del verdetto è avvenuta davanti a un'aula con oltre cento persone; fuori dal tribunale i tifosi hanno festeggiato, mentre tra i familiari c'è stata commozione. Il difensore di Luque ha definito la sentenza \"assurda e del tutto inaspettata\".\n\nDiego Maradona Jr ha detto che la lotta per avere piena giustizia continua e che si arriverà fino ai \"veri mandanti\" di questa morte.",
+   "why_it_matters": "La sentenza fissa un precedente sulla responsabilità penale del personale sanitario per omissione nell'assistenza a domicilio.",
+   "talking_point": "Quando un'organizzazione delega la cura di una persona chiave, come si definiscono e controllano le responsabilità di chi la assiste?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/1d312e382691356a8fc391b69faf5f0fc364d152/skytg24/it/sport/2020/11/26/maradona-morte-ultime-notizie/Maradona_GettyImages.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -512,8 +500,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Senato accademico dell’Università del Salento ha bocciato la proposta di conferimento della laurea honoris causa a Bebe Vio, ex campionessa mondiale ed europea di fioretto individuale paralimpico. I rappresentanti degli studenti - a quanto viene confermato da fonti dell'ateneo - si sono opposti affermando, durante la seduta, che la proposta di dare la laurea all'atleta avrebbe significato fare…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -543,8 +530,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2017/11/8/36ccf6de487ab9967c6d8aac2ee7755e.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Senato accademico dell'Università del Salento ha bocciato la proposta di conferimento della laurea honoris causa a Bebe Vio, ex campionessa mondiale ed europea di fioretto individuale paralimpico. I rappresentanti degli studenti - a quanto viene confermato da fonti dell'ateneo - si sono opposti affermando, durante la seduta, che la proposta di dare la laurea all'atleta avrebbe significato fare…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -564,12 +550,12 @@
    ],
    "section": "cronaca",
    "score": 4.5,
-   "headline": "Niente laurea honoris causa a Bebe Vio, studenti: \"È pornografia del dolore\"",
-   "teaser": "Il Senato accademico dell'Università del Salento ha votato contro il conferimento del titolo. Secondo i rappresentanti degli studenti si sarebbe utilizzata in modo strumentale la sofferenza altrui per attirare interesse. \"Abbiamo proposto Bebe Vio per i meriti sportivi e per il contributo all'evoluzione della scienza e della tecnologia nel suo settore\" precisa il direttore del Dipartimento di Medicina Sperimentale. Indignato il governatore Luca Zaia: 'Vicinanza all'atleta, scelta profondamente sbagliata\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Università del Salento nega la laurea honoris causa a Bebe Vio",
+   "teaser": "Il Senato accademico ha respinto la proposta con voto segreto. Gli studenti hanno parlato di \"pornografia del dolore\"; rammarico della rettrice e reazioni politiche.",
+   "body": "Il Senato accademico dell'Università del Salento, a Lecce, ha bocciato con voto segreto, nella seduta del 18 dicembre, la proposta di conferire la laurea honoris causa a Bebe Vio, campionessa paralimpica ed ex campionessa mondiale ed europea di fioretto individuale.\n\nSecondo quanto confermato da fonti dell'ateneo, i rappresentanti degli studenti si sono opposti sostenendo che il riconoscimento avrebbe significato fare \"pornografia del dolore\", cioè usare in modo strumentale la sofferenza e la disabilità per attirare attenzione.\n\nIl direttore del Dipartimento di Medicina Sperimentale, che aveva avanzato la candidatura, ha precisato che la proposta era motivata dai meriti sportivi dell'atleta e dal suo contributo all'evoluzione della scienza e della tecnologia nel suo settore. La rettrice ha espresso rammarico per l'esito del voto.\n\nLa decisione ha provocato reazioni politiche: Luca Zaia si è detto indignato, ha espresso vicinanza all'atleta e ha criticato la scelta.",
+   "why_it_matters": "Il caso mostra quanto i riconoscimenti pubblici legati alla disabilità siano un terreno sensibile per istituzioni e reputazione.",
+   "talking_point": "Come si costruisce un riconoscimento pubblico che valorizzi i meriti senza essere percepito come strumentalizzazione di una storia personale?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -649,5 +635,6 @@
   "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
- }
+ },
+ "written_at": "2026-12-22T17:39:27.139213+00:00"
 }
