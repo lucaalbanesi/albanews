@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-22",
  "generated_at": "2026-12-22T05:36:19.066509+00:00",
  "local_time": "06:36",
@@ -52,8 +52,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/51bad79535371687bc6b85647c7c7e0d69432046/skytg24/it/economia/video/2026/12/21/1149005_1797874606655_thumb_494.0000001_1797874840568.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il testo della manovra in discussione alla Camera riduce i tagli alla rivalutazione delle pensioni. Gli assegni ogni anno infatti vengono aumentati per coprire il rincaro dei prezzi. Ma nel 2027 questo non accadrà per tutti gli assegni: un pensionato su quattro infatti riceverà meno del dovuto"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -66,8 +65,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7b0b2c6c353ce240740e0c29a846af61f3870015/skytg24/it/economia/approfondimenti/manovra-2027-pensioni-misure/pensionati_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nCome ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni. La Manovra per il 2027, che potrà ancora cambiare durante il passaggio alle Camere, interviene soltanto in parte sul sistema previdenziale: anche questa volta non viene introdotta una riforma generale delle pensioni.\nCi sono però alcune novità, alcune molto divisive, che riguardano ad esempio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -87,8 +85,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/04/1796372918475_rainewsfeaefdadecfcdabdfea.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La quinta manovra del governo Meloni è entrata in Parlamento con una dote di 26 miliardi di euro e un ampio ventaglio di interventi che spaziano dall'estensione del taglio dell'Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell'esame parlamentare, il testo ha registrato modifiche rilevanti: sono usciti di scena provvedimenti come l'aumento…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -121,12 +118,12 @@
    ],
    "section": "economia",
    "score": 4.6483,
-   "headline": "Manovra 2027, cosa cambia per le pensioni: da Quota 64 alla rivalutazione. Novità",
-   "teaser": "Come ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni . La Manovra per il 2027 , che potrà ancora cambiare durante il passaggio alle Camere, interviene soltanto in parte sul sistema previdenziale : anche questa volta non viene introdotta una riforma generale delle pensioni. Ci sono però alcune novità, alcune molto divisive, che riguardano ad esempio la rivalutazione degli assegni pensionistici all’inflazione, la nuova Quota 64 per uscire in anticipo dal mondo de lavoro e l’Ape sociale.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra 2027: Irpef, Quota 64 e stretta sulla rivalutazione delle pensioni",
+   "teaser": "La legge di bilancio da 26 miliardi estende il taglio Irpef al ceto medio, introduce Quota 64 e limita l'adeguamento all'inflazione di una parte delle pensioni.",
+   "body": "La quinta legge di bilancio del governo Meloni vale 26 miliardi di euro e, dopo il passaggio parlamentare, conserva alcune misure e ne perde altre. Tra le principali c'è l'estensione del taglio Irpef fino ai redditi di 55 mila euro, l'abolizione del bollo per le auto meno potenti, la flat tax portata a 100 mila euro e la detassazione del 30% dello stipendio per i giovani neoassunti.\n\nSul fronte famiglie e sanità arrivano il rafforzamento del bonus mamme e dei congedi parentali e un contributo di 300 euro per le spese sanitarie dei pensionati. Debutta in via sperimentale Quota 64 per l'uscita anticipata dal lavoro, senza però una riforma generale delle pensioni.\n\nIl capitolo più discusso è la rivalutazione degli assegni all'inflazione. Il testo all'esame della Camera rende i tagli più leggeri rispetto alla prima versione, ma secondo Sky TG24 nel 2027 circa un pensionato su quattro riceverà meno di quanto previsto dal normale adeguamento ai prezzi. Questa stretta, insieme al contributo di banche e assicurazioni, è tra le coperture della manovra.\n\nDurante l'esame parlamentare sono cambiate alcune norme: salta l'aumento dell'Ires per le banche, mentre entrano un condono e un aumento dell'imposta di soggiorno, come riporta ANSA.",
+   "why_it_matters": "Le misure incidono direttamente su buste paga, pensioni, costo del lavoro per i giovani assunti e contributo richiesto al settore finanziario.",
+   "talking_point": "La detassazione del 30% per i giovani neoassunti cambierà le vostre strategie di assunzione nel 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/51bad79535371687bc6b85647c7c7e0d69432046/skytg24/it/economia/video/2026/12/21/1149005_1797874606655_thumb_494.0000001_1797874840568.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -151,8 +148,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/783be40cb07dd1bc31645d26335201b7072d619f/skytg24/it/cronaca/video/2025/07/30/1026894_1753868422001_thumb_494.0000001_1753868595669.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Antitrust ha avviato un'istruttoria nei confronti di Google Ireland Ltd., per possibili pratiche commerciali scorrette relative ai piani di abbonamento ai servizi di intelligenza artificiale che includono Gemini. Il procedimento riguarda le informazioni che fornisce in merito ai limiti di utilizzo dei propri servizi di intelligenza artificiale. Sul fronte delle modifiche unilaterali dei servizi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -165,8 +161,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/9/25/895001e63092b5ea56edce0f10456a77.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Autorità garante della concorrenza\ne del mercato ha avviato istruttorie nei confronti di Google e\nMicrosoft \"per possibili pratiche commerciali scorrette dei\nservizi commerciali\". In particolar modo, riguardo la società di\nMountain View la verifica riguarda i piani di abbonamento\nrelativi all'assistente di intelligenza artificiale Gemini e\nl'adozione da parte di Big G di modifiche unilaterali a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -186,12 +181,12 @@
    ],
    "section": "economia",
    "score": 3.5377,
-   "headline": "Abbonamenti a servizi digitali, istruttorie Antitrust su Google e Microsoft",
-   "teaser": "Le due istruttorie sono le prime applicazioni da parte dell’Autorità dell’art. 135 vicies semel del Codice del consumo che disciplina le modifiche dei contenuti e dei servizi digitali e le garanzie a tutela dei consumatori",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Antitrust apre istruttorie su Google e Microsoft per gli abbonamenti digitali",
+   "teaser": "L'Autorità garante indaga su possibili pratiche commerciali scorrette legate a modifiche unilaterali dei servizi e, per Google, ai limiti d'uso dei piani con Gemini.",
+   "body": "L'Autorità garante della concorrenza e del mercato ha avviato due istruttorie, una nei confronti di Google Ireland e una nei confronti di Microsoft, per possibili pratiche commerciali scorrette nei servizi digitali in abbonamento.\n\nNel caso di Google, l'attenzione riguarda i piani di abbonamento ai servizi di intelligenza artificiale che includono Gemini: l'Antitrust vuole verificare le informazioni fornite agli utenti sui limiti di utilizzo di questi servizi. Per entrambe le società il procedimento riguarda anche l'adozione di modifiche unilaterali ai contenuti e ai servizi offerti in abbonamento.\n\nSecondo quanto riportato, si tratta delle prime applicazioni da parte dell'Autorità di una specifica norma del Codice del consumo che disciplina proprio le modifiche dei contenuti e dei servizi digitali e le garanzie a tutela dei consumatori. L'apertura di un'istruttoria non equivale a una condanna: il procedimento dovrà accertare se le condotte contestate siano effettivamente scorrette.",
+   "why_it_matters": "È il primo test di una norma che può vincolare tutte le aziende che vendono abbonamenti digitali e servizi di IA a consumatori italiani.",
+   "talking_point": "Se i fornitori di IA dovessero dichiarare con più chiarezza i limiti d'uso, i nostri contratti software andrebbero rinegoziati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/783be40cb07dd1bc31645d26335201b7072d619f/skytg24/it/cronaca/video/2025/07/30/1026894_1753868422001_thumb_494.0000001_1753868595669.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -222,8 +217,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2022/9/15/1663227111186_GettyImages.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il punto del Farm Bill che riguarda direttamente l'Italia e l'Europa è quello in cui gli Stati Uniti intendono riconoscere una serie di denominazioni alimentari europee, incluse quelle italiane Dop e Igp - Denominazione d'origine protetta e Indicazione geografica protetta - come nomi generici utilizzabili anche da produttori americani e da esportatori statunitensi sui mercati internazionali.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -243,8 +237,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2021/11/19/1637329228610_GettyImages.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ancora una volta una minaccia commerciale dall'America di Donald Trump, questa volta con l'Italia che rischia di essere tra le vittime predestinate. Il Farm Bill Act 2026, approvato dal Congresso statunitense lo scorso 18 dicembre si è trasformato in un'arma puntata sui tipici prodotti Dop e Igp, dal Parmigiano Reggiano al vino Montepulciano, dalla Fontina al Fiano. Con la nuova legge pluriennale…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -265,12 +258,12 @@
    ],
    "section": "economia",
    "score": 1.9639,
-   "headline": "Usa, la sezione 3202 della Farm Bill sui prodotti Dop e Igp",
-   "teaser": "E' il punto che riguarda Italia ed Europa: gli Stati Uniti intendono riconoscere denominazioni alimentari, incluse le nostre d'origine protetta e Indicazione geografica protetta, come nomi generici utilizzabili da produttori ed esportatori americani",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Farm Bill Usa: Dop e Igp a rischio, l'Italia pronta a reagire",
+   "teaser": "La nuova legge agricola americana tratterebbe molte denominazioni europee come nomi generici. Roma protesta, Bruxelles la considera una priorità.",
+   "body": "Il Congresso degli Stati Uniti ha approvato il nuovo Farm Bill, la legge che ridisegna per i prossimi cinque anni una parte importante della politica agricola, alimentare e rurale americana. È il primo Farm Bill organico dal 2018: la Camera ha dato il via libera bipartisan l'11 dicembre, il Senato la settimana successiva.\n\nLa legge rafforza il sostegno federale ad agricoltori e allevatori, ma il punto che preoccupa l'Europa è la sezione 3202. Secondo RaiNews, con questa norma gli Stati Uniti intendono riconoscere una serie di denominazioni alimentari europee, incluse le italiane Dop e Igp, come nomi generici utilizzabili da produttori americani e da esportatori statunitensi sui mercati internazionali. Tra i prodotti citati ci sono Parmigiano Reggiano, mortadella, Fontina, Nero d'Avola, Montepulciano e Fiano.\n\nLa reazione italiana è stata dura: Lollobrigida ha chiesto di attivare ogni sede diplomatica nei confronti di Washington e l'Italia si dice pronta a reagire insieme all'Unione europea. Bruxelles ha definito la questione una priorità.",
+   "why_it_matters": "Colpisce il valore commerciale dei marchi d'origine italiani, sia negli Usa sia sui mercati terzi dove gli esportatori americani potrebbero usarli.",
+   "talking_point": "Quanto del nostro export agroalimentare dipende dal riconoscimento delle denominazioni d'origine fuori dall'Europa?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2022/9/15/1663227111186_GettyImages.jpg",
    "image_credit": "RaiNews",
    "reader_outlet": "RaiNews",
@@ -293,8 +286,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/aeb80d78afafdca036ffe09dad344e55148f00f8/skytg24/it/politica/video/2026/12/21/1148988_1797870527374_thumb_494.0000001_1797871352700.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"L'anno si conclude con la tragedia di tre giorni addietro a Lampedusa: la morte di altre donne e tanti altri bambini - spesso in fuga da guerre, da persecuzioni, dalla fame - non può essere archiviata con noncuranza, quasi appartenesse a una insensata, inaccettabile normalità, e deve interpellare - e interpella - le coscienze e le responsabilità di tutti, chiamati anzitutto a rimuovere…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -307,8 +299,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5ebcd5204410f36a9b39067d67778904d2f7b420/skytg24/it/politica/2026/12/21/mattarella-meloni-auguri-fine-anno-quirinale/mattarella_ansa2.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La recente strage di Lampedusa, l’appello a rimanere sempre umani, la tutela dell’informazione come pilastro della democrazia, la richiesta alla politica di “limitare il linguaggio” in vista delle elezioni politiche del 2027. Ma anche la crisi demografica in Italia e i conflitti internazionali ancora senza fine. Questi i punti principali del discorso del presidente della Repubblica Sergio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -321,8 +312,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9892821384b517b15d9d6a021e7d94b8c707af44/skytg24/it/politica/video/2026/12/21/1149021_1797879691122_thumb_494.0000001_1797879990571.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il tradizionale scambio di auguri al Quirinale con i Rappresentanti delle istituzioni e della società civile. Dal presidente della Repubblica Mattarella arriva un appello ai partiti sull’uso del linguaggio nell’anno elettorale. Poi, sulla strage di Lampedusa, dice: una tragedia che interpella le coscienze di tutti"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -424,12 +414,12 @@
    ],
    "section": "politica",
    "score": 5.7983,
-   "headline": "Mattarella: “Strage Lampedusa interpelli coscienze. C’è limite invalicabile a umanità”",
-   "teaser": "Al Quirinale la tradizionale cerimonia di scambio degli auguri di fine anno del presidente della Repubblica con i rappresentanti di istituzioni, forze politiche e società civile. Il capo dello Stato ha parlato di \"un anno difficle per tutti\" e ha lanciato un appello ai partiti: \"Avvicinamento alle urne sia vissuto nel rispetto reciproco, disponibililità a rispettare, ascoltare\", ha detto in vista delle elezioni del 2027. Molti i temi toccati, dalla crisi demografica italiana ai conflitti internazionali",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mattarella: la strage di Lampedusa deve interpellare le coscienze",
+   "teaser": "Negli auguri di fine anno al Quirinale il capo dello Stato richiama il limite invalicabile dell'umanità e chiede ai partiti rispetto reciproco verso le elezioni 2027.",
+   "body": "Durante la tradizionale cerimonia di scambio degli auguri di fine anno con i rappresentanti delle istituzioni, delle forze politiche e della società civile, il presidente della Repubblica Sergio Mattarella ha aperto il suo discorso con la recente tragedia di Lampedusa.\n\nLa morte di donne e bambini, spesso in fuga da guerre, persecuzioni e fame, secondo Mattarella non può essere archiviata come una normalità e deve chiamare in causa le coscienze e le responsabilità di tutti. «Vi è un limite, non valicabile, di senso di umanità», ha detto. In prima fila, riferisce la Repubblica, era presente il ministro Piantedosi.\n\nIl capo dello Stato ha definito quello che si chiude un anno difficile per tutti e ha rivolto un appello ai partiti in vista delle elezioni politiche del 2027: l'avvicinamento alle urne va vissuto nel rispetto reciproco, con disponibilità all'ascolto e limitando i toni del linguaggio. Ha anche richiamato il rispetto dei limiti fissati dalla Costituzione, senza invasioni di campo tra poteri.\n\nTra gli altri temi toccati, la tutela dell'informazione come pilastro della democrazia, la crisi demografica italiana e i conflitti internazionali ancora aperti.",
+   "why_it_matters": "Il discorso fissa il perimetro istituzionale del confronto politico nell'anno che porta alle elezioni del 2027.",
+   "talking_point": "Un anno elettorale può rallentare le riforme attese dalle imprese: come stiamo pianificando il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/aeb80d78afafdca036ffe09dad344e55148f00f8/skytg24/it/politica/video/2026/12/21/1148988_1797870527374_thumb_494.0000001_1797871352700.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -455,8 +445,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e68ce549c14aafcbd37d82d44979901a92f9fd1b/social-cards/skytg24/2026/05/21/original-63cdbfa6-6154-47c4-8b6d-402599607b68-9.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La nuova legge elettorale finisce al vaglio della Corte costituzionale. Il giudice del Tribunale di Torino Guglielmo Rende ha accolto il ricorso presentato da 18 cittadini piemontesi, tra cui don Luigi Ciotti, e ha trasmesso gli atti alla Consulta. L’ordinanza è stata depositata nella mattinata di oggi, 21 dicembre.\nLe quattro questioni sollevate dal giudice\nSecondo quanto riferito da uno dei 18…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -469,8 +458,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/8d6c8da7829f1837c7b8588932bcf528957e5534/skytg24/it/politica/video/2026/12/21/1148970_1797867166822_thumb_494.0000001_1797867873275.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La legge elettorale all’esame della Corte Costituzionale. Ospiti: Francesca Biondi, Prof. Diritto Costituzionale Univ. degli Studi di Milano Statale, e Alfonso Celotto, Costituzionalista"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -485,8 +473,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02a3-204544a45925-a635191ee913-1000/format/medium/schede_elettorali8_fg.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'ordinanza ha riconosciuto l’ammissibilità del ricorso e ha rimesso alla Corte costituzionale quattro questioni di legittimità della nuova legge elettorale\nIl tribunale di Torino ha emesso una ordinanza di rinvio alla Corte Costituzionale sui ricorsi presentati sulla legge elettorale. Si tratta della prima decisione di questo tipo. A renderlo noto sono i Comitati promotori dei…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -551,12 +538,12 @@
    ],
    "section": "politica",
    "score": 5.6211,
-   "headline": "Legge elettorale, giudice di Torino manda gli atti alla Corte Costituzionale",
-   "teaser": "Il giudice Guglielmo Rende ha trasmesso gli atti alla Corte costituzionale dopo il ricorso presentato da 18 cittadini piemontesi, tra cui don Luigi Ciotti. Sarebbero quattro gli aspetti della nuova legge elettorale sottoposti all’esame della Consulta, che secondo i promotori dei ricorsi potrebbe pronunciarsi già da febbraio",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Legge elettorale, il Tribunale di Torino rinvia alla Consulta",
+   "teaser": "Accolto il ricorso di 18 cittadini piemontesi: quattro questioni di legittimità sulla nuova legge elettorale passano alla Corte costituzionale.",
+   "body": "Il Tribunale di Torino ha emesso un'ordinanza di rinvio alla Corte costituzionale sulla nuova legge elettorale. Il giudice Guglielmo Rende ha riconosciuto ammissibile il ricorso presentato da 18 cittadini piemontesi, tra cui don Luigi Ciotti, presidente di Libera e del Gruppo Abele. Secondo i comitati promotori è la prima decisione di questo tipo.\n\nLe questioni di legittimità sollevate sono quattro. Tra quelle indicate da AGI ci sono il premio di maggioranza, ritenuto di entità eccessiva, e l'assenza di misure per garantire la parità di genere nella scelta dei capilista bloccati.\n\nOra la parola passa alla Consulta. ANSA indica un'udienza a febbraio, mentre secondo i promotori dei ricorsi la Corte potrebbe pronunciarsi già da quel mese. La decisione arriva in vista delle elezioni politiche previste nel 2027.",
+   "why_it_matters": "Un eventuale intervento della Corte potrebbe cambiare le regole del voto a ridosso delle elezioni politiche del 2027.",
+   "talking_point": "Quanto pesa l'incertezza sulle regole elettorali nelle valutazioni degli investitori sull'Italia per il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/e68ce549c14aafcbd37d82d44979901a92f9fd1b/social-cards/skytg24/2026/05/21/original-63cdbfa6-6154-47c4-8b6d-402599607b68-9.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -582,8 +569,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c921c8c36a8693bfdbf3ce24e96942b6918c48b5/skytg24/it/mondo/2026/12/08/contrabbando-chip-ia-cina-europa-usa/01_ipa_chip_ai_immagine_generica.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Camera dei Rappresentanti degli Stati Uniti ha votato 331 a 0 per approvare un'ampia legge sul controllo delle esportazioni, dopo l'aumento delle pressioni sui legislatori affinché reprimano l'accesso cinese alla tecnologia americana sensibile, in un contesto di crescenti interrogativi su Nvidia e il suo CEO. \"Votare oggi a favore di queste misure invia un messaggio forte e chiaro dal…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -605,8 +591,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2022/02/04/1643994762688_GettyImages.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Congresso degli Stati Uniti ha approvato in via definitiva la stretta sui controlli all'esportazione di chip avanzati per l'intelligenza artificiale e di apparecchiature per la loro produzione, indirizzati verso paesi avversari come la Cina. Dopo il via libera del Senato, anche la Camera si è espressa all'unanimità con 331 voti a favore e zero contrari. La misura legislativa rappresenta la…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "bbc",
@@ -619,8 +604,7 @@
      "categories": [],
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "- Published\nThe US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.\nThe move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -653,12 +637,12 @@
    ],
    "section": "esteri",
    "score": 5.5483,
-   "headline": "Il Congresso Usa approva i controlli per l'export di chip. Proteste Ue",
-   "teaser": "Dopo il Senato anche la Camera ha approvato la misura con 331 voti a favore e 0 contrari, che ora arriva sul tavolo di Donald Trump per la firma",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Congresso Usa approva la stretta sull'export di chip per l'IA",
+   "teaser": "Dopo il Senato, la Camera vota 331 a 0 nuovi controlli sui semiconduttori avanzati. La legge va alla firma di Trump, l'Ue critica le norme extraterritoriali.",
+   "body": "Il Congresso degli Stati Uniti ha approvato in via definitiva un ampio pacchetto di controlli sull'esportazione di chip avanzati per l'intelligenza artificiale e delle apparecchiature per produrli, rivolto a paesi considerati avversari come la Cina. Dopo il Senato, la Camera ha votato all'unanimità: 331 sì e nessun contrario. Il testo passa ora a Donald Trump per la firma.\n\nSecondo la BBC, la legge impone controlli anche ai paesi che fabbricano apparecchiature con chip di IA americani e obbliga le aziende a tracciare i semiconduttori per impedirne il contrabbando verso nazioni soggette a restrizioni. Il provvedimento nasce dopo lo scandalo che ha coinvolto Nvidia e i dubbi su un possibile dirottamento illegale di chip verso la Cina.\n\nLa Commissione europea ha espresso rammarico per le norme a portata extraterritoriale, in particolare per il cosiddetto MATCH Act, sostenendo che vanno contro l'obiettivo comune di garantire la sicurezza economica e avvertendo sui rischi per la filiera industriale europea. Adnkronos segnala anche tensioni con la Cina.",
+   "why_it_matters": "Le nuove regole possono toccare anche i produttori europei che usano tecnologia americana, con effetti su forniture e catene del valore.",
+   "talking_point": "Le nostre forniture usano chip o macchinari Usa? Gli obblighi di tracciamento potrebbero ricadere anche su di noi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c921c8c36a8693bfdbf3ce24e96942b6918c48b5/skytg24/it/mondo/2026/12/08/contrabbando-chip-ia-cina-europa-usa/01_ipa_chip_ai_immagine_generica.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "BBC",
@@ -684,8 +668,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/906d4d31506a967c6b11028f0a6039d84b70f1f5/skytg24/it/mondo/video/2026/12/21/1148977_1797866941341_thumb_494.0000001_1797867071415.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Secondo la Protezione civile di Gaza, l’artiglieria israeliana ha colpito un centro dell’Unrwa a Gaza City, uccidendo un uomo, una donna e un bambino. L’agenzia dell’Onu ha riferito che due proiettili hanno raggiunto la struttura, non più operativa e usata come rifugio dagli sfollati palestinesi. L’esercito israeliano ha avviato verifiche sull’accaduto e ha dichiarato di aver preso di mira un…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -698,8 +681,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/bf8400de6dd326ce1b7f1512416b3df1d0f0d5d4/skytg24/it/mondo/video/2026/12/21/1149001_1797873176849_thumb_494.0000001_1797881060591.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuove vittime nella Striscia di Gaza, nonostante la tregua in vigore. Undici palestinesi sono stati uccisi negli attacchi di oggi. Tra loro una donna e la figlia di cinque anni, morte nel bombardamento di un edificio dell'UNRWA, l'agenzia delle Nazioni Unite per i rifugiati palestinesi, nel quartiere di Tuffah, a Gaza City. La struttura, un ex centro di distribuzione degli aiuti, era stata…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -719,8 +701,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/22/1797897044788_SON_Gianniti_Gaza.transferframe.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A oltre un anno dall'interruzione ufficiale dei combattimenti, la situazione nella Striscia di Gaza resta drammatica e profondamente instabile. Sebbene le armi abbiano ufficialmente rallentato il loro fuoco, la popolazione continua a pagare un prezzo altissimo in termini di vite umane, evidenziando quanto sia fragile la tregua in corso.\nAl centro dell'impasse politico e umanitario che impedisce…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -738,12 +719,12 @@
    ],
    "section": "esteri",
    "score": 3.6,
-   "headline": "Gaza, almeno 11 morti tra cui una bambina in un attacco",
-   "teaser": "Nuove vittime nella Striscia di Gaza, nonostante la tregua in vigore. Undici palestinesi sono stati uccisi negli attacchi di oggi. Tra loro una donna e la figlia di cinque anni, morte nel bombardamento di un edificio dell'UNRWA, l'agenzia delle Nazioni Unite per i rifugiati palestinesi, nel quartiere di Tuffah, a Gaza City. La struttura, un ex centro di distribuzione degli aiuti, era stata trasformata in un rifugio per gli sfollati. Altre tre persone sono morte in un attacco nella zona di Zeitoun. L'esercito israeliano ha dichiarato di aver preso di mira un presunto militante di Hamas",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Gaza, colpito un centro Unrwa usato come rifugio: nuove vittime",
+   "teaser": "Nonostante la tregua, attacchi israeliani hanno causato altri morti nella Striscia. I bilanci riportati dalle fonti non coincidono.",
+   "body": "Nuove vittime nella Striscia di Gaza, nonostante la tregua in vigore da oltre un anno. Secondo la Protezione civile di Gaza, l'artiglieria israeliana ha colpito una struttura dell'Unrwa, l'agenzia Onu per i rifugiati palestinesi, nel quartiere di Tuffah a Gaza City. L'edificio, un ex centro di distribuzione degli aiuti non più operativo, era usato come rifugio dagli sfollati; l'Unrwa ha riferito che è stato raggiunto da due proiettili.\n\nI bilanci differiscono tra le fonti. Un resoconto di Sky TG24 parla di un uomo, una donna e un bambino uccisi nel centro; un altro di una donna e della figlia di cinque anni, nel quadro di undici palestinesi morti negli attacchi della giornata. In precedenza ANSA aveva riportato un bilancio di otto morti e oltre venti feriti secondo la difesa civile.\n\nL'esercito israeliano ha avviato verifiche sull'accaduto e ha dichiarato di aver preso di mira un miliziano in un precedente raid aereo. RaiNews sottolinea che, a oltre un anno dallo stop ufficiale ai combattimenti, la situazione umanitaria resta drammatica e instabile.",
+   "why_it_matters": "La fragilità della tregua pesa sugli equilibri in Medio Oriente e sulle iniziative diplomatiche e umanitarie internazionali.",
+   "talking_point": "Quanto l'instabilità in Medio Oriente incide ancora sui rischi delle nostre rotte commerciali e sui costi energetici?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/906d4d31506a967c6b11028f0a6039d84b70f1f5/skytg24/it/mondo/video/2026/12/21/1148977_1797866941341_thumb_494.0000001_1797867071415.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -767,8 +748,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6715fb2927b46bfe1a06515ddff562be3c52d555/skytg24/it/mondo/2026/12/21/migranti-sbarchi-ultime-news/Migranti.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Gli Stati membri alle prese con arrivi in massa di migranti, o con una loro strumentalizzazione, potranno \"smettere di accettare domande d'asilo\", in deroga alle regole ordinarie. Lo anticipa una fonte Ue sentita dall'Ansa a proposito del meccanismo di emergenza sulla migrazione annunciato da Ursula von der Leyen e atteso a gennaio. Il secondo \"elemento importante\" è il coordinamento tra i 27,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -796,18 +776,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/045ba52a97c5a27a12fed5ca6ca68948.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Gli Stati membri alle prese con\narrivi in massa di migranti, o con una loro strumentalizzazione,\npotranno \"smettere di accettare domande d'asilo\", in deroga alle\nregole ordinarie. Lo anticipa una fonte Ue sentita dall'ANSA a\nproposito del meccanismo di emergenza sulla migrazione\nannunciato da Ursula von der Leyen e atteso a gennaio. Il\nsecondo \"elemento importante\" è il coordinamento tra i 27,…"
+     "fulltext_allowed": true
     }
    ],
    "section": "esteri",
    "score": 3.4377,
-   "headline": "Migranti, fonti Ue: \"Stop alle domande d'asilo in caso di arrivi in massa\"",
-   "teaser": "Gli Stati membri potranno \"smettere di accettare domande d'asilo\", in deroga alle regole ordinarie. Lo anticipa una fonte Ue sentita all' Ansa a proposito del meccanismo di emergenza sulla migrazione annunciato da Ursula von der Leyen e atteso a gennaio Continuano, intanto, senza sosta gli sbarchi a pochi giorni dalla tragedia di cala Maluk. Nelle scorse ore è stato registrato un altro decesso, quello di una giovane 14enne che sarebbe partita dalla Nigeria",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ue verso lo stop alle domande d'asilo in caso di arrivi di massa",
+   "teaser": "Secondo fonti europee, il meccanismo di emergenza atteso a gennaio permetterebbe agli Stati di sospendere le richieste d'asilo in deroga alle regole ordinarie.",
+   "body": "Gli Stati membri dell'Unione europea che si trovano ad affrontare arrivi in massa di migranti, o una loro strumentalizzazione, potranno smettere di accettare domande d'asilo, in deroga alle regole ordinarie. Lo ha anticipato all'ANSA una fonte Ue a proposito del meccanismo di emergenza sulla migrazione annunciato dalla presidente della Commissione Ursula von der Leyen e atteso a gennaio.\n\nIl secondo elemento importante del meccanismo, secondo la stessa fonte, è il coordinamento tra i 27 Paesi. Anche il caso della Libia potrebbe rientrare nel suo ambito. La Repubblica scrive che lo strumento è pensato per rispondere anche alle emergenze frutto di attacchi ibridi.\n\nIntanto gli sbarchi continuano a pochi giorni dalla tragedia di Cala Maluk. Sky TG24 riferisce di un ulteriore decesso, quello di una ragazza di 14 anni che sarebbe partita dalla Nigeria.",
+   "why_it_matters": "Sarebbe una deroga significativa al diritto d'asilo europeo, con effetti sulla gestione dei flussi da parte dei Paesi di primo arrivo come l'Italia.",
+   "talking_point": "Le politiche migratorie europee incidono sulla disponibilità di manodopera: come ne teniamo conto nei piani del personale?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/6715fb2927b46bfe1a06515ddff562be3c52d555/skytg24/it/mondo/2026/12/21/migranti-sbarchi-ultime-news/Migranti.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -831,8 +810,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/245103bb17b843ffa3dd51e2a07a6253c93994f7/skytg24/it/cronaca/2026/12/21/ponte-morandi-giudici-castellucci/ansa-ponte_morandi.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nella sentenza di primo grado sul crollo del Ponte Morandi, avvenuto a Genova il 14 agosto 2018 causando 43 morti, i giudici hanno scritto che \"non sono emersi al dibattimento elementi per scusare la condotta\" dell'ex amministratore delegato di Autostrade per l'Italia Giovanni Castellucci.\nCosa hanno scritto i giudici\nNelle motivazioni della sentenza, i giudici hanno sottolineato \"l'inerzia di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -845,8 +823,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/7/16/54b8a3dbbd8e42f050d9cedc9833be36.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una lunga e colpevole \"inerzia\" dell'amministratore delegato, mancati controlli approfonditi o \"svolti malamente\" sull'\"opera più importante della rete autostradale\" di cui si conoscevano le criticità e i pericoli. Eccoli i motivi, messi nero su bianco in quasi sette mila pagine, che hanno portato alla condanna a 12 anni di Giovanni Castellucci per il crollo del ponte Morandi. Il viadotto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -921,12 +898,12 @@
    ],
    "section": "cronaca",
    "score": 4.7211,
-   "headline": "Ponte Morandi, giudici: \"Nessun elemento per scusare la condotta di Castellucci\"",
-   "teaser": "Così scrive la corte nelle motivazioni della sentenza di primo grado sul crollo, avvenuto a Genova il 14 agosto 2018, riguardo alla posizione dell'ex amministratore delegato di Autostrade per l'Italia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ponte Morandi, i giudici: nessuna scusante per Castellucci",
+   "teaser": "Depositate le motivazioni della condanna di primo grado: l'ex ad di Autostrade sarebbe rimasto inerte per otto anni pur conoscendo le criticità del viadotto.",
+   "body": "Sono state depositate le motivazioni della sentenza di primo grado sul crollo del Ponte Morandi, avvenuto a Genova il 14 agosto 2018 con 43 morti. In quasi settemila pagine i giudici Paolo Lepri, Ferdinando Baldini e Fulvio Polidori spiegano la condanna a 12 anni di reclusione dell'ex amministratore delegato di Autostrade per l'Italia Giovanni Castellucci, insieme ad altri imputati.\n\nSecondo i giudici, al dibattimento non sono emersi elementi per scusare la condotta di Castellucci. L'ex ad conosceva lo stato dell'opera e sarebbe rimasto inerte per otto anni: dal 2010, come diretto gestore del rischio, avrebbe dovuto attivarsi per far controllare le pile del ponte. Le motivazioni parlano di controlli mancati o svolti male e di una sicurezza strutturale certificata in modo inadeguato. Per i magistrati il viadotto andava chiuso e poi rinforzato o demolito, e una sorveglianza adeguata avrebbe evitato il crollo.\n\nPer i parenti delle vittime le motivazioni sono un passo importante verso la verità; Possetti ha auspicato che il processo d'appello inizi presto.",
+   "why_it_matters": "La sentenza ribadisce la responsabilità dei vertici aziendali nella gestione del rischio sulle infrastrutture in concessione.",
+   "talking_point": "Come documentiamo che i rischi segnalati arrivano davvero ai vertici e vengono gestiti, non solo registrati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/245103bb17b843ffa3dd51e2a07a6253c93994f7/skytg24/it/cronaca/2026/12/21/ponte-morandi-giudici-castellucci/ansa-ponte_morandi.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -951,8 +928,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5962b588a0fdc619454621a75b04c2bee2b64f5d/skytg24/it/cronaca/2026/12/21/roma-fontana-busti-danneggiati-villa-albani-torlonia/opere-danneggiate-villa-albani-torlonia-roma-ansa2.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Danneggiamenti nei giardini della proprietà settecentesca: lo scorso 18 dicembre, un 25enne di Acerra si è introdotto nel parco della villa e ha danneggiato 23 opere. Arrestato in flagranza, il giovane è accusato di tentato furto, imbrattamento e deturpamento di beni culturali\n- A Villa Albani Torlonia a Roma sono state danneggiate 23 opere: si tratta di 22 busti di epoca romana e una…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -969,8 +945,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/21/1797887156649_rainewsbedebdda.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Villa Albani Torlonia a Roma: danneggiati ventidue busti di epoca romana e una fontana\nAmmonterebbero a oltre undici milioni di euro, secondo una prima stima, i danni provocati da un 25enne che si è introdotto nella storica residenza. Arrestato, per lui disposta una perizia psichiatrica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -998,18 +973,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/bfc669d4d9d4e394e9d2b56fd226e5b1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "(di Mauretta Capuano)\n   Sono 23 le opere danneggiate -  22\nbusti di epoca romana e una fontana - nell'atto vandalico a\nVilla Albani Torlonia a Roma, compiuto da un 25enne di Acerra\nche si è introdotto, la sera del 18 dicembre, nei giardini della\nproprietà settecentesca.\n                                    \nArrestato in flagranza, il ragazzo è  accusato di tentato furto,\nimbrattamento e…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cronaca",
    "score": 4.6,
-   "headline": "Villa Albani Torlonia a Roma: danneggiati ventidue busti di epoca romana e una fontana",
-   "teaser": "Ammonterebbero a oltre undici milioni di euro, secondo una prima stima, i danni provocati da un 25enne che si è introdotto nella storica residenza. Arrestato, per lui disposta una perizia psichiatrica",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Villa Albani Torlonia, danneggiati 22 busti romani e una fontana",
+   "teaser": "Un 25enne è entrato nei giardini della villa romana e ha danneggiato 23 opere. Arrestato in flagranza; i danni superano gli undici milioni secondo una prima stima.",
+   "body": "Sono 23 le opere danneggiate a Villa Albani Torlonia, a Roma: 22 busti di epoca romana e una fontana. La sera del 18 dicembre un 25enne di Acerra si è introdotto nei giardini della proprietà settecentesca, ha imbrattato le opere con un pennarello e le ha gettate a terra nell'emiciclo del Kaffehaus.\n\nIl giovane è stato arrestato in flagranza ed è accusato di tentato furto, imbrattamento e deturpamento di beni culturali. Per lui è stata disposta una perizia psichiatrica. Secondo una prima stima riportata da RaiNews, i danni ammonterebbero a oltre undici milioni di euro.\n\nSono stati autorizzati i primi interventi: una squadra di specialisti sta recuperando i frammenti di marmo e studiando come rimuovere l'inchiostro dalle statue. Le visite proseguono, ma secondo la Repubblica restano interrogativi sulla sicurezza del complesso.",
+   "why_it_matters": "Riapre il tema della protezione del patrimonio artistico privato e dei costi di sicurezza e restauro.",
+   "talking_point": "Quanto investiamo nella protezione dei nostri asset fisici rispetto al valore che rischiamo di perdere?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5962b588a0fdc619454621a75b04c2bee2b64f5d/skytg24/it/cronaca/2026/12/21/roma-fontana-busti-danneggiati-villa-albani-torlonia/opere-danneggiate-villa-albani-torlonia-roma-ansa2.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1038,8 +1012,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/22/1797902419640_spacex.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il sedicesimo razzo Starship di SpaceX è decollato da Starbase, nel sud del Texas, e ha superato con successo la prima fase della missione. L'obiettivo della società di Elon Musk è recuperare per la prima volta, in un unico lancio, entrambi gli stadi del veicolo.\nCirca sette minuti dopo il decollo il booster Super Heavy è rientrato alla base, “afferrato” dai bracci meccanici (chopsticks) della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1061,8 +1034,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/22/1797895816947_SON_Bettini_test_Starship.transferframe.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Per la sedicesima volta, Starship accende i motori. Il gigante alto circa 120 metri punta verso il cielo. Un altro test senza equipaggio, per il sistema di lancio che la SpaceX di Elon Musk sta preparando per le missioni verso la Luna e in futuro anche verso Marte. \nMissione fotocopia rispetto alla precedente, conclusa a metà novembre con la perdita del razzo e il primo recupero della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1077,8 +1049,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225cee22bf7a-964e63a14542-1000/format/medium/starship_afp.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Decollo in Texas poco dopo le 22 ora italiana. La missione Flight 16 ha rilasciato 24 satelliti Starlink di terza generazione, il rientro della navetta Ship 43 previsto dopo 22 ore di volo\nSpaceX ha lanciato con successo Starship, la versione 3 del suo gigantesco razzo, dalla base di Starbase, in Texas. Il decollo della missione, denominata Flight 16, è avvenuto poco dopo le 22 ora italiana. Il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1112,12 +1083,12 @@
    ],
    "section": "scienza",
    "score": 4.4865,
-   "headline": "Lancio riuscito per il Flight 16 della Starship: in orbita 24 satelliti e \"cattura\" del booster",
-   "teaser": "Il primo stadio del razzo è stato afferrato dai bracci meccanici della torre. Previsto dopo 22 ore il rientro della navetta Ship 43 per completare il doppio recupero",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Starship Flight 16: booster recuperato e 24 satelliti in orbita",
+   "teaser": "Il sedicesimo volo di SpaceX ha raggiunto l'orbita, rilasciato 24 Starlink e riportato il primo stadio alla torre. Si attende il rientro della navetta.",
+   "body": "SpaceX ha lanciato il sedicesimo volo di Starship, nella versione 3, dalla base di Starbase nel sud del Texas, poco dopo le 22 ora italiana. Il razzo, il più grande del mondo con circa 124 metri di altezza secondo AGI, ha superato con successo la prima fase della missione.\n\nCirca sette minuti dopo il decollo, il booster Super Heavy è rientrato alla base ed è stato afferrato dai bracci meccanici della torre, i cosiddetti chopsticks. La navetta ha rilasciato in orbita 24 satelliti Starlink di terza generazione.\n\nL'obiettivo della società di Elon Musk è recuperare per la prima volta, in un unico lancio, entrambi gli stadi del veicolo. Il rientro della navetta Ship 43 è previsto dopo circa 22 ore di volo. Il test, senza equipaggio, ricalca la missione precedente, conclusa a metà novembre con la perdita del razzo. Starship è il sistema che SpaceX prepara per le missioni verso la Luna e, in futuro, verso Marte.",
+   "why_it_matters": "Il recupero completo del razzo ridurrebbe drasticamente i costi di accesso allo spazio e accelererebbe la costellazione Starlink.",
+   "talking_point": "Se i costi di lancio crollano, quali servizi satellitari diventano interessanti per il nostro settore?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/12/22/1797902419640_spacex.jpg",
    "image_credit": "RaiNews",
    "reader_outlet": "RaiNews",
@@ -1142,8 +1113,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fff982b6e3567b776e8c2fec7c9a65bc45481c0d/skytg24/it/tecnologia/now/video/2026/12/21/1148945_1797869922967_thumb_494.0000001_1797869992592.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Schermo OLED da 15,3 pollici, processore Intel Core Ultra e un sistema operativo completamente nuovo, pensato per dialogare con gli smartphone Android e sfruttare l'intelligenza artificiale di Google. Caratteristiche, potenzialità e limiti di un notebook che prova a cambiare le regole del mercato\nLeggi la recensione completa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1156,18 +1126,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/154a9b0cd39ad7b46ddf6838c812c83193cbfe4b/skytg24/it/tecnologia/now/2026/12/21/lenovo-googlebook-15-recensione-video/lenovo-googlebook-15-skytg24-00.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nSchermo OLED da 15,3 pollici, processore Intel Core Ultra e un sistema operativo completamente nuovo, pensato per dialogare con gli smartphone Android e sfruttare l'intelligenza artificiale di Google. Caratteristiche, potenzialità e limiti di un notebook che prova a cambiare le regole del mercato\nQuello che devi sapere\nIl nuovo Googlebook (firmato Lenovo)\nSiamo abituati a scegliere…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 1.15,
-   "headline": "Lenovo Googlebook 15, la recensione video di Sky TG24",
-   "teaser": "Schermo OLED da 15,3 pollici, processore Intel Core Ultra e un sistema operativo completamente nuovo, pensato per dialogare con gli smartphone Android e sfruttare l'intelligenza artificiale di Google. Caratteristiche, potenzialità e limiti di un notebook che prova a cambiare le regole del mercato Leggi la recensione completa",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Lenovo Googlebook 15, il notebook con Android e Gemini",
+   "teaser": "Sky TG24 prova il nuovo portatile Lenovo con schermo OLED e un sistema operativo pensato per lavorare con gli smartphone Android e l'IA di Google.",
+   "body": "Sky TG24 ha pubblicato la recensione del Lenovo Googlebook 15, un notebook che porta sulla scrivania Android e l'intelligenza artificiale Gemini di Google.\n\nIl dispositivo ha uno schermo OLED da 15,3 pollici e un processore Intel Core Ultra. La novità principale è un sistema operativo completamente nuovo, progettato per dialogare con gli smartphone Android e sfruttare l'IA di Google.\n\nLa recensione analizza caratteristiche, potenzialità e limiti di un prodotto che, secondo la testata, prova a cambiare le regole del mercato dei computer portatili.",
+   "why_it_matters": "Segnala l'ingresso di un sistema basato su Android e IA nel mercato dei pc, finora dominato da Windows e macOS.",
+   "talking_point": "Un pc integrato con smartphone e assistente IA potrebbe cambiare le scelte sui dispositivi aziendali?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/fff982b6e3567b776e8c2fec7c9a65bc45481c0d/skytg24/it/tecnologia/now/video/2026/12/21/1148945_1797869922967_thumb_494.0000001_1797869992592.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1189,8 +1158,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e3efba5f2f99a6ba4451608975cafdfc3e2df348/skytg24/it/spettacolo/2026/12/21/lance-henriksen-film-serie-tv/lance-henriksen-getty.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Aveva ricoperto il ruolo dell’androide Bishop nella saga di Alien e del detective di polizia nel film Terminator, entrambi diretti da James Cameron. Si è spento il 17 dicembre 2026 all’età di 86 anni\nLunedì 21 dicembre, Italia 1 trasmette il film di fantascienza diretto da Denis Villeneuve....\nPer decenni i cosiddetti cinepanettoni hanno portato nelle sale milioni di persone durante le...\nAveva…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1203,8 +1171,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f78fa88bce51ae90b13dcc28c260fc5a9422ea93/skytg24/it/spettacolo/video/2026/12/21/1148976_1797866925206_thumb_494.0000001_1797866967251.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lance Henriksen, morto lâattore di Aliens e Millennium\nSpettacolo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1217,8 +1184,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/8de4209e73f7303f015dec4919eb3771.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lance Henriksen, volto iconico\ndel cinema di fantascienza e dell'horror, celebre per il ruolo\ndell'androide Bishop nella saga di Alien, è morto il 17 dicembre\nall'età di 86 anni, secondo quanto annunciato sulla sua pagina\nufficiale di Facebook.\n                                    \nL'attore si lascia alle spalle circa 220 crediti, tra cui la\nparte del detective di polizia Hal Vukovich nel primo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "bbc",
@@ -1236,12 +1202,12 @@
    ],
    "section": "cultura",
    "score": 3.5,
-   "headline": "Lance Henriksen, morto l’attore di Aliens e Millennium",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morto Lance Henriksen, l'androide Bishop della saga di Alien",
+   "teaser": "L'attore americano, volto del cinema di fantascienza e horror, è morto a 86 anni. Aveva circa 220 crediti tra cinema e tv.",
+   "body": "Lance Henriksen, volto iconico del cinema di fantascienza e dell'horror, è morto il 17 dicembre all'età di 86 anni. La notizia è stata annunciata sulla sua pagina ufficiale di Facebook.\n\nL'attore americano era celebre soprattutto per il ruolo dell'androide Bishop nella saga di Alien e per quello del detective di polizia Hal Vukovich nel primo Terminator, entrambi film diretti da James Cameron. In televisione era stato Frank Black nella serie cult Millennium. La BBC ricorda anche la sua partecipazione a Incontri ravvicinati del terzo tipo di Steven Spielberg, nel 1977.\n\nNel corso della carriera ha accumulato circa 220 crediti tra cinema e televisione.",
+   "why_it_matters": "Scompare uno dei volti più riconoscibili del cinema di genere degli ultimi decenni.",
+   "talking_point": "Il franchise di Alien dura da decenni: quali nostri prodotti hanno una longevità simile e perché?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/e3efba5f2f99a6ba4451608975cafdfc3e2df348/skytg24/it/spettacolo/2026/12/21/lance-henriksen-film-serie-tv/lance-henriksen-getty.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1265,8 +1231,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f598dfda389e0c7de472ff7df48d016759d3e12e/skytg24/it/mondo/2026/12/21/papa-leone-ha-incontrato-kimi-antonelli/ansa-papa_antonelli_1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Papa Leone ha incontrato Kimi Antonelli, appena laureatosi campione del mondo di Formula 1 con la Mercedes.\nL'incontro\nUn'udienza privata, quella del Pontefice e di Antonelli, concessa per congratularsi con il giovane campione.\nIl dono\nIl pilota di Formula 1, come mostrano le immagini, ha autografato un casco che ha regalato a Papa Leone XIV.\nIl colloquio\nDurante l'incontro, il Papa e Antonelli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1279,8 +1244,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a0fa80249213c52cac842c7c85eac5472c051052/skytg24/it/cronaca/video/2026/12/21/1148935_1797859566469_thumb_494.0000001_1797859751740.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Papa ha ricevuto nell'aula delle Benedizioni del Palazzo apostolico i cardinali e i superiori della Curia Romana per gli auguri di Natale. davanti a loro è tornato a riflettere sugli abusi sessuali ad opera della chiesa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1293,8 +1257,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cbf078e631b7f175743964a35f8cb1683913c511/skytg24/it/cronaca/video/2026/12/21/1148941_1797862493514_thumb_494.0000001_1797862758062.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Papa Leone XIV ha ricevuto in Vaticano il campione del mondo di Formula 1 Kimi Antonelli, accompagnato dalla famiglia. Durante l’incontro, il pilota italiano ha donato al Pontefice un casco autografato e ha raccontato come si prepara ad affrontare la nuova stagione, soffermandosi sui test in Bahrain. Tra aneddoti e curiosità sul mondo delle corse, Antonelli ha espresso il desiderio di tornare in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1415,12 +1378,12 @@
    ],
    "section": "sport",
    "score": 4.7032,
-   "headline": "Kimi Antonelli, il campione della F1 incontra Giorgia Meloni e Papa Leone XIV. FOTO",
-   "teaser": "Doppia visita istituzionale per il pilota bolognese, che a 20 anni è diventato il più giovane di sempre a vincere il Mondiale e ha riportato il titolo in Italia. Prima tappa a Palazzo Chigi per l'incontro con la premier e uno scambio di regali: Antonelli ha portato a Meloni un paio di scarpe da racing dorate (autografate). Poi l'udienza privata con il Pontefice in Vaticano, a cui il pilota ha donato un casco, anche questo con autografo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Kimi Antonelli, campione del mondo di F1, da Meloni e dal Papa",
+   "teaser": "Il pilota bolognese, il più giovane di sempre a vincere il Mondiale, ha incontrato la premier a Palazzo Chigi e Papa Leone XIV in Vaticano.",
+   "body": "Doppia visita istituzionale a Roma per Kimi Antonelli, che a 20 anni è diventato il più giovane pilota di sempre a vincere il Mondiale di Formula 1, con la Mercedes, riportando il titolo in Italia.\n\nLa prima tappa è stata Palazzo Chigi, dove ha incontrato la presidente del Consiglio Giorgia Meloni con uno scambio di regali: Antonelli le ha portato un paio di scarpe da corsa dorate e autografate.\n\nPoi l'udienza privata in Vaticano con Papa Leone XIV, che lo ha ricevuto insieme alla famiglia per congratularsi. Il pilota ha donato al Pontefice un casco autografato e ha raccontato come si prepara alla nuova stagione, soffermandosi sui test in Bahrain. Antonelli ha anche espresso il desiderio di tornare in Vaticano per far autografare al Papa il casco della sua prima vittoria dell'anno.",
+   "why_it_matters": "Il successo di Antonelli rilancia l'immagine dell'Italia nel motorsport e ha un forte richiamo per sponsor e media.",
+   "talking_point": "Un campione italiano di 20 anni in F1: come attiriamo e facciamo crescere i giovani talenti nella nostra azienda?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f598dfda389e0c7de472ff7df48d016759d3e12e/skytg24/it/mondo/2026/12/21/papa-leone-ha-incontrato-kimi-antonelli/ansa-papa_antonelli_1.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1447,8 +1410,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e811a086c07cf8ccf9ce09548bd43f72459035ae/skytg24/it/politica/2026/12/21/manovra-camera-fiducia-ultime-notizie/voto_fiducia_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il governo incassa la fiducia alla Camera sulla Manovra per il 2027: 216 sì, 134 no, quattro gli astenuti. Terminato anche l'esame dei pareri del governo sugli ordini del giorno: la seduta riprenderà domani, martedì 22 dicembre, alle 9 con le votazioni sugli odg. Il voto finale della Camera sul provvedimento, in diretta tv, è previsto per domani sera. Poi la Legge di Bilancio passerà al Senato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1463,8 +1425,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225acca32f9b-2b8c80c179c1-1000/format/medium/montecitorio_2_.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Domani il voto finale. Poi il testo passerà al Senato per il via libera definitivo il 30 dicembre\nLa manovra arriva al rush finale alla Camera. Il governo ha posto la questione di fiducia a Montecitorio sull'art.1 della legge di bilancio. La chiama è prevista per oggi lunedì 21 dicembre dalle 20, le dichiarazioni di voto alle 18.15. Il voto finale domani sera, martedì 22 dicembre. Poi il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1541,12 +1502,12 @@
    ],
    "section": "politica",
    "score": 5.5211,
-   "headline": "Manovra, la Camera approva la fiducia: 216 sì. Martedì voto finale, poi testo al Senato",
-   "teaser": "Rush finale per la Legge di Bilancio. L’esecutivo incassa la fiducia di Montecitorio: 216 i sì, 134 i no, 4 gli astenuti. Terminato l'esame dei pareri del governo sugli ordini del giorno: la seduta riprenderà martedì 22 dicembre alle 9 con le votazioni sugli odg, poi il voto finale sul provvedimento è previsto in serata. Il testo - blindato - passerà quindi all'esame dell'Aula di Palazzo Madama, senza spazio per eventuali modifiche",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra, fiducia alla Camera con 216 sì: oggi il voto finale",
+   "teaser": "Il governo ottiene la fiducia sulla legge di bilancio 2027. Dopo il voto finale di stasera il testo blindato passa al Senato per l'ok definitivo.",
+   "body": "La Camera ha approvato la fiducia posta dal governo sulla legge di bilancio per il 2027: 216 voti favorevoli, 134 contrari e 4 astenuti. La fiducia riguardava l'articolo 1 del provvedimento.\n\nConcluso lunedì sera l'esame dei pareri del governo sugli ordini del giorno, la seduta riprende martedì 22 dicembre alle 9 con le votazioni sugli odg. Il voto finale di Montecitorio è previsto in serata. Il testo passerà poi al Senato senza margini per modifiche; secondo Adnkronos il via libera definitivo è atteso il 30 dicembre.\n\nNel dibattito sono emersi alcuni cambi di rotta: ANSA segnala un dietrofront sui conti cointestati per le donne, mentre il governo insiste sul condono. Secondo la Repubblica, un ordine del giorno della Lega punta a riaprire i termini della sanatoria del 2003, misura pensata per la Campania che potrebbe finire nel Milleproroghe o in un decreto di inizio anno; la Lombardia annuncia ricorso contro la norma sull'idroelettrico. Giorgetti ha paragonato le leggi finanziarie di oggi all'arte contemporanea.",
+   "why_it_matters": "Con la fiducia il testo è di fatto definitivo: famiglie e imprese possono considerare stabili le misure per il 2027.",
+   "talking_point": "Con la manovra ormai blindata, quali misure fiscali dobbiamo già inserire nel budget 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/e811a086c07cf8ccf9ce09548bd43f72459035ae/skytg24/it/politica/2026/12/21/manovra-camera-fiducia-ultime-notizie/voto_fiducia_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -1627,5 +1588,6 @@
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (35)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
- }
+ },
+ "written_at": "2026-12-22T05:38:27.899920+00:00"
 }
