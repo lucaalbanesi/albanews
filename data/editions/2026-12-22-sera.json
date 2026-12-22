@@ -1,0 +1,653 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T17:38:03.996018+00:00",
+ "local_time": "18:38",
+ "top": [],
+ "sections": {
+  "politica": [
+   "25a4372cdd",
+   "7a6c51a05b"
+  ],
+  "cronaca": [
+   "9876b86f46",
+   "3a8ac29de4"
+  ],
+  "sport": [
+   "dc1ff74c21"
+  ]
+ },
+ "stories": [
+  {
+   "id": "25a4372cdd",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Dimissioni al ministero della Cultura, lascia anche la direttrice generale di Gabinetto",
+     "summary": "Dopo la rimozione della capo di gabinetto Valentina Gemignani, lasciano il ministero della Cultura la direttrice generale di Gabinetto, Caterina Bova, e altre sette persone del suo staff. M5S: \"Il ministro Giuli venga a riferire in Parlamento\". Fonti del ministero: \"Non c'è alcun caos: normale percorso di avvicendamento tra il personale fiduciario della ex capo di gabinetto e quello del suo successore\"",
+     "url": "https://tg24.sky.it/politica/2026/12/22/ministero-cultura-giuli-direttrice-gabinetto-dimissioni",
+     "published": "2026-12-22T17:38:07.149689+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Altre dimissioni al ministero della Cultura, dopo la rimozione della capo di Gabinetto Valentina Gemignani. Secondo quanto racconta Repubblica, ieri sera ha lasciato il suo incarico anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova, insieme ad altre sette persone del suo staff. Fonti del dicastero guidato da Alessandro Giuli hanno però precisato: “Non c’è alcun…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Lascia anche la direttrice generale di Gabinetto del ministero della Cultura",
+     "summary": "M5s: 'Caos senza precedenti al Mic, Giuli riferisca'. Fonti del Collegio Romano: 'Semplicemente è iniziato il percorso di avvicendamento'",
+     "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html",
+     "published": "2026-12-22T15:56:42+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/3/5ab9bb767754ad10dcd66703ea746b07.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ancora tegole in via del Collegio Romano. Si è dimessa anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova, secondo quanto riportato dal quotidiano La Repubblica. E il suo staff l'avrebbe seguita, sempre secondo il quotidiano avrebbero lasciato anche sette funzionari.\nSolo ieri era trapelato dal Corriere della sera che il ministro Alessandro Giuli aveva sollevato…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Chi è Donato Luciano, in pole position per il ruolo di capo di gabinetto al Ministero della Cultura",
+     "summary": "(Adnkronos) - A quanto apprende l'AdnKronos, potrebbe essere il dirigente del Mic a essere scelto per prendere il posto di Valentina Gemignani",
+     "url": "https://www.adnkronos.com/spettacoli/donato-luciano-mic-capo-gabinetto_1vlpMZ7hNKwWaIMOLQ9rkS",
+     "published": "2026-12-22T14:02:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225e26f2cb0e-c56491bc3c4c-1000/format/medium/donato.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A quanto apprende l'AdnKronos, potrebbe essere il dirigente del Mic a essere scelto per prendere il posto di Valentina Gemignani\nÈ Donato Luciano, a quanto apprende l'Adnkronos, il dirigente del Mic in pole position per diventare capo di gabinetto del Collegio Romano, dopo la rimozione di Valentina Gemignani, cui sono seguite le dimissioni della direttrice generale di Gabinetto, Caterina Bova, e…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Terremoto alla Cultura, lascia anche la direttrice generale di Gabinetto del ministero",
+     "summary": "Ancora tegole in via del Collegio Romano. Si è dimessa anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova . E il suo staff l’avrebbe seguita: avrebbero lasciato...",
+     "url": "https://www.ilsole24ore.com/art/terremoto-cultura-lascia-anche-direttrice-generale-gabinetto-ministero-AJ2pvFuC",
+     "published": "2026-12-22T12:47:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/Imagoeconomica_2774200-U40175113073nuV-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Terremoto al ministero della Cultura, si dimettono la direttrice di Gabinetto Bova e il suo staff",
+     "summary": "Dopo la rimozione di Gemignani, altre otto dimissioni scuotono il Collegio Romano. Lo scontro tra Giuli e i vertici del dicastero, le urla nei corridoi e l’inchiesta della procura di Roma sull’auto blu",
+     "url": "https://roma.repubblica.it/cronaca/2026/12/22/news/ministero_della_cultura_caterina_bova_dimissioni-425817633/",
+     "published": "2026-12-22T10:36:21+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 5.5483,
+   "headline": "Terremoto alla Cultura, lascia anche la direttrice generale di Gabinetto del ministero",
+   "teaser": "Ancora tegole in via del Collegio Romano. Si è dimessa anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova . E il suo staff l’avrebbe seguita: avrebbero lasciato...",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Adnkronos",
+    "Il Sole 24 Ore",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "7a6c51a05b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Schlein: \"Programma campo largo grande risultato\"",
+     "summary": "\"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico\" e \"tutt'altro che scontato, per il quale abbiamo lavorato con pazienza, determinazione e generosità. Abbiamo costruito un programma dell'alleanza progressista\". Così la leader del Pd dopo l'intesa raggiunta nel Campo largo",
+     "url": "https://tg24.sky.it/politica/video/2026/12/22/schlein-programma-campo-largo-grande-risultato-1149080",
+     "published": "2026-12-22T17:38:07.153130+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ef11773a024bdb5f62c43124d8440e400ac77cc7/skytg24/it/politica/video/2026/12/22/1149080_1797930822873_thumb_494.0000001_1797932498294.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico\" e \"tutt'altro che scontato, per il quale abbiamo lavorato con pazienza, determinazione e generosità. Abbiamo costruito un programma dell'alleanza progressista\". Così la leader del Pd dopo l'intesa raggiunta nel Campo largo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Accordo nel Campo largo, Schlein: “Ora battiamo la destra”",
+     "summary": "Dopo una riunione durata tutta la notte, il Campo largo ha trovato l’accordo sul programma della coalizione. Sull’Ucraina il nodo è stato sciolto utilizzando la definizione generica di “sostegno” a Kiev, senza riferimenti alle armi. Intesa anche sulla patrimoniale, trasformata in \"un contributo minimo integrativo per gli ultra-ricchi”. Per la segretaria del Pd, Elly Schlein, si tratta di un “grande risultato politico”, per una “coalizione che ha tutte le carte in regola per sfidare e battere la destra”.",
+     "url": "https://tg24.sky.it/politica/video/2026/12/22/campo-largo-accordo-programma-schlein-1149100",
+     "published": "2026-12-22T17:38:07.151378+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/11f9f5c14f9af242baa250f5d10b74f27b6e5e79/skytg24/it/politica/video/2026/12/22/1149100_1797933387388_thumb_494.0000001_1797934028855.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dopo una riunione durata tutta la notte, il Campo largo ha trovato l’accordo sul programma della coalizione. Sull’Ucraina il nodo è stato sciolto utilizzando la definizione generica di “sostegno” a Kiev, senza riferimenti alle armi. Intesa anche sulla patrimoniale, trasformata in \"un contributo minimo integrativo per gli ultra-ricchi”. Per la segretaria del Pd, Elly Schlein, si tratta di un…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Campo largo, trovata l'intesa per un programma unitario",
+     "summary": "L'intesa sul programma del Campo largo tra i temi al centro della puntata di Start. Ospiti Francesco Del Vigo, Vicedirettore del Giornale e Gabriella Cerami, de La Repubblica",
+     "url": "https://tg24.sky.it/politica/video/2026/12/22/campo-largo-trovata-lintesa-per-un-programma-unitario-1149118",
+     "published": "2026-12-22T17:38:07.150758+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a54431917c6240ded8145566169a68ce44830996/skytg24/it/politica/video/2026/12/22/1149118_1797937738941_thumb_494.0000001_1797938014192.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'intesa sul programma del Campo largo tra i temi al centro della puntata di Start. Ospiti Francesco Del Vigo, Vicedirettore del Giornale e Gabriella Cerami, de La Repubblica"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Dall'Ucraina al fisco, i punti dell'accordo del Campo Largo",
+     "summary": "Il campo largo chiude sul programma unitario. Dopo giorni di confronti serrati tra Elly Schlein e Giuseppe Conte, con tanto di scambio di bozze d'intesa, nel pomeriggio torna a riunirsi il tavolo dei capogruppo. Lo stesso tavolo che era saltato - con scambi d'accusa incrociati- sul nodo di Kiev lo scorso 12 dicembre. La proposta di sintesi che viene portata agli alleati, per essere approvata nella notte, tocca i punti più spinosi dell'accordo, dall'Ucraina alla patrimoniale. Ecco i contenuti dell'intesa.",
+     "url": "https://tg24.sky.it/politica/video/2026/12/22/dallucraina-al-fisco-i-punti-dellaccordo-del-campo-largo-1149137",
+     "published": "2026-12-22T17:38:07.150335+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f0e28725705234341030198c23bf53f752339b08/skytg24/it/politica/video/2026/12/22/1149137_1797941782195_thumb_494.0000001_1797942438114.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il campo largo trova l'intesa sul programma. Cosa è stato deciso nella serata",
+     "summary": "La formula sull'Ucraina non specifica la modalità di sostegno. +Europa si smarca: 'Inaccettabile rinvio su Kiev'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma.-cosa-e-stato-deciso-nella_e11ae75e-44d3-4648-b098-7846714b8904.html",
+     "published": "2026-12-22T09:58:19+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Schlein: \"Mai più divisi: con questo programma pronti a battere la destra\"",
+     "summary": "AGI - \"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico, un risultato tutt'altro che scontato, per il quale abbiamo lavorato con pazienza con determinazione e con generosita'\". Elly Schlein affida a un video su Instagram la sua soddisfazione nell'annunciare che \"abbiamo costruito un programma dell'alleanza progressista\" e che \"il significato e' chiaro: oggi non abbiamo solo un programma, oggi abbiamo una coalizione che condivide una visione del futuro del Paese. Una visione che affonda le radici - rimarca la segretaria Pd - nella nostra Costituzione antifascista, e vuole attuarla fino in fondo, articolo per articolo\" . Schelin parla allora di \"una coalizione che ha maturato la consapevolezza delle proprie ragioni comuni e che ha saputo misurarsi con le proprie differenze, e che - assicura - ha tutte le carte in regola per sfidare e battere la destra per cambiare l'Italia\" . L'obiettivo unità a un anno dal voto \"L'unita' e' da quattro anni il mio obiettivo, da quando sono diventata segretaria del Partito Democratico, dopo la vittoria della destra nel 2022, quando le forze progressiste nemmeno si parlavano\", annota Schlein nel rilevare che \"oggi, invece, condividono un programma di governo, a un anno dalla scadenza naturale della legislatura\" . \"L'unita' - chiarisce - non e' uno slogan, e' una pratica quotidiana, e' faticosa, e' paziente, ma e' quella che ci ha permesso oggi di essere in condizione di vincere le elezioni e governare l'Italia per cambiarla\". \"Abbiamo scelto dall'inizio di essere testardamente unitari - dice ancora citando la sua ormai 'iconica' formula - e non certo perche' ce l'avesse chiesto il medico, ma perche' ce lo chiedete voi, la nostra gente, quella che incontriamo ogni giorno nei mercati, nelle strade, davanti ai luoghi di lavoro. Quella che vuole ricominciare a sognare un'alternativa a questo pessimo governo della destra\". \"E il Partito Democratico - rivendica ancora Schlein - e' tornato forte della propria identita' e proprio per questo si e' dedicato a costruire alleanze. Ci hanno attaccato, ci hanno invitato a desistere, ma non ci siamo mai rassegnati all'idea che la divisione del campo progressista fosse un destino inevitabile. E continueranno ad attaccarci, statene certi, perche' stiamo sfidando un potere che in questi anni ha pensato solo alla conservazione di se stesso, basti pensare all'occupazione della Rai, del servizio pubblico\". Il senso dell'alleanza e i punti del programma \"Unita' - manda a dire la leader dem - significa stare in un'alleanza, significa venirsi incontro e mediare, il che non vuol dire rinunciare alla propria identita', ma metterla in gioco, metterla a disposizione degli altri per trovare una posizione comune, che non puo' essere la posizione di partenza di nessuno. A volte - ricorda ancora, sempre declinando il senso dell'unita' in una coalizione - significa dire una parola in meno in pubblico per trovare quella giusta che poi pronunciamo in coro, perche' essere testardamente unitari - ribadisce - non ha mai significato rinunciare alle proprie idee, non ha mai significato nascondere le differenze sotto il tappeto. Ha significato lavorare ogni giorno perche' quelle differenze fossero messe a valore e non diventassero mai un ostacolo insormontabile alla costruzione del progetto comune che la nostra gente ci chiede\". \"Per noi unita' ha significato anteporre sempre le ragioni di un Paese alle convenienze di parte e abbiamo sempre detto che l'unita' si costruisce sul programma, sui contenuti. Oggi ne abbiamo la dimostrazione\". \"Abbiamo sempre detto che non sarebbe bastata una fotografia dei leader ne' un accordo elettorale ne' una sommatoria delle opposizioni, abbiamo detto che non avremmo fatto un'alleanza contro i nostri avversari ma per le cose che vogliamo fare insieme per l'Italia e ora le abbiamo scritte\" e qui la segretaria dem mette in fila punti programmatici qualificanti come lavoro dignitoso, stipendi, Sanita' pubblica \"da difendere dai tagli\", scuola pubblica, ricerca e universita', politiche industriali, giustizia sociale e climatica, diritti e liberta' delle persone, casa e pace, \"diritto a restare dei nostri giovani\", \"il futuro che vogliamo\" . Il ringraziamento agli alleati e l'appello finale \"E io voglio ringraziare - chiarisce - tutte le forze politiche dell'alleanza per il lavoro fatto insieme, per la disponibilita' ad ascoltarci reciprocamente e per la responsabilita' dimostrata. E' un risultato, questo, che appartiene a tutte e tutti coloro che hanno contribuito a renderlo possibile. Ora, certo, si chiude questa fase ma se ne apre un'altra altrettanto importante e impegnativa, quella di far vivere questo progetto insieme, nella societa' italiana, nei territori, nei luoghi di lavoro, nelle piazze, nel confronto con quello che si muove intorno a noi. Ecco, con quelle persone che in questi anni non hanno mai smesso di credere che la politica potesse cambiare concretamente le proprie condizioni di vita. Oggi - e' l'appello finale di Schlein - dobbiamo trasformare l'unita' delle forze politiche in una nuova speranza collettiva, dobbiamo ricostruire la fiducia di chi non vota piu', di chi non si sente rappresentato, di chi aspetta risposte che troppo a lungo non sono arrivate, di chi si e' allontanato. Oggi c'e' un'alleanza progressista, c'e' un'alternativa ha un programma comune, c'e' un progetto per l'Italia e c'e' una speranza per il futuro. Abbiamo lavorato per rendere possibile l'alternativa, adesso lavoriamo insieme per farla vincere\". \"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico, un risultato tutt'altro che scontato, per il quale abbiamo lavorato con pazienza con determinazione e con generosita'\". Elly Schlein affida a un video su Instagram la sua soddisfazione nell'annunciare che \"abbiamo costruito un programma dell'alleanza progressista\" e che \"il significato e' chiaro: oggi non abbiamo solo un programma, oggi abbiamo una coalizione che condivide una visione del futuro del Paese. Una visione che affonda le radici - rimarca la segretaria Pd - nella nostra Costituzione antifascista, e vuole attuarla fino in fondo, articolo per articolo\" . Schelin parla allora di \"una coalizione che ha maturato la consapevolezza delle proprie ragioni comuni e che ha saputo misurarsi con le proprie differenze, e che - assicura - ha tutte le carte in regola per sfidare e battere la destra per cambiare l'Italia\" . L'obiettivo unità a un anno dal voto \"L'unita' e' da quattro anni il mio obiettivo, da quando sono diventata segretaria del Partito Democratico, dopo la vittoria della destra nel 2022, quando le forze progressiste nemmeno si parlavano\", annota Schlein nel rilevare che \"oggi, invece, condividono un programma di governo, a un anno dalla scadenza naturale della legislatura\" . \"L'unita' - chiarisce - non e' uno slogan, e' una pratica quotidiana, e' faticosa, e' paziente, ma e' quella che ci ha permesso oggi di essere in condizione di vincere le elezioni e governare l'Italia per cambiarla\". \"Abbiamo scelto dall'inizio di essere testardamente unitari - dice ancora citando la sua ormai 'iconica' formula - e non certo perche' ce l'avesse chiesto il medico, ma perche' ce lo chiedete voi, la nostra gente, quella che incontriamo ogni giorno nei mercati, nelle strade, davanti ai luoghi di lavoro. Quella che vuole ricominciare a sognare un'alternativa a questo pessimo governo della destra\". \"E il Partito Democratico - rivendica ancora Schlein - e' tornato forte della propria identita' e proprio per questo si e' dedicato a costruire alleanze. Ci hanno attaccato, ci hanno invitato a desistere, ma non ci siamo mai rassegnati all'idea che la divisione del campo progressista fosse un destino inevitabile. E continueranno ad attaccarci, statene certi, perche' stiamo sfidando un potere che in questi anni ha pensato solo alla conservazione di se stesso, basti pensare all'occupazione della Rai, del servizio pubblico\". Il senso dell'alleanza e i punti del programma \"Unita' - manda a dire la leader dem - significa stare in un'alleanza, significa venirsi incontro e mediare, il che non vuol dire rinunciare alla propria identita', ma metterla in gioco, metterla a disposizione degli altri per trovare una posizione comune, che non puo' essere la posizione di partenza di nessuno. A volte - ricorda ancora, sempre declinando il senso dell'unita' in una coalizione - significa dire una parola in meno in pubblico per trovare quella giusta che poi pronunciamo in coro, perche' essere testardamente unitari - ribadisce - non ha mai significato rinunciare alle proprie idee, non ha mai significato nascondere le differenze sotto il tappeto. Ha significato lavorare ogni giorno perche' quelle differenze fossero messe a valore e non diventassero mai un ostacolo insormontabile alla costruzione del progetto comune che la nostra gente ci chiede\". \"Per noi unita' ha significato anteporre sempre le ragioni di un Paese alle convenienze di parte e abbiamo sempre detto che l'unita' si costruisce sul programma, sui contenuti. Oggi ne abbiamo la dimostrazione\". \"Abbiamo sempre detto che non sarebbe bastata una fotografia dei leader ne' un accordo elettorale ne' una sommatoria delle opposizioni, abbiamo detto che non avremmo fatto un'alleanza contro i nostri avversari ma per le cose che vogliamo fare insieme per l'Italia e ora le abbiamo scritte\" e qui la segretaria dem mette in fila punti programmatici qualificanti come lavoro dignitoso, stipendi, Sanita' pubblica \"da difendere dai tagli\", scuola pubblica, ricerca e universita', politiche industriali, giustizia sociale e climatica, diritti e liberta' delle persone, casa e pace, \"diritto a restare dei nostri giovani\", \"il futuro che vogliamo\" . Il ringraziamento agli alleati e l'appello finale \"E io voglio ringraziare - chiarisce - tutte le forze politiche dell'alleanza per il lavoro fatto insieme, per la disponibilita' ad ascoltarci reciprocamente e per la responsabilita' dimostrata. E' un risultato, questo, che appartiene a tutte e tutti coloro che hanno contribuito a renderlo possibile. Ora, certo, si chiude questa fase ma se ne apre un'altra altrettanto importante e impegnativa, quella di far vivere questo progetto insieme, nella societa' italiana, nei territori, nei luoghi di lavoro, nelle piazze, nel confronto con quello che si muove intorno a noi. Ecco, con quelle persone che in questi anni non hanno mai smesso di credere che la politica potesse cambiare concretamente le proprie condizioni di vita. Oggi - e' l'appello finale di Schlein - dobbiamo trasformare l'unita' delle forze politiche in una nuova speranza collettiva, dobbiamo ricostruire la fiducia di chi non vota piu', di chi non si sente rappresentato, di chi aspetta risposte che troppo a lungo non sono arrivate, di chi si e' allontanato. Oggi c'e' un'alleanza progressista, c'e' un'alternativa ha un programma comune, c'e' un progetto per l'Italia e c'e' una speranza per il futuro. Abbiamo lavorato per rendere possibile l'alternativa, adesso lavoriamo insieme per farla vincere\". \"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico, un risultato tutt'altro che scontato, per il quale abbiamo lavorato con pazienza con determinazione e con generosita'\". Elly Schlein affida a un video su Instagram la sua soddisfazione nell'annunciare che \"abbiamo costruito un programma dell'alleanza progressista\" e che \"il significato e' chiaro: oggi non abbiamo solo un programma, oggi abbiamo una coalizione che condivide una visione del futuro del Paese. Una visione che affonda le radici - rimarca la segretaria Pd - nella nostra Costituzione antifascista, e vuole attuarla fino in fondo, articolo per articolo\" . Schelin parla allora di \"una coalizione che ha maturato la consapevolezza delle proprie ragioni comuni e che ha saputo misurarsi con le proprie differenze, e che - assicura - ha tutte le carte in regola per sfidare e battere la destra per cambiare l'Italia\" . L'obiettivo unità a un anno dal voto \"L'unita' e' da quattro anni il mio obiettivo, da quando sono diventata segretaria del Partito Democratico, dopo la vittoria della destra nel 2022, quando le forze progressiste nemmeno si parlavano\", annota Schlein nel rilevare che \"oggi, invece, condividono un programma di governo, a un anno dalla scadenza naturale della legislatura\" . \"L'unita' - chiarisce - non e' uno slogan, e' una pratica quotidiana, e' faticosa, e' paziente, ma e' quella che ci ha permesso oggi di essere in condizione di vincere le elezioni e governare l'Italia per cambiarla\". \"Abbiamo scelto dall'inizio di essere testardamente unitari - dice ancora citando la sua ormai 'iconica' formula - e non certo perche' ce l'avesse chiesto il medico, ma perche' ce lo chiedete voi, la nostra gente, quella che incontriamo ogni giorno nei mercati, nelle strade, davanti ai luoghi di lavoro. Quella che vuole ricominciare a sognare un'alternativa a questo pessimo governo della destra\". \"E il Partito Democratico - rivendica ancora Schlein - e' tornato forte della propria identita' e proprio per questo si e' dedicato a costruire alleanze. Ci hanno attaccato, ci hanno invitato a desistere, ma non ci siamo mai rassegnati all'idea che la divisione del campo progressista fosse un destino inevitabile. E continueranno ad attaccarci, statene certi, perche' stiamo sfidando un potere che in questi anni ha pensato solo alla conservazione di se stesso, basti pensare all'occupazione della Rai, del servizio pubblico\". Il senso dell'alleanza e i punti del programma \"Unita' - manda a dire la leader dem - significa stare in un'alleanza, significa venirsi incontro e mediare, il che non vuol dire rinunciare alla propria identita', ma metterla in gioco, metterla a disposizione degli altri per trovare una posizione comune, che non puo' essere la posizione di partenza di nessuno. A volte - ricorda ancora, sempre declinando il senso dell'unita' in una coalizione - significa dire una parola in meno in pubblico per trovare quella giusta che poi pronunciamo in coro, perche' essere testardamente unitari - ribadisce - non ha mai significato rinunciare alle proprie idee, non ha mai significato nascondere le differenze sotto il tappeto. Ha significato lavorare ogni giorno perche' quelle differenze fossero messe a valore e non diventassero mai un ostacolo insormontabile alla costruzione del progetto comune che la nostra gente ci chiede\". \"Per noi unita' ha significato anteporre sempre le ragioni di un Paese alle convenienze di parte e abbiamo sempre detto che l'unita' si costruisce sul programma, sui contenuti. Oggi ne abbiamo la dimostrazione\". \"Abbiamo sempre detto che non sarebbe bastata una fotografia dei leader ne' un accordo elettorale ne' una sommatoria delle opposizioni, abbiamo detto che non avremmo fatto un'alleanza contro i nostri avversari ma per le cose che vogliamo fare insieme per l'Italia e ora le abbiamo scritte\" e qui la segretaria dem mette in fila punti programmatici qualificanti come lavoro dignitoso, stipendi, Sanita' pubblica \"da difendere dai tagli\", scuola pubblica, ricerca e universita', politiche industriali, giustizia sociale e climatica, diritti e liberta' delle persone, casa e pace, \"diritto a restare dei nostri giovani\", \"il futuro che vogliamo\" . Il ringraziamento agli alleati e l'appello finale \"E io voglio ringraziare - chiarisce - tutte le forze politiche dell'alleanza per il lavoro fatto insieme, per la disponibilita' ad ascoltarci reciprocamente e per la responsabilita' dimostrata. E' un risultato, questo, che appartiene a tutte e tutti coloro che hanno contribuito a renderlo possibile. Ora, certo, si chiude questa fase ma se ne apre un'altra altrettanto importante e impegnativa, quella di far vivere questo progetto insieme, nella societa' italiana, nei territori, nei luoghi di lavoro, nelle piazze, nel confronto con quello che si muove intorno a noi. Ecco, con quelle persone che in questi anni non hanno mai smesso di credere che la politica potesse cambiare concretamente le proprie condizioni di vita. Oggi - e' l'appello finale di Schlein - dobbiamo trasformare l'unita' delle forze politiche in una nuova speranza collettiva, dobbiamo ricostruire la fiducia di chi non vota piu', di chi non si sente rappresentato, di chi aspetta risposte che troppo a lungo non sono arrivate, di chi si e' allontanato. Oggi c'e' un'alleanza progressista, c'e' un'alternativa ha un programma comune, c'e' un progetto per l'Italia e c'e' una speranza per il futuro. Abbiamo lavorato per rendere possibile l'alternativa, adesso lavoriamo insieme per farla vincere\".",
+     "url": "https://www.agi.it/politica/news/2026-12-22/schlein-mai-piu-divisi-battere-destra-40553524/",
+     "published": "2026-12-22T08:52:14+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/084651263-4e9a83e3-9ace-4b8d-aee8-46a28bbe5833.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Il Campolargo trova l'intesa: contributo degli ultraricchi e sostegno all'Ucraina",
+     "summary": "AGI – Il centrosinistra chiude il programma comune . Nel testo entrano un contributo minimo integrativo a carico dei patrimoni sopra i 30 milioni e il sostegno al popolo ucraino , insieme all'impegno per la pace. Proprio l' Ucraina era rimasta fino all'ultimo l'unico nodo da sciogliere. Con una nota congiunta le forze della coalizione progressista annunciano di aver completato \"un intenso percorso di confronto, partecipazione e ascolto del Paese\". Il risultato, scrivono, è \"una sintesi programmatica avanzata , espressione di culture politiche diverse, unite dalla volontà di costruire una alternativa alla destra di Giorgia Meloni , Matteo Salvini e Antonio Tajani e di restituire all'Italia una prospettiva di crescita, giustizia sociale, libertà e speranza\". I temi del programma e l'attacco al governo Il programma spazia dal lavoro e dai salari alla sanità pubblica , dalla scuola , l' università e la ricerca alla cultura. Comprende welfare , casa e contrasto alle diseguaglianze, giustizia fiscale , politica industriale e innovazione, ambiente , energia e agricoltura. Completano l'elenco Mezzogiorno e aree interne, legalità, sicurezza , diritti e politiche migratorie. Sul piano internazionale la coalizione rivendica una visione \"fondata sulla costruzione della pace , sul rispetto del diritto internazionale , sul multilateralismo e sulla cooperazione tra i popoli\". Non manca l'attacco all'esecutivo, che secondo i progressisti \"chiude la legislatura consegnando l'Italia alla stagnazione economica , all'impoverimento delle famiglie, all'aumento delle diseguaglianze, all'indebolimento dei servizi pubblici\", con una manovra \"priva di una prospettiva di sviluppo\". \"L'unità - conclude la nota - è una pratica quotidiana, una responsabilità politica verso il Paese e non una convenienza elettorale\". Le trattative a Montecitorio e i leader del campo largo L'intesa matura al termine di una lunga giornata a Montecitorio . Il voto di fiducia sulla legge di bilancio porta in Transatlantico tutti i leader del campo largo : Angelo Bonelli e Nicola Fratoianni di Avs, la segretaria del Pd Elly Schlein , il presidente del M5s Giuseppe Conte e il segretario di +Europa Riccardo Magi . Mentre in Aula si susseguono le dichiarazioni di voto sulla fiducia, incassata dal governo poco prima delle 21, i capigruppo della coalizione si riuniscono dalle 18,30 per le battute finali della trattativa. Dal tavolo trapela poco, se non un generico \"continuiamo a lavorarci\". Conte , dopo un colloquio di una ventina di minuti con Schlein sui divanetti del Transatlantico, si limita a un \"sono qui, ne so quanto voi\", pur mostrando un sostanziale ottimismo. Intorno ai leader si intrecciano i capannelli, con il dem riformista Lorenzo Guerini e il responsabile organizzazione del Pd Igor Taruffi a colloquio con vari esponenti dell'alleanza. Sul capitolo Ucraina , già in mattinata Bonelli si era detto \"moderatamente ottimista\" sulle \"condizioni per fare un passo avanti\".",
+     "url": "https://www.agi.it/politica/news/2026-12-22/centrosinistra-programma-comune-ucraina-40550912/",
+     "published": "2026-12-22T08:49:14+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/09/08/201915626-f47d8bf8-9564-45f0-a861-36772bc80857.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Schlein, programma coalizione grande risultato politico, ora battiamo la destra",
+     "summary": "\"Attuiamo costituzione antifascista. Unità è da quattro anni il mio obiettivo",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/schlein-programma-coalizione-grande-risultato-politico-ora-battiamo-la-destra_ff5c112a-59b0-4a54-b02e-d958839f4224.html",
+     "published": "2026-12-22T07:58:16+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Campo largo, accordo sul programma: sostegno a Kiev e contributo super ricchi",
+     "summary": "Nella notte si arriva a una mediazione tra Pd, M5S, Avs e Più Europa: nessun riferimento alle armi all’Ucraina, la patrimoniale diventa «contributo»",
+     "url": "https://www.ilsole24ore.com/art/campo-largo-accordo-programma-sostegno-kiev-e-contributo-super-ricchi-AJGH7wtC",
+     "published": "2026-12-22T06:30:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/c28369e47a22969275ea740e2c4daab3-U47885083847fxF-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 4.7755,
+   "headline": "Schlein: \"Programma campo largo grande risultato\"",
+   "teaser": "\"Oggi possiamo dire con orgoglio di aver raggiunto un grande risultato politico\" e \"tutt'altro che scontato, per il quale abbiamo lavorato con pazienza, determinazione e generosità. Abbiamo costruito un programma dell'alleanza progressista\". Così la leader del Pd dopo l'intesa raggiunta nel Campo largo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ef11773a024bdb5f62c43124d8440e400ac77cc7/skytg24/it/politica/video/2026/12/22/1149080_1797930822873_thumb_494.0000001_1797932498294.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "9876b86f46",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, naufragio migranti: recuperato il corpo di un bambino. Vittime salgono a 20",
+     "summary": "Il corpo senza vita di un bimbo di circa 3 anni è stato recuperato stamani, intorno alle 11, nelle acque tra cala Maluk e Grottacce da una motovedetta della Guardia costiera. Rimangono alcuni dispersi, mentre i superstiti sono 32. Prosegue l'inchiesta per naufragio colposo",
+     "url": "https://tg24.sky.it/cronaca/2026/12/22/lampedusa-naufragio-migranti-corpo-bambino-recuperato",
+     "published": "2026-12-22T17:38:07.150703+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/35852e97718f41c1b65dbbeb2b581948b3048c10/skytg24/it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo/lampedusa_morti-migranti_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si aggrava il bilancio delle vittime del naufragio avvenuto nella notte tra giovedì e venerdì scorsi a Lampedusa, quando un gommone si è schiantato contro gli scogli. Il corpo senza vita di un bimbo di circa 3 anni è stato recuperato stamani, intorno alle 11, nelle acque tra cala Maluk e Grottacce da una motovedetta della Guardia costiera. Salgono quindi a 20 le vittime del naufragio. Intanto…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, è di un bambino il ventesimo corpo recuperato",
+     "summary": "Ad Agrigento proseguono le audizioni dei 32 superstiti del naufragio di Cala Maluk, a Lampedusa, costato la vita a 24 persone di cui 20 salme recuperate e tra loro 10 bambini. Il procuratore Di Leo e la polizia stanno raccogliendo le testimonianze per ricostruire la traversata dalla Libia e accertare eventuali omissioni nei soccorsi. L'inchiesta aperta dalla Procura è per naufragio colposo",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/22/lampedusa-naufragio-bambino-1149196",
+     "published": "2026-12-22T17:38:07.148677+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9c53b60502412f399fa22f30b50176dbe5af8382/skytg24/it/cronaca/video/2026/12/22/1149196_1797957839648_thumb_494.0000001_1797958144925.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ad Agrigento proseguono le audizioni dei 32 superstiti del naufragio di Cala Maluk, a Lampedusa, costato la vita a 24 persone di cui 20 salme recuperate e tra loro 10 bambini. Il procuratore Di Leo e la polizia stanno raccogliendo le testimonianze per ricostruire la traversata dalla Libia e accertare eventuali omissioni nei soccorsi. L'inchiesta aperta dalla Procura è per naufragio colposo"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Recuperato il 20esimo corpo nelle acque di Lampedusa, è un bimbo di 3 anni. Si cercano gli scafisti",
+     "summary": "Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane",
+     "url": "https://www.rainews.it/video/2026/12/recuperato-il-20esimo-corpo-nelle-acque-di-lampedusa-e-un-bimbo-di-3-anni-si-cercano-gli-scafisti-1ef1630e-2ac6-43f0-be4e-c3334ce04b3e.html",
+     "published": "2026-12-22T12:22:00+00:00",
+     "section": null,
+     "categories": [
+      "Immigrazione",
+      "migranti",
+      "Lampedusa",
+      "Frontex"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797942219328_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Questa mattina è stato recuperato un altro corpo in mare a Lampedusa. Sale dunque a 20 il numero delle vittime accertate per il naufragio del gommone che si è schiantato sugli scogli dell'isola siciliana nella notte tra sabato e domenica. Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane, e sono…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Lampedusa: recuperato il corpo di un bambino, sono 20 i migranti morti",
+     "summary": "AGI - Sale a 20 morti il bilancio delle vittime del naufragio di Cala Maluk, a Lampedusa. Una motovedetta della guardia costiera ha recuperato al largo dell'isola il corpo di un bambino. La tragedia di Lampedusa Il naufragio si era verificato nella notte tra giovedì e venerdì scorsi, quando un gommone partito dalla Libia si era schiantato contro gli scogli. Secondo le testimonianze dei 32 superstiti, vi sarebbero ancora quattro dispersi. Le ricerche erano state sospese nei giorni scorsi a causa delle proibitive condizioni del mare. Barca con 50 persone al largo della Libia, altri 33 soccorsi Un'imbarcazione con 50 persone a bordo è stata segnalata lunedì in tarda serata da Alarm Phone, ma non è chiaro se le autorità libiche siano intervenute per soccorrerla. L'imbarcazione stava affrontando venti forti e onde alte. Sono state invece soccorse 33 persone in difficoltà nei pressi della piattaforma petrolifera Sabratha. A farlo è stata la nave offshore Maridive Zohr 1. Secondo Alarm Phone i migranti sono stati riportati in Libia. Migranti, Tajani: \"Non prescindere dal dialogo con le autorità della Libia \"Le notizie sull'ultimo tragico naufragio avvenuto sugli scogli di Lampedusa ci richiamano a una responsabilità che non possiamo eludere: salvare vite umane deve essere sempre la nostra prima priorità. Dobbiamo farlo con umanità, nel rispetto del valore della vita. Come fanno la Guardia Costiera, la Guardia di Finanza e le nostre Forze Armate. Come fanno la società civile e i cittadini di comunità come quella di Lampedusa. Donne e uomini che ogni giorno sono in prima linea in un impegno di solidarietà che il governo riconosce e saprà sostenere con sempre maggiore forza\". A rilevarlo è il vicepremier e ministro degli Esteri, Antonio Tajani, avvertendo, in un intervento sul Messaggero, che \"tutto questo non basta: dobbiamo lavorare per affrontare in maniera strutturale le cause che spingono migliaia di persone a lasciare i propri Paesi, affidando la propria vita ai trafficanti di esseri umani\". \"Per raggiungere questo obiettivo lavoriamo su tre livelli. Il primo è quello del dialogo bilaterale con i Paesi direttamente interessati dai fenomeni migratori sui quali speculano i trafficanti. Penso innanzitutto - specifica Tajani - alla Libia: è anche per questo che il governo italiano non può prescindere dal dialogo con le autorità di quel Paese\". \"Nei giorni scorsi - ricorda - abbiamo avuto incontri, anche qui a Roma, con alcuni esponenti libici. L'obiettivo è uno solo: favorire, in un Paese ancora in fase di transizione istituzionale, la definizione di un assetto che tenga conto delle legittime istanze delle diverse realtà territoriali. Aiutare la Libia - ribadisce - a costruire un accordo politico complessivo, che consolidi istituzioni legittime e riconosciute, offrendo stabilità per esercitare controllo del territorio\". Tajani: \"L'accordo spetta a libici, incoraggiamo la riunificazione\" \"Tocca a Tripolitania e Cirenaica mettersi d'accordo tra loro, noi incoraggiamo il processo che favorisca l'unificazione\" in Libia, ha dichiarato Tajani, commentando con i giornalisti in Bulgaria gli sviluppi nel Paese del Maghreb. In merito agli sbarchi di migranti, \"ho detto che porrò il problema all'ordine del giorno della prossima riunione del Consiglio Affari Esteri\", ha proseguito. \"Il problema migratorio lo affronti con i Paesi di partenza, con i Paesi in transito, con il piano Mattei, il diritto a non emigrare, è un progetto complesso e non si può risolvere con un solo Paese\", ha sottolineato il titolare della Farnesina. \"Noi - ha aggiunto Tajani - continueremo a sostenere la Libia, ad aiutare la sua guardia costiera, il Piano Mattei serve a favorire la crescita per evitare che ci siano flussi migratori\".",
+     "url": "https://www.agi.it/cronaca/news/2026-12-22/lampedusa-migranti-morti-40560272/",
+     "published": "2026-12-22T11:55:11+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/115355446-63d75922-9c78-4d42-9c44-876cb6afa331.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Naufragio a Lampedusa, recuperato il corpo di un bambino",
+     "summary": "Rimangono due dispersi",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
+     "published": "2026-12-22T11:39:03+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6483,
+   "headline": "Lampedusa, naufragio migranti: recuperato il corpo di un bambino. Vittime salgono a 20",
+   "teaser": "Il corpo senza vita di un bimbo di circa 3 anni è stato recuperato stamani, intorno alle 11, nelle acque tra cala Maluk e Grottacce da una motovedetta della Guardia costiera. Rimangono alcuni dispersi, mentre i superstiti sono 32. Prosegue l'inchiesta per naufragio colposo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/35852e97718f41c1b65dbbeb2b581948b3048c10/skytg24/it/mondo/2026/12/19/migranti-morti-sbarchi-2026-lampedusa-mediterraneo/lampedusa_morti-migranti_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "dc1ff74c21",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Processo Maradona, condanna a 10 anni per il neurochirurgo Luque",
+     "summary": "Davanti a un'aula di tribunale gremita da oltre 100 persone, i giudici Alberto Gaig, Pablo Rolon e Alberto Ortolani lo hanno unanimemente riconosciuto colpevole di omicidio semplice con dolo eventuale per omissione",
+     "url": "https://tg24.sky.it/sport/2026/12/22/maradona-morte-processo-sentenza-argentina-neurochirurgo",
+     "published": "2026-12-22T17:38:07.148975+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1d312e382691356a8fc391b69faf5f0fc364d152/skytg24/it/sport/2020/11/26/maradona-morte-ultime-notizie/Maradona_GettyImages.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il verdetto arriva dopo più di 6 anni dalla morte di Diego Armando Maradona, avvenuta il 25 novembre 2020 in un'abitazione di un complesso residenziale privato a Tigre. Al termine del processo bis presso il tribunale di San Isidro, alle porte di Buenos Aires, Leopoldo Luque è stato condannato a 10 anni di carcere. Per il neurochirurgo e medico personale di Maradona, considerato il principale…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Morte di Maradona: fu omicidio. Condannati 6 operatori sanitari, 10 anni al neurochirurgo Luque",
+     "summary": "El pibe de oro morì il 25 novembre 2020 a Tigre, tifosi e sostenitori festeggiano davanti al tribunale, commozione alla lettura della sentenza tra i familiari del fuoriclasse argentino. Il legale del medico: Sentenza “assurda e del tutto inaspettata”",
+     "url": "https://www.rainews.it/articoli/2026/12/processo-maradona-fu-omicidio-condannati-6-operatori-sanitari-10-anni-al-neurochirurgo-luque-5b7e72e2-b129-4739-aef7-21c63720c313.html",
+     "published": "2026-12-22T17:19:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "condanna",
+      "Argentina",
+      "Diego Armando Maradona"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797955555674_images.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Tribunale penale orale n. 7 di San Isidro ha condannato sei imputati per la morte di Diego Maradona. Al neurochirurgo Leopoldo Luque - principale indagato del processo - 10 anni di carcere per il suo ruolo nella morte di Diego Armando Maradona, avvenuta il 25 novembre 2020 in un'abitazione di un complesso residenziale privato a Tigre a nord di Buenos Aires.\nA maggioranza, e davanti a un'aula…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Diego Maradona Jr: 'Bisogna continuare a lottare per avere piena giustizia'",
+     "summary": "Dopo la sentenza contro lo staff medico, 'arriveremo fino ai mandanti di questa morte'",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/22/diego-maradona-jr-bisogna-continuare-a-lottare-per-avere-piena-giustizia_a03517bf-ae13-438d-9c33-d6cd1b871b8f.html",
+     "published": "2026-12-22T17:10:36+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2016/10/10/8eb7d96726e2c6661bd5af71bce4f962.0",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Ho promesso a mio padre e ho promesso ai miei figli che avrei continuato a lottare e che Diego avrebbe avuto giustizia. Adesso è un momento difficile ma bisogna continuare a lottare per avere piena giustizia, arriveremo fino ai veri mandanti di questa morte\". Lo ha affermato oggi Diego Maradona Jr pochi minuti dopo la lettura delle sentenze di condanna allo staff medico nel processo per la morte…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "La morte di Maradona, condanne tra 8 e 10 anni ai principali imputati",
+     "summary": "AGI - Il Tribunale penale orale n. 7 di San Isidro ha condannato i sei imputati per la morte di Diego Maradona. Il neurochirurgo Leopoldo Luque è stato condannato a 10 anni di carcere per il suo ruolo nella morte del fuoriclasse argentino, avvenuta il 25 novembre 2020 in un'abitazione di un complesso residenziale privato a Tigre. A maggioranza, e davanti a un'aula di tribunale gremita da oltre 100 persone, i giudici Alberto Gaig, Pablo Rolon e Alberto Ortolani lo hanno unanimemente riconosciuto colpevole di omicidio semplice con dolo eventuale per omissione. La psichiatra Agustina Cosachov è stata condannata a 9 anni di carcere, anche lei per omicidio semplice con dolo eventuale. Nancy Forlini, coordinatrice medica della compagnia di assicurazione sanitaria prepagata Swiss Medical, è stata condannata a 8 anni di carcere come complice dello stesso reato commesso durante gli arresti domiciliari di Maradona. Morte Maradona, le altre condanne Lo psicologo Carlos Diaz è stato condannato a 4 anni di reclusione, ma come corresponsabile di omicidio colposo , reato che punisce chiunque, per imprudenza, negligenza, incompetenza nell'esercizio della propria arte o professione o per inosservanza dei regolamenti o dei doveri a lui affidati, causi la morte di un'altra persona. Il coordinatore infermieristico Mariano Perrone è stato condannato a tre anni di libertà vigilata per omicidio colposo. L' infermiere Ricardo Almiron ha ricevuto una condanna a tre anni con sospensione condizionale della pena per lo stesso reato. Imposto loro di: stabilire una residenza, presentarsi trimestralmente davanti al consiglio, non abusare di droghe o alcol ed essere attivi. Il tribunale ha respinto le richieste di detenzione immediata per i condannati a pene superiori a tre anni. Tuttavia, non possono lasciare il paese senza autorizzazione giudiziaria, quindi dovevano consegnare i passaporti e mantenere aggiornato il proprio indirizzo. Tifosi in festa davanti al tribunale Tra applausi, abbracci e lacrime, decine di sostenitori hanno festeggiato davanti al tribunale di San Isidro alla periferia di Buenos Aires. Nel frattempo, i familiari hanno accolto la lettura del verdetto con profonda commozione. I tifosi, radunati davanti al tribunale fin dalle prime ore del mattino sventolando bandiere, indossando maglie ed esponendo cartelli che chiedevano giustizia sono esplosi in applausi e grida di gioia all'apprendere le sentenze emesse dal tribunale, a oltre sei anni dalla scomparsa dell'ex calciatore. I sostenitori di \"El Diez\" (Il Dieci) hanno intonato cori in onore del loro idolo e si sono esibiti in palleggi in attesa della decisione dei giudici. Tra la folla, a dominare erano le maglie della nazionale argentina, ma si potevano scorgere anche quelle del Boca Juniors e del Gimnasia y Esgrima La Plata, l'ultima squadra allenata da Maradona. In aula, la lettura del verdetto ha rappresentato un momento di grande commozione per i familiari del campione. Dalma e Gianinna Maradona sono scoppiate in lacrime abbracciandosi, mentre anche il fratello maggiore, Diego Armando Maradona Jr., non è riuscito a trattenere il pianto. Veronica Ojeda, ex compagna di Maradona, ha stretto a sè il figlio Diego Fernando, il più giovane dei cinque figli dell'ex calciatore. Erano presenti all'udienza anche Claudia Villafane, ex moglie di Maradona, la figlia Jana e tre delle sorelle del campione del mondo del 1986. Nessuno dei condannati sarà incarcerato nell'immediato, poiché l'accusa non ne ha fatto richiesta e resta aperta la possibilità di ricorso in appello.",
+     "url": "https://www.agi.it/estero/news/2026-12-22/maradona-morte-condanne-imputati-40565064/",
+     "published": "2026-12-22T16:11:32+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Agi Desk",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/155142348-1683bcf1-a7c2-49bc-84fa-145c2119003d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Processo Maradona, condanna a 10 anni per il neurochirurgo Luque",
+     "summary": "Nove anni alla psichiatra Cosachov, otto per lo psicologo Diaz",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/processo-maradona-condanna-a-10-anni-per-il-neurochirurgo-luque_b842678e-d83d-4da1-86c6-1381e6b9f9ce.html",
+     "published": "2026-12-22T15:52:28+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Morte Maradona, neurochirurgo Leopoldo Luque condannato a 10 anni di carcere",
+     "summary": "(Adnkronos) - Condanne anche per la psichiatra Agustina Cosachov, a 9 anni, e per la coordinatrice medica Nancy Forlini, a 8 anni.",
+     "url": "https://www.adnkronos.com/sport/morte-maradona-neurochirurgo-luque-condannato-a-10-anni_KJN7MjPM7uN8nGk8ZsuvE",
+     "published": "2026-12-22T15:52:00+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225e529b253a-20db75b49d7b-1000/format/medium/maradona_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Morte Maradona, sei condanne: 10 anni al neurochirurgo Luque, 9 alla psichiatra Cosachov",
+     "summary": "Condannati anche gli altri quattro imputati. Presenti i familiari, c’è Diego junior, il figlio napoletano, commosso alla lettura del verdetto",
+     "url": "https://napoli.repubblica.it/cronaca/2026/12/22/news/morte_maradona_condannato_il_neurochirurgo-425818462/",
+     "published": "2026-12-22T15:28:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Sport",
+      "Esteri",
+      "Napoli",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "sport",
+   "score": 4.6348,
+   "headline": "Morte di Maradona: fu omicidio. Condannati 6 operatori sanitari, 10 anni al neurochirurgo Luque",
+   "teaser": "El pibe de oro morì il 25 novembre 2020 a Tigre, tifosi e sostenitori festeggiano davanti al tribunale, commozione alla lettura della sentenza tra i familiari del fuoriclasse argentino. Il legale del medico: Sentenza “assurda e del tutto inaspettata”",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1d312e382691356a8fc391b69faf5f0fc364d152/skytg24/it/sport/2020/11/26/maradona-morte-ultime-notizie/Maradona_GettyImages.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "AGI",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "3a8ac29de4",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Niente laurea honoris causa a Bebe Vio, studenti: \"È pornografia del dolore\"",
+     "summary": "Il Senato accademico dell'Università del Salento ha votato contro il conferimento del titolo. Secondo i rappresentanti degli studenti si sarebbe utilizzata in modo strumentale la sofferenza altrui per attirare interesse. \"Abbiamo proposto Bebe Vio per i meriti sportivi e per il contributo all'evoluzione della scienza e della tecnologia nel suo settore\" precisa il direttore del Dipartimento di Medicina Sperimentale. Indignato il governatore Luca Zaia: 'Vicinanza all'atleta, scelta profondamente sbagliata\"",
+     "url": "https://tg24.sky.it/cronaca/2026/12/22/laurea-honoris-causa-bebe-vio",
+     "published": "2026-12-22T17:38:07.150989+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Senato accademico dell’Università del Salento ha bocciato la proposta di conferimento della laurea honoris causa a Bebe Vio, ex campionessa mondiale ed europea di fioretto individuale paralimpico. I rappresentanti degli studenti - a quanto viene confermato da fonti dell'ateneo - si sono opposti affermando, durante la seduta, che la proposta di dare la laurea all'atleta avrebbe significato fare…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "L'università di Lecce boccia la laurea honoris causa a Bebe Vio",
+     "summary": "AGI - Il Senato accademico dell' Università del Salento ha respinto, con voto segreto, nella seduta del 18 dicembre, la proposta di conferire la laurea honoris causa alla campionessa paralimpica Beatrice 'Bebe' Vio . I rappresentanti degli studenti, secondo quanto si apprende, si sarebbero espressi con voto negativo rispetto alla candidatura, citando un rischio di 'pornografia del dolore' e strumentalizzazione delle disabilità. Il rammarico della rettrice La decisione ha suscitato il rammarico della rettrice Maria Antonietta Aiello, che ha preso le distanze dalla lettura degli studenti e riconosciuto il valore umano, etico, morale e sportivo dell'atleta, invitandola comunque a incontrare la comunità studentesca. A sostenere la candidatura era stato Alessandro Sannino, direttore del Dipartimento di Medicina Sperimentale, che ha respinto le ipotesi di strumentalizzazione della disabilita'. Il riconoscimento intendeva valorizzare i successi sportivi di Vio, il suo contributo alla scienza e alla tecnologia e l'impegno nella promozione dei vaccini. Sannino auspica ora una futura collaborazione con la scuola MedTec dell'Ateneo. Bernini, \"motivazione insopportabile\" \"Come ministro dell'Università e della Ricerca sarei orgogliosa di conferire una laurea honoris causa a Bebe Vio. Penso che la frase 'pornografia del dolore' accostata a Bebe Vio produca lo stesso effetto delle unghie di ferro su di una lavagna. Insopportabile e inascoltabile \": lo ha affermato in una nota il ministro Anna Maria Bernini . \"Bebe Vio\", ricorda Bernini, \"non ha mai chiesto una laurea honoris causa e se l'Ateneo del Salento ha pensato di conferirgliene una, è perché ha riconosciuto il valore della sua storia, del suo percorso e di ciò che rappresenta per tantissime persone. Bebe Vio non ha mai strumentalizzato la propria sofferenza, ne' ha mai chiesto di essere guardata con commiserazione. Ha scelto di mettersi in gioco, di affrontare le difficoltà, di rialzarsi ogni volta e di inseguire i propri sogni con una determinazione straordinaria\". \"La sua storia non è un'esibizione del dolore, ma una testimonianza di coraggio \", ha aggiunto il ministro, \"racconta la fragilità e la forza di chi non si arrende. E c'è il valore di una grande atleta, che ha conquistato risultati straordinari grazie al talento, al sacrificio, alla disciplina e al lavoro quotidiano. Bebe Vio è un esempio per tutti: per i giovani, per chi affronta una difficoltà, per ciascuno di noi. Attraverso lo sport ci ha insegnato che i nostri cosiddetti 'limiti' sono la nostra forza e che non bisogna mai rinunciare a inseguire i propri sogni\". \"Ridurre tutto questo a 'pornografia del dolore'\", conclude la nota, \"significa non cogliere il valore della sua testimonianza e, soprattutto, non riconoscere ciò che Bebe Vio ha costruito con il proprio talento e la propria determinazione. La storia di Bebe Vio merita rispetto. Merita di essere riconosciuta per quello che è: una straordinaria lezione di libertà, coraggio e amore per la vita\". Abodi: frase immatura e indecente \"Bebe Vio è una 'forza della natura straordinariamente normale' e forse avrà anche sorriso per una frase così immatura e superficiale , oltre che indecente. La gioventù è un'età che merita rispetto ma che, al tempo stesso, deve dimostrare di saperlo portare agli altri\". Lo scrive su X il ministro per lo Sport e i Giovani Andrea Abodi, che aggiunge: \"Grazie Bebe per tutto quello che sei e l'esempio che dai, senza chiedere nulla e dando tutta te stessa, nello sport e nella vita. Ti voglio bene...\".",
+     "url": "https://www.agi.it/cronaca/news/2026-12-22/universita-lecce-boccia-laurea-bebe-vio-40558700/",
+     "published": "2026-12-22T16:41:18+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2018/11/11/152620045-f875a648-a04f-4a20-b385-6ab6412e91a7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Niente laurea honoris causa a Bebe Vio. Studenti \"Pornografia del dolore\"",
+     "summary": "Il Senato accademico dell'Università di Lecce vota contro il conferimento del titolo",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
+     "published": "2026-12-22T14:49:11+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2017/11/8/36ccf6de487ab9967c6d8aac2ee7755e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Senato accademico dell'Università del Salento ha bocciato la proposta di conferimento della laurea honoris causa a Bebe Vio, ex campionessa mondiale ed europea di fioretto individuale paralimpico. I rappresentanti degli studenti - a quanto viene confermato da fonti dell'ateneo - si sono opposti affermando, durante la seduta, che la proposta di dare la laurea all'atleta avrebbe significato fare…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "UniSalento, Senato accademico boccia la laurea honoris causa a Bebe Vio: “Pornografia del dolore”",
+     "summary": "Polemica a Lecce, i rappresentanti degli studenti hanno evocato “l’uso strumentale della sofferenza”, dissociandosi dalla scelta dell’atleta paralimpica. No anche alla proposta per Carofiglio. Il rammarico della rettrice. La ministra Bernini: “Merita rispetto”",
+     "url": "https://bari.repubblica.it/cronaca/2026/12/22/news/unisalento_senato_accademico_boccia_la_laurea_honoris_causa_a_bebe_vio_pornografia_del_dolore-425817192/",
+     "published": "2026-12-22T08:33:24+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.5,
+   "headline": "Niente laurea honoris causa a Bebe Vio, studenti: \"È pornografia del dolore\"",
+   "teaser": "Il Senato accademico dell'Università del Salento ha votato contro il conferimento del titolo. Secondo i rappresentanti degli studenti si sarebbe utilizzata in modo strumentale la sofferenza altrui per attirare interesse. \"Abbiamo proposto Bebe Vio per i meriti sportivi e per il contributo all'evoluzione della scienza e della tecnologia nel suo settore\" precisa il direttore del Dipartimento di Medicina Sperimentale. Indignato il governatore Luca Zaia: 'Vicinanza all'atleta, scelta profondamente sbagliata\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "la Repubblica"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Spread",
+   "title": "Lo spread Btp-Bund chiude in rialzo a 105 punti base",
+   "source": "ANSA",
+   "published": "2026-12-22T17:03:48+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano sale col Banco, Azimut e Nexi, male i tecnologici",
+   "source": "ANSA",
+   "published": "2026-12-22T17:00:59+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa chiude in rialzo, Francoforte +0,59%",
+   "source": "ANSA",
+   "published": "2026-12-22T16:47:28+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: l'Europa avanza nonostante Wall Street, Milano svetta con Bpm",
+   "source": "ANSA",
+   "published": "2026-12-22T15:13:03+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Il petrolio in rialzo a New York a 84,92 dollari",
+   "source": "ANSA",
+   "published": "2026-12-22T14:05:34+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il gas parte in lieve rialzo (+1%) a 69 euro al Megawattora",
+   "source": "ANSA",
+   "published": "2026-12-22T07:47:13+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 819,
+  "facts": 242,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (27)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (19)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (30)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (53)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (83)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (107)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (22)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (31)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (28)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
