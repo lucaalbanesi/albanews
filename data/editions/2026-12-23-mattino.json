@@ -1,0 +1,1694 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T05:36:01.982303+00:00",
+ "local_time": "06:36",
+ "top": [
+  "4ab1a41cec",
+  "ad5bd71ccb",
+  "72c8b995a6",
+  "c1c2517bbc",
+  "79e861335b"
+ ],
+ "sections": {
+  "economia": [
+   "9bf7167de9",
+   "d1aca2a727",
+   "14b6478e80"
+  ],
+  "politica": [
+   "c2733e0354"
+  ],
+  "esteri": [
+   "03713a21d0",
+   "b8d871594a"
+  ],
+  "cronaca": [
+   "9c045f9fd4",
+   "849fbe17b6"
+  ],
+  "tecnologia": [
+   "fc11301236"
+  ],
+  "sport": [
+   "22384c0078"
+  ]
+ },
+ "stories": [
+  {
+   "id": "9bf7167de9",
+   "articles": [
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Spazio, porto e digitale. Al via il piano Taranto: il futuro oltre l’ex Ilva",
+     "summary": "L’esecutivo approva il pacchetto per il rilancio. Sì all’interesse strategico e a un commissario straordinario",
+     "url": "https://www.repubblica.it/economia/2026/12/23/news/piano_taranto_ex_ilva_rilancio-425819726/",
+     "published": "2026-12-23T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Futuro24: Apulia Digital Experience, a Bari l'innovazione nell'audiovisivo",
+     "summary": "Nuove tecnologie e intelligenza artificiale cambiano contenuti, piattaforme e modi di comunicare. Ne parliamo con i protagonisti della rassegna ADE 2026",
+     "url": "https://www.rainews.it/video/2026/12/futuro24-apulia-digital-experience-a-bari-linnovazione-nellaudiovisivo-78d6635e-0223-4077-940f-26f9a6bf1941.html",
+     "published": "2026-12-22T22:22:00+00:00",
+     "section": "scienza",
+     "categories": [
+      "Scienza e tecnologia",
+      "cinema",
+      "intelligenza artificiale",
+      "Televisione",
+      "social",
+      "Bari",
+      "Rai Com"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797949654594_Futuro_puntata__dicembre_senza_graficaframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Futuro24: Apulia Digital Experience, a Bari l'innovazione nell'audiovisivo\nNuove tecnologie e intelligenza artificiale cambiano contenuti, piattaforme e modi di comunicare. Ne parliamo con i protagonisti della rassegna ADE 2026"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ex Ilva: Ok del Cdm al Piano degli investimenti per il rilancio industriale di Taranto",
+     "summary": "Punta alla riconversione e alla diversificazione produttiva della città e della provincia",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html",
+     "published": "2026-12-22T18:48:41+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2023/5/22/c0eda0ea57cb281115aaa76cc62d0b87.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Consiglio dei ministri ha\napprovato, su proposta del ministro delle Imprese e del Made in\nItaly, Adolfo Urso, il Piano degli investimenti per il rilancio\nindustriale dell'area di Taranto. Il Piano, si legge in una nota\ndel Mimit, \"punta a promuovere la riconversione e la\ndiversificazione produttiva di Taranto e della sua provincia.\n                                    \nUna strategia integrata…"
+    }
+   ],
+   "section": "economia",
+   "score": 3.1594,
+   "headline": "Spazio, porto e digitale. Al via il piano Taranto: il futuro oltre l’ex Ilva",
+   "teaser": "L’esecutivo approva il pacchetto per il rilancio. Sì all’interesse strategico e a un commissario straordinario",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/22/1797949654594_Futuro_puntata__dicembre_senza_graficaframe.jpeg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "la Repubblica",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "d1aca2a727",
+   "articles": [
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Bankitalia, cala il costo medio dei conti correnti",
+     "summary": "AGI - Roma - Nel 2025 il costo medio di gestione dei conti correnti - comprensivo dei conti bancari tradizionali e online e di quelli postali - è diminuito rispetto al 2024 di 4 euro, pari al 4,7%, attestandosi a 81,3 euro \"per effetto del miglioramento delle condizioni economiche applicate\". Lo rileva Bankitalia in un'indagine ad hoc condotta nel 2026. Le variazioni La variazione - spiega il report - riflette andamenti differenziati tra le varie tipologie di conto: il prezzo di quelli bancari tradizionali (calcolato come media dei prezzi unitari dei vari servizi collegati al conto) è diminuito di 7,1 euro, attestandosi a 94 euro; per i conti bancari online e per quelli postali, invece, sono stati registrati incrementi di prezzo, pari rispettivamente a 2,6 e 2,5 euro, che hanno portato i costi a 33,2 euro per i conti bancari online e a 74,1 euro per i conti postali. La commissione per la messa a disposizione dei fondi (MDF) applicata nei contratti di apertura di credito in conto corrente è lievemente cresciuta, dall'1,6 all'1,8 per cento del credito accordato; anche la commissione unitaria di istruttoria veloce (CIV) applicata sugli sconfinamenti e sugli scoperti di conto corrente ha registrato un modesto incremento, passando da 16,0 a 16,4 euro. Unc, i costi calano ma non per tutti \"Bene, dati positivi. Calano finalmente i costi dei conti correnti. Dopo il rialzo del 2024, con un rincaro per quelli bancari tradizionali da 100,7 del 2023 a 101,1, si assiste nel 2025 a una diminuzione significativa, di 7,1 euro, attestandosi così a 94 euro. Nel complesso, comprendendo anche quelli on line e postali, però, la flessione purtroppo scende ad appena 4 euro, arrivando a 81,3 euro\", afferma Massimiliano Dona, presidente dell'Unione Nazionale Consumatori, commentando l'indagine di Bankitalia sui conti correnti. \"È un brutto segnale che quelli online e postali siano in controtendenza, aumentando invece di diminuire. Negativo soprattutto il fatto che salgano i canoni base, che sono pagati da tutti indipendentemente dal numero delle operazioni che si effettuano\" conclude Dona.",
+     "url": "https://www.agi.it/economia/news/2026-12-22/conti-correnti-costo-bankitalia-40566062/",
+     "published": "2026-12-22T16:28:45+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/162714423-c7a8c474-a638-4372-8795-2db7e1de6b23.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Bankitalia: sale il costo dei conti online e di quelli postali",
+     "summary": "I conti bancari tradizionali hanno segnato un calo di 7 euro, gli altri un aumento di circa 2,5 euro anche se restano più convenienti",
+     "url": "https://www.ilsole24ore.com/art/bankitalia-2025-salito-costo-conti-online-e-quelli-postali-AJyuPCuC",
+     "published": "2026-12-22T11:45:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/E4F65C98-C194-453D-9C43-33D026E551E7-bankitalia-alamy-stock-reuters-U53032864205QnD-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bankitalia, nel 2025 prezzo medio conti correnti in calo a 81,3 euro",
+     "summary": "Riduzione su bonifici online, in aumento canone base gestione",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/bankitalia-nel-2025-prezzo-medio-conti-correnti-in-calo-a-813-euro_06d2a87d-7829-4ef7-8b62-de9d88136fc4.html",
+     "published": "2026-12-22T10:26:04+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2018/5/23/c1ea524e5eecb777cf5714441dfe57d7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nel 2025 il prezzo medio di gestione\ndei conti correnti è diminuito rispetto al 2024 di 4,0 euro,\npari al 4,7 per cento, attestandosi a 81,3 euro \"per effetto del\nmiglioramento delle condizioni economiche applicate\". E' quanto\nemerge dall'indagine condotta dalla Banca d'Italia - sui conti\nbancari tradizionali e online e di quelli postali.\n                                    \n\"La riduzione -…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.8053,
+   "headline": "Bankitalia, cala il costo medio dei conti correnti",
+   "teaser": "AGI - Roma - Nel 2025 il costo medio di gestione dei conti correnti - comprensivo dei conti bancari tradizionali e online e di quelli postali - è diminuito rispetto al 2024 di 4 euro, pari al 4,7%, attestandosi a 81,3 euro \"per effetto del miglioramento delle condizioni economiche applicate\". Lo rileva Bankitalia in un'indagine ad hoc condotta nel 2026. Le variazioni La variazione - spiega il report - riflette andamenti differenziati tra le varie tipologie di conto: il prezzo di quelli bancari tradizionali (calcolato come media dei prezzi unitari dei vari servizi collegati al conto) è diminuito di 7,1 euro, attestandosi a 94 euro; per i conti bancari online e per quelli postali, invece, sono stati registrati incrementi di prezzo, pari rispettivamente a 2,6 e 2,5 euro, che hanno portato i costi a 33,2 euro per i conti bancari online e a 74,1 euro per i conti postali. La commissione per la messa a disposizione dei fondi (MDF) applicata nei contratti di apertura di credito in conto corrente è lievemente cresciuta, dall'1,6 all'1,8 per cento del credito accordato; anche la commissione unitaria di istruttoria veloce (CIV) applicata sugli sconfinamenti e sugli scoperti di conto corrente ha registrato un modesto incremento, passando da 16,0 a 16,4 euro. Unc, i costi calano ma non per tutti \"Bene, dati positivi. Calano finalmente i costi dei conti correnti. Dopo il rialzo del 2024, con un rincaro per quelli bancari tradizionali da 100,7 del 2023 a 101,1, si assiste nel 2025 a una diminuzione significativa, di 7,1 euro, attestandosi così a 94 euro. Nel complesso, comprendendo anche quelli on line e postali, però, la flessione purtroppo scende ad appena 4 euro, arrivando a 81,3 euro\", afferma Massimiliano Dona, presidente dell'Unione Nazionale Consumatori, commentando l'indagine di Bankitalia sui conti correnti. \"È un brutto segnale che quelli online e postali siano in controtendenza, aumentando invece di diminuire. Negativo soprattutto il fatto che salgano i canoni base, che sono pagati da tutti indipendentemente dal numero delle operazioni che si effettuano\" conclude Dona.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/162714423-c7a8c474-a638-4372-8795-2db7e1de6b23.jpg",
+   "image_credit": "AGI",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "AGI",
+    "Il Sole 24 Ore",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "14b6478e80",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, quali sono i bonus e le misure per imprese, lavoratori e Partite IVA",
+     "summary": "La quinta legge di bilancio del governo Meloni - approvata dalla Camera il 22 dicembre e ora al Senato - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco cosa c’è e quali sono le novità.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita",
+     "published": "2026-12-23T05:36:03.730056+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/68d00862afc929c54882f48b44fa9a8c5c81abe8/skytg24/it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita/manovra_imprese_lavoro_ansa_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nLa quinta legge di bilancio del governo Meloni - approvata dalla Camera il 22 dicembre e ora al Senato - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco cosa c’è e quali sono le novità.\nQuello che devi sapere\nIl taglio Irpef\nIl secondo scaglione al 33% si…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, tutti i Bonus previsti dalla Legge di Bilancio: ecco quali sono",
+     "summary": "Sono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento: dopo l'approvazione della Camera il 22 dicembre , manca solo l'ok del Senato.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/manovra-2027-bonus-ipotesi-governo",
+     "published": "2026-12-23T05:36:03.730026+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento: dopo l'approvazione della Camera il 22 dicembre, manca solo l'ok del Senato.\nQuello che devi sapere\nProroga di un anno del bonus da 1.500 euro per le scuole…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, tutte le misure, i bonus e le novità rivolte alle famiglie",
+     "summary": "La Legge di Bilancio per il 2027 - approvata dalla Camera il 22 dicembre e ora al Senato - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese necessarie per continuare a lavorare. Alcuni contributi potranno essere utilizzati nell’immediato , altri accompagneranno la crescita dei bambini per molti anni.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita",
+     "published": "2026-12-23T05:36:03.729356+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nLa Legge di Bilancio per il 2027 - approvata dalla Camera il 22 dicembre e ora al Senato - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Famiglie, imprese, lavoro e sanità: le misure",
+     "summary": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/famiglie-imprese-lavoro-e-sanita-le-misure_529e33c1-b0c7-4a22-9d75-cc14b0a7ee26.html",
+     "published": "2026-12-22T21:19:31+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, le principali misure e le coperture",
+     "summary": "La quinta manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi e un menu che va dall'estensione del taglio Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni.",
+     "url": "https://tg24.sky.it/economia/video/2026/12/22/manovra-2027-le-principali-misure-e-le-coperture-1149145",
+     "published": "2026-12-23T05:36:03.731596+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/08d4b0caacf81961b19fba8ae98c1fa0825facec/skytg24/it/economia/video/2026/12/22/1149145_1797944804143_thumb_494.0000001_1797944946580.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, tutte le misure principali della Legge di Bilancio",
+     "summary": "La quinta manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi. I provvedimenti vanno dall' estensione del taglio Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell'esame parlamentare il testo perde misure rilevanti come l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola, mentre arrivano la sperimentazione di Quota 64, il condono e nuove risorse per la sanità . Ecco le principali misure della manovra 2027, approvata dalla Camera il 22 dicembre . Ora il testo è atteso al Senato per il via libera definitivo.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure",
+     "published": "2026-12-23T05:36:03.729405+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6c90d66918d68f8f086530b47f513d9e00fbaa89/skytg24/it/politica/2026/12/21/manovra-camera-fiducia-ultime-notizie/manovra_camera_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, cosa cambia per le pensioni: da Quota 64 alla rivalutazione. Tutte le novità",
+     "summary": "Come ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni . La Manovra per il 2027 - approvata dalla Camera il 22 dicembre e ora al Senato - è intervenuta soltanto in parte sul sistema previdenziale : anche questa volta non viene introdotta una riforma generale delle pensioni. Ci sono però alcune novità, alcune molto divisive, che riguardano ad esempio la rivalutazione degli assegni pensionistici all’inflazione, la nuova Quota 64 per uscire in anticipo dal mondo de lavoro e l’Ape sociale.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/pensioni-manovra-2027",
+     "published": "2026-12-23T05:36:03.730098+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7b0b2c6c353ce240740e0c29a846af61f3870015/skytg24/it/economia/approfondimenti/manovra-2027-pensioni-misure/pensionati_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 2.6211,
+   "headline": "Manovra 2027, tutte le misure, i bonus e le novità rivolte alle famiglie",
+   "teaser": "La Legge di Bilancio per il 2027 - approvata dalla Camera il 22 dicembre e ora al Senato - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese necessarie per continuare a lavorare. Alcuni contributi potranno essere utilizzati nell’immediato , altri accompagneranno la crescita dei bambini per molti anni.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/08d4b0caacf81961b19fba8ae98c1fa0825facec/skytg24/it/economia/video/2026/12/22/1149145_1797944804143_thumb_494.0000001_1797944946580.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "4ab1a41cec",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, via libera da Montecitorio",
+     "summary": "Il Governo ha dato il via libera al decreto milleproroghe e saluta con soddisfazione l'approvazione della Manovra alla Camera. Ora il testo passa in Senato. Ma le opposizioni, compatte, accusano: promesse tradite dall'esecutivo di Giorgia Meloni",
+     "url": "https://tg24.sky.it/politica/video/2026/12/22/manovra-2027-via-libera-camera-1149227",
+     "published": "2026-12-23T05:36:03.729753+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2c3a4c3847aee05a069bad62b66bbb2948358139/skytg24/it/politica/video/2026/12/22/1149227_1797976883898_thumb_494.0000001_1797978699625.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Governo ha dato il via libera al decreto milleproroghe e saluta con soddisfazione l'approvazione della Manovra alla Camera. Ora il testo passa in Senato. Ma le opposizioni, compatte, accusano: promesse tradite dall'esecutivo di Giorgia Meloni"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, la Camera approva con 210 sì: il testo passa al Senato",
+     "summary": "Via libera di Montecitorio alla Legge di Bilancio: approvato il provvedimento da 26 miliardi. Il testo – con un corredo di norme già da riscrivere - passa ora all'esame del Senato, che lo dovrà approvare entro il 31 dicembre",
+     "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
+     "published": "2026-12-23T05:36:03.729708+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/194d1100ec6b49489aa907158258ebeaec8e23a4/skytg24/it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta/manovra-approvata-camera-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nA Montecitorio c'è stato il voto finale per la manovra 2027: la Camera ha approvato il provvedimento con 210 voti favorevoli (139 i voti contrari). Dopo che il giorno prima il governo aveva incassato la fiducia, si è concluso l'esame degli ordini del giorno, tra le polemiche delle opposizioni che hanno denunciato troppi micro-interventi dell'ultimo minuto, poi le dichiarazioni di voto…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Camera approva Manovra, Cdm da ok al Milleproroghe: rinvio arretrati ai magistrati e libri digitali",
+     "summary": "Rinvio arretrati toghe a fine 2027, stop aumenti multe e proroga scudo penale. Manovra 26 miliardi alla Camera (210 sì), al Senato nodi aperti su idroelettrico e condono",
+     "url": "https://www.rainews.it/articoli/2026/12/consiglio-ministri-via-libera-al-decreto-milleproroghe-583218cd-8b50-498e-a595-2a4cb5af8dc8.html",
+     "published": "2026-12-22T22:01:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica economica",
+      "Decreto Milleproroghe",
+      "approvazione",
+      "Camera",
+      "Consiglio dei Ministri"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/10/01/1790854460455_rainewsfeeabfacfccbadf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il 22 dicembre 2026 segna una doppia chiusura d’anno per il governo Meloni. Mentre la Camera approva la Manovra 2027 con 210 voti favorevoli e 139 contrari, inviandola al Senato per il via libera definitivo entro fine mese (il testo da 26 miliardi è atteso a Palazzo Madama senza modifiche sostanziali), il Consiglio dei ministri dà il via libera al tradizionale decreto Milleproroghe. Il…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La manovra passa alla Camera. La sfida delle opposizioni: 'Pronti a battervi'",
+     "summary": "Tavolo con le Regioni sull'idroelettrico, Lega divisa. Sugli stipendi dei magistrati rinvio a fine 2027",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html",
+     "published": "2026-12-22T20:51:44+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Manovra, via libera della Camera con 210 sì. Ora la palla passa al Senato",
+     "summary": "(Adnkronos) - Dagli affitti al condono, dalle rottamazioni alla Zes, cosa c'è nel testo",
+     "url": "https://www.adnkronos.com/economia/manovra-2027-voto-finale-camera_2OpjQv24ZLHMCDrDQSWzK5",
+     "published": "2026-12-22T20:08:00+00:00",
+     "section": "economia",
+     "categories": [
+      "economia"
+     ],
+     "image": "https://www.adnkronos.com/resources/0293-1c73a44c3ee4-ac32fc95e1e2-1000/format/medium/camera_deputati_afp_20241129181343.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra, via libera alla Camera. L’opposizione: “Promesse tradite”",
+     "summary": "Semaforo verde di Montecitorio alla legge di Bilancio con 210 voti a favore e 139 contrari. Ora l’esame del Senato. Schlein (Pd): con il condono strizzate l’occhio ai furbi. Conte: “Mancette nere”. Poi contesta l’aumento delle spese per la difesa. Giorgetti: le ultime norme fatte con l’intelligenza umana. Tutte le novità",
+     "url": "https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/",
+     "published": "2026-12-22T20:06:40+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La Camera approva la manovra con 210 sì, il testo passa al Senato",
+     "summary": "I voti contrari sono stati 139",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html",
+     "published": "2026-12-22T20:02:05+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Manovra, la Camera dà il via libera con 210 voti favorevoli",
+     "summary": "139 i contrari. Il testo passerà all'esame del Senato. Condono, ok sul silenzio-assenso. Taglio dell'Irpef del 30% per gli under 30 alla prima assunzione. Accordo su Quota64",
+     "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "published": "2026-12-22T20:00:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Condono",
+      "Manovra",
+      "legge di bilancio",
+      "Emendamenti",
+      "Roma",
+      "Giorgia Meloni",
+      "Giancarlo Giorgetti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/21/1797888424162_rainewsfbfcecedbbbdbae.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "La Camera approva la manovra, il testo passa al Senato. Lavoro, imprese, pensioni e sanità: le misure",
+     "summary": "L’ultima legge di bilancio della legislatura supera l’esame della Camera e passa al Senato. Il testo della manovra , definito dopo un percorso convulso in commissione Bilancio, passa con...",
+     "url": "https://www.ilsole24ore.com/art/manovra-l-ok-finale-camera-lavoro-imprese-pensioni-e-sanita-misure-principali-AJRMF5tC",
+     "published": "2026-12-22T10:47:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/1821e077f2c3417522b29c3121b10297-U33235584155IEk-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Manovra, alle imprese un pacchetto da 10,5 miliardi",
+     "summary": "Gli interventi inseriti in manovra per la politica industriale si possono dividere in due categorie: le misure trasversali, che hanno una potenziale applicazione per ogni comparto produttivo e un impatto...",
+     "url": "https://www.ilsole24ore.com/art/manovra-imprese-pacchetto-105-miliardi-AJD0kEtC",
+     "published": "2026-12-22T10:14:19+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/22/Immagini/Ritagli/AdobeStock_817873602-U04137804215LJg-1440x752@IlSole24Ore-Web.jpeg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 6.7983,
+   "headline": "Manovra 2027, la Camera approva con 210 sì: il testo passa al Senato",
+   "teaser": "Via libera di Montecitorio alla Legge di Bilancio: approvato il provvedimento da 26 miliardi. Il testo – con un corredo di norme già da riscrivere - passa ora all'esame del Senato, che lo dovrà approvare entro il 31 dicembre",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2c3a4c3847aee05a069bad62b66bbb2948358139/skytg24/it/politica/video/2026/12/22/1149227_1797976883898_thumb_494.0000001_1797978699625.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos",
+    "la Repubblica",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "79e861335b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Dimissioni al ministero della Cultura, lascia anche la direttrice generale di Gabinetto",
+     "summary": "Dopo la rimozione della capo di gabinetto Valentina Gemignani, lasciano il ministero della Cultura la direttrice generale di Gabinetto, Caterina Bova, e altre sette persone del suo staff. M5S: \"Il ministro Giuli venga a riferire in Parlamento\". Fonti del ministero: \"Non c'è alcun caos: normale percorso di avvicendamento tra il personale fiduciario della ex capo di gabinetto e quello del suo successore\"",
+     "url": "https://tg24.sky.it/politica/2026/12/22/ministero-cultura-giuli-direttrice-gabinetto-dimissioni",
+     "published": "2026-12-23T05:36:03.731387+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Altre dimissioni al ministero della Cultura, dopo la rimozione della capo di Gabinetto Valentina Gemignani. Secondo quanto racconta Repubblica, ieri sera ha lasciato il suo incarico anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova, insieme ad altre sette persone del suo staff. Fonti del dicastero guidato da Alessandro Giuli hanno però precisato: “Non c’è alcun…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ondata di dimissioni al Mic, ma per il ministero non c'è \"nessun caos\"",
+     "summary": "È bufera su Giuli, le opposizioni chiedono che riferisca in Parlamento",
+     "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html",
+     "published": "2026-12-22T18:50:06+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/3/5ab9bb767754ad10dcd66703ea746b07.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Non si placa la tempesta in via del Collegio Romano. All'indomani della rimozione della capo di Gabinetto Valentina Gemignani, al Ministero della Cultura arrivano altre pesanti defezioni. Si è dimessa anche la direttrice generale di Gabinetto, Caterina Bova, in carica dal febbraio 2025, seguita dal suo intero staff di sette funzionari.\nAll'origine ci sarebbe una frattura con il ministro…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Terremoto alla Cultura, lascia anche la direttrice generale di Gabinetto del ministero",
+     "summary": "Ancora tegole in via del Collegio Romano. Si è dimessa anche la direttrice generale di Gabinetto del ministero della Cultura, Caterina Bova . E il suo staff l’avrebbe seguita: avrebbero lasciato...",
+     "url": "https://www.ilsole24ore.com/art/terremoto-cultura-lascia-anche-direttrice-generale-gabinetto-ministero-AJ2pvFuC",
+     "published": "2026-12-22T12:47:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/Imagoeconomica_2774200-U40175113073nuV-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Terremoto al ministero della Cultura, si dimettono la direttrice di Gabinetto Bova e il suo staff",
+     "summary": "Dopo la rimozione di Gemignani, altre otto dimissioni scuotono il Collegio Romano. Lo scontro tra Giuli e i vertici del dicastero, le urla nei corridoi e l’inchiesta della procura di Roma sull’auto blu",
+     "url": "https://roma.repubblica.it/cronaca/2026/12/22/news/ministero_della_cultura_caterina_bova_dimissioni-425817633/",
+     "published": "2026-12-22T10:36:21+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 4.6,
+   "headline": "Dimissioni al ministero della Cultura, lascia anche la direttrice generale di Gabinetto",
+   "teaser": "Dopo la rimozione della capo di gabinetto Valentina Gemignani, lasciano il ministero della Cultura la direttrice generale di Gabinetto, Caterina Bova, e altre sette persone del suo staff. M5S: \"Il ministro Giuli venga a riferire in Parlamento\". Fonti del ministero: \"Non c'è alcun caos: normale percorso di avvicendamento tra il personale fiduciario della ex capo di gabinetto e quello del suo successore\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Il Sole 24 Ore",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "72c8b995a6",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Trump riceve premier israeliano Eisenkot a Mar-a-Lago: \"Credo che andremo molto d'accordo\"",
+     "summary": "Il presidente americano aveva dichiarato, in un'intervista ad Axios: \"Non so\" se Benjamin Netanyahu stia \"cercando di sabotare l'incontro\" con Gadi Eisenkot, \"ma di certo sta cercando di sabotare il nuovo governo\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/22/guerra-iran-usa-trump-news-diretta",
+     "published": "2026-12-23T05:36:03.729651+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/411253de2bd7664fe9bb48bea5392885873d99c9/skytg24/it/mondo/2026/12/22/guerra-iran-usa-trump-news-diretta/ansa-trump_eisenkot.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\n\"Penso che faremo molto bene\". Lo ha detto il presidente americano Donald Trump ai giornalisti a Mar-a-Lago, ricevendo il premier israeliano Gadi Eisenkot. Trump, prima del faccia a faccia, aveva affermato in un'intervista ad Axios: \"Non so\" se Benjamin Netanyahu stia \"cercando di sabotare l'incontro\" con Gadi Eisenkot, \"ma di certo sta cercando di sabotare il nuovo…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Eisenkot-Trump, un matrimonio combinato: ma l’amore tra i due leader si decide sul dossier iraniano",
+     "summary": "Il presidente Usa con il generale israeliano non ha la stessa affinità elettiva che lo legava a Netanyahu. Ma il pragmatismo su Teheran può unirli",
+     "url": "https://www.repubblica.it/esteri/2026/12/23/news/eisenkot_trump_iran_gaza_incontro_florida_temi-425819490/",
+     "published": "2026-12-23T00:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Trump incontra Eisenkot a Mar-a-Lago: \"Lavoreremo bene\". Sul tavolo gli aiuti a Israele",
+     "summary": "AGI - L'incontro tra il primo ministro israeliano, Gadi Eisenkot , e il Presidente degli Stati Uniti, Donald Trump, è iniziato a Mar-a-Lago, in Florida. Prima di accomodare l'ospite nella sua tenuta, il Presidente americano ha dato una pacca sulla spalla al primo ministro e ha detto: \"Lavorerò molto bene con Eisenkot, ho sentito dire che è una persona tosta\". Gli aiuti militari a Israele e la posizione di Trump A Trump è stato chiesto se l'interruzione degli aiuti militari a Israele già a partire dal prossimo anno fosse ancora sul tavolo, e lui ha risposto: \"Ci siamo accordati su questo un anno fa con l'ex Primo Ministro israeliano. Lui riteneva che gli aiuti militari dovessero cessare, e in effetti lo aveva proposto lui stesso. Ne discuteremo\". Trump rivendica l'operazione contro l'Iran In un lungo post su Truth Social, poi, Trump ha definito \"perfetta\" l'operazione contro l'Iran affermando che lui \"vince e basta\". \"L'Iran è stato un attacco PERFETTO, soprattutto grazie al blocco, che è il più riuscito nella storia navale\", ha affermato Trump, \"in realtà, i combattimenti hanno rappresentato solo un brevissimo momento negli otto mesi in cui abbiamo di fatto BLOCCATO l'Iran dal punto di vista economico\". Il presidente statunitense ha poi duramente criticato il generale in pensione James Stavridis, a causa delle sue recenti dichiarazioni al New York Times in cui muoveva critiche all'operato di Trump in politica estera. \" L'ammiraglio Stavridis è un noto perdente, non gode di alcuna stima all'interno delle forze armate e non ha mai avuto la minima idea di come si vinca\", ha scritto Trump, \"io vinco e basta\". Il lungo post di Trump su Truth Social Nel post su 'Truth' ecco che cosa ha scritto il tycoon: \"Il 'New York Times' ha scritto un altro articolo cercando di sminuire le mie numerose vittorie, come quella in Groenlandia, che di fatto è stata acquistata per ZERO dollari invece dei 10 trilioni di dollari che alcuni sostengono valga, o quella in Venezuela, che è stata una vittoria completa e totale, e la cui guerra si è ripagata venti volte. Loro, però, mi sminuiscono insinuando che io affermi che l'Iran sarebbe facile da sconfiggere come il Venezuela, il che non è vero. L'attacco al Venezuela è stato un attacco militare PERFETTO e passerà alla storia come tale, ma allo stesso modo, l'attacco all'Iran è stato PERFETTO , soprattutto considerando che il blocco navale è stato il più efficace nella storia navale e, in realtà, i combattimenti hanno rappresentato solo un brevissimo momento negli otto mesi in cui abbiamo messo KO economicamente l'Iran. Il 'New York Times' dovrebbe assumere qualcuno che scriva la VERITÀ, e forse inizierebbero a fare molto meglio. I loro editoriali, ad esempio, sono l'esatto opposto della VERITÀ. Si rifiutano di dare credito a chi lo merita. Ho ottenuto la Groenlandia, ho ottenuto il Venezuela e sono molto vicino a chiudere l'Iran. Inoltre, ho creato la migliore economia della storia, i prezzi azionari più alti della storia e quasi tutto il resto, il migliore della storia. Ma poi tirano fuori le elezioni di metà mandato, ma ricordate, IO NON ERO CANDIDATO e, se lo fossi stato, AVREMMO VINTO, E DI MOLTO! Non si sono ancora ripresi dalle mie tre vittorie elettorali, e probabilmente non lo faranno mai, ma va bene, continueremo a combattere\".",
+     "url": "https://www.agi.it/estero/news/2026-12-22/trump-eisenkot-incontro-mar-a-lago-40575634/",
+     "published": "2026-12-22T22:55:36+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/225331485-110f36e5-c8d4-413d-8df4-00cd5d983413.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Israele, Trump accoglie Eisenkot: \"Sembra gentile, con lui faremo molto bene\"",
+     "summary": "(Adnkronos) - L'incontro a Mar-a-Lago e il colloquio a porte chiuse: \"Appelli di Netanyahu per manifestare contro il nuovo governo israeliano? Non ne so nulla\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030",
+     "published": "2026-12-22T22:21:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225ed9896622-5d3396c669e1-1000/format/medium/eisenkot_trump_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'incontro a Mar-a-Lago e il colloquio a porte chiuse: \"Appelli di Netanyahu per manifestare contro il nuovo governo israeliano? Non ne so nulla\"\nIl presidente americano Donald Trump ha accolto il premier israeliano Gadi Eisenkot nella sua residenza di Mar-a-Lago, in Florida. \"Sembra un uomo gentile, ma sento dire che è anche un duro\", ha detto il tycoon rivolgendosi ai giornalisti. \"Penso che…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
+     "summary": "La sospensione era stata 'concordata un anno fa con il precedente primo ministro'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_0a077eee-8910-47ca-b9c2-d88cd3ae32c0.html",
+     "published": "2026-12-22T22:18:14+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'credo che con Eisenkot andremo molto d'accordo'",
+     "summary": "'Mi sembra una brava persona. E ho sentito dire che è anche piuttosto tenace'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_2277d106-88f3-4a37-87ee-bff7d1883bc4.html",
+     "published": "2026-12-22T22:12:34+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
+     "summary": "L'intervista prima dell'incontro con Eisenkot",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
+     "published": "2026-12-22T19:05:57+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Israele, Trump attacca Netanyahu: \"Sta cercando di sabotare il governo Eisenkot\"",
+     "summary": "(Adnkronos) - Il presidente degli Stati Uniti nel giorno dell'incontro con il neo premier israeliano: \"Iran? Sono molto vicino a chiudere il conflitto\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot-netanyahu_2rGGDclYFnckQRXzEOkx7s",
+     "published": "2026-12-22T19:03:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225e926e840a-ce63ac7f6392-1000/format/medium/trump_conferenza_stampa_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.55,
+   "headline": "Trump riceve premier israeliano Eisenkot a Mar-a-Lago: \"Credo che andremo molto d'accordo\"",
+   "teaser": "Il presidente americano aveva dichiarato, in un'intervista ad Axios: \"Non so\" se Benjamin Netanyahu stia \"cercando di sabotare l'incontro\" con Gadi Eisenkot, \"ma di certo sta cercando di sabotare il nuovo governo\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/411253de2bd7664fe9bb48bea5392885873d99c9/skytg24/it/mondo/2026/12/22/guerra-iran-usa-trump-news-diretta/ansa-trump_eisenkot.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "AGI",
+    "Adnkronos",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "03713a21d0",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Medioriente, sale tensione con l'Iran ma il Paese è al buio",
+     "summary": "Secondo Axios, lo scienziato iraniano Reza Sharabi Farani, ucciso vicino a Teheran in un sospetto omicidio mirato attribuito a Israele, guidava il programma iraniano di armi chimiche. Questo episodio segna l'incontro a Mar-a-Lago tra Donald Trump e il premier israeliano Eisenkot, focalizzato principalmente sul dossier Iran. Intanto sale la tensione militare: Teheran accusa gli USA per un raid in Iraq e i Pasdaran rivendicano un attacco contro una base americana in Kuwait, minacciando ulteriori ritorsioni.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/22/medioriente-sale-tensione-con-liran-ma-il-paese-e-al-buio-1149130",
+     "published": "2026-12-23T05:36:03.731989+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6199ba9079b43e6c711bf2961fb0ecc58e3fd966/skytg24/it/mondo/video/2026/12/22/1149130_1797939308909_thumb_494.0000001_1797941888113.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Secondo Axios, lo scienziato iraniano Reza Sharabi Farani, ucciso vicino a Teheran in un sospetto omicidio mirato attribuito a Israele, guidava il programma iraniano di armi chimiche. Questo episodio segna l'incontro a Mar-a-Lago tra Donald Trump e il premier israeliano Eisenkot, focalizzato principalmente sul dossier Iran. Intanto sale la tensione militare: Teheran accusa gli USA per un raid in…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Sale la tensione tra Usa e l'Iran, ma il Paese è al buio",
+     "summary": "L'Iran: alta tensione dopo l'attacco in Iraq in cui sono morti tre iraniani e un iracheno. Teheran accusa gli Stati Uniti e rivendica un attacco a Hormuz",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/22/usa-iran-tensioni-1149191",
+     "published": "2026-12-23T05:36:03.730709+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/33f6848bc411cb48fa57652a27f60b1985299f6e/skytg24/it/mondo/video/2026/12/22/1149191_1797956920018_thumb_494.0000001_1797957319510.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'Iran: alta tensione dopo l'attacco in Iraq in cui sono morti tre iraniani e un iracheno. Teheran accusa gli Stati Uniti e rivendica un attacco a Hormuz"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Iran, il Senato Usa convoca Hegseth per il 12 gennaio: sul tavolo costi e uscita dal conflitto",
+     "summary": "Il democratico Jack Reed chiede conto al Pentagono di vittime Usa e danni ai civili. Sul campo i raid non si fermano: 4 morti in Iraq, droni sui Patriot in Kuwait, 3 petroliere colpite a Hormuz e uno scienziato ucciso vicino a Teheran",
+     "url": "https://www.rainews.it/video/2026/12/iran-il-senato-usa-convoca-hegseth-per-il-12-gennaio-sul-tavolo-costi-e-uscita-dal-conflitto-9bf214fe-1e05-4bc5-b68b-e572c2d0cde5.html",
+     "published": "2026-12-22T18:27:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "crisi iran",
+      "Guerra Iran-Israele-Usa",
+      "Iran",
+      "Stati Uniti",
+      "Teheran",
+      "Pentagono",
+      "Iraq",
+      "Kuwait",
+      "New York Times",
+      "Pete Hegseth",
+      "Jack Reed"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797964108889_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il 12 gennaio il segretario alla Difesa Pete Hegseth dovrà presentarsi davanti alla commissione Difesa del Senato Usa per chiarire la gestione della guerra in Iran da parte del Pentagono, i parametri degli obiettivi strategici e le vie per porre fine al conflitto. A convocarlo, secondo quanto riporta il New York Times, è il futuro presidente democratico della commissione, Jack Reed. Nella lettera…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Hegseth convocato da Commissione difesa del Senato per testimoniare sull'Iran",
+     "summary": "Il 12 gennaio per chiarire \"l'evoluzione delle motivazioni strategiche della guerra'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/22/hegseth-convocato-da-commissione-difesa-del-senato-per-testimoniare-sulliran_17495301-c9e3-4a6f-9acd-64a12c60d909.html",
+     "published": "2026-12-22T15:21:01+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.6,
+   "headline": "Sale la tensione tra Usa e l'Iran, ma il Paese è al buio",
+   "teaser": "L'Iran: alta tensione dopo l'attacco in Iraq in cui sono morti tre iraniani e un iracheno. Teheran accusa gli Stati Uniti e rivendica un attacco a Hormuz",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/6199ba9079b43e6c711bf2961fb0ecc58e3fd966/skytg24/it/mondo/video/2026/12/22/1149130_1797939308909_thumb_494.0000001_1797941888113.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "b8d871594a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Crans-Montana, tribunale dichiara fallimento per la società proprietaria del Constellation",
+     "summary": "Il decreto è stato pubblicato nel bollettino ufficiale del cantone del Vallese. Lo scorso novembre la stessa autorità giudiziaria aveva dichiarato il fallimento anche della società Le Vieux Chalet 1978 relativa al ristorante che Jacques e Jessica avevano a Lens, vicino alla stazione sciistica",
+     "url": "https://tg24.sky.it/mondo/2026/12/22/crans-montana-constellation-fallimento",
+     "published": "2026-12-23T05:36:03.731683+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/265cf6aecb2b823acccdae6896684278da8c19c9/skytg24/it/mondo/2026/09/07/crans-montana-processo-news/crans_1ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Tribunale di Sierre ha dichiarato il fallimento, lo scioglimento e la messa in liquidazione della Constel Sàrl, società attraverso la quale Jacques e Jessica Moretti gestivano il Constellation di Crans-Montana, andato a fuoco a Capodanno. Il decreto è stato pubblicato oggi nel bollettino ufficiale del cantone del Vallese. Lo scorso novembre la stessa autorità giudiziaria aveva dichiarato il…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Crans-Montana: fascicolo da 10.572 pagine e 17 imputati",
+     "summary": "Nel rogo morirono 41 persone. Fallita la società dei coniugi Moretti, legali chiedono indagini per bancarotta fraudolenta e il coinvolgimento delle istituzioni elvetiche",
+     "url": "https://www.rainews.it/video/2026/12/crans-montana-fascicolo-da-10572-pagine-17-imputati-e-41-vittime-del-rogo-632df0f8-2833-4941-b3f6-48ec554017ad.html",
+     "published": "2026-12-22T19:36:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Incendio",
+      "Capodanno",
+      "strage discoteca",
+      "Svizzera",
+      "Crans - Montana"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797968368565_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A quasi un anno dall'incendio del Constellation, che ha provocato 41 morti e 115 feriti, la procura del canton Vallese ha reso nota la mole dell'inchiesta: 30.000 allegati, 1.000 atti, 381 parti civili, 108 avvocati e 420.000 franchi di costi finora, con dati digitali equivalenti a 400 km di carta e 650 ore di videosorveglianza.\nTra i 17 indagati figurano i coniugi Moretti, proprietari del…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "A Crans-Montana indagine 'monstre', i costi lievitano a mezzo milione di euro",
+     "summary": "Gli inquirenti svizzeri tracciano il bilancio. Oltre 10mila pagine di dossier e 383 parti civili",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/a-crans-montana-indagine-monstre-i-costi-lievitano-a-mezzo-milione-di-euro_31701dae-c7c3-455d-90c1-0d087b339690.html",
+     "published": "2026-12-22T18:05:24+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/18f96a450d757ed0bcbcb4368162f8e9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un'inchiesta giudiziaria costata finora quasi mezzo milione di euro che ha prodotto 10.572 pagine di documenti, con quasi 30.000 pagine di allegati. A quasi un anno dalla tragedia di Crans-Montana, dove sono morte 41 persone e 115 sono rimaste ferite, è la procura del Cantone del Vallese a spiegare, con un'infografica diffusa alla stampa, le dimensioni di una indagine monstre. I costi…"
+    }
+   ],
+   "section": "esteri",
+   "score": 3.5377,
+   "headline": "Crans-Montana, tribunale dichiara fallimento per la società proprietaria del Constellation",
+   "teaser": "Il decreto è stato pubblicato nel bollettino ufficiale del cantone del Vallese. Lo scorso novembre la stessa autorità giudiziaria aveva dichiarato il fallimento anche della società Le Vieux Chalet 1978 relativa al ristorante che Jacques e Jessica avevano a Lens, vicino alla stazione sciistica",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/265cf6aecb2b823acccdae6896684278da8c19c9/skytg24/it/mondo/2026/09/07/crans-montana-processo-news/crans_1ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "9c045f9fd4",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lampedusa, è di un bambino il ventesimo corpo recuperato",
+     "summary": "Ad Agrigento proseguono le audizioni dei 32 superstiti del naufragio di Cala Maluk, a Lampedusa, costato la vita a 24 persone di cui 20 salme recuperate e tra loro 10 bambini. Il procuratore Di Leo e la polizia stanno raccogliendo le testimonianze per ricostruire la traversata dalla Libia e accertare eventuali omissioni nei soccorsi. L'inchiesta aperta dalla Procura è per naufragio colposo",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/22/lampedusa-naufragio-bambino-1149196",
+     "published": "2026-12-23T05:36:03.730666+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9c53b60502412f399fa22f30b50176dbe5af8382/skytg24/it/cronaca/video/2026/12/22/1149196_1797957839648_thumb_494.0000001_1797958144925.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ad Agrigento proseguono le audizioni dei 32 superstiti del naufragio di Cala Maluk, a Lampedusa, costato la vita a 24 persone di cui 20 salme recuperate e tra loro 10 bambini. Il procuratore Di Leo e la polizia stanno raccogliendo le testimonianze per ricostruire la traversata dalla Libia e accertare eventuali omissioni nei soccorsi. L'inchiesta aperta dalla Procura è per naufragio colposo"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
+     "summary": "Continuano gli interrogatori dei superstiti. Alarm Phone: 'Due barche portate in Libia'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
+     "published": "2026-12-22T18:29:12+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/60a84936407af7aa5c6e407eed4f7538.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'ultimo corpo recuperato è di un bambino di 5, forse 6 anni. L'hanno ritrovato questa mattina i soccorritori che da giorni perlustrano il tratto di mare di Lampedusa vicino Cala Maluk, dove, venerdì scorso, un gommone con 55 persone a bordo, in piena notte si è schiantato contro gli scogli colando a picco. Venti al momento le vittime, la maggior parte bambini. Mancano all'appello una donna (di…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Supercoppa: un minuto di raccoglimento per le vittime di Lampedusa",
+     "summary": "Deciso dal presidente FIGC Galliani anche per quelle di tutti i conflitti in corso",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-un-minuto-di-raccoglimento-per-le-vittime-di-lampedusa_d4d3186c-b22c-4dd4-94ad-568cc91940c9.html",
+     "published": "2026-12-22T12:04:40+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/bf56013a4fede98f60a35d934994d59e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente della FIGC Adriano\nGalliani, interpretando il diffuso sentimento di commossa\npartecipazione della popolazione italiana per le vittime della\ntragedia di Lampedusa e di tutti i conflitti in corso, ha\ndisposto un minuto di raccoglimento da osservare prima\ndell'inizio della gara di Supercoppa Italiana Inter-Lazio, in\nprogramma stasera alle ore 21 allo stadio Giuseppe Meazza di\nMilano. \n…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Lampedusa: recuperato il corpo di un bambino, sono 20 i migranti morti",
+     "summary": "AGI - Sale a 20 morti il bilancio delle vittime del naufragio di Cala Maluk, a Lampedusa. Una motovedetta della guardia costiera ha recuperato al largo dell'isola il corpo di un bambino. La tragedia di Lampedusa Il naufragio si era verificato nella notte tra giovedì e venerdì scorsi, quando un gommone partito dalla Libia si era schiantato contro gli scogli. Secondo le testimonianze dei 32 superstiti, vi sarebbero ancora quattro dispersi. Le ricerche erano state sospese nei giorni scorsi a causa delle proibitive condizioni del mare. Barca con 50 persone al largo della Libia, altri 33 soccorsi Un'imbarcazione con 50 persone a bordo è stata segnalata lunedì in tarda serata da Alarm Phone, ma non è chiaro se le autorità libiche siano intervenute per soccorrerla. L'imbarcazione stava affrontando venti forti e onde alte. Sono state invece soccorse 33 persone in difficoltà nei pressi della piattaforma petrolifera Sabratha. A farlo è stata la nave offshore Maridive Zohr 1. Secondo Alarm Phone i migranti sono stati riportati in Libia. Migranti, Tajani: \"Non prescindere dal dialogo con le autorità della Libia \"Le notizie sull'ultimo tragico naufragio avvenuto sugli scogli di Lampedusa ci richiamano a una responsabilità che non possiamo eludere: salvare vite umane deve essere sempre la nostra prima priorità. Dobbiamo farlo con umanità, nel rispetto del valore della vita. Come fanno la Guardia Costiera, la Guardia di Finanza e le nostre Forze Armate. Come fanno la società civile e i cittadini di comunità come quella di Lampedusa. Donne e uomini che ogni giorno sono in prima linea in un impegno di solidarietà che il governo riconosce e saprà sostenere con sempre maggiore forza\". A rilevarlo è il vicepremier e ministro degli Esteri, Antonio Tajani, avvertendo, in un intervento sul Messaggero, che \"tutto questo non basta: dobbiamo lavorare per affrontare in maniera strutturale le cause che spingono migliaia di persone a lasciare i propri Paesi, affidando la propria vita ai trafficanti di esseri umani\". \"Per raggiungere questo obiettivo lavoriamo su tre livelli. Il primo è quello del dialogo bilaterale con i Paesi direttamente interessati dai fenomeni migratori sui quali speculano i trafficanti. Penso innanzitutto - specifica Tajani - alla Libia: è anche per questo che il governo italiano non può prescindere dal dialogo con le autorità di quel Paese\". \"Nei giorni scorsi - ricorda - abbiamo avuto incontri, anche qui a Roma, con alcuni esponenti libici. L'obiettivo è uno solo: favorire, in un Paese ancora in fase di transizione istituzionale, la definizione di un assetto che tenga conto delle legittime istanze delle diverse realtà territoriali. Aiutare la Libia - ribadisce - a costruire un accordo politico complessivo, che consolidi istituzioni legittime e riconosciute, offrendo stabilità per esercitare controllo del territorio\". Tajani: \"L'accordo spetta a libici, incoraggiamo la riunificazione\" \"Tocca a Tripolitania e Cirenaica mettersi d'accordo tra loro, noi incoraggiamo il processo che favorisca l'unificazione\" in Libia, ha dichiarato Tajani, commentando con i giornalisti in Bulgaria gli sviluppi nel Paese del Maghreb. In merito agli sbarchi di migranti, \"ho detto che porrò il problema all'ordine del giorno della prossima riunione del Consiglio Affari Esteri\", ha proseguito. \"Il problema migratorio lo affronti con i Paesi di partenza, con i Paesi in transito, con il piano Mattei, il diritto a non emigrare, è un progetto complesso e non si può risolvere con un solo Paese\", ha sottolineato il titolare della Farnesina. \"Noi - ha aggiunto Tajani - continueremo a sostenere la Libia, ad aiutare la sua guardia costiera, il Piano Mattei serve a favorire la crescita per evitare che ci siano flussi migratori\".",
+     "url": "https://www.agi.it/cronaca/news/2026-12-22/lampedusa-migranti-morti-40560272/",
+     "published": "2026-12-22T11:55:11+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/115355446-63d75922-9c78-4d42-9c44-876cb6afa331.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 3.5,
+   "headline": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
+   "teaser": "Continuano gli interrogatori dei superstiti. Alarm Phone: 'Due barche portate in Libia'",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/9c53b60502412f399fa22f30b50176dbe5af8382/skytg24/it/cronaca/video/2026/12/22/1149196_1797957839648_thumb_494.0000001_1797958144925.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "849fbe17b6",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ragazze morte nel crollo del muro, indagato il proprietario del parcheggio",
+     "summary": "Focus su cause del cedimento. Procuratore, inviate video su eventuali criticità in passato",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ragazze-morte-nel-crollo-del-muro-indagato-il-proprietario-del-parcheggio_e3e1202d-98a8-4922-bcae-6b75a6c38651.html",
+     "published": "2026-12-22T21:55:50+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/480df1b1bcdfb1b7a975787aed7149f7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tutto si gioca su pochi metri: quelli al di qua e quelli al di là del muro di contenimento franato nella notte tra sabato e domenica finendo sulla Fiat 500 parcheggiata proprio lì sotto uccidendo le due amiche che erano a bordo: la radiologa Arianna Giorgio, 25 anni, e la stilista Ornella Niro, 24, entrambe di Vallerotonda, il comune montano al confine tra Lazio e Molise dove entrambe erano…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Crollo del muro di Vallerotonda. Indagato il proprietario del terreno",
+     "summary": "Il procuratore capo di Cassino dopo la morte di Arianna Giorgio e Ornella Niro travolte dal crollo di un muro di contenimento, invita ''la collettività a trasmettere video utili del muro anche del passato\"",
+     "url": "https://www.rainews.it/articoli/2026/12/crollo-del-muro-di-vallerotonda-indagato-il-proprietario-del-terreno-f2ef7424-7dae-4641-ae8b-f6ddecf77264.html",
+     "published": "2026-12-22T17:31:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Omicidio colposo",
+      "indagato",
+      "Crollo muro",
+      "Vallerotonda",
+      "Ornella Niro",
+      "Ilaria Dionisi",
+      "Arianna Giorgio",
+      "Marco Cortelli",
+      "Sandro Salera"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/20/1797765081176_Vallerotonda.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A pochi giorni dalla tragedia che ha sconvolto Vallerotonda, in provincia di Frosinone, la Procura di Cassino ha iscritto nel registro degli indagati Maurizio Gabriele, proprietario dell’area sulla quale, nella notte tra il 19 e il 20 dicembre, è ceduto un muro di contenimento seppellendo una Fiat 500 e uccidendo due giovani amiche: Arianna Giorgio, 25 anni, tecnica di radiologia al Policlinico…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ragazze morte in auto nel crollo di un muro, indagato il proprietario dell'area",
+     "summary": "In corso le verifiche per capire le cause del cedimento che ha travolto le due amiche",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/22/ragazze-morte-in-auto-nel-crollo-di-un-muro-indagato-il-proprietario-dellarea_4d8b3688-eb71-4103-9b03-c776d3715065.html",
+     "published": "2026-12-22T14:39:42+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/480df1b1bcdfb1b7a975787aed7149f7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Procura della Repubblica\ndi Cassino ha iscritto nel Registro degli indagati Maurizio\nGabriele, il proprietario dell'area sulla quale nella notte tra\nsabato e domenica è franato un muro di contenimento uccidendo la\nradiologa Arianna Giorgio, 25 anni, e la stilista Ornella Niro,\n24, due amiche che erano a bordo di una Fiat 500 a chiacchierare\nnel centro di Vallerotonda, in provincia di…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Tragedia di Vallerotonda, primo indagato per crollo e duplice omicidio colposo: sgomberato...",
+     "summary": "AGI - C'e' un primo indagato nell'inchiesta sulla morte di Arianna Giorgio e Ornella Niro, le due giovani donne decedute nella notte tra sabato e domenica a Vallerotonda, in provincia di Frosinone, dopo essere state travolte dal crollo di un terrapieno mentre si trovavano nella loro automobile. La Procura della Repubblica di Cassino ha iscritto una persona nel registro degli indagati per le ipotesi di reato di crollo e duplice omicidio colposo . In particolare, vengono contestati i reati previsti dagli articoli 434 e 449 del codice penale , in relazione al cedimento, e dall' articolo 589 per la morte delle due donne. Il comunicato del procuratore Carlo Fucci La notizia e' contenuta nel comunicato diffuso oggi dal procuratore della Repubblica Carlo Fucci , che fa il punto sugli sviluppi investigativi. L'iscrizione, precisa la Procura, e' un atto necessario per consentire lo svolgimento delle indagini e garantire il diritto di difesa, senza rappresentare un'anticipazione di responsabilita'. Gli accertamenti tecnici e medico-legali Gli accertamenti si concentreranno sulle cause del cedimento del terrapieno e della struttura di contenimento . La Procura ha predisposto il conferimento di incarichi a consulenti tecnici che dovranno verificare le caratteristiche dei luoghi, le condizioni delle opere e l'eventuale presenza di situazioni di pericolo preesistenti o di condotte e omissioni che possano aver contribuito alla tragedia. Disposti anche gli accertamenti medico-legali sulle salme delle due vittime. Nella giornata di oggi e' previsto l'esame esterno dei corpi e, qualora ritenuto necessario, si procedera' con ulteriori accertamenti autoptici. Le indagini sono affidate ai Carabinieri della Compagnia di Cassino . Gli investigatori dovranno ricostruire anche le condizioni precedenti dell'area e gli eventuali interventi effettuati nel tempo. Lo sgombero dell'immobile sovrastante La vicenda presenta inoltre un profilo di sicurezza per gli edifici circostanti. La Procura ha infatti evidenziato la necessita' di far sgomberare le persone residenti nell'immobile che sovrasta l'area interessata dallo smottamento . L'obiettivo degli inquirenti e' fare piena luce sulle cause del crollo e accertare eventuali responsabilita'. Il procedimento e' nella fase delle indagini preliminari e vale per l'indagato la presunzione di non colpevolezza fino a sentenza definitiva. C'e' un primo indagato nell'inchiesta sulla morte di Arianna Giorgio e Ornella Niro, le due giovani donne decedute nella notte tra sabato e domenica a Vallerotonda, in provincia di Frosinone, dopo essere state travolte dal crollo di un terrapieno mentre si trovavano nella loro automobile. La Procura della Repubblica di Cassino ha iscritto una persona nel registro degli indagati per le ipotesi di reato di crollo e duplice omicidio colposo . In particolare, vengono contestati i reati previsti dagli articoli 434 e 449 del codice penale , in relazione al cedimento, e dall' articolo 589 per la morte delle due donne. Il comunicato del procuratore Carlo Fucci La notizia e' contenuta nel comunicato diffuso oggi dal procuratore della Repubblica Carlo Fucci , che fa il punto sugli sviluppi investigativi. L'iscrizione, precisa la Procura, e' un atto necessario per consentire lo svolgimento delle indagini e garantire il diritto di difesa, senza rappresentare un'anticipazione di responsabilita'. Gli accertamenti tecnici e medico-legali Gli accertamenti si concentreranno sulle cause del cedimento del terrapieno e della struttura di contenimento . La Procura ha predisposto il conferimento di incarichi a consulenti tecnici che dovranno verificare le caratteristiche dei luoghi, le condizioni delle opere e l'eventuale presenza di situazioni di pericolo preesistenti o di condotte e omissioni che possano aver contribuito alla tragedia. Disposti anche gli accertamenti medico-legali sulle salme delle due vittime. Nella giornata di oggi e' previsto l'esame esterno dei corpi e, qualora ritenuto necessario, si procedera' con ulteriori accertamenti autoptici. Le indagini sono affidate ai Carabinieri della Compagnia di Cassino . Gli investigatori dovranno ricostruire anche le condizioni precedenti dell'area e gli eventuali interventi effettuati nel tempo. Lo sgombero dell'immobile sovrastante La vicenda presenta inoltre un profilo di sicurezza per gli edifici circostanti. La Procura ha infatti evidenziato la necessita' di far sgomberare le persone residenti nell'immobile che sovrasta l'area interessata dallo smottamento . L'obiettivo degli inquirenti e' fare piena luce sulle cause del crollo e accertare eventuali responsabilita'. Il procedimento e' nella fase delle indagini preliminari e vale per l'indagato la presunzione di non colpevolezza fino a sentenza definitiva.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-22/vallerotonda-primo-indagato-parcheggio-40555891/",
+     "published": "2026-12-22T12:12:42+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/105435268-68fc978b-2555-4c27-ad75-80340d1c38b1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 3.1004,
+   "headline": "Ragazze morte nel crollo del muro, indagato il proprietario del parcheggio",
+   "teaser": "Focus su cause del cedimento. Procuratore, inviate video su eventuali criticità in passato",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/480df1b1bcdfb1b7a975787aed7149f7.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  },
+  {
+   "id": "c1c2517bbc",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "SpaceX, riuscito il primo doppio recupero. Musk: \"I migliori ingegneri di sempre\"",
+     "summary": "La missione ha segnato il primo recupero completo in assoluto di un veicolo di lancio orbitale, riportando sulla terraferma sia il propulsore Super Heavy che la navicella Starship",
+     "url": "https://tg24.sky.it/mondo/2026/12/22/spacex-riuscito-primo-doppio-recupero",
+     "published": "2026-12-23T05:36:03.729907+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/51ace9652aa9a8ad24f0cd971a3ebc71d5885f77/skytg24/it/mondo/2026/12/22/spacex-riuscito-primo-doppio-recupero/ansa-spacex.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La navicella spaziale Starship di SpaceX è atterrata in sicurezza presso la torre di lancio, al termine del suo sedicesimo volo. La missione ha segnato il primo recupero completo in assoluto di un veicolo di lancio orbitale, riportando sulla terraferma sia il propulsore Super Heavy che la navicella Starship: un passo avanti verso quello che SpaceX definisce il \"sacro graal\" dell'ingegneria…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "SpaceX: prima doppia cattura di Starship, booster e navetta a terra",
+     "summary": "Il veicolo di Elon Musk ha rilasciato 24 satelliti Starlink in orbita e poi è rientrato a Starbase dopo oltre 22 ore di volo nello spazio",
+     "url": "https://www.rainews.it/articoli/2026/12/spacex-prima-doppia-cattura-di-starship-booster-e-navetta-a-terra-695a863c-2e98-41e5-978f-9b0bd23d179f.html",
+     "published": "2026-12-22T20:58:00+00:00",
+     "section": "tecnologia",
+     "categories": [
+      "Tech",
+      "recupero",
+      "Rientro",
+      "Starship",
+      "Stati Uniti",
+      "SpaceX"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797973669796_vlcsnaphms.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "SpaceX ha ottenuto oggi un primato storico: per la prima volta è riuscita a recuperare entrambi gli stadi del suo super razzo Starship nello stesso volo. Il booster (primo stadio Super Heavy) era stato agganciato ieri dagli enormi bracci metallici della torre di lancio a Starbase, in Texas, pochi minuti dopo il decollo. Oggi, intorno alle 20.45 ora italiana, è stata la volta del secondo stadio,…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Lancio riuscito per il Flight 16 della Starship: in orbita 24 satelliti e \"cattura\" del booster",
+     "summary": "Il primo stadio del razzo è stato afferrato dai bracci meccanici della torre. Previsto dopo 22 ore il rientro della navetta Ship 43 per completare il doppio recupero",
+     "url": "https://www.rainews.it/articoli/2026/12/missione-riuscita-per-flight-16-lanciati-24-starlink-e-nuova-cattura-al-volo-per-il-booster-e558748b-1925-4f6e-a73f-9639543d1675.html",
+     "published": "2026-12-22T17:23:00+00:00",
+     "section": "scienza",
+     "categories": [
+      "Scienza e tecnologia",
+      "SpaceX",
+      "Stati Uniti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797902419640_spacex.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il sedicesimo razzo Starship di SpaceX è decollato da Starbase, nel sud del Texas, e ha superato con successo la prima fase della missione. L'obiettivo della società di Elon Musk è recuperare per la prima volta, in un unico lancio, entrambi gli stadi del veicolo.\nCirca sette minuti dopo il decollo il booster Super Heavy è rientrato alla base, “afferrato” dai bracci meccanici (chopsticks) della…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Il recupero del razzo vettore sulla torre di lancio di SpaceX dopo il decollo di Starship",
+     "summary": "AGI - Il mega-razzo Starship di SpaceX è decollato da Starbase, nel Texas meridionale, per il suo sedicesimo volo di prova: una missione con cui l'azienda di Elon Musk punta, per la prima volta, a recuperare entrambi gli stadi del veicolo nel corso di un unico lancio. SpaceX è riuscita a catturare il booster Super Heavy utilizzando i bracci meccanici della torre di lancio, circa sette minuti dopo il decollo. Nel frattempo, lo stadio superiore – ovvero la navetta Starship – ha raggiunto l'orbita terrestre e ha rilasciato 24 satelliti per Starlink, il servizio di internet satellitare di SpaceX.",
+     "url": "https://www.agi.it/estero/video/2026-12-22/starship-spacex-decollo-recupero-40562238/",
+     "published": "2026-12-22T13:17:30+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/22/131152361-3b77f46b-7eae-4ccf-a2bd-6fac4a22a21e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Atteso oggi il rientro della navetta Starship di SpaceX, al 16° test",
+     "summary": "Programmato per le 20,45 ora italiana, dopo il successo ottenuto con il razzo Super Heavy",
+     "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/atteso-oggi-il-rientro-della-navetta-starship-di-spacex-al-16-test_e30f68e0-634a-487e-bbce-e8843607782e.html",
+     "published": "2026-12-22T11:31:14+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Lanciato e rientrato a Terra il razzo di Musk",
+     "summary": "Il nuovo test denominato Flight 16",
+     "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/lanciato-lo-starship-di-musk_9a9cf159-fc6e-4e20-8cb9-5bca0982d012.html",
+     "published": "2026-12-22T11:01:26+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "scienza",
+   "score": 4.6877,
+   "headline": "SpaceX: prima doppia cattura di Starship, booster e navetta a terra",
+   "teaser": "Il veicolo di Elon Musk ha rilasciato 24 satelliti Starlink in orbita e poi è rientrato a Starbase dopo oltre 22 ore di volo nello spazio",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/51ace9652aa9a8ad24f0cd971a3ebc71d5885f77/skytg24/it/mondo/2026/12/22/spacex-riuscito-primo-doppio-recupero/ansa-spacex.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "fc11301236",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Minoli e Clint Eastwood: lo storico «Faccia a faccia» di Mixer del 1988",
+     "summary": "Nel 1988 il giornalista italiano incontrò la star di Hollywood per un celebre confronto televisivo. Un documento prezioso, recuperato da Rai Teche, che mostra il lato più riservato e lucido del grande attore e regista americano",
+     "url": "https://www.rainews.it/video/2026/12/minoli-e-clint-eastwood-lo-storico-faccia-a-faccia-di-mixer-del-1988-056b731f-75c5-4a85-8468-ee85867604a9.html",
+     "published": "2026-12-23T02:41:00+00:00",
+     "section": "tecnologia",
+     "categories": [
+      "Hollywood",
+      "Faccia a faccia",
+      "Mixer",
+      "Hollywood",
+      "clint eastwood",
+      "Rai Teche",
+      "Dalai Lama",
+      "Callaghan",
+      "Marguerite Yourcenar"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1797993903705_minolli_intervista_eastwood.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tra le tante interviste che hanno segnato la carriera di Giovanni Minoli, uno dei momenti più memorabili per il pubblico italiano è il faccia a faccia con Clint Eastwood realizzato nel 1988 per Mixer. In quegli anni il programma di Raidue aveva imposto un nuovo linguaggio televisivo, fatto di domande serrate, incalzanti e prive di compiacimenti: uno stile giornalistico perfetto per confrontarsi…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.0342,
+   "headline": "Minoli e Clint Eastwood: lo storico «Faccia a faccia» di Mixer del 1988",
+   "teaser": "Nel 1988 il giornalista italiano incontrò la star di Hollywood per un celebre confronto televisivo. Un documento prezioso, recuperato da Rai Teche, che mostra il lato più riservato e lucido del grande attore e regista americano",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/23/1797993903705_minolli_intervista_eastwood.jpg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "ad5bd71ccb",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "È morto Clint Eastwood, l'attore e regista premio Oscar aveva 96 anni",
+     "summary": "La notizia è stata data dal New York Times e confermata da una portavoce della famiglia, Susie Arons. Nel corso della sua carriera, ha ricoperto i ruoli di attore, regista, produttore e, occasionalmente, compositore di colonne sonore, costruendo un curriculum straordinario. Schwarzenegger: \"Avrei voluto essere Clint\". Spielberg: \"Suoi alcuni film migliori ultimi 55 anni\"",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/23/clint-eastwood-morto",
+     "published": "2026-12-23T05:36:03.729627+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2c143ed7d1f5ad88d976977a802e15246ee17958/skytg24/it/spettacolo/cinema/2021/11/22/clint-eastwood-cinematic-legacy-torino-film-festival-2021/clint-eastwood-getty.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Clint Eastwood è morto all'età di 96 anni. Lo riporta il The New York Times.\nEastwood, la cui carriera ha spaziato dal ruolo di cowboy e icona di una virilità solitaria e indomita a quello di regista premiato con l'Oscar - autore di opere riflessive e misurate che esplorano le venature più oscure e violente dell'identità americana - e che per oltre mezzo secolo è rimasto una figura emblematica di…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "I migliori film da regista di Clint Eastwood",
+     "summary": "Clint Eastwood è stato uno degli attori più celebri al mondo. Una vera e propria leggenda. La sua scomparsa, a 96 anni, lascia un vuoto nel mondo del cinema. Negli anni si è distinto anche come regista, portando sul grande schermo dei capolavori acclamati da pubblico e critica. Ecco i 21 migliori film diretti dall'attore: da \"Brivido nella notte\" a \"Richard Jewell\"",
+     "url": "https://tg24.sky.it/spettacolo/cinema/approfondimenti/clint-eastwood-film",
+     "published": "2026-12-23T05:36:03.729505+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/aed40764e25e20c91e9cec3984f3bb76c3b62d47/skytg24/it/spettacolo/cinema/approfondimenti/million-dollar-baby-film/06_million_dollar_baby_webphoto.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Clint Eastwood è stato uno degli attori più celebri al mondo. Una vera e propria leggenda. La sua scomparsa, a 96 anni, lascia un vuoto nel mondo del cinema. Negli anni si è distinto anche come regista, portando sul grande schermo dei capolavori acclamati da pubblico e critica. Ecco i 21 migliori film diretti dall'attore: da \"Brivido nella notte\" a \"Richard Jewell\""
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Addio Clint Eastwood, la carriera dell'attore e regista in 35 immagini. FOTO",
+     "summary": "Il grande attore e regista si è spento a 96 anni. Con oltre 60 film è stato tra i maggiori rappresentanti della cinematografia mondiale. Dagli esordi nel western a capolavori come “Gran Torino” e “Million Dollar Baby”, tutti i successi della stella di Hollywood",
+     "url": "https://tg24.sky.it/spettacolo/cinema/approfondimenti/clint-eastwood",
+     "published": "2026-12-23T05:36:03.729475+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/58745c04872a04e9116ed5da9c707fc7a572a5b3/skytg24/it/spettacolo/cinema/approfondimenti/clint-eastwood/hero-nel%20centro%20del%20mirino-WEBPHOTO_Cinema_006945_06.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il grande attore e regista si è spento a 96 anni. Con oltre 60 film è stato tra i maggiori rappresentanti della cinematografia mondiale. Dagli esordi nel western a capolavori come “Gran Torino” e “Million Dollar Baby”, tutti i successi della stella di Hollywood"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Morte Clint Eastwood, le reazioni nel mondo. FOTO",
+     "summary": "Leggendario attore e regista, è morto a 96 anni. Divenuto un'icona del cinema con gli spaghetti western come Per un pugno di dollari e Il buono, il brutto e il cattivo , ha costruito una carriera lunga oltre sette decenni, conquistando due Oscar come regista per Gli spietati e Million Dollar Baby . Dopo la sua scomparsa, colleghi e attori di Hollywood lo hanno ricordato con messaggi e testimonianze. Ecco alcuni dei tributi più sentiti",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/23/clint-eastwood-morto-reazioni",
+     "published": "2026-12-23T05:36:03.729443+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0986559aaa594fe316b803da99115f67d5f4ef53/skytg24/it/spettacolo/cinema/2026/12/23/clint-eastwood-morto-reazioni/pf_1798002598.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Addio a Clint Eastwood, l'attore e regista premio Oscar aveva 96 anni",
+     "summary": "(Adnkronos) - Tra le pellicole firmate come autore e premiate con la famosa statuetta \"Gli spietati\" (Unforgiven) e \"Million Dollar Baby\"",
+     "url": "https://www.adnkronos.com/spettacoli/morto-clint-eastwood-attore-regista-premio-oscar-aveva-96-anni_3Ppha5RSrEX279RwS5VxpH",
+     "published": "2026-12-23T05:12:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225f6c80a2b5-8bf959816b38-1000/format/medium/california_clint_eastwood_e_andy_garcia_al_3m_celebrity_challenge_all_at_t_pebble_beach_.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Morte Clint Eastwood, le reazioni. Schwarzenegger: \"Avrei voluto essere lui\"",
+     "summary": "Numerosi i messaggi di cordoglio che sono apparsi sui social alla notizia della scomparsa del grande attore",
+     "url": "https://www.repubblica.it/spettacoli/2026/12/23/diretta/morte_clint_eastwood_le_reazioni-425820012/",
+     "published": "2026-12-23T05:02:12+00:00",
+     "section": "cultura",
+     "categories": [
+      "Spettacoli"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Clint Eastwood e il jazz, l’altra grande passione di una vita",
+     "summary": "Non solo attore e regista premio Oscar, ma anche pianista autodidatta, compositore di colonne sonore e mecenate. Dal biopic \"Bird\" su Charlie Parker ai temi malinconici scritti per \"Gli spietati\", \"Mystic River\" e \"Million Dollar Baby\"",
+     "url": "https://www.rainews.it/articoli/2026/12/clint-eastwood-e-il-jazz-laltra-grande-passione-di-una-vita-c396d2ce-c3b0-4949-a2bd-7f7deaa10006.html",
+     "published": "2026-12-23T04:04:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Hollywood",
+      "jazz",
+      "cinema",
+      "California",
+      "clint eastwood",
+      "Charlie Parker",
+      "Malpaso Records"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1797999105894_eastwood_e_musica.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Clint Eastwood è morto a 96 anni",
+     "summary": "Lo riporta il New York Times",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html",
+     "published": "2026-12-23T03:33:52+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Addio a Clint Eastwood, l’ultimo gigante di Hollywood: aveva 96 anni",
+     "summary": "L’attore e regista si è spento nel suo ranch in California. Dai western di Sergio Leone all’ispettore Callaghan, fino ai trionfi agli Oscar con «Gli spietati» e «Million Dollar Baby»: otto decenni di cinema vissuti da icona immortale",
+     "url": "https://www.rainews.it/articoli/2026/12/addio-a-clint-eastwood-lultimo-gigante-di-hollywood-aveva-96-anni-1854bd22-f5bd-4b98-88ad-90bb554b3152.html",
+     "published": "2026-12-23T02:07:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "morte",
+      "San Francisco",
+      "america",
+      "Hollywood",
+      "Carmel",
+      "California",
+      "clint eastwood",
+      "Dina Ruiz",
+      "Sergio Leone",
+      "Susie Arons"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1797991894405_clint.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Clint Eastwood, addio agli occhi di ghiaccio che hanno fatto brillare il cinema",
+     "summary": "Aveva 96 anni. Era stato premiato con cinque Oscar. Tra le pellicole più note \"Gli spietati\" (Unforgiven) e \"Million Dollar Baby\"",
+     "url": "https://www.repubblica.it/spettacoli/2026/12/23/news/clint_eastwood_morto-425819964/",
+     "published": "2026-12-23T01:58:45+00:00",
+     "section": "cultura",
+     "categories": [
+      "Spettacoli"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cultura",
+   "score": 5.6983,
+   "headline": "Addio a Clint Eastwood, l'attore e regista premio Oscar aveva 96 anni",
+   "teaser": "(Adnkronos) - Tra le pellicole firmate come autore e premiate con la famosa statuetta \"Gli spietati\" (Unforgiven) e \"Million Dollar Baby\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2c143ed7d1f5ad88d976977a802e15246ee17958/skytg24/it/spettacolo/cinema/2021/11/22/clint-eastwood-cinematic-legacy-torino-film-festival-2021/clint-eastwood-getty.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos",
+    "la Repubblica",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "22384c0078",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Supercoppa italiana, la Lazio batte 2-1 l’Inter e conquista il primo trofeo della stagione",
+     "summary": "A San Siro la squadra di Gattuso batte 2-1 i nerazzurri e vince la Supercoppa 2026. Doppietta di Isaksen, a segno al 29' del primo tempo e all'11' del secondo. Per l'Inter gol di Spence al 31' della ripresa. Prima del calcio d’inizio, un minuto di silenzio per “le vittime della tragedia di Lampedusa e di tutti i conflitti in corso”. Per la Lazio è la sesta Supercoppa vinta: il primo trionfo nel 1998, poi quelli del 2000, del 2009, del 2017 e del 2019",
+     "url": "https://tg24.sky.it/sport/2026/12/22/inter-lazio-finale-supercoppa-italiana-risultato-gol",
+     "published": "2026-12-23T05:36:03.729842+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/438548ce3a000de3498481bf0cf84002a3e74b56/skytg24/it/sport/2026/12/22/inter-lazio-finale-supercoppa-italiana-risultato-gol/inter-lazio-supercoppa-2026-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Lazio si aggiudica il primo trofeo della stagione: a San Siro ha battuto 2-1 l'Inter e ha vinto la Supercoppa italiana (IL RACCONTO DI SKY SPORT). Per la squadra di Gattuso è la sesta Supercoppa italiana: dopo il primo trionfo nel 1998, erano arrivati quelli del 2000, del 2009, del 2017 e del 2019. L'anno scorso il trofeo era andato al Napoli. Prima del calcio d’inizio della finale di oggi, un…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Inter-Lazio 1-2, doppietta di Isaksen e sesta Supercoppa per i biancocelesti",
+     "summary": "Battuta l'Inter di Chivu con una doppietta del calciatore danese, una rete a tempo. Per l'Inter ha segnato Spence che ha provato a riaprire la partita al 77'",
+     "url": "https://www.rainews.it/video/2026/12/inter-lazio-1-2-doppietta-di-isaksen-e-sesto-trionfo-dei-biancocelesti--ae91db6d-d14a-4ef2-b57d-305fedf84520.html",
+     "published": "2026-12-23T04:52:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "highlights",
+      "La sintesi della partita",
+      "supercoppa",
+      "Milano",
+      "SS Lazio",
+      "Fc inter"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1797985808233_SON_Cataldi_SUPERCOPPA_INTER_LAZIOrender.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una super Lazio si porta a casa la Supercoppa. I biancocelesti hanno battuto 2-1 l'Inter di Chivu con una doppietta di Isaksen, una rete a tempo. Per l'Inter ha segnato Spence che ha provato a riaprire la partita al 77'. Miracolo del portiere Mandas che ha negato a Pio Esposito il pareggio. Il 6 gennaio si replica all'Olimpico per la sfida dal sapore di scudetto. Chivu: \"Lazio intensa, ora…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
+     "summary": "Doppietta di Isaksen, 2-1: la capolista di campionato senza limiti. Chivu: 'Ora riposare e voltare pagina'",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+     "published": "2026-12-22T23:30:24+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/c8d0008e6e4d4d828001dc941b1af644.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Bella, concreta, potente: la Lazio di Gennaro Gattuso batte a San Siro l'Inter e conquista la sesta Supercoppa della sua storia, lanciando anche un ulteriore segnale al campionato, anche in vista del Lazio-Inter del 6 gennaio: da capolista, non si pone limiti. Quella di stasera è una vittoria meritata per qualità del gioco e carisma messi in campo. Piange Isaksen autore della doppietta decisiva,…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Supercoppa: Chivu 'Lazio intensa, ora riposare e voltare pagina'",
+     "summary": "\"Sapevamo non sarebbe stata facile, ora mettercela tutta\"",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/supercoppa-chivu-lazio-intensa-ora-riposare-e-voltare-pagina_1056d9ed-c32a-4868-bcc7-d6344549c901.html",
+     "published": "2026-12-22T23:18:34+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Lazio inarrestabile, batte 2-1 l'Inter con una doppietta di Isaksen e si prende la Supercoppa",
+     "summary": "La capolista del campionato colpisce ancora. Gara dominata per larghi tratti a San Siro con il danese sugli scudi, tardivo il gol nerazzurro di Spence",
+     "url": "https://www.repubblica.it/sport/calcio/serie-a/inter/2026/12/22/news/inter_lazio_gol_supercoppa-425819881/",
+     "published": "2026-12-22T22:43:06+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "Inter",
+      "Lazio"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Supercoppa: Isaksen, 'sono emozionato, alla Lazio giochiamo con gioia'",
+     "summary": "\"Pensiamo una partita alla volta, non vedo l'ora di essere in campo alla prossima\"",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-isaksen-sono-emozionato-alla-lazio-giochiamo-con-gioia_d3e2fd62-a568-4b0a-b9e0-102ded8ab34f.html",
+     "published": "2026-12-22T22:20:48+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "2-1 all'Inter, la Lazio vince la Supercoppa",
+     "summary": "Al Meazza doppietta di Isaksen, non basta il gol di Spence",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/2-1-allinter-la-lazio-vince-la-supercoppa_4d7196e8-0156-477d-8a04-460280ea44d4.html",
+     "published": "2026-12-22T21:56:46+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Inter-Lazio, gol di Isaksen da annullare? Cos'è successo in Supercoppa Italiana",
+     "summary": "(Adnkronos) - Il gol dell'1-0 dell'attaccante danese scatena le proteste della squadra nerazzurra",
+     "url": "https://www.adnkronos.com/sport/inter-lazio-gol-isaksen-var-proteste-cosa-e-successo_3IifmABCFzwXQ4yjjraZ9M",
+     "published": "2026-12-22T20:50:51+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225eb8f32962-dcd047a60b2f-1000/format/medium/isaksen.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "La Lazio vince la Supercoppa Italiana: Inter ko 2-1 con super Isaksen, a San Siro è festa biancoceleste",
+     "summary": "(Adnkronos) - La squadra di Gattuso supera i nerazzurri grazie alla doppietta del danese e vince il trofeo per la sesta volta nella sua storia",
+     "url": "https://www.adnkronos.com/sport/inter-lazio-oggi-finale-supercoppa-italiana-live_6oU1uC3JYHIYfmCOs5q7qG",
+     "published": "2026-12-22T19:05:00+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225edd6201ec-d5171a54c493-1000/format/medium/la_festa_della_lazio.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Supercoppa: Gattuso, 'immensa gioia, ora ce la godiamo ma ancora strada da fare'",
+     "summary": "\"Venire qua ribattendo colpo su colpo a una squadra così è importante\"",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-gattuso-immensa-gioia-ora-ce-la-godiamo-ma-ancora-strada-da-fare_efc0d748-fcec-442b-86e2-48c98e41b2b4.html",
+     "published": "2026-12-22T22:18:42+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Supercoppa Italiana, maxi rissa nel finale di Inter-Lazio: cos'è successo a San Siro",
+     "summary": "(Adnkronos) - Gli animi dei giocatori si accendono nei minuti finali della partita. Poi l'arbitro Guida ammonisce Akanji e Floriani",
+     "url": "https://www.adnkronos.com/sport/inter-lazio-rissa-finale-supercoppa-italiana-video_17f60JmtjJZdXQUSxrPFZM",
+     "published": "2026-12-22T22:23:12+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225ed9f9164f-d688af1f82ec-1000/format/medium/la_rissa_nel_finale_di_inter-lazio.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 4.0032,
+   "headline": "La Lazio vince la Supercoppa Italiana: Inter ko 2-1 con super Isaksen, a San Siro è festa biancoceleste",
+   "teaser": "(Adnkronos) - La squadra di Gattuso supera i nerazzurri grazie alla doppietta del danese e vince il trofeo per la sesta volta nella sua storia",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/438548ce3a000de3498481bf0cf84002a3e74b56/skytg24/it/sport/2026/12/22/inter-lazio-finale-supercoppa-italiana-risultato-gol/inter-lazio-supercoppa-2026-ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "c2733e0354",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Decreto Milleproroghe, via libera del Consiglio dei Ministri: tutte le misure",
+     "summary": "Nel Consiglio dei Ministri che si è riunito oggi pomeriggio a Palazzo Chigi è arrivato il via libera al tradizionale provvedimento di fine anno che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza. Ecco le principali novità.",
+     "url": "https://tg24.sky.it/politica/2026/12/22/decreto-milleproroghe-2027-misure-cdm-novita",
+     "published": "2026-12-23T05:36:03.729979+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b84e5aca2dffa51051ebb0dc99f4cdfdf680331c/skytg24/it/economia/2026/12/04/legge-di-bilancio-emendamenti-manovra-2027-novita/palazzo_chigi_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nNel Consiglio dei Ministri che si è riunito oggi pomeriggio a Palazzo Chigi è arrivato il via libera al tradizionale provvedimento di fine anno che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza. Ecco le principali novità.\nQuello che devi sapere\nAdeguamento arretrati magistrati slitta al 31/12 2027\nSecondo fonti dell'esecutivo, tra le norme del…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Decreto Milleproroghe, ok del Cdm: dalla carta d'identità cartacea agli arretrati dei magistrati",
+     "summary": "(Adnkronos) - Tutte le proroghe del dl",
+     "url": "https://www.adnkronos.com/politica/dl-milleproroghe-misure_7f007G1XHdZ9Zx9U4kMEYG",
+     "published": "2026-12-22T22:10:14+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225ed556a463-82a422e9f1ae-1000/format/medium/cdm_consiglio_ministri_rit_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tutte le proroghe del dl\nDalla carta d'identità cartacea ai libri testo elettronici fino agli arretrati dei magistrati, via libera del Cdm al dl Milleproroghe. Il Consiglio dei ministri, su proposta della premier Giorgia Meloni, ha infatti approvato un decreto-legge che introduce disposizioni urgenti in materia di termini normativi. Il provvedimento interviene su termini di prossima scadenza, per…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Le norme contenute nel \"Milleproroghe\" approvato dal Consiglio dei Ministri",
+     "summary": "Manovra da 26 miliardi, pensioni nel 2027, documenti cartacei e polemiche dei consumatori sull'obbligo del conto personale",
+     "url": "https://www.rainews.it/video/2026/12/consiglio-dei-ministri-le-norme-contenute-nel-milleproroghe-approvato-74198bb1-1010-4e81-9473-0e69a35ad423.html",
+     "published": "2026-12-22T19:08:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Decreto Milleproroghe",
+      "Italia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/22/1797966487737_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il punto sul decreto Milleproroghe, che congela per il quinto anno l'aumento delle multe (stimato al 6,3% da Adusbef), proroga la carta d'identità cartacea senza espatrio, estende lo scudo penale per i sanitari e sposta al 2028-2029 lo sconto sui libri digitali.\nSul fronte della manovra da 26 miliardi entrano la riforma fiscale, la chiusura dei condoni edilizi e l'uscita anticipata nel 2027 a 64…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Via libera del Consiglio dei ministri al decreto Milleproroghe",
+     "summary": "Approvata anche la Nota di variazione al bilancio",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/via-libera-del-consiglio-dei-ministri-al-decreto-milleproroghe_81a03c3a-43ef-478c-a666-ec96da27850d.html",
+     "published": "2026-12-22T17:27:51+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 4.5,
+   "headline": "Decreto Milleproroghe, via libera del Consiglio dei Ministri: tutte le misure",
+   "teaser": "Nel Consiglio dei Ministri che si è riunito oggi pomeriggio a Palazzo Chigi è arrivato il via libera al tradizionale provvedimento di fine anno che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza. Ecco le principali novità.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b84e5aca2dffa51051ebb0dc99f4cdfdf680331c/skytg24/it/economia/2026/12/04/legge-di-bilancio-emendamenti-manovra-2027-novita/palazzo_chigi_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos",
+    "RaiNews",
+    "ANSA"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Spread",
+   "title": "Lo spread Btp-Bund chiude in rialzo a 105 punti base",
+   "source": "ANSA",
+   "published": "2026-12-22T17:03:48+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano sale col Banco, Azimut e Nexi, male i tecnologici",
+   "source": "ANSA",
+   "published": "2026-12-22T17:00:59+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa chiude in rialzo, Francoforte +0,59%",
+   "source": "ANSA",
+   "published": "2026-12-22T16:47:12+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: l'Europa avanza nonostante Wall Street, Milano svetta con Bpm",
+   "source": "ANSA",
+   "published": "2026-12-22T15:13:03+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Il petrolio in rialzo a New York a 84,92 dollari",
+   "source": "ANSA",
+   "published": "2026-12-22T14:05:34+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 849,
+  "facts": 255,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (56)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (28)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (24)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (37)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (104)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (89)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (38)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (24)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (30)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
+ }
+}
