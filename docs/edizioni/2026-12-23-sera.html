@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Mercoledì 23 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Mercoledì 23 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Borsa Milano · 18:27</b>Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis</div><div class="tick"><b>Spread · 18:26</b>Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti</div><div class="tick"><b>Borse europee · 17:48</b>Borsa: l&#39;Europa sale in chiusura, Parigi +1,07%, Londra +0,97%</div><div class="tick"><b>Wall Street · 17:33</b>Borsa: Europa positiva nel finale insieme a Wall Street, Milano +1,15%</div><div class="tick"><b>Gas · 14:53</b>Il gas di nuovo sui livelli dello scorso mese di agosto a 67 euro</div><div class="tick"><b>Euro/dollaro · 08:16</b>Euro in lieve calo, scambiato a 1,0685 dollari</div>
+  </nav>
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="9bf7167de9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.rainews.it/dl/img/2026/12/22/1797949654594_Futuro_puntata__dicembre_senza_graficaframe.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">01:00 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Taranto, il governo approva il piano di rilancio oltre l&#39;ex Ilva</h3>
+            <p class="teaser">Il Consiglio dei ministri ha dato il via libera al Piano degli investimenti per l&#39;area di Taranto, pensato per riconvertire e diversificare l&#39;economia locale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: RaiNews</div>
+    <div class="body">
+      
+        <p>Il Consiglio dei ministri ha approvato il Piano degli investimenti per il rilancio industriale dell&#39;area di Taranto. La proposta porta la firma del ministro delle Imprese e del Made in Italy, Adolfo Urso.</p><p>Secondo una nota del Mimit, l&#39;obiettivo è favorire la riconversione e la diversificazione produttiva della città e della sua provincia, attraverso quella che il ministero descrive come una strategia integrata. Il territorio è da anni legato alle sorti dell&#39;ex Ilva, e il piano punta a costruire alternative accanto alla siderurgia.</p><p>Le testate che hanno seguito la notizia indicano tra i settori coinvolti lo spazio, il porto e il digitale, e parlano del riconoscimento dell&#39;interesse strategico e della nomina di un commissario straordinario. I dettagli su risorse e tempi non sono ancora riportati nelle fonti disponibili.</p><p>Nei prossimi passaggi sarà da capire come il piano verrà finanziato e attuato sul territorio.</p>
+      
+      <div class="box why"><b>Perché conta</b>Per imprese e lavoratori del Sud il piano indica una possibile strada di diversificazione oltre l&#39;acciaio, con effetti su investimenti e occupazione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto è realistico riconvertire un territorio monoindustriale come Taranto, e quali settori potrebbero davvero attrarre investimenti privati?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/economia/2026/12/23/news/piano_taranto_ex_ilva_rilancio-425819726/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2026/12/futuro24-apulia-digital-experience-a-bari-linnovazione-nellaudiovisivo-78d6635e-0223-4077-940f-26f9a6bf1941.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="d1aca2a727">
+    <summary>
+      
+        <div class="row">
+          <img src="https://images.agi.it/pictures/agi/agi/2026/12/22/162714423-c7a8c474-a638-4372-8795-2db7e1de6b23.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">17:28 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Bankitalia: nel 2025 il conto corrente costa in media 81,3 euro</h3>
+            <p class="teaser">Secondo l&#39;indagine della Banca d&#39;Italia, la spesa media per gestire un conto corrente è scesa di 4 euro rispetto al 2024, pari a un calo del 4,7%.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: AGI</div>
+    <div class="body">
+      
+        <p>Gestire un conto corrente in Italia è costato meno nel 2025. Secondo un&#39;indagine della Banca d&#39;Italia condotta nel 2026, il prezzo medio annuo è sceso a 81,3 euro, 4 euro in meno rispetto al 2024, con una riduzione del 4,7%.</p><p>L&#39;analisi comprende conti bancari tradizionali, conti online e conti postali. Via Nazionale attribuisce la discesa al &#34;miglioramento delle condizioni economiche applicate&#34;. Tra le voci, si riducono i costi dei bonifici online, mentre aumenta il canone base di gestione.</p><p>Il dato medio nasconde però andamenti diversi tra le tipologie: il calo riguarda i conti bancari tradizionali, mentre i conti online e quelli postali registrano un leggero aumento, pur restando le soluzioni più economiche.</p><p>L&#39;indagine offre un termometro utile per famiglie e banche sul livello dei prezzi dei servizi di base.</p>
+      
+      <div class="box why"><b>Perché conta</b>Per le famiglie il conto corrente resta una spesa fissa; il calo medio e le differenze tra tipologie orientano la scelta del conto e la concorrenza tra banche.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con i conti online in leggero rialzo, il vantaggio dei canali digitali si sta riducendo? Cosa significa per le strategie di pricing delle banche?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/22/bankitalia-nel-2025-prezzo-medio-conti-correnti-in-calo-a-813-euro_06d2a87d-7829-4ef7-8b62-de9d88136fc4.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.agi.it/economia/news/2026-12-22/conti-correnti-costo-bankitalia-40566062/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/bankitalia-2025-salito-costo-conti-online-e-quelli-postali-AJyuPCuC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/22/bankitalia-nel-2025-prezzo-medio-conti-correnti-in-calo-a-813-euro_06d2a87d-7829-4ef7-8b62-de9d88136fc4.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4ab1a41cec">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2c3a4c3847aee05a069bad62b66bbb2948358139/skytg24/it/politica/video/2026/12/22/1149227_1797976883898_thumb_494.0000001_1797978699625.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>La Camera approva la manovra 2027, ora l&#39;ultimo passaggio al Senato</h3>
+            <p class="teaser">Montecitorio ha dato il via libera alla legge di bilancio con 210 sì e 139 no. Il Senato deve approvarla entro il 31 dicembre; le opposizioni parlano di promesse tradite.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La Camera ha approvato la manovra 2027 con 210 voti favorevoli e 139 contrari. Il giorno prima il governo aveva ottenuto la fiducia; poi si è chiuso l&#39;esame degli ordini del giorno e sono arrivate le dichiarazioni di voto.</p><p>Il provvedimento, da 26 miliardi, passa ora al Senato, che deve approvarlo entro il 31 dicembre. Secondo RaiNews è atteso a Palazzo Madama senza modifiche sostanziali, anche se restano nodi aperti sull&#39;idroelettrico, con un tavolo con le Regioni e la Lega divisa, e sul condono. Alcune norme, osserva Sky TG24, sono già da riscrivere.</p><p>Le opposizioni hanno criticato i numerosi micro-interventi dell&#39;ultima ora. Elly Schlein (Pd) ha accusato il governo di strizzare l&#39;occhio ai furbi con il condono; Giuseppe Conte ha parlato di &#34;mancette&#34; e contestato l&#39;aumento delle spese per la difesa. Il ministro dell&#39;Economia Giancarlo Giorgetti ha replicato che le ultime norme sono state fatte &#34;con l&#39;intelligenza umana&#34;.</p><p>Il governo ha accolto con soddisfazione il voto e, nella stessa giornata, il Consiglio dei ministri ha approvato il decreto Milleproroghe.</p>
+      
+      <div class="box why"><b>Perché conta</b>Con il voto finale del Senato entro fine anno diventano operative dal 2027 le misure fiscali e di spesa che riguardano famiglie e imprese.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il ricorso a micro-norme dell&#39;ultimo minuto rende più difficile pianificare: come gestite in azienda l&#39;incertezza sulle regole fiscali di fine anno?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/22/manovra-2027-via-libera-camera-1149227" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/22/manovra-2027-via-libera-camera-1149227" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/consiglio-ministri-via-libera-al-decreto-milleproroghe-583218cd-8b50-498e-a595-2a4cb5af8dc8.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/economia/manovra-2027-voto-finale-camera_2OpjQv24ZLHMCDrDQSWzK5" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ilsole24ore.com/art/manovra-l-ok-finale-camera-lavoro-imprese-pensioni-e-sanita-misure-principali-AJRMF5tC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ilsole24ore.com/art/manovra-imprese-pacchetto-105-miliardi-AJD0kEtC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="79e861335b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b8677419ef8fd1512e8cc7baa8a2db150ddfb58c/skytg24/it/cronaca/2026/03/12/biennale-venezia-2026-russia-dimissioni-gregoretti/alessandro_giuli-ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cultura, dimissioni a catena dopo la rimozione della capo di gabinetto</h3>
+            <p class="teaser">Dopo l&#39;uscita di Valentina Gemignani, lascia anche la direttrice generale di Gabinetto Caterina Bova con sette collaboratori. Le opposizioni chiedono al ministro Giuli di riferire.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Nuove uscite al ministero della Cultura. Dopo la rimozione della capo di Gabinetto Valentina Gemignani, si è dimessa anche la direttrice generale di Gabinetto Caterina Bova, in carica dal febbraio 2025, insieme ai sette funzionari del suo staff.</p><p>Secondo ANSA, all&#39;origine ci sarebbe una frattura con il ministro Alessandro Giuli. Le opposizioni chiedono che il ministro riferisca in Parlamento; il Movimento 5 Stelle lo ha chiesto esplicitamente.</p><p>Fonti del dicastero respingono la lettura di una crisi: parlano di &#34;nessun caos&#34; e di un normale avvicendamento tra il personale di fiducia della ex capo di gabinetto e quello del suo successore.</p><p>Le ricostruzioni giornalistiche descrivono un clima teso al Collegio Romano. Resta da vedere se il ministro accoglierà la richiesta di un&#39;informativa alle Camere.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il cambio di vertici amministrativi può rallentare dossier e decisioni di un ministero che gestisce fondi e istituzioni culturali.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quando un&#39;intera squadra lascia con il proprio capo, quanto pesa la continuità amministrativa? Come si gestisce un passaggio di consegne così brusco?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/22/ministero-cultura-giuli-direttrice-gabinetto-dimissioni" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/terremoto-cultura-lascia-anche-direttrice-generale-gabinetto-ministero-AJ2pvFuC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://roma.repubblica.it/cronaca/2026/12/22/news/ministero_della_cultura_caterina_bova_dimissioni-425817633/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="72c8b995a6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/411253de2bd7664fe9bb48bea5392885873d99c9/skytg24/it/mondo/2026/12/22/guerra-iran-usa-trump-news-diretta/ansa-trump_eisenkot.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Trump riceve il premier israeliano Eisenkot a Mar-a-Lago</h3>
+            <p class="teaser">Primo incontro tra il presidente americano e il nuovo premier israeliano Gadi Eisenkot. Sul tavolo gli aiuti militari Usa e il dossier iraniano; tensioni con Netanyahu.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il presidente degli Stati Uniti Donald Trump ha accolto il primo ministro israeliano Gadi Eisenkot nella sua residenza di Mar-a-Lago, in Florida. Davanti ai giornalisti ha detto di aspettarsi un buon rapporto: Eisenkot &#34;sembra gentile&#34;, ma è anche, ha aggiunto, una persona tenace.</p><p>Tra i temi del colloquio, a porte chiuse, ci sono gli aiuti militari americani a Israele. Trump ha spiegato che la loro sospensione era stata concordata un anno fa con il precedente primo ministro. Secondo le ricostruzioni, l&#39;incontro si è concentrato soprattutto sull&#39;Iran.</p><p>Prima del faccia a faccia, in un&#39;intervista ad Axios, Trump aveva detto di non sapere se Benjamin Netanyahu stesse cercando di sabotare l&#39;incontro, ma che di certo cercava di sabotare il nuovo governo. Interpellato sugli appelli di Netanyahu a manifestare contro il nuovo esecutivo, ha risposto di non saperne nulla.</p><p>Le analisi sottolineano che tra i due leader non c&#39;è l&#39;affinità che legava Trump a Netanyahu, ma che il pragmatismo sul dossier iraniano potrebbe avvicinarli.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il rapporto tra Washington e il nuovo governo israeliano incide su aiuti militari, crisi iraniana e stabilità di un&#39;area cruciale per energia e commerci.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Un cambio di leadership in un Paese alleato può ridefinire priorità consolidate: quali segnali guardare per capire se cambia la politica Usa in Medio Oriente?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/22/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/22/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/23/news/eisenkot_trump_iran_gaza_incontro_florida_temi-425819490/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-22/trump-eisenkot-incontro-mar-a-lago-40575634/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_0a077eee-8910-47ca-b9c2-d88cd3ae32c0.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_2277d106-88f3-4a37-87ee-bff7d1883bc4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot-netanyahu_2rGGDclYFnckQRXzEOkx7s" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="03713a21d0">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/6199ba9079b43e6c711bf2961fb0ecc58e3fd966/skytg24/it/mondo/video/2026/12/22/1149130_1797939308909_thumb_494.0000001_1797941888113.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Iran, cresce la tensione militare; il Senato Usa convoca Hegseth</h3>
+            <p class="teaser">Raid in Iraq, attacchi rivendicati in Kuwait e a Hormuz, uno scienziato ucciso vicino a Teheran. Il Senato americano chiama il capo del Pentagono a riferire il 12 gennaio.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sale la tensione nel conflitto che coinvolge l&#39;Iran. Teheran accusa gli Stati Uniti per un raid in Iraq in cui sono morti tre iraniani e un iracheno. I Pasdaran rivendicano un attacco contro una base americana in Kuwait e minacciano nuove risposte; le fonti riferiscono anche di droni contro sistemi Patriot e di tre petroliere colpite nello Stretto di Hormuz.</p><p>Secondo Axios, lo scienziato iraniano Reza Sharabi Farani, ucciso vicino a Teheran in quello che appare un omicidio mirato attribuito a Israele, guidava il programma iraniano di armi chimiche.</p><p>A Washington, secondo il New York Times, il democratico Jack Reed, futuro presidente della commissione Difesa del Senato, ha convocato il segretario alla Difesa Pete Hegseth per il 12 gennaio. Dovrà chiarire la gestione della guerra, i costi, le vittime americane, i danni ai civili, &#34;l&#39;evoluzione delle motivazioni strategiche&#34; e le possibili vie d&#39;uscita dal conflitto.</p><p>Il dossier iraniano è stato anche al centro dell&#39;incontro tra Trump e il premier israeliano Eisenkot.</p>
+      
+      <div class="box why"><b>Perché conta</b>Gli attacchi a Hormuz e nel Golfo toccano una rotta chiave per il petrolio, con possibili ricadute su prezzi dell&#39;energia e trasporti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con petroliere colpite a Hormuz, quanto è esposta la vostra catena di fornitura a un&#39;escalation nel Golfo?</div>
+      <a class="readmore" href="https://www.rainews.it/video/2026/12/iran-il-senato-usa-convoca-hegseth-per-il-12-gennaio-sul-tavolo-costi-e-uscita-dal-conflitto-9bf214fe-1e05-4bc5-b68b-e572c2d0cde5.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/22/medioriente-sale-tensione-con-liran-ma-il-paese-e-al-buio-1149130" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/22/usa-iran-tensioni-1149191" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/iran-il-senato-usa-convoca-hegseth-per-il-12-gennaio-sul-tavolo-costi-e-uscita-dal-conflitto-9bf214fe-1e05-4bc5-b68b-e572c2d0cde5.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/22/hegseth-convocato-da-commissione-difesa-del-senato-per-testimoniare-sulliran_17495301-c9e3-4a6f-9acd-64a12c60d909.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="b8d871594a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/265cf6aecb2b823acccdae6896684278da8c19c9/skytg24/it/mondo/2026/09/07/crans-montana-processo-news/crans_1ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Crans-Montana, fallita la società del Constellation; inchiesta da oltre 10 mila pagine</h3>
+            <p class="teaser">Il tribunale di Sierre ha dichiarato il fallimento della società che gestiva il locale andato a fuoco a Capodanno. La procura vallesana diffonde i numeri di un&#39;indagine imponente.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il Tribunale di Sierre ha dichiarato il fallimento, lo scioglimento e la liquidazione della Constel Sàrl, la società con cui Jacques e Jessica Moretti gestivano il Constellation di Crans-Montana, distrutto da un incendio a Capodanno. Il decreto è stato pubblicato nel bollettino ufficiale del cantone del Vallese. A novembre lo stesso tribunale aveva dichiarato fallita anche Le Vieux Chalet 1978, la società del ristorante che la coppia aveva a Lens.</p><p>Nel rogo morirono 41 persone e 115 rimasero ferite. A quasi un anno di distanza, la procura del Vallese ha diffuso le dimensioni dell&#39;inchiesta: 10.572 pagine di fascicolo, circa 30.000 allegati, mille atti, 108 avvocati e 17 indagati, tra cui i coniugi Moretti. Le parti civili sono 381 secondo RaiNews e 383 secondo ANSA. I costi finora ammontano a 420.000 franchi, quasi mezzo milione di euro; i dati digitali equivalgono a 400 km di carta e 650 ore di videosorveglianza.</p><p>I legali delle vittime chiedono di indagare anche per bancarotta fraudolenta e di verificare il coinvolgimento delle istituzioni svizzere.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il fallimento delle società può complicare i risarcimenti alle vittime, mentre l&#39;inchiesta pone il tema dei controlli sulla sicurezza dei locali pubblici.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Dopo tragedie come questa, le responsabilità sulla sicurezza si estendono anche ai controllori: come verificate la conformità dei luoghi aperti al pubblico?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/22/a-crans-montana-indagine-monstre-i-costi-lievitano-a-mezzo-milione-di-euro_31701dae-c7c3-455d-90c1-0d087b339690.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/22/crans-montana-constellation-fallimento" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/crans-montana-fascicolo-da-10572-pagine-17-imputati-e-41-vittime-del-rogo-632df0f8-2833-4941-b3f6-48ec554017ad.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/22/a-crans-montana-indagine-monstre-i-costi-lievitano-a-mezzo-milione-di-euro_31701dae-c7c3-455d-90c1-0d087b339690.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9c045f9fd4">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/9c53b60502412f399fa22f30b50176dbe5af8382/skytg24/it/cronaca/video/2026/12/22/1149196_1797957839648_thumb_494.0000001_1797958144925.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Naufragio di Lampedusa, recuperato il corpo di un altro bambino</h3>
+            <p class="teaser">Sale a 20 il numero delle vittime recuperate dopo il naufragio di Cala Maluk; si cercano ancora quattro dispersi. La procura di Agrigento indaga per naufragio colposo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 23/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>I soccorritori hanno recuperato in mare, vicino a Cala Maluk, il corpo di un bambino di 5 o 6 anni. È la ventesima vittima del naufragio avvenuto la scorsa settimana a Lampedusa, quando un gommone partito dalla Libia con 55 persone a bordo si è schiantato di notte contro gli scogli.</p><p>La maggior parte delle vittime sono bambini: secondo Sky TG24 sono 10 tra i corpi recuperati. I superstiti sono 32; dalle loro testimonianze risultano ancora quattro dispersi, tra cui una donna, per un bilancio complessivo che potrebbe arrivare a 24 morti. Le ricerche erano state sospese nei giorni scorsi per le condizioni del mare.</p><p>Ad Agrigento il procuratore Di Leo e la polizia stanno ascoltando i sopravvissuti per ricostruire la traversata e accertare eventuali omissioni nei soccorsi. L&#39;ipotesi di reato è naufragio colposo. La rete Alarm Phone sostiene che due barche siano state riportate in Libia.</p><p>Prima della finale di Supercoppa, il presidente della FIGC Adriano Galliani ha disposto un minuto di raccoglimento per le vittime.</p>
+      
+      <div class="box why"><b>Perché conta</b>La tragedia riporta al centro il tema dei soccorsi in mare e della gestione dei flussi migratori nel Mediterraneo.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quando una notizia tocca l&#39;opinione pubblica così da vicino, come dovrebbe comunicare un&#39;organizzazione senza sembrare opportunista?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/22/lampedusa-naufragio-bambino-1149196" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-un-minuto-di-raccoglimento-per-le-vittime-di-lampedusa_d4d3186c-b22c-4dd4-94ad-568cc91940c9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-22/lampedusa-migranti-morti-40560272/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="ac76b03463">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/708b8dbd283e48f3af65c5127e97b38134369b9a/skytg24/it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita/love-me-love-me-2-wp.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Love Me Love Me 2, poster e data di uscita del film tratto dai romanzi di Stefania S.</h3>
+            <p class="teaser">La pellicola romantica young adult uscirà nell&#39;aprile 2027 su Prime Video. Tratta dall&#39;omonimo bestseller della scrittrice italiana, racconta il triangolo amoroso tra June, James e Will</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La pellicola romantica young adult uscirà nell&#39;aprile 2027 su Prime Video. Tratta dall&#39;omonimo bestseller della scrittrice italiana, racconta il triangolo amoroso tra June, James e Will</p><p>Il Sole 24 Ore: Grazie all’iniziativa, dal 2019 sono stati recuperati quasi 500 mila oggetti, per un totale di 326 tonnellate di beni sottratti allo spreco</p><p>ANSA: 326 tonnellate di beni sottratti al macero e donati a enti del terzo settore</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/spettacolo/cinema/video/2026/12/23/love-me-love-me-2-poster-data-uscita-1149395" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ilsole24ore.com/art/poste-italiane-il-progetto-valori-ritrovati-pacchi-abbandonati-riprendono-vita-AJsgYNvC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/23/poste-dal-2019-500mila-pacchi-abbandonati-recuperati-per-iniziative-di-solidarieta_6c1c577b-88e3-4350-b39c-2c8aacba15b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="70a0818fb9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/6f03c79dd706ba85598c9e7080b3bfa5fcd03f8f/skytg24/it/politica/2026/05/10/alessandro-giuli-licenzia-staff-ministero-cultura/alessandro-giuli-ansa2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ministero della Cultura, Donato Luciano nominato nuovo Capo di Gabinetto dopo Gemignani</h3>
+            <p class="teaser">Consigliere della Corte dei conti con funzioni di vice procuratore generale, Luciano ricopriva già il ruolo di Capo dell&#39;Ufficio legislativo al ministero della Cultura</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Consigliere della Corte dei conti con funzioni di vice procuratore generale, Luciano ricopriva già il ruolo di Capo dell&#39;Ufficio legislativo al ministero della Cultura</p><p>ANSA: Ricopriva già il ruolo di Capo dell&#39;Ufficio legislativo al ministero</p><p>Adnkronos: (Adnkronos) - La nomina arriva a due giorni dalla rimozione del precedente capo di gabinetto, Valentina Gemignani. Consigliere della Corte dei conti con funzioni di vice procuratore generale, ricopriva già il ruolo di capo dell&#39;Ufficio legislativo al Mic</p><p>la Repubblica: ll magistrato prende il posto di Valentina Gemignani, rimossa da Giuli dopo il caso dell’auto di servizio. Già alla guida dell’Ufficio legislativo, è stato al centro dello scontro sulla sanatoria di Ischia: una linea che non piaceva a Fratelli d’Italia.</p>
+      
+      
+      
+      <a class="readmore" href="https://www.adnkronos.com/politica/mic-donato-luciano-capo-gabinetto_4u663bsVoxZjppPsemZLFk" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/23/nuovo-capo-gabinetto-ministero-cultura-donato-luciano" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cultura/2026/12/23/ministero-della-cultura-donato-luciano-nominato-nuovo-capo-di-gabinetto-_fb835c1f-8b9c-44e3-972e-8f870fb4353c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/politica/mic-donato-luciano-capo-gabinetto_4u663bsVoxZjppPsemZLFk" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/politica/2026/12/23/news/ministero_cultura_donato_luciano_nuovo_capo_gabinetto_ministro_alessandro_giuli-425821835/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cultura/arte/2026/12/23/capitale-italiana-cultura-laquila-passa-il-testimone-a-pordenone_cc2c6155-5672-489a-9bdb-fd771775a833.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="1ed89c126c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/d91645ebbadd32657fca661f6ee31436bbace1e1/skytg24/it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo/collage_femminicidio_pescara_ansa.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Femminicidio nel Pescarese, 22enne uccisa dal padre: uomo prima aveva assassinato moglie</h3>
+            <p class="teaser">L&#39;uomo si è consegnato ai carabinieri. All&#39;origine del delitto ci sarebbero questioni economiche. A La Spezia è stato trovato il corpo della moglie dell’assassino che agli inquirenti avrebbe confessato anche il secondo femminicidio: i due coniugi, di origine marocchina, vivevano nello Spezzino da dove lui è partito per uccidere la figlia, Fatiha El Haouzi. Come riferito dalla procuratrice della Spezia, Enrica Gabetta, nei confronti dell&#39;uomo &#34;era stato aperto un fascicolo per maltrattamenti&#34;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;uomo si è consegnato ai carabinieri. All&#39;origine del delitto ci sarebbero questioni economiche. A La Spezia è stato trovato il corpo della moglie dell’assassino che agli inquirenti avrebbe confessato anche il secondo femminicidio: i due coniugi, di origine marocchina, vivevano…</p><p>Sky TG24: Una ragazza di 22 anni è stata uccisa a coltellate nel centro storico di Città Sant’Angelo, in provincia di Pescara. Il padre, sospettato dell’omicidio, si è consegnato alle forze dell’ordine. Tra le possibili cause del delitto ci sarebbe un contenzioso legale in ambito…</p><p>AGI: AGI - Prima ha ucciso la moglie in Liguria, poi è partito per l&#39;Abruzzo dove ha colpito a morte la figlia, accoltellata in strada a Città Sant&#39;Angelo (Pescara). Quindi, si è fatto arrestare. Protagonista del duplice femminicidio un 49enne di origine marocchina. Le vittime sono…</p><p>ANSA: È venuto da fuori, ha atteso con freddezza il passaggio della figlia e ha annunciato le sue intenzioni, lo afferma il sindaco di Città Sant&#39;Angelo, Matteo Perazzetti</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/23/omicidio-pescara-donna-uccisa-padre-1149332" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-23/pescara-ragazza-uccisa-strada-40583337/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/22enne-uccisa-nel-pescarese-un-testimone-lha-colpita-con-violenza-lui_3b44c111-92ef-4ba7-b930-4c33ee8691d8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/femminicidio-nel-pescarese-ragazza-muore-accoltellata-in-strada-a11400a0-42a0-43e4-9766-fd2acfc74f6b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/fatiha-a-22-anni-uccisa-a-coltellate-dal-padre-citta-santangelo-sotto-shock-pescara-femminicidio-9eb8b1d0-3d89-4c53-8365-87ee9d93559d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ilsole24ore.com/art/la-spezia-trovato-cadavere-moglie-dell-uomo-che-ha-ucciso-figlia-pescara-AJBS9JvC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.rainews.it/video/2026/12/citta-santangelo-uccisa-dal-padre-a-22-anni-era-fuggita-dalle-violenze-958d81dd-3a52-4f8a-a2e2-8cc5eed24a5f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://roma.repubblica.it/cronaca/2026/12/23/news/orfani_femminicidio_registro_nazionale_assegno_unico_figlio_federica_torzullo_burocrazia_famiglie_legge-425821291/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/22enne-uccisa-a-coltellate-nel-pescarese-fermato-il-padre_c8669bb3-2a8b-4189-9d41-d052fa5d67e4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/23/duplice-omicidio-uccide-moglie-figlia-1149342" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/uccide-figlia-22enne-a-pescara-prima-ha-ammazzato-la-moglie-in-liguria_27f3a73f-63ab-4285-a8d2-05ba50287fa5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_pescara_ventenne_uccisa_strada_compagno-425820382/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/minaccia-la-moglie-con-un-coltello-figlio-12enne-lo-fa-arrestare_a60adab9-c1fe-43be-8d43-bdc497de3596.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_fatiha_el_haouzi_intervista_datore_lavoro-425821712/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4e38634bc8">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/7f16f543be9049052bd38521f048f6a050534449/skytg24/it/cronaca/video/2026/12/23/1149288_1798024554229_thumb_494.0000001_1798025621268.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Incendio in casa di accoglienza per anziani: tre morti e due feriti. Procuratore: escludiamo il dolo</h3>
+            <p class="teaser">Due delle vittime avevano 80 anni. Dalle 5 di questa mattina diverse squadre dei Vigili del Fuoco dei Comandi di Como e Monza e Brianza sono impegnate per domare le fiamme</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Tragedia nella notte a Cabiate, nel Comasco, dove un violento incendio ha devastato una casa di accoglienza provocando almeno tre vittime. La struttura ospitava anziani autosufficienti e soggetti in difficoltà. Altre due persone sono rimaste ferite e versano in gravi condizioni.…</p><p>Sky TG24: I vigili del fuoco sono intervenuti stamattina alle cinque con due autopompe, un&#39;autobotte, un&#39;autoscala e un carro soccorso per le operazioni di spegnimento delle fiamme e di soccorso alle persone coinvolte. I feriti sono stati portati in ospedale. Le cause dell&#39;incendio sono…</p><p>AGI: AGI - È di tre morti il bilancio di un tragico incendio scoppiato in una casa di accoglienza e per anziani autosufficienti in via Matteotti a Cabiate. A perdere la vita sono state due donne di 80 anni e una terza persona , deceduta successivamente dopo il ricovero all&#39; ospedale…</p><p>ANSA: La cause ancora in via di accertamento</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/video/2026/12/23/como-incendio-in-una-casa-di-accoglienza-morti-e-feriti-1149288" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/23/como-incendio-in-una-casa-di-accoglienza-morti-e-feriti-1149288" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/23/incendio-cabiate-casa-morti-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-23/incendio-casa-comasco-morti-feriti-40579866/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/incendio-in-casa-nel-comasco-due-morti-e-tre-feriti-8cc8e569-373a-4bd2-a972-f8aa491c6ed3.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/incendio-in-una-casa-di-accoglienza-per-anziani-nel-comasco-3-morti-16d0e696-380d-429f-9b76-905de6db3849.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-residenza-per-anziani-nel-comasco-salite-a-tre-le-vittime_4150d9d7-6d6b-492d-9510-f14f82675f8f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/incendio-una-casa-comasco-due-morti-e-tre-feriti-AJqAI2uC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="ca3e5d01a2">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Bebe Vio, laurea honoris causa dall&#39;Università di Pisa. Mattarella la chiama, &#39;visiterò la...</h3>
+            <p class="teaser">AGI - Il Presidente della Repubblica, Sergio Mattarella, ha chiamato Bebe Vio: una telefonata per gli auguri di Natale, ma anche - è sempre quanto si legge sull&#39;edizione online della Gazzetta dello Sport - con la promessa che presto farà visita alla sua Academy. Probabilmente - rileva ancora, tra l&#39;altro, l&#39;articolo della &#39;Gazzetta&#39; - non è un caso che questa telefonata sia arrivata il giorno dopo la polemica legata alla bocciatura della Laurea Honoris Causa alla stessa Bebe Vio da parte degli studenti dell&#39;Università del Salento, che hanno parlato di rischio di &#39;pornografia del dolore&#39;. Certo è che Mattarella apprezza, e lo ha detto più volte, l&#39;impegno e l&#39;esempio della campionessa per l&#39;inclusione. L&#39;iter di approvazione e il via libera del Ministero L&#39;Università di Pisa ha conferisce la laurea honoris causa a Bebe Vio. L&#39;ateneo darà alla campionessa paralimpica Beatrice Maria Adelaide Marzia Vio Grandis la laurea magistrale honoris causa in Scienze e tecniche delle attività motorie preventive e adattate . La proposta, avanzata l&#39; 8 aprile 2026 dal Consiglio del corso di laurea magistrale, è stata approvata l&#39; 8 settembre dal Consiglio del Dipartimento di Medicina Clinica e Sperimentale e il 16 ottobre dal Senato accademico , con il voto favorevole di tutte le componenti della comunità universitaria pisana. Il 20 novembre è arrivato il via libera del Ministero dell&#39;Università e della Ricerca . La data della cerimonia di conferimento è ancora in via di definizione. La motivazione: &#34;Esempio di eccellenza e inclusione&#34; Alla base del riconoscimento, come si legge nella delibera del Senato accademico, &#34;il rilevante valore educativo, sociale e sportivo della figura di Beatrice Vio, quale esempio di eccellenza nelle attività motorie adattate, promotrice di inclusione, autonomia e cittadinanza attiva, nonché simbolo del superamento delle barriere fisiche e culturali e del legame tra università, territorio e sport paralimpico di alto livello&#34; .</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il colloquio arriva il giorno dopo la polemica nata per la bocciatura della Laurea Honoris Causa all&#39;atleta da parte degli studenti dell&#39;Università del Salento</p><p>AGI: AGI - Il Presidente della Repubblica, Sergio Mattarella, ha chiamato Bebe Vio: una telefonata per gli auguri di Natale, ma anche - è sempre quanto si legge sull&#39;edizione online della Gazzetta dello Sport - con la promessa che presto farà visita alla sua Academy. Probabilmente -…</p><p>ANSA: Ieri la polemica legata alla bocciatura della Laurea Honoris Causa alla campionessa da parte degli studenti dell&#39;Università del Salento</p><p>ANSA: l Senato accademico dell&#39;Università di Lecce vota contro il conferimento del titolo</p>
+      
+      
+      
+      <a class="readmore" href="https://www.agi.it/cronaca/news/2026-12-23/bebe-vio-laurea-honoris-causa-universita-pisa-40590857/" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su AGI →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/23/mattarella-bebe-vio-telefonata" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-23/bebe-vio-laurea-honoris-causa-universita-pisa-40590857/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/23/mattarella-chiama-bebe-vio-gli-auguri-e-la-promessa-di-visitare-la-sua-academy_b00af4f8-71b8-4663-907e-0904e536bd68.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://firenze.repubblica.it/cronaca/2026/12/23/news/mattarella_bebe_vio_polemiche_laurea_pisa_salento-425821261/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/bebe-vio-dopo-il-no-del-salento-arriva-la-laurea-honoris-causa-sciene-motorie-a-pisa-mattarella-la-chiama-6d16f423-5d61-4e27-a3fc-5e451fea98d7.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://bari.repubblica.it/cronaca/2026/12/23/news/laurea_honoris_causa_bebe_vio_udu_lecce_no_retorica_eroina-425819569/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 233 · 870 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-23-sera.html">23/12 sera</a><a href="../edizioni/2026-12-23-mattino.html">23/12 mattino</a><a href="../edizioni/2026-12-22-sera.html">22/12 sera</a><a href="../edizioni/2026-12-22-mattino.html">22/12 mattino</a><a href="../edizioni/2026-12-21-sera.html">21/12 sera</a><a href="../edizioni/2026-12-21-mattino.html">21/12 mattino</a><a href="../edizioni/2026-12-20-sera.html">20/12 sera</a><a href="../edizioni/2026-12-20-mattino.html">20/12 mattino</a><a href="../edizioni/2026-12-19-sera.html">19/12 sera</a><a href="../edizioni/2026-12-19-mattino.html">19/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
