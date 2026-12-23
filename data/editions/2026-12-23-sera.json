@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-23",
  "generated_at": "2026-12-23T17:36:31.771496+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d91645ebbadd32657fca661f6ee31436bbace1e1/skytg24/it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo/collage_femminicidio_pescara_ansa.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Duplice femminicidio tra La Spezia e Pescara, dove un uomo ha ucciso rispettivamente prima la moglie e poi la figlia. A uscire per prima è stata la notizia della morte della ragazza, Fatiha El Haouzi, 22enne di origini nordafricane, morta nel centro storico di Città Sant'Angelo, nel Pescarese, dopo essere stata accoltellata in strada dal padre. L'uomo, 49 anni, si è consegnato ai carabinieri ed è…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/73fa57bf1ad9396390931afaa4d078254e1cd305/skytg24/it/cronaca/video/2026/12/23/1149332_1798034196876_thumb_494.0000001_1798034457940.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una ragazza di 22 anni è stata uccisa a coltellate nel centro storico di Città Sant’Angelo, in provincia di Pescara. Il padre, sospettato dell’omicidio, si è consegnato alle forze dell’ordine. Tra le possibili cause del delitto ci sarebbe un contenzioso legale in ambito familiare."
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -64,8 +62,7 @@
      ],
      "image": "https://images.agi.it/pictures/agi/agiselection/2026/09/04/091851835-b5623033-ebf6-45c1-8b08-c5ee3db555ad.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Limouden Fatima, 40 anni, e Fatiha El Houazi, 22 anni. Il corpo della donna è stato trovato in una scarpata, lungo una strada provinciale dello Spezzino.  La ragazza viveva da poco nel comune abruzzese e lavorava in un hotel-ristorante. Il suo delitto è avvenuto sul corso principale del paese, dove si stava svolgendo il mercato. Il sindaco di Città Sant'Angelo, Matteo Perazzetti, ha proclamato il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -272,12 +269,12 @@
    ],
    "section": "cronaca",
    "score": 7.0,
-   "headline": "Femminicidio nel Pescarese, 22enne uccisa dal padre: uomo prima aveva assassinato moglie",
-   "teaser": "L'uomo si è consegnato ai carabinieri. All'origine del delitto ci sarebbero questioni economiche. A La Spezia è stato trovato il corpo della moglie dell’assassino che agli inquirenti avrebbe confessato anche il secondo femminicidio: i due coniugi, di origine marocchina, vivevano nello Spezzino da dove lui è partito per uccidere la figlia, Fatiha El Haouzi. Come riferito dalla procuratrice della Spezia, Enrica Gabetta, nei confronti dell'uomo \"era stato aperto un fascicolo per maltrattamenti\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Uccide la moglie nello Spezzino, poi la figlia 22enne nel Pescarese",
+   "teaser": "Un uomo di 49 anni ha ucciso la moglie in Liguria e poi accoltellato in strada la figlia a Città Sant'Angelo. Si è consegnato ai carabinieri.",
+   "body": "Un duplice femminicidio tra Liguria e Abruzzo. Un uomo di 49 anni, di origine marocchina, ha ucciso la moglie nello Spezzino e poi ha raggiunto Città Sant'Angelo, in provincia di Pescara, dove ha accoltellato a morte in strada la figlia di 22 anni, Fatiha, nel centro storico, mentre si svolgeva il mercato. Il cognome della ragazza è riportato in grafie diverse dalle testate.\n\nLa prima notizia è stata quella della morte della giovane, che viveva da poco nel comune abruzzese e lavorava in un hotel-ristorante. L'uomo si è consegnato ai carabinieri e agli inquirenti ha confessato anche l'omicidio della moglie, Limouden Fatima, 40 anni, secondo AGI: il corpo è stato trovato in una scarpata lungo una strada provinciale, a Brugnato secondo RaiNews.\n\nSul movente le fonti parlano di questioni economiche o di un contenzioso legale in ambito familiare. La procuratrice della Spezia, Enrica Gabetta, ha riferito che nei confronti dell'uomo era già stato aperto un fascicolo per maltrattamenti. Il sindaco di Città Sant'Angelo, Matteo Perazzetti, ha raccontato che l'uomo ha atteso la figlia e ha annunciato le sue intenzioni; un testimone lo ha descritto come lucido. Il paese, riferiscono le cronache, è sotto shock.",
+   "why_it_matters": "Riapre il tema dell'efficacia delle misure di protezione quando esistono già segnalazioni per maltrattamenti in famiglia.",
+   "talking_point": "Quando una segnalazione è già aperta, cosa manca perché la protezione scatti davvero? Vale anche per i sistemi di allerta interni alle organizzazioni.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/d91645ebbadd32657fca661f6ee31436bbace1e1/skytg24/it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo/collage_femminicidio_pescara_ansa.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -304,8 +301,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7f16f543be9049052bd38521f048f6a050534449/skytg24/it/cronaca/video/2026/12/23/1149288_1798024554229_thumb_494.0000001_1798025621268.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tragedia nella notte a Cabiate, nel Comasco, dove un violento incendio ha devastato una casa di accoglienza provocando almeno tre vittime. La struttura ospitava anziani autosufficienti e soggetti in difficoltà. Altre due persone sono rimaste ferite e versano in gravi condizioni. Le cause dell'incendio sono in fase di accertamento: tra le ipotesi c’è quella di un cortocircuito generato dal…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -318,8 +314,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/34f6ab6d6caee7a9926ff12df708457e08a20608/skytg24/it/cronaca/2026/12/23/incendio-cabiate-casa-morti-news/incendio_como_calbiate.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Salito a tre il bilancio delle vittime dell'incendio scoppiato la scorsa notte in una residenza per anziani a Cabiate, nel Comasco. Non ce l'ha fatta una donna rimasta gravemente ferita nel rogo: si tratta di Antonietta Fratus, 80 anni, deceduta nelle prime ore del pomeriggio mentre era ricoverata in condizioni molto gravi all'ospedale Niguarda di Milano. Le fiamme hanno ucciso anche Pierina…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -335,8 +330,7 @@
      ],
      "image": "https://images.agi.it/pictures/agi/agi/2026/12/23/084742957-f94afb3c-4a12-4a28-a560-1b295ed1e835.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È di tre morti il bilancio di un tragico incendio scoppiato in una casa di accoglienza e per anziani autosufficienti in via Matteotti a Cabiate. A perdere la vita sono state due donne di 80 anni e una terza persona, deceduta successivamente dopo il ricovero all'ospedale San Gerardo di Monza.\nL'ipotesi sulle cause\npotrebbe esserci stato un corto circuito. Al momento in cui sono divampate le…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -419,12 +413,12 @@
    ],
    "section": "cronaca",
    "score": 5.85,
-   "headline": "Incendio in casa di accoglienza per anziani: tre morti e due feriti. Procuratore: escludiamo il dolo",
-   "teaser": "Due delle vittime avevano 80 anni. Dalle 5 di questa mattina diverse squadre dei Vigili del Fuoco dei Comandi di Como e Monza e Brianza sono impegnate per domare le fiamme",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Incendio in una casa di accoglienza per anziani a Cabiate: tre morti",
+   "teaser": "Nella notte un rogo ha devastato una struttura per anziani autosufficienti nel Comasco. Tre vittime e feriti gravi; il procuratore esclude il dolo, si ipotizza un cortocircuito.",
+   "body": "Tre persone sono morte nell'incendio scoppiato nella notte in una casa di accoglienza per anziani autosufficienti e persone in difficoltà in via Matteotti a Cabiate, nel Comasco. Due delle vittime erano donne di 80 anni; la terza è morta in ospedale dopo il ricovero.\n\nSul ricovero le fonti non coincidono: Sky TG24 indica l'ospedale Niguarda di Milano, AGI il San Gerardo di Monza. Anche il numero dei feriti varia tra uno e due, in gravi condizioni.\n\nI vigili del fuoco dei comandi di Como e Monza e Brianza sono intervenuti dalle cinque del mattino con autopompe, autobotte, autoscala e carro soccorso, per spegnere le fiamme e soccorrere gli ospiti. Le cause sono in corso di accertamento: l'ipotesi principale è un cortocircuito, forse legato al malfunzionamento di un macchinario. Il procuratore ha dichiarato: \"Escludiamo il dolo\". Sono in corso sopralluoghi e rilievi.",
+   "why_it_matters": "Riporta l'attenzione sulla sicurezza antincendio e sui controlli nelle strutture che ospitano anziani e persone fragili.",
+   "talking_point": "Quanto spesso vengono verificati impianti e macchinari nelle strutture che gestiamo o finanziamo? La prevenzione è un costo o un investimento?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/7f16f543be9049052bd38521f048f6a050534449/skytg24/it/cronaca/video/2026/12/23/1149288_1798024554229_thumb_494.0000001_1798025621268.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -450,8 +444,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Questa mattina il Presidente della Repubblica Sergio Mattarella ha chiamato Bebe Vio. Oltre a farle gli auguri di buon Natale, riferisce La Gazzetta dello Sport, le ha promesso che presto farà visita alla sua Academy.\nIl caso\nLa telefonata arriva il giorno dopo la polemica nata per la bocciatura della Laurea Honoris Causa a Bebe Vio da parte degli studenti dell'Università del Salento. Il Senato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -467,8 +460,7 @@
      ],
      "image": "https://images.agi.it/pictures/agi/agi/2026/12/23/143559650-f5d04b0c-cf33-4783-95c7-75127169638c.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "bocciatura della Laurea Honoris Causa alla stessa Bebe Vio da parte degli studenti dell'Università del Salento, che hanno parlato di rischio di 'pornografia del dolore'.\nL'iter di approvazione e il via libera del Ministero\nL'Università di Pisa ha conferisce la laurea honoris causa a Bebe Vio. L'ateneo darà alla campionessa paralimpica Beatrice Maria Adelaide Marzia Vio Grandis la laurea…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -481,8 +473,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/6/2/e8d27355ec1a45892c66db7b3f2b7a24.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Questa mattina il Presidente della Repubblica Sergio Mattarella ha chiamato Bebe Vio. Oltre a farle gli auguri di buon Natale, riferisce la Gazzetta dello Sport, le ha promesso che presto farà visita alla sua Academy. Questa telefonata, ricorda sempre la Gazzetta, arriva il giorno dopo la polemica legata alla bocciatura della Laurea Honoris Causa a Bebe Vio da parte degli studenti dell'Università…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -549,12 +540,12 @@
    ],
    "section": "cronaca",
    "score": 5.7211,
-   "headline": "Bebe Vio, laurea honoris causa dall'Università di Pisa. Mattarella la chiama, 'visiterò la...",
-   "teaser": "AGI - Il Presidente della Repubblica, Sergio Mattarella, ha chiamato Bebe Vio: una telefonata per gli auguri di Natale, ma anche - è sempre quanto si legge sull'edizione online della Gazzetta dello Sport - con la promessa che presto farà visita alla sua Academy. Probabilmente - rileva ancora, tra l'altro, l'articolo della 'Gazzetta' - non è un caso che questa telefonata sia arrivata il giorno dopo la polemica legata alla bocciatura della Laurea Honoris Causa alla stessa Bebe Vio da parte degli studenti dell'Università del Salento, che hanno parlato di rischio di 'pornografia del dolore'. Certo è che Mattarella apprezza, e lo ha detto più volte, l'impegno e l'esempio della campionessa per l'inclusione. L'iter di approvazione e il via libera del Ministero L'Università di Pisa ha conferisce la laurea honoris causa a Bebe Vio. L'ateneo darà alla campionessa paralimpica Beatrice Maria Adelaide Marzia Vio Grandis la laurea magistrale honoris causa in Scienze e tecniche delle attività motorie preventive e adattate . La proposta, avanzata l' 8 aprile 2026 dal Consiglio del corso di laurea magistrale, è stata approvata l' 8 settembre dal Consiglio del Dipartimento di Medicina Clinica e Sperimentale e il 16 ottobre dal Senato accademico , con il voto favorevole di tutte le componenti della comunità universitaria pisana. Il 20 novembre è arrivato il via libera del Ministero dell'Università e della Ricerca . La data della cerimonia di conferimento è ancora in via di definizione. La motivazione: \"Esempio di eccellenza e inclusione\" Alla base del riconoscimento, come si legge nella delibera del Senato accademico, \"il rilevante valore educativo, sociale e sportivo della figura di Beatrice Vio, quale esempio di eccellenza nelle attività motorie adattate, promotrice di inclusione, autonomia e cittadinanza attiva, nonché simbolo del superamento delle barriere fisiche e culturali e del legame tra università, territorio e sport paralimpico di alto livello\" .",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bebe Vio, laurea honoris causa a Pisa dopo il no del Salento",
+   "teaser": "L'Università di Pisa conferisce all'unanimità la laurea in Scienze motorie a Bebe Vio, respinta a Lecce. Mattarella la chiama e promette di visitare la sua Academy.",
+   "body": "Il presidente della Repubblica Sergio Mattarella ha telefonato a Bebe Vio per gli auguri di Natale e le ha promesso una prossima visita alla sua Academy, secondo quanto riportato dalla Gazzetta dello Sport e ripreso dalle agenzie.\n\nLa chiamata arriva il giorno dopo la polemica sull'Università del Salento: il Senato accademico dell'ateneo di Lecce ha votato contro il conferimento della laurea honoris causa alla campionessa paralimpica, dopo che i rappresentanti degli studenti avevano parlato di rischio di \"pornografia del dolore\".\n\nNelle stesse ore l'Università di Pisa ha deciso all'unanimità di conferirle la laurea honoris causa in Scienze motorie, dopo l'iter di approvazione e il via libera del ministero.",
+   "why_it_matters": "Mostra come le decisioni degli atenei sui riconoscimenti pubblici diventino casi nazionali, con effetti sulla reputazione delle istituzioni.",
+   "talking_point": "Come gestire un riconoscimento pubblico che divide la propria comunità interna? Il caso Lecce-Pisa è un esempio di rischio reputazionale.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/cbf2f41ec42ffa103829ed77967bb5561035e0a1/skytg24/it/sport/2026/03/16/bebe-vio-scherma-atletica/bebe_vio_ansa.jfif",
    "image_credit": "Sky TG24",
    "reader_outlet": "AGI",
@@ -580,8 +571,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6f03c79dd706ba85598c9e7080b3bfa5fcd03f8f/skytg24/it/politica/2026/05/10/alessandro-giuli-licenzia-staff-ministero-cultura/alessandro-giuli-ansa2.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il ministro della Cultura Alessandro Giuli ha nominato il nuovo Capo di Gabinetto nella persona del magistrato Donato Luciano. Consigliere della Corte dei conti con funzioni di vice procuratore generale, Luciano ricopriva già il ruolo di Capo dell'Ufficio legislativo al ministero della Cultura. Nato a Potenza nel 1972, laureato in Giurisprudenza a La Sapienza di Roma e abilitato all'esercizio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -594,8 +584,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/6a2e4e2875f08bbd769e35ffccb7dd60.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il ministro della Cultura, Alessandro Giuli, ha nominato il nuovo Capo di Gabinetto nella persona del magistrato Donato Luciano. Consigliere della Corte dei conti con funzioni di vice procuratore generale, Luciano ricopriva già il ruolo di Capo dell'Ufficio legislativo al ministero della Cultura e, in precedenza, ha ricoperto l'incarico di vice Capo di Gabinetto vicario. Nato a Potenza nel 1972,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -610,8 +599,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-225e26f2cb0e-c56491bc3c4c-1000/format/medium/donato.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La nomina arriva a due giorni dalla rimozione del precedente capo di gabinetto, Valentina Gemignani. Consigliere della Corte dei conti con funzioni di vice procuratore generale, ricopriva già il ruolo di capo dell'Ufficio legislativo al Mic\nIl ministro della Cultura, Alessandro Giuli, ha nominato il nuovo capo di Gabinetto nella persona del magistrato Donato Luciano. Lo annuncia il Mic in una…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -644,12 +632,12 @@
    ],
    "section": "politica",
    "score": 4.4483,
-   "headline": "Ministero della Cultura, Donato Luciano nominato nuovo Capo di Gabinetto dopo Gemignani",
-   "teaser": "Consigliere della Corte dei conti con funzioni di vice procuratore generale, Luciano ricopriva già il ruolo di Capo dell'Ufficio legislativo al ministero della Cultura",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ministero della Cultura, Donato Luciano nuovo capo di Gabinetto",
+   "teaser": "Il ministro Giuli nomina il magistrato della Corte dei conti, già capo dell'Ufficio legislativo, al posto di Valentina Gemignani, rimossa due giorni fa.",
+   "body": "Il ministro della Cultura Alessandro Giuli ha nominato nuovo capo di Gabinetto il magistrato Donato Luciano, consigliere della Corte dei conti con funzioni di vice procuratore generale. Lo ha annunciato il ministero.\n\nLuciano guidava già l'Ufficio legislativo del ministero e in passato era stato vice capo di Gabinetto vicario. È nato a Potenza nel 1972 e si è laureato in Giurisprudenza alla Sapienza di Roma.\n\nLa nomina arriva due giorni dopo la rimozione della precedente capo di Gabinetto, Valentina Gemignani. Secondo la Repubblica, la rimozione è legata al caso dell'auto di servizio; lo stesso giornale ricorda che Luciano è stato al centro dello scontro sulla sanatoria di Ischia, su una linea che non piaceva a Fratelli d'Italia.",
+   "why_it_matters": "Il capo di Gabinetto coordina la macchina del ministero: il cambio chiude rapidamente una fase di turbolenza ai vertici della Cultura.",
+   "talking_point": "Sostituire in due giorni un ruolo chiave con una figura interna: continuità o segnale politico? Un caso utile sulla gestione delle successioni.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/6f03c79dd706ba85598c9e7080b3bfa5fcd03f8f/skytg24/it/politica/2026/05/10/alessandro-giuli-licenzia-staff-ministero-cultura/alessandro-giuli-ansa2.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -674,8 +662,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/708b8dbd283e48f3af65c5127e97b38134369b9a/skytg24/it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita/love-me-love-me-2-wp.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Prime Video (visibile anche su Sky Glass, Sky Q e tramite app su NOW Smart Stick) ha svelato il poster ufficiale del film Love Me Love Me 2, che uscirà nell’aprile 2027 in esclusiva sulla piattaforma di streaming. Tratto dall’omonimo bestseller di una serie di quattro libri della scrittrice italiana Stefania S., che ha totalizzato oltre 27 milioni di letture su Wattpad, e girato in inglese,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -688,8 +675,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/763cee5aade5ae3922b65356f16643fc59803c41/skytg24/it/spettacolo/cinema/video/2026/12/23/1149395_1798042888035_thumb_494.0000001_1798042924302.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Love Me Love Me 2, il poster e la data di uscita del film\nCinema"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -717,18 +703,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/5cc38729958f581824253b637610ac41.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Quasi 500 mila oggetti recuperati,\nper un totale di 326 tonnellate di beni sottratti allo spreco\ndal 2019 a oggi\".  Poste Italiane traccia così un bilancio\ndell'iniziativa 'Valori Ritrovati', \"una storia di solidarietà,\neconomia circolare e volontariato\" dando \"una seconda vita ai\ncosiddetti 'colli anonimi e abbandonati' che rischierebbero di\nfinire al macero\ne vengono donati a enti del terzo…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 3.6,
-   "headline": "Love Me Love Me 2, poster e data di uscita del film tratto dai romanzi di Stefania S.",
-   "teaser": "La pellicola romantica young adult uscirà nell'aprile 2027 su Prime Video. Tratta dall'omonimo bestseller della scrittrice italiana, racconta il triangolo amoroso tra June, James e Will",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Poste Italiane: dal 2019 recuperati quasi 500mila pacchi abbandonati",
+   "teaser": "Con il progetto \"Valori ritrovati\" i colli anonimi destinati al macero vengono donati al terzo settore: 326 tonnellate di beni sottratti allo spreco.",
+   "body": "Poste Italiane ha fatto il bilancio di \"Valori ritrovati\", l'iniziativa che dà una seconda vita ai pacchi anonimi e abbandonati che altrimenti finirebbero al macero.\n\nDal 2019 a oggi sono stati recuperati quasi 500mila oggetti, per un totale di 326 tonnellate di beni sottratti allo spreco. I beni vengono donati a enti del terzo settore per iniziative di solidarietà.\n\nL'azienda presenta il progetto come un esempio di solidarietà, economia circolare e volontariato.",
+   "why_it_matters": "Trasforma un costo logistico, i pacchi non recapitabili, in un risultato di sostenibilità misurabile per una grande azienda partecipata.",
+   "talking_point": "Quali scarti dei nostri processi potrebbero diventare valore per il terzo settore? Poste ha trasformato i pacchi abbandonati in un indicatore ESG.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/708b8dbd283e48f3af65c5127e97b38134369b9a/skytg24/it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita/love-me-love-me-2-wp.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -807,5 +792,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)"
- }
+ },
+ "written_at": "2026-12-23T17:37:27.243095+00:00"
 }
