@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Giovedì 24 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Giovedì 24 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Euro/dollaro · 15:33</b>L&#39;euro in forte calo sul dollaro, è il peggiore anno dal 2015</div><div class="tick"><b>Borse europee · 14:30</b>Borsa: l&#39;Europa conclude in lieve crescita, Francoforte +0,4%</div><div class="tick"><b>Borsa Milano · 13:46</b>Borsa: Londra chiude in leggero aumento, Ftse 100 +0,3%</div><div class="tick"><b>Gas · 10:54</b>Il gas inverte la rotta e scende (-2,4%) sotto i 65 euro al Megawattora</div>
+  </nav>
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="ac76b03463">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/708b8dbd283e48f3af65c5127e97b38134369b9a/skytg24/it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita/love-me-love-me-2-wp.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Poste Italiane, quasi 500mila pacchi abbandonati recuperati per la solidarietà</h3>
+            <p class="teaser">Con il progetto &#34;Valori ritrovati&#34; Poste Italiane ha sottratto al macero dal 2019 circa 326 tonnellate di beni, donati a enti del terzo settore.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Poste Italiane ha diffuso un bilancio del progetto &#34;Valori ritrovati&#34;, nato per dare una seconda vita ai cosiddetti colli anonimi e abbandonati: pacchi che altrimenti rischierebbero di finire al macero.</p><p>I numeri indicati dal gruppo parlano di quasi 500mila oggetti recuperati dal 2019 a oggi, per un peso complessivo di 326 tonnellate di beni sottratti allo spreco. Il materiale recuperato viene donato a enti del terzo settore, che lo destinano alle proprie attività di assistenza.</p><p>L&#39;azienda presenta l&#39;iniziativa come un esempio che tiene insieme solidarietà, economia circolare e volontariato. La notizia è stata ripresa anche dal Sole 24 Ore, che conferma le cifre del bilancio.</p><p>Le fonti non indicano costi dell&#39;operazione né obiettivi per i prossimi anni: il progetto viene raccontato come un&#39;attività ormai consolidata all&#39;interno della logistica del gruppo.</p>
+      
+      <div class="box why"><b>Perché conta</b>Mostra come un grande operatore logistico possa trasformare un costo di smaltimento in un&#39;iniziativa di sostenibilità e reputazione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Nella nostra filiera ci sono resi o merci invendute che finiscono al macero? Una partnership con il terzo settore potrebbe ridurre costi e sprechi?</div>
+      <a class="readmore" href="https://tg24.sky.it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/spettacolo/cinema/video/2026/12/23/love-me-love-me-2-poster-data-uscita-1149395" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ilsole24ore.com/art/poste-italiane-il-progetto-valori-ritrovati-pacchi-abbandonati-riprendono-vita-AJsgYNvC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/23/poste-dal-2019-500mila-pacchi-abbandonati-recuperati-per-iniziative-di-solidarieta_6c1c577b-88e3-4350-b39c-2c8aacba15b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="7e54d32491">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5bc6baa067f20db6c0cca4a116ee250f23eb85da/skytg24/it/economia/video/2026/12/23/1149398_1798044231793_thumb_494.0000001_1798052944373.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra 2027: Irpef, flat tax, congedi e oltre 10 miliardi alle imprese</h3>
+            <p class="teaser">La legge di bilancio punta su taglio dell&#39;Irpef per il ceto medio, sostegni alle famiglie e misure per le imprese; i medici specialisti ambulatoriali protestano.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La manovra 2027 è orientata, secondo la ricostruzione di RaiNews, ad alleggerire il carico fiscale sul ceto medio e a sostenere le famiglie. Alcune misure sono permanenti, altre valgono soltanto per il prossimo anno.</p><p>Tra le novità principali: un intervento sull&#39;Irpef, la flat tax per le partite Iva estesa fino a 100mila euro, cinque mesi di congedo parentale pagati all&#39;80% e un fondo dedicato ai nuovi nati. Il pacchetto comprende anche agevolazioni per gli automobilisti, con interventi sul bollo auto, e nuove possibilità di pensionamento anticipato. Per il solo 2027 una soglia di reddito sale da 50mila a 55mila euro. Sul fronte delle imprese, Sky TG24 indica risorse per oltre 10 miliardi distribuite in tre anni.</p><p>Non mancano le critiche. Il sindacato degli specialisti ambulatoriali Sumai Assoprof, con Magi, denuncia &#34;zero risorse&#34; per la categoria e conferma lo stato di agitazione: senza risposte, la mobilitazione proseguirà insieme agli altri medici convenzionati e non è escluso lo sciopero. Secondo il sindacato, le Case della Comunità rischiano di restare senza professionisti che vi lavorino.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le misure su Irpef, partite Iva e congedi incidono direttamente su buste paga, costo del lavoro e scelte delle famiglie nel 2027.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Come cambieranno nel 2027 il costo del lavoro e il welfare aziendale con il nuovo congedo parentale all&#39;80% e le misure per le imprese?</div>
+      <a class="readmore" href="https://www.adnkronos.com/cronaca/manovra-magi-sumai-assoprof-zero-risorse-per-specialisti-ambulatoriali-confermato-stato-di-agitazione_117v4yrKJpGKMD3b0hNUSW" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/video/2026/12/23/manovra-2027-per-le-imprese-oltre-10-miliardi-in-3-anni-1149398" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/manovra-2027-irpef-bollo-auto-pensioni-e-bonus-figli-tutte-le-novita-109e338c-81c9-46e1-ae62-a060b7472070.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/manovra-magi-sumai-assoprof-zero-risorse-per-specialisti-ambulatoriali-confermato-stato-di-agitazione_117v4yrKJpGKMD3b0hNUSW" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="64512cd501">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/5/21/403cbdd7a3df31247c22a7ecd7b5efe5.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">22:58 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Mentana lascia il TgLa7 dopo sedici anni, Floris prende il testimone</h3>
+            <p class="teaser">Enrico Mentana ha condotto l&#39;ultima edizione delle 20 del TgLa7 rivendicando l&#39;autonomia della redazione; ora guiderà il telegiornale di Tv8.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Enrico Mentana ha salutato il pubblico del TgLa7 nell&#39;ultima edizione delle 20 da lui condotta, dopo oltre sedici anni alla guida del telegiornale. Il giornalista lascia la rete di Urbano Cairo per una nuova avventura: dirigerà il tg di Tv8.</p><p>Nel congedo Mentana ha fatto un bilancio del percorso e ha rivendicato l&#39;indipendenza della redazione, sostenendo che il tg non ha mai avuto servizi commissionati e che per sedici anni è stato libero di raccontare i fatti. Tra le frasi più riprese, quella secondo cui &#34;il partito più pericoloso è il partito preso&#34;. Ha detto di andarsene &#34;in punta di piedi&#34; e ha ringraziato sia chi si è fatto sentire nei giorni scorsi sia chi non lo ha fatto.</p><p>Il testimone passa a Giovanni Floris, a cui Mentana ha rivolto un saluto in diretta. Repubblica riporta anche la frase con cui ha aperto la serata, &#34;stasera per me non è un tg normale&#34;.</p><p>Il passaggio segna un cambio importante negli equilibri dell&#39;informazione televisiva italiana.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il trasferimento di un direttore così noto può spostare ascolti e investimenti pubblicitari tra le reti televisive.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto conta il volto di un singolo professionista per il valore di un marchio editoriale? Vale anche per le nostre figure chiave?</div>
+      <a class="readmore" href="https://www.adnkronos.com/politica/mentana-tg-la7-messaggio-addio_5l296qvixunvzdHKRYQEN7" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/politica/mentana-tg-la7-messaggio-addio_5l296qvixunvzdHKRYQEN7" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/politica/2026/12/23/news/enrico_mentana_addio_tgla7_ultima_edizione_giovanni_floris-425822713/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="676a338f69">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cd95a5527180f147a58d9ad8f7fcafbff427126f/skytg24/it/mondo/video/2026/12/23/1149402_1798044441509_thumb_494.0000001_1798052944401.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Russia e Ucraina, scatta la tregua di Natale dopo raid su Kiev</h3>
+            <p class="teaser">È in vigore un cessate il fuoco di 48 ore fino alla sera del 25 dicembre, preceduto da attacchi missilistici russi con vittime e blackout a Kiev.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È entrata in vigore la tregua natalizia di 48 ore tra Russia e Ucraina, che terminerà alle 22:01 ora italiana del 25 dicembre. Secondo quanto riportato, ne seguiranno altre due della stessa durata: a Capodanno, tra il 31 dicembre e il 1° gennaio, e tra il 6 e il 7 gennaio per il Natale ortodosso. Kiev ha confermato l&#39;avvio della prima fase e l&#39;impegno a rispettarla.</p><p>Le ore precedenti sono state segnate da pesanti attacchi russi. A Kiev i raid hanno causato almeno dieci morti e lasciato oltre 330mila persone senza elettricità; il bilancio complessivo indicato da Sky TG24 sale ad almeno 15 vittime. Colpita anche la sede della Croce Rossa nella capitale. Zelensky ha parlato di &#34;pura malvagità&#34; e ha chiesto agli Stati Uniti di sostenere uno stop fino al Natale ortodosso. Trump ha dichiarato di aver chiesto ai russi di non attaccare. Mosca sostiene di aver abbattuto 852 droni ucraini.</p><p>Il portavoce del Cremlino Peskov ha avvertito che le forze russe risponderanno &#34;immediatamente e in modo massiccio&#34; a eventuali violazioni. Intanto la Finlandia ha abbattuto un velivolo sospetto entrato nel suo spazio aereo, che secondo l&#39;aeronautica di Helsinki proveniva dalla Russia.</p>
+      
+      <div class="box why"><b>Perché conta</b>Una tregua che regge potrebbe aprire spiragli negoziali, con riflessi su energia, mercati e sicurezza europea.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se la catena di tregue reggesse fino a gennaio, quali scenari si aprirebbero per energia e ricostruzione in Ucraina?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/23/ucraina-raid-su-kiev-e-zaporizhzhia-prima-di-tregua-1149402" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/23/ucraina-raid-su-kiev-e-zaporizhzhia-prima-di-tregua-1149402" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/23/ucraina-missili-su-kiev-alla-vigilia-della-tregua-1149433" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale_8ZmIx8TTQVYxERvvaW3fD" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_0a46cebc-a26c-40c4-b2e8-1e1970996938.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/zaporizhzhia-sotto-attacco-unora-prima-del-cessate-il-fuoco-natalizio-con-la-russia-video-d274e8b5-ac36-48fe-aabd-92cc5dfcbd1a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="af1873775e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/03d39e29d4d812b8afef59ebed1bf9e1567d8da8/skytg24/it/politica/video/2026/12/23/1149415_1798050292159_thumb_494.0000001_1798052947622.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Onu, Catherine Pollard prima donna segretaria generale ad interim</h3>
+            <p class="teaser">L&#39;Assemblea generale ha nominato la diplomatica guyanese alla guida delle Nazioni Unite dal 1° gennaio al 28 febbraio 2027, in attesa di un successore di Guterres.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>L&#39;Assemblea generale delle Nazioni Unite ha nominato formalmente, per acclamazione, la diplomatica guyanese Catherine Pollard segretaria generale ad interim. Sarà la prima donna al vertice dell&#39;organizzazione: resterà in carica dal 1° gennaio al 28 febbraio 2027, dopo la fine del mandato di António Guterres.</p><p>L&#39;Assemblea ha accolto la raccomandazione del Consiglio di Sicurezza, che finora non è riuscito a individuare un nuovo segretario generale per un mandato pieno. La soluzione temporanea serve quindi a evitare un vuoto al vertice mentre prosegue lo stallo sulla successione.</p><p>La nomina è coincisa con una presa di posizione dei Paesi dell&#39;America Latina e dei Caraibi: la Celac, in una nota letta per la presidenza di turno dall&#39;uruguaiana Laura Dupuy Lasserre, ha chiesto che il prossimo segretario generale provenga dalla regione. Per questi Paesi, l&#39;interim affidato a Pollard non è sufficiente.</p><p>Resta da vedere se il Consiglio di Sicurezza riuscirà a trovare un accordo su un nome entro la fine di febbraio.</p>
+      
+      <div class="box why"><b>Perché conta</b>Lo stallo sulla guida dell&#39;Onu riflette le tensioni tra le grandi potenze e può indebolire la capacità di mediazione internazionale.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Che segnale dà un&#39;Onu senza un leader stabile, in una fase di crisi internazionali aperte?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-america-latina-e-caraibi-rivendicano-il-prossimo-segretario-generale_efa4b782-3dc9-4640-9115-a034778fe866.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/23/onu-catherine-pollard-segretaria-generale-ad-interim" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-america-latina-e-caraibi-rivendicano-il-prossimo-segretario-generale_efa4b782-3dc9-4640-9115-a034778fe866.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-a-haiti-340mila-persone-hanno-bisogno-di-aiuti-urgenti_2ce167c5-c8f2-4b55-9a82-431c9da81473.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/onu-segretaria-generale-pollard_mx83tZCzN0vhZD2eqOsOF" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/per-la-prima-volta-una-donna-alla-guida-dellonu-catherine-pollard-segretaria-generale-ad-interim-870fd347-e0b1-4052-b88e-983e6f1e3047.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_ea166e46-ec47-4968-be1d-c405758b747d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/video/2026/12/23/la-guida-lanno-che-verra-1149415" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="fd7ac0ac28">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/60aa867d1b95f1b1ff9598908e9eaca13a006b3d/skytg24/it/mondo/2026/12/23/attacco-terroristico-mozambico-morti/mozambico.jfif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Mozambico, attacco jihadista nel Niassa: tre cristiani uccisi, 50 rapiti</h3>
+            <p class="teaser">La fondazione Aiuto alla Chiesa che Soffre denuncia un assalto del 20 dicembre nella diocesi di Lichinga; della sorte dei sequestrati non si sa nulla.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Almeno tre cristiani sono stati uccisi e circa cinquanta fedeli sarebbero stati rapiti in un attacco attribuito a miliziani jihadisti nel nord del Mozambico. L&#39;assalto è avvenuto il 20 dicembre nel villaggio di Manlias, nella diocesi di Lichinga, provincia del Niassa, area che con Cabo Delgado forma l&#39;estremo nord del Paese.</p><p>A denunciare l&#39;accaduto è la fondazione pontificia Aiuto alla Chiesa che Soffre (Acs), che ha raccolto la testimonianza di padre Alverino Afonso, sacerdote della parrocchia locale. Il religioso riferisce anche dell&#39;incendio di una cappella e afferma che non ci sono notizie delle persone sequestrate: &#34;Non sappiamo se siano vivi o morti&#34;. Il bilancio, avvertono le fonti, è provvisorio e potrebbe aggravarsi.</p><p>Secondo Acs si tratta del terzo attacco in un mese contro altrettante comunità locali, con un clima di distruzione, insicurezza e paura tra la popolazione.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;instabilità nel nord del Mozambico pesa sulla sicurezza regionale e sui grandi progetti energetici presenti nell&#39;area.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto pesa il rischio sicurezza nelle scelte di investimento in Africa australe, dove operano anche gruppi energetici europei?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/23/attacco-terroristico-mozambico-morti" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/23/attacco-terroristico-mozambico-morti" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/mozambico-attacco-jihadista-tre-cristiani-uccisi-e-50-rapiti-13fa7fcc-e7d4-4e44-a308-4e15ce510886.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-23/cristiani-mozambico-uccisi-rapiti-jihadisti-40586302/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/23/acs-tre-cristiani-uccisi-e-50-fedeli-rapiti-in-mozambico_ed199c5a-cf1a-4b4f-97ce-e9e1c6bc0a59.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="975ce5e0f4">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/73fa57bf1ad9396390931afaa4d078254e1cd305/skytg24/it/cronaca/video/2026/12/23/1149332_1798034196876_thumb_494.0000001_1798034457940.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Duplice femminicidio tra La Spezia e Pescara: uccise moglie e figlia</h3>
+            <p class="teaser">Un uomo di 49 anni ha ucciso la moglie nello Spezzino e poi la figlia di 22 anni a Città Sant&#39;Angelo; si è consegnato ai carabinieri.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Un duplice femminicidio ha colpito Liguria e Abruzzo. Fatiha El Haouzi, 22 anni, è stata uccisa a coltellate in strada nel centro storico di Città Sant&#39;Angelo, in provincia di Pescara. Il padre, Mohamed El Haouzi, 49 anni, di origine marocchina, si è poi consegnato ai carabinieri.</p><p>Poco dopo è emerso che l&#39;uomo aveva già ucciso la moglie, Limouden Fatima, 40 anni, nel pomeriggio del giorno precedente in Liguria. Il corpo è stato trovato in una scarpata lungo una strada provinciale a Brugnato, nello Spezzino, dove la coppia viveva. Agli inquirenti l&#39;uomo avrebbe confessato anche questo omicidio.</p><p>Il sindaco di Città Sant&#39;Angelo, Matteo Perazzetti, ha riferito che l&#39;uomo è arrivato da fuori, ha atteso con freddezza il passaggio della figlia e ha annunciato le proprie intenzioni. Un testimone lo ha descritto come lucido.</p><p>Sul movente le fonti indicano un contenzioso legale in ambito familiare o questioni economiche. La procuratrice della Spezia, Enrica Gabetta, ha spiegato che nei confronti dell&#39;uomo era già stato aperto un fascicolo per maltrattamenti.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso riapre il tema dell&#39;efficacia delle misure di protezione quando esistono già segnalazioni per maltrattamenti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Le nostre politiche aziendali di supporto alle dipendenti vittime di violenza domestica sono conosciute e realmente accessibili?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/video/2026/12/23/omicidio-pescara-donna-uccisa-padre-1149332" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/23/omicidio-pescara-donna-uccisa-padre-1149332" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-23/pescara-ragazza-uccisa-strada-40583337/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/22enne-uccisa-nel-pescarese-un-testimone-lha-colpita-con-violenza-lui_3b44c111-92ef-4ba7-b930-4c33ee8691d8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/la-spezia-trovato-cadavere-moglie-dell-uomo-che-ha-ucciso-figlia-pescara-AJBS9JvC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/22enne-uccisa-a-coltellate-nel-pescarese-fermato-il-padre_c8669bb3-2a8b-4189-9d41-d052fa5d67e4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/23/duplice-omicidio-uccide-moglie-figlia-1149342" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/23/duplice-femminicidio-uccide-la-figlia-e-la-moglie-1149404" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/23/duplice-femminicidio-uomo-uccide-la-moglie-e-la-figlia-1149430" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_uomo_confessa_mi_sono_vendicato_perche_mi_hanno_rovinato_la_vita-425822615/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://genova.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_incubo_di_fatima_lmouden_tornata_dal_marocco_era_reclusa_in_casa-425823122/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/uccide-la-moglie-poi-la-figlia-fatiha-il-corpo-della-donna-nascosto-in-una-botola-vicino-al-fiume-2fe384f9-829d-4ba3-b13e-ba512e700248.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/uccide-figlia-22enne-a-pescara-prima-ha-ammazzato-la-moglie-in-liguria_27f3a73f-63ab-4285-a8d2-05ba50287fa5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/minaccia-la-moglie-con-un-coltello-figlio-12enne-lo-fa-arrestare_a60adab9-c1fe-43be-8d43-bdc497de3596.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_fatiha_el_haouzi_intervista_datore_lavoro-425821712/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="45ca983f80">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/d838a63c11d451b7c2b5b7fdcc55695c65194634/skytg24/it/cronaca/2026/12/23/pino-piromalli-morto-ndrangheta/piromalli_morte_ANSA.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Morto in detenzione a Milano il boss della &#39;ndrangheta Pino Piromalli</h3>
+            <p class="teaser">Il capo dell&#39;omonima cosca di Gioia Tauro aveva 81 anni ed era malato da tempo; era stato riarrestato nel 2025 nell&#39;inchiesta &#34;Res Tauro&#34;.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 24/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È morto a Milano, dove era detenuto, Giuseppe &#34;Pino&#34; Piromalli, detto &#34;Facciazza&#34;, considerato il vertice dell&#39;omonima cosca della &#39;ndrangheta di Gioia Tauro. Aveva 81 anni ed era malato da tempo.</p><p>Proprio per le sue condizioni di salute, nell&#39;ultimo periodo si trovava in una struttura sanitaria: la maggior parte delle fonti indica quella del carcere di Opera, mentre l&#39;AGI parla del reparto penitenziario dell&#39;ospedale San Paolo di Milano.</p><p>Piromalli aveva trascorso 22 anni al regime di carcere duro del 41 bis. Scarcerato nel maggio 2021, era tornato a Gioia Tauro, in provincia di Reggio Calabria. Nel settembre 2025 era stato arrestato di nuovo perché coinvolto nell&#39;inchiesta &#34;Res Tauro&#34;.</p>
+      
+      <div class="box why"><b>Perché conta</b>La scomparsa di un capo storico può aprire fasi di riassetto negli equilibri criminali attorno a un porto strategico.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto contano i controlli antimafia nella scelta di fornitori e partner logistici legati ai grandi porti italiani?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/morto-in-carcere-a-milano-il-boss-della-ndrangheta-pino-piromalli-ee581761-c4a1-4873-acf0-4d2cc5579d9d.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/23/pino-piromalli-morto-ndrangheta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-23/morto-giuseppe-piromalli-boss-ndrangheta--40601466/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/morto-carcere-boss-ndrangheta-pino-piromalli-AJFc0vvC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/morto-in-carcere-a-milano-il-boss-della-ndrangheta-pino-piromalli-ee581761-c4a1-4873-acf0-4d2cc5579d9d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/23/morto-in-carcere-il-boss-della-ndrangheta-pino-piromalli_1fa45583-e726-4b6e-a82d-d5b6638a7df9.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="8ca123667e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/494257d8d5a5f6e03a20fcde4101c8d455a2609e/skytg24/it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano/MY1PTOBCDJE3KBDUTLK.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Meloni visita militari italiani in Bosnia per Natale: &#34;La pace si difende anche con la forza&#34;</h3>
+            <p class="teaser">La presidente del Consiglio si è collegata in videoconferenza con tutti i Contingenti italiani impegnati all&#39;estero per rivolgere loro e alle rispettive famiglie gli auguri e per esprimere la riconoscenza del Governo</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La presidente del Consiglio è giunta a Sarajevo per salutare i militari impegnati nella missione europea EUFOR ALTHEA e il NATO Headquarters Sarajevo. &#34;Dietro le vostre spalle c&#39;è l&#39;Italia tutta in piedi. Buon Natale a tutti, buon Natale alle vostre famiglie, e che Dio vi…</p><p>Sky TG24: La presidente del Consiglio, in visita a Camp Butmir, sede del quartier generale della missione europea Eufor Aathea, si è rivolta in collegamento a tutti i militari italiani impegnati nelle missioni internazionali di pace</p><p>Sky TG24: Il saluto e gli auguri di Natale della Presidente del Consiglio Giorgia Meloni al contingente italiano in Bosnia</p><p>AGI: AGI - &#34;Non penso che esista un modo migliore per raccontare che cos&#39;è la pace, perchè la pace non è una frase scritta sulla carta del cioccolatino. La pace è sacrificio, competenza e umanità. Non si difende semplicemente con le buone intenzioni, si difende anche con la forza e…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/24/meloni-bosnia" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/meloni-ai-militari-in-bosnia-italia-e-con-voi-auguri-1149526" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-24/meloni-sarajevo-visita-militari-italiani-40611839/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/meloni-in-bosnia-in-visita-al-contingente-italiano-per-gli-auguri-di-natale-2f12be3e-a622-438d-8a1d-857192db9f01.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/meloni-visita-i-militari-in-bosnia-la-pace-non-e-una-frase-scritta-sulla-carta-di-un-cioccolatino-0e0f757d-b6bd-4633-a228-a8ddacefbb51.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/politica/meloni-bosnia-militari-missioni-internazionali_3lNZJDbAT7OG1KeOnQXLG6" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_492fa40d-55e4-457a-8c72-88469a0b5ade.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2026/12/24/news/meloni_a_sarajevo_visita_lampo_ai_militari_impegnati_in_bosnia-425824150/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_49d07cbb-d5cf-4e4d-9cea-201c0d298e91.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/2026/12/24/auguri-natale-politici-social" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="0b30822879">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/37f2eb8495de3eefd38d345392fd8ab8c0d4ddb0/skytg24/it/mondo/video/2026/12/24/1149484_1798100502365_thumb_494.0000001_1798100950529.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Tregua di Natale in Ucraina. Trump: &#34;Passo verso la pace&#34;. Zelensky rilancia fino al 7 gennaio</h3>
+            <p class="teaser">AGI - È in vigore da ieri sera la tregua di Natale di 48 ore tra Russia e Ucraina, scattata alla mezzanotte e un minuto del 24 dicembre ora di Mosca (le 22.01 ora italiana). Mentre le armi si sono fermate per la prima delle tre pause festive — le altre due sono previste a Capodanno e per il Natale ortodosso — i leader tornano a parlare di una possibile svolta verso la fine del conflitto. Trump: &#34;Un passo importante verso la pace, rispettate gli impegni&#34; Il presidente degli Stati Uniti, Donald Trump , ha dichiarato che la tregua natalizia rappresenta un passo importante verso una risoluzione definitiva della guerra e si aspetta che Russia e Ucraina &#34;rispettino pienamente&#34; il cessate il fuoco. &#34;Il cessate il fuoco natalizio tra Russia e Ucraina (concordato da entrambe le parti su mia richiesta!) è in vigore ora e durerà fino al 26 dicembre&#34; , ha scritto Trump sul suo social Truth. &#34;Si tratta del primo cessate il fuoco natalizio, nonché della più lunga tregua durante le festività, da quando questo terribile conflitto ha avuto inizio quasi 5 anni fa&#34; , ha sottolineato, rilevando che &#34;la giornata di oggi segna un importante passo avanti verso la pace e rappresenta un meraviglioso regalo di Natale per milioni di famiglie in Russia e Ucraina&#34; . &#34;Mi aspetto che entrambe le parti rispettino pienamente gli impegni presi e spero che si possa consolidare questo progresso attraverso i prossimi cessate il fuoco per il Capodanno e il Natale ortodosso, per giungere poi alla fine di questa terribile guerra&#34; , ha concluso il presidente Usa. Zelensky rilancia: &#34;Tregua ininterrotta fino al 7 gennaio&#34; Dall&#39;altra parte, il presidente ucraino Volodymyr Zelensky ha chiesto di estendere la tregua natalizia, avviata ieri sera, per due settimane intere, senza interruzioni, fino al 7 gennaio — data in cui si celebra il Natale ortodosso e in cui è già prevista una terza tregua di 48 ore dopo quella di Capodanno. &#34;Abbiamo proposto che la tregua rimanga ininterrotta, almeno per queste due settimane, dal Natale fino al Natale ortodosso, che si celebra a gennaio. E sarebbe ancora meglio non tornare in guerra dopo queste interruzioni dei combattimenti&#34; , ha dichiarato Zelensky sui social. &#34;L&#39;Ucraina è pronta a mettere fine alla guerra ed è la Russia che deve ancora essere pronta&#34; , ha scritto su X. L&#39;appello dell&#39;E5 e dei vertici Ue: &#34;Stop totale fino all&#39;8 gennaio&#34; I leader dell&#39; E5 (Francia, Germania, Italia, Polonia e Regno Unito) e i vertici Ue, Antonio Costa e Ursula von der Leyen , hanno accolto &#34;con favore i cessate il fuoco in Ucraina durante le festività&#34; di Natale, auspicando che tali tregue &#34;pongano fine ai terribili attacchi russi&#34; e possano essere prolungate. È quanto si legge in una dichiarazione congiunta. &#34;Ribadiamo la nostra solidarietà e il nostro sostegno al popolo ucraino. Ciò rappresenta un&#39;opportunità unica per procedere verso una pace più permanente. Chiediamo quindi l&#39;istituzione di un cessate il fuoco totale e continuo, sulla terra, nel cielo e in mare, che abbracci l&#39;intero periodo festivo dal 24 dicembre all&#39;8 gennaio. Questo cessate il fuoco potrebbe essere ulteriormente prolungato&#34; , si legge nella nota. I leader europei hanno inoltre sottolineato che &#34;sono necessarie disposizioni per monitorare l&#39;attuazione di questo cessate il fuoco, nonché per verificare e attribuire eventuali violazioni&#34; . &#34;Siamo pronti a partecipare ai negoziati insieme agli Stati Uniti, all&#39;Ucraina e alla Federazione Russa per consolidare questo cessate il fuoco e realizzare una pace giusta e duratura&#34; , conclude la dichiarazione. I raid, la telefonata del Papa e il monito del Cremlino L&#39;ingresso nella pausa natalizia è stato preceduto da ore drammatiche. Tra martedì sera e l&#39;intera giornata di ieri un diluvio di missili e droni russi ha colpito Kiev e Zaporizhzhia , provocando almeno 19 morti e danneggiando anche la sede del Comitato internazionale della Croce Rossa nella capitale. Proprio ieri Papa Leone XIV ha telefonato a Zelensky, ribadendo la solidarietà del Vaticano e l&#39;urgenza del dialogo per una pace giusta e duratura. Il leader ucraino ha ringraziato il Pontefice, annunciando che i negoziatori sono al lavoro sulle liste per riportare a casa altre 700 persone dopo i recenti scambi di prigionieri. Il Cremlino , dal canto suo, ha confermato la tenuta dello stop di 48 ore, ma tramite il portavoce Dmitri Peskov ha avvertito che l&#39;esercito russo &#34;risponderà immediatamente e su vasta scala&#34; a ogni eventuale violazione da parte di Kiev. È iniziata la tregua di Natale in Ucraina. Come concordato, lo stop alle armi è scattato alla mezzanotte e un minuto del 24 dicembre ora di Mosca (le 22.01 del 23 dicembre ora italiana) . Seguiranno altri due cessate il fuoco sempre di 48 ore : il primo a Capodanno , tra il 31 dicembre e il 1° gennaio, e il secondo tra il 6 e il 7 gennaio per il Natale ortodosso. Prima dell&#39;entrata in vigore della tregua per le festività, un diluvio di missili e droni russi si è abbattuto tra martedì sera e la giornata di ieri, mercoledì, su Kiev e Zaporizhzhia . Le autorità ucraine hanno fornito un bilancio drammatico di almeno 19 morti , molti dei quali nella capitale, dove è stata colpita anche la sede del Comitato internazionale della Croce Rossa . La telefonata di Papa Leone XIV a Zelensky Proprio ieri, nelle ore drammatiche precedenti l&#39;inizio del cessate il fuoco, è arrivata la telefonata di Papa Leone XIV al presidente ucraino, Volodymyr Zelensky . Nel corso della conversazione — ha fatto sapere la Sala Stampa vaticana — &#34;è stata ribadita la solidarietà nei confronti del popolo ucraino e sottolineata l&#39;urgenza di favorire il dialogo per una pace giusta e duratura&#34; . È stato poi espresso apprezzamento &#34;per l&#39;operazione umanitaria a Oleshky, rivolgendo l&#39;attenzione anche ad altre situazioni analoghe e alla possibilità di alleviare le sofferenze della popolazione civile&#34; . Nel prosieguo del colloquio è stato espresso compiacimento per il recente ampio scambio di prigionieri , auspicando che tale iniziativa possa ripetersi. Infine, si è fatto riferimento alla tregua natalizia e del nuovo anno, esprimendo la speranza che essa apra la via a un cessate il fuoco definitivo. Zelensky ringrazia il Pontefice: &#34;Speriamo di riportare a casa altri 700&#34; &#34;Ho parlato con Papa Leone XIV. Ho ringraziato Sua Santità per il suo cordoglio in merito alle perdite causate dai brutali attacchi russi con missili e droni&#34; , ha scritto ieri su Telegram il presidente ucraino Volodymyr Zelensky . &#34;L&#39;ho informato sulle conseguenze di tali attacchi, nonché sugli accordi per lo scambio di prigionieri raggiunti con l&#39;assistenza della parte americana&#34; . &#34;I nostri team continuano a lavorare agli elenchi per gli scambi e nutriamo la forte speranza di poter riportare a casa, al più presto, altre 700 delle nostre persone . Abbiamo inoltre discusso di un cessate il fuoco in occasione delle festività natalizie e di Capodanno. Questa breve pausa potrebbe certamente costituire una base per un&#39;ulteriore de-escalation; chiunque nel mondo desideri la pace deve collaborare per raggiungere questo obiettivo. Ho rivolto a Sua Santità i miei migliori auguri per il Natale e per il nuovo anno. Gli sono grato per le sue preghiere, per la sua costante disponibilità a offrire aiuto e per i suoi calorosi auguri rivolti al popolo ucraino&#34; . Le posizioni di Mosca e Kiev sulla tregua Il Cremlino , dal canto suo, ha confermato ieri la tenuta dell&#39;accordo nonostante gli intensi attacchi sferrati da entrambe le parti nelle ultime ore. &#34;Da parte russa, la tregua entrerà in vigore. Se anche la parte ucraina la rispetterà, la tregua sarà osservata&#34; , ha dichiarato il portavoce Dmitri Peskov durante il suo briefing con la stampa, aggiungendo che l&#39;esercito russo &#34;risponderà immediatamente e su vasta scala a qualsiasi tentativo da parte di Kiev di violare la tregua di Natale&#34; . &#34;La prima fase di un cessate il fuoco avrà inizio questa sera. Si tratta di un periodo di tregua di 48 ore in occasione del Natale. La seconda fase riguarderà il Capodanno, mentre la terza il Natale secondo il vecchio calendario. In totale, tre periodi di 48 ore ciascuno&#34; , aveva risposto ieri Zelensky sui social. &#34;Da parte sua, l&#39;Ucraina è pronta a garantire tutto il necessario per mantenere questa tregua. Risponderemo in modo analogo qualora la Russia dovesse commettere delle violazioni. Auspichiamo inoltre vivamente di poter realizzare, nel prossimo futuro, un ulteriore scambio di prigionieri, come precedentemente concordato. I preparativi sono attualmente in corso&#34; .</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: È scattata alle 22 di mercoledì 23 dicembre, per 48 ore, la mini tregua di Natale tra Russia e Ucraina. Prima dell&#39;entrata in vigore, però, una pioggia di fuoco ha colpito Kiev e la regione di Zaporizhzhia, causando almeno 19 morti e centrando la sede del Comitato internazionale…</p><p>Sky TG24: È in corso in Ucraina la tregua di Natale. È la prima di tre sospensioni delle ostilità previste per le festività: le altre due sono attese a Capodanno e per il Natale ortodosso di gennaio. Zelensky e i leader europei chiedono che queste pause diventino un unico cessate il…</p><p>RaiNews: Zelensky, che aveva chiesto di prolungarla senza sosta fino al 7 gennaio, segnala: &#34;Maggior parte del fronte calmo, alcune violazioni russe&#34;. Prima dello stop ai raid, a Kiev 10 morti e migliaia senza elettricità, colpita la sede della Croce Rossa</p><p>RaiNews: Entrata in vigore alle 22:01 di ieri, la prima delle tre sospensioni concordate tra Russia e Ucraina con la mediazione americana ha già fatto registrare alcune violazioni. E Mosca gela: nessuna estensione</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/24/tregua-natale-ucraina-raid-kiev-zaporizhzhia-1149484" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/ucraina-in-vigore-tregua-di-48-ore-tra-kiev-e-mosca-1149518" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/i-cori-di-natale-nella-metro-di-kiev-scandiscono-le-prime-ore-della-tregua-per-le-festivita-fef82ef3-518a-4853-a971-f3c8a96337ff.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/cremlino-a-zelensky-non-e-stata-discussa-unestensione-della-tregua_58d441fc-7316-4cb4-858b-bfb380153250.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/mosca-346-violazioni-del-cessate-il-fuoco-da-parte-ucraina_52459959-2d91-4fa8-8474-5d3840c44dc8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-24/scatta-tregua-natale-ucraina-40605048/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-tregua-sia-estesa-ininterrottamente-per-due-settimane_482d3944-92e3-4e76-9571-5550aad0437d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/2026/12/24/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-24/russia-ucraina-tregua-putin-40616616/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-il-cessate-il-fuoco_be9f1b53-cc6a-40b6-89cb-76b0f853dd4d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-salvo-violazioni-minori-la-tregua-e-rispettata-da-entrambe-le-parti_023618b4-9914-4726-828f-fe63eafde812.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/24/putin-mette-in-dubbio-la-legittimita-di-zelensky-per-firmare-la-pace_dfb4fbd7-5343-42fc-b36b-4c18d4388966.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_5962de86-86ef-471f-accb-dc700f669401.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio_f21b6106-458b-4beb-a8c0-7481b16d0a89.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="fa91aaf6ec">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b8afecd7696c980112f5193b116244576948c324/skytg24/it/mondo/2026/12/24/divorzio-del-secolo-corea-del-sud/7C6DC56AEC14E9CEC5681AF9AD852899.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Chiuso il “divorzio del secolo” in Corea Sud, magnate pagherà 700 milioni all&#39;ex moglie</h3>
+            <p class="teaser">Chey Tae-won, presidente del conglomerato Sk Group dovrà versare 944 miliardi di won alla sua ex moglie, Roh Soh-yeong. Secondo la Corte Suprema del Paese alla donna spetta un terzo del patrimonio coniugale accumulato dalla coppia. Il magnate, si legge in una nota della Sk Group, società di cui l’uomo è presidente, “rispetta” la decisione e “adempirà fedelmente al suo obbligo”</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Chey Tae-won, presidente del conglomerato Sk Group dovrà versare 944 miliardi di won alla sua ex moglie, Roh Soh-yeong. Secondo la Corte Suprema del Paese alla donna spetta un terzo del patrimonio coniugale accumulato dalla coppia. Il magnate, si legge in una nota della Sk…</p><p>la Repubblica: È durata nove anni la battaglia legale tra l’imprenditore della Corea del Sud e l’ex moglie ed è arrivata fino alla Corte Suprema</p><p>RaiNews: La Corte Suprema respinge l’ultimo ricorso del presidente di SK Group: il pagamento, circa 706 milioni di dollari in contanti, diventa definitivo. Al centro di nove anni di battaglie una domanda: le azioni del gruppo facevano parte del patrimonio?</p><p>ANSA: Corte respinge il ricorso del presidente di Sk Group, conclusa vicenda durata 9 anni</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/divorzio-del-secolo-in-corea-del-sud-chey-tae-won-dovra-versare-944-miliardi-alla-ex-moglie-1b777282-674f-461b-91de-11120451d8f4.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/24/divorzio-del-secolo-corea-del-sud" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/24/news/miliardo_dollari_divorzio_secolo-425824404/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/divorzio-del-secolo-in-corea-del-sud-chey-tae-won-dovra-versare-944-miliardi-alla-ex-moglie-1b777282-674f-461b-91de-11120451d8f4.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/24/chiuso-il-divorzio-del-secolo-in-corea-sud-magnate-paghera-700-milioni_d4aac105-d980-4c8b-bd52-0bec528e7269.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="8889577598">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/22099f3bdf100c571f4050aa76633142f7f71967/skytg24/it/mondo/video/2026/12/24/1149531_1798120347255_thumb_494.0000001_1798123087887.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Il Natale a Betlemme, aperti i chekpoint a Gerusalemme: in migliaia alla celebrazione di Pizzaballa</h3>
+            <p class="teaser">Dopo due anni di chiusura a causa del conflitto, una folla di pellegrini e turisti ha accolto le celebrazioni per il Natale guidate dal patriarca latino di Gerusalemme, segno di speranza nel nuovo corso del governo Eisenkot</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Migliaia di persone, cristiani e musulmani insieme, si sono radunate nella piazza della Mangiatoia a Betlemme per la vigilia di Natale, in un clima di rinnovata speranza dopo anni di guerre e tensioni in Medio Oriente. Ad aprire le celebrazioni è stato il patriarca latino di…</p><p>RaiNews: Dopo due anni di chiusura a causa del conflitto, una folla di pellegrini e turisti ha accolto le celebrazioni per il Natale guidate dal patriarca latino di Gerusalemme, segno di speranza nel nuovo corso del governo Eisenkot</p><p>Adnkronos: (Adnkronos) - Dopo la cancellazione dei festeggiamenti nei primi due anni della guerra a Gaza e la ripresa ridotta dello scorso anno, Betlemme ritrova una maggiore partecipazione</p><p>RaiNews: Il cardinale Pizzaballa ha fatto il suo ingresso in Piazza della Mangiatoia per le celebrazioni della vigilia di Natale commentando la presenza di numerosi pellegrini in numero maggiore rispetto all&#39;anno scorso</p>
+      
+      
+      
+      <a class="readmore" href="https://www.adnkronos.com/internazionale/esteri/betlemme-fedeli-natale-pellegrini-guerra_46O8ae4nmG6vxZZgufxMj3" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/24/pizzaballa-il-natale-sia-un-nuovo-inizio-1149531" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/il-natale-a-betlemme-aperti-i-chekpoint-a-gerusalemme-in-migliaia-alla-celebrazione-di-pizzaballa-e405ad8d-86b7-4e99-8b34-07e87bea4227.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/betlemme-fedeli-natale-pellegrini-guerra_46O8ae4nmG6vxZZgufxMj3" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/pizzaballa-clima-di-gioia-e-festa-ma-non-dimentichiamo-chi-soffre-a-gaza-e-in-cisgiordania-betlemme-c23ae31f-c9ef-4be5-a5ea-8f63b2f7efba.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/24/news/a_betlemme_tornano_turisti_per_natale_riaperto_checkpoint_con_gerusalemme-425823835/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="69ff42a3c7">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a0397f7509f7934ea5bc915fc61e6fe02322ddb7/skytg24/it/cronaca/2026/12/24/duplice-femminicidio-moglie-figlia-liguria-abruzzo-ultime-notizie/duplice_femminicidio_ansa_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Duplice femminicidio, la madre ha rivelato dove viveva la figlia: cosa sappiamo</h3>
+            <p class="teaser">Mohamed El Haouzi avrebbe ucciso a coltellate la consorte lunedì nello Spezzino, per poi fare lo stesso 48 ore dopo con la figlia che si era trasferita a Città Sant&#39;Angelo. Il movente, secondo le prime ricostruzioni, sarebbe da far risalire alla denuncia per maltrattamenti presentata a febbraio dalle due donne, che erano poi state trasferite in una struttura protetta: il 26 gennaio si sarebbe dovuta tenere l&#39;udienza preliminare</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Mohamed El Haouzi avrebbe ucciso a coltellate la consorte lunedì nello Spezzino, per poi fare lo stesso 48 ore dopo con la figlia che si era trasferita a Città Sant&#39;Angelo. Il movente, secondo le prime ricostruzioni, sarebbe da far risalire alla denuncia per maltrattamenti…</p><p>ANSA: La ragazza ripeteva: &#39;Voglio stare lontana da lui&#39;. La moglie colpita con diverse coltellate a torace e addome. Settimana prossima sarà fissata l&#39;autopsia</p><p>ANSA: L&#39;udienza di convalida presumibilmente il 26 dicembre</p><p>RaiNews: Il 49enne ha ribadito di aver ucciso la figlia Fatiha, 22 anni, e l&#39;ex moglie Fatima. Le due donne lo avevano denunciato per maltrattamenti nel febbraio scorso</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/24/duplice-femminicidio-moglie-figlia-liguria-abruzzo-ultime-notizie" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/24/duplice-femminicidio-moglie-figlia-liguria-abruzzo-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-figlia-ripeteva-voglio-stare-lontana-da-lui_24a7cb80-9564-4e42-829d-4aca8bec8483.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/omicidio-fatiha-e-fatima-el-aouzi-interrogato-confermata-la-confessione-b2cfc7c4-c61c-4d6d-8623-5f841ffec950.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://genova.repubblica.it/cronaca/2026/12/24/news/il_femminicidio_di_fatima_e_fatiha_haouzi_pescara_spezia_l_ex_moglie_costretta_a_fare_la_colf_del_marito_che_l_ha_uccisa-425823896/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 195 · 788 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-24-sera.html">24/12 sera</a><a href="../edizioni/2026-12-24-mattino.html">24/12 mattino</a><a href="../edizioni/2026-12-23-sera.html">23/12 sera</a><a href="../edizioni/2026-12-23-mattino.html">23/12 mattino</a><a href="../edizioni/2026-12-22-sera.html">22/12 sera</a><a href="../edizioni/2026-12-22-mattino.html">22/12 mattino</a><a href="../edizioni/2026-12-21-sera.html">21/12 sera</a><a href="../edizioni/2026-12-21-mattino.html">21/12 mattino</a><a href="../edizioni/2026-12-20-sera.html">20/12 sera</a><a href="../edizioni/2026-12-20-mattino.html">20/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
