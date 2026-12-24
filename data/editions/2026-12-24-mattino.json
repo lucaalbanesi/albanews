@@ -1,0 +1,1584 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T05:36:09.047736+00:00",
+ "local_time": "06:36",
+ "top": [
+  "975ce5e0f4",
+  "45ca983f80",
+  "676a338f69",
+  "f3ce7b9c85",
+  "af1873775e"
+ ],
+ "sections": {
+  "economia": [
+   "ac76b03463",
+   "7e54d32491",
+   "2bc53b8a4c"
+  ],
+  "politica": [
+   "64512cd501",
+   "a7eb434c64"
+  ],
+  "esteri": [
+   "fd7ac0ac28"
+  ],
+  "scienza": [
+   "f9ec0f8f8e"
+  ],
+  "tecnologia": [
+   "6052f5eb73"
+  ],
+  "cultura": [
+   "cd8a7afc2b"
+  ],
+  "sport": [
+   "2945c2277b"
+  ]
+ },
+ "stories": [
+  {
+   "id": "ac76b03463",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Love Me Love Me 2, poster e data di uscita del film tratto dai romanzi di Stefania S.",
+     "summary": "La pellicola romantica young adult uscirà nell'aprile 2027 su Prime Video. Tratta dall'omonimo bestseller della scrittrice italiana, racconta il triangolo amoroso tra June, James e Will",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita",
+     "published": "2026-12-24T05:36:11.614081+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/708b8dbd283e48f3af65c5127e97b38134369b9a/skytg24/it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita/love-me-love-me-2-wp.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Prime Video (visibile anche su Sky Glass, Sky Q e tramite app su NOW Smart Stick) ha svelato il poster ufficiale del film Love Me Love Me 2, che uscirà nell’aprile 2027 in esclusiva sulla piattaforma di streaming. Tratto dall’omonimo bestseller di una serie di quattro libri della scrittrice italiana Stefania S., che ha totalizzato oltre 27 milioni di letture su Wattpad, e girato in inglese,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Love Me Love Me 2, il poster e la data di uscita del film",
+     "summary": "",
+     "url": "https://tg24.sky.it/spettacolo/cinema/video/2026/12/23/love-me-love-me-2-poster-data-uscita-1149395",
+     "published": "2026-12-24T05:36:11.613849+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/763cee5aade5ae3922b65356f16643fc59803c41/skytg24/it/spettacolo/cinema/video/2026/12/23/1149395_1798042888035_thumb_494.0000001_1798042924302.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Love Me Love Me 2, il poster e la data di uscita del film\nCinema"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Poste Italiane, con il progetto “Valori ritrovati” i pacchi abbandonati riprendono vita",
+     "summary": "Grazie all’iniziativa, dal 2019 sono stati recuperati quasi 500 mila oggetti, per un totale di 326 tonnellate di beni sottratti allo spreco",
+     "url": "https://www.ilsole24ore.com/art/poste-italiane-il-progetto-valori-ritrovati-pacchi-abbandonati-riprendono-vita-AJsgYNvC",
+     "published": "2026-12-23T13:56:51+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/24/Immagini/Ritagli/Imagoeconomica_229544-U28644786157zZJ-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Poste, dal 2019 500mila pacchi abbandonati recuperati per iniziative di solidarietà",
+     "summary": "326 tonnellate di beni sottratti al macero e donati a enti del terzo settore",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/poste-dal-2019-500mila-pacchi-abbandonati-recuperati-per-iniziative-di-solidarieta_6c1c577b-88e3-4350-b39c-2c8aacba15b3.html",
+     "published": "2026-12-23T10:54:39+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/5cc38729958f581824253b637610ac41.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Quasi 500 mila oggetti recuperati,\nper un totale di 326 tonnellate di beni sottratti allo spreco\ndal 2019 a oggi\".  Poste Italiane traccia così un bilancio\ndell'iniziativa 'Valori Ritrovati', \"una storia di solidarietà,\neconomia circolare e volontariato\" dando \"una seconda vita ai\ncosiddetti 'colli anonimi e abbandonati' che rischierebbero di\nfinire al macero\ne vengono donati a enti del terzo…"
+    }
+   ],
+   "section": "economia",
+   "score": 3.6,
+   "headline": "Love Me Love Me 2, poster e data di uscita del film tratto dai romanzi di Stefania S.",
+   "teaser": "La pellicola romantica young adult uscirà nell'aprile 2027 su Prime Video. Tratta dall'omonimo bestseller della scrittrice italiana, racconta il triangolo amoroso tra June, James e Will",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/708b8dbd283e48f3af65c5127e97b38134369b9a/skytg24/it/spettacolo/cinema/2026/12/23/love-me-love-me-2-poster-data-uscita/love-me-love-me-2-wp.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "Il Sole 24 Ore",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "7e54d32491",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, per le imprese oltre 10 miliardi in 3 anni",
+     "summary": "Le principali novità per la manovra finanziaria 2027",
+     "url": "https://tg24.sky.it/economia/video/2026/12/23/manovra-2027-per-le-imprese-oltre-10-miliardi-in-3-anni-1149398",
+     "published": "2026-12-24T05:36:11.613270+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5bc6baa067f20db6c0cca4a116ee250f23eb85da/skytg24/it/economia/video/2026/12/23/1149398_1798044231793_thumb_494.0000001_1798052944373.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Le principali novità per la manovra finanziaria 2027"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Manovra 2027, Irpef, bollo auto, pensioni e bonus figli: tutte le novità",
+     "summary": "Flat tax fino a 100mila euro per le partite Iva, cinque mesi di congedo parentale all'80% e un fondo per i nuovi nati. Le misure per famiglie, lavoratori e pensionati",
+     "url": "https://www.rainews.it/video/2026/12/manovra-2027-irpef-bollo-auto-pensioni-e-bonus-figli-tutte-le-novita-109e338c-81c9-46e1-ae62-a060b7472070.html",
+     "published": "2026-12-23T19:20:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Manovra",
+      "Aula del Senato",
+      "Camera Deputati"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798053741253_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dal taglio dell'Irpef alle agevolazioni per gli automobilisti, fino alle nuove possibilità di pensionamento anticipato. La manovra 2027 punta ad alleggerire il carico fiscale del ceto medio e a sostenere le famiglie. Alcune misure saranno permanenti, altre limitate al prossimo anno.\nIrpef e flat tax\nPer il solo 2027 sale da 50mila a 55mila euro la soglia di reddito fino alla quale si applica…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Manovra, Magi (Sumai Assoprof): \"Zero risorse per specialisti ambulatoriali, confermato stato di agitazione\"",
+     "summary": "(Adnkronos) - \"Senza risposte concrete proseguiremo la mobilitazione insieme agli altri medici convenzionati, senza escludere lo sciopero e altre forme di protesta\"",
+     "url": "https://www.adnkronos.com/cronaca/manovra-magi-sumai-assoprof-zero-risorse-per-specialisti-ambulatoriali-confermato-stato-di-agitazione_117v4yrKJpGKMD3b0hNUSW",
+     "published": "2026-12-23T17:15:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22606ec24ddb-15bdd3500d41-1000/format/medium/magi_adn.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Senza risposte concrete proseguiremo la mobilitazione insieme agli altri medici convenzionati, senza escludere lo sciopero e altre forme di protesta\"\n\"Il Governo ha costruito le Case della Comunità e si è dimenticato di chi deve curare i cittadini al loro interno. Senza specialisti ambulatoriali quelle strutture sono destinate a fallire: il paziente cronico entra, trova uno sportello e viene…"
+    }
+   ],
+   "section": "economia",
+   "score": 3.2377,
+   "headline": "Manovra 2027, per le imprese oltre 10 miliardi in 3 anni",
+   "teaser": "Le principali novità per la manovra finanziaria 2027",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/5bc6baa067f20db6c0cca4a116ee250f23eb85da/skytg24/it/economia/video/2026/12/23/1149398_1798044231793_thumb_494.0000001_1798052944373.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "2bc53b8a4c",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Il price cap sul gas è legge: dal 1° gennaio abbasserà le bollette a tariffa variabile",
+     "summary": "La norma introduce un tetto di 59,8 euro al megawattora, contro i 70,46 euro del prezzo di mercato. Le associazioni dei consumatori si dicono scettiche, ma il meccanismo ha già funzionato durante la crisi energetica del 2022 in Spagna e Portogallo",
+     "url": "https://www.rainews.it/articoli/2026/12/price-cap-tetto-prezzo-gas-approvato-in-via-definitiva-camera-deputati-bollette-elettriche-metano-8ec2a0d9-1989-4a0b-a5c9-2042540b3dd1.html",
+     "published": "2026-12-23T18:09:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia e finanza",
+      "Bolletta elettrica",
+      "metano",
+      "Price cap",
+      "gas",
+      "Tetto al prezzo del gas",
+      "Roma",
+      "Camera dei Deputati",
+      "Unione Europea",
+      "Snam Rete Gas",
+      "Giorgia Meloni",
+      "Camera dei Deputati",
+      "Commissione Europea"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798046294463_rainewsbeeadfcbcdadcfeedb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il tetto al prezzo del gas per la produzione elettrica è legge. In vigore dal primo gennaio 2027, ha l’obiettivo di abbassare le bollette elettriche a tariffa variabile, mentre per quelle a tariffa fissa non cambierà nulla. La Camera dei deputati ha approvato oggi in via definitiva il Decreto Bollette bis, varato a novembre dal consiglio dei ministri e che ha già avuto l’ok del Senato.\nIl decreto…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il Decreto Bollette è legge, price cap al gas per la produzione elettrica",
+     "summary": "Pichetto Fratin, 'prosegue l'azione per ridurre il costo dell'energia'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-decreto-bollette-e-legge-price-cap-al-gas-per-la-produzione-elettrica_11c0b634-e0df-4ef5-92a2-08c519c74f6e.html",
+     "published": "2026-12-23T17:50:08+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/9/11/01fec683a530aed4fcb40375979cd3f2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' diventato legge il tetto al prezzo del gas per la produzione elettrica, che dal primo gennaio 2027 abbasserà le bollette elettriche a tariffa variabile (per quelle a tariffa fissa non cambierà nulla). La Camera ha approvato oggi in via definitiva il Decreto Bollette bis, varato dal governo a novembre e già approvato dal Senato.\nIl Decreto convertito in legge ha introdotto un tetto di 59,8 euro…"
+    }
+   ],
+   "section": "economia",
+   "score": 1.9887,
+   "headline": "Il price cap sul gas è legge: dal 1° gennaio abbasserà le bollette a tariffa variabile",
+   "teaser": "La norma introduce un tetto di 59,8 euro al megawattora, contro i 70,46 euro del prezzo di mercato. Le associazioni dei consumatori si dicono scettiche, ma il meccanismo ha già funzionato durante la crisi energetica del 2022 in Spagna e Portogallo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/23/1798046294463_rainewsbeeadfcbcdadcfeedb.jpg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "64512cd501",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
+     "summary": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
+     "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html",
+     "published": "2026-12-23T21:58:13+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/5/21/403cbdd7a3df31247c22a7ecd7b5efe5.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dopo oltre sedici anni alla guida del telegiornale, Enrico Mentana ha salutato il pubblico nell'ultima edizione delle 20 del TG La7 da lui condotta, tracciando il bilancio di un lungo percorso professionale e rivendicando l'autonomia della redazione, prima di calarsi nella nuova avventura alla guida del tg di Tv8.\n\"Sono entrato qui oltre sedici anni fa. In sedici anni ne abbiamo fatte e viste di…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Mentana, l'ultimo Tg La7 e il messaggio: \"Per 16 anni liberi di raccontare i fatti, partito più pericoloso è partito preso\"",
+     "summary": "(Adnkronos) - Il direttore si congeda: \"Me ne vado il punta di piedi\". Il testimone passa a Giovanni Floris",
+     "url": "https://www.adnkronos.com/politica/mentana-tg-la7-messaggio-addio_5l296qvixunvzdHKRYQEN7",
+     "published": "2026-12-23T19:52:00+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2260b3d562af-fd01591a2887-1000/format/medium/mentana_fi_la7_2312.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il direttore si congeda: \"Me ne vado il punta di piedi\". Il testimone passa a Giovanni Floris\n\"Infine, ci siamo\". Enrico Mentana chiude l'ultima edizione del Tg La7. Il giornalista lascia la direzione del telegiornale dopo 16 anni e dà l'addio alla rete per iniziare una nuova avventura su Tv8. \"Sono gli ultimi minuti in cui vi parlo davanti a questa scrivania, in questa meravigliosa realtà che è…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Mentana, l’addio a La7: “Stasera per me non è un tg normale”. E il “daje” a Giovanni Floris",
+     "summary": "Dopo oltre sedici anni il giornalista lascia l’emittente di Urbano Cairo e ringrazia “chi si è fatto vivo in questi giorni e anche chi non lo ha fatto”",
+     "url": "https://www.repubblica.it/politica/2026/12/23/news/enrico_mentana_addio_tgla7_ultima_edizione_giovanni_floris-425822713/",
+     "published": "2026-12-23T19:44:39+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 2.8764,
+   "headline": "Mentana, l'ultimo Tg La7 e il messaggio: \"Per 16 anni liberi di raccontare i fatti, partito più pericoloso è partito preso\"",
+   "teaser": "(Adnkronos) - Il direttore si congeda: \"Me ne vado il punta di piedi\". Il testimone passa a Giovanni Floris",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/5/21/403cbdd7a3df31247c22a7ecd7b5efe5.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "ANSA",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "a7eb434c64",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Stipendi magistrati, il Milleproroghe sposta a fine 2027 la scadenza per gli arretrati",
+     "summary": "Gli arretrati dei magistrati, pari a 727 milioni di euro, saranno pagati entro il 31 dicembre 2027. A stabilirlo è il provvedimento licenziato ieri dal Consiglio dei ministri, che ha inoltre deciso di spostare la competenza dalla presidenza del Consiglio al ministero dell'Economia",
+     "url": "https://tg24.sky.it/politica/2026/12/23/stipendi-arretrati-magistrati-adeguamento-2027-milleproroghe",
+     "published": "2026-12-24T05:36:11.614512+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e40f49f1fdc6701da8fbe1a666afd7ae101e7edd/social-cards/skytg24/2026/12/03/original-229dc6cd-33f6-49d8-8c58-0fea03460887-1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Slitta a fine 2027 il termine per il pagamento degli arretrati degli stipendi dei circa 11mila magistrati italiani. L’ultima bozza del decreto Milleproroghe, approvato martedì sera dal Consiglio dei ministri, contiene una disposizione che sposta dal 31 gennaio al 31 dicembre 2027 la scadenza per il versamento delle somme dovute alle toghe in seguito alle sentenze del Consiglio di Stato e del Tar…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Decreto Milleproroghe, via libera del Consiglio dei Ministri: tutte le misure",
+     "summary": "Nel Consiglio dei Ministri che si è riunito oggi pomeriggio a Palazzo Chigi è arrivato il via libera al tradizionale provvedimento di fine anno che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza. Ecco le principali novità.",
+     "url": "https://tg24.sky.it/politica/2026/12/22/decreto-milleproroghe-2027-misure-cdm-novita",
+     "published": "2026-12-24T05:36:11.614484+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b84e5aca2dffa51051ebb0dc99f4cdfdf680331c/skytg24/it/economia/2026/12/04/legge-di-bilancio-emendamenti-manovra-2027-novita/palazzo_chigi_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nNel Consiglio dei Ministri che si è riunito oggi pomeriggio a Palazzo Chigi è arrivato il via libera al tradizionale provvedimento di fine anno che rinvia l'entrata in vigore di norme o prolunga la validità di disposizioni in scadenza. Ecco le principali novità.\nQuello che devi sapere\nAdeguamento arretrati magistrati slitta al 31/12 2027\nIl termine per l'adeguamento degli stipendi…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milleproroghe, dall'assicurazione per danno erariale ai contratti a termine: le novità",
+     "summary": "Ieri, 22 dicembre, è arrivato il via libera del Consiglio dei ministri al cosiddetto decreto legge Milleproroghe . E oggi continuano ad emergere nuovi dettagli dalla bozza. Dall’obbligo di assicurazione per danno erariale che slitta al 2028, fino alla proroga di un anno per la possibilità di contratti entro i 24 mesi con causale individuale: ecco le ultime novità.",
+     "url": "https://tg24.sky.it/politica/2026/12/23/decreto-milleproroghe-2027-novita",
+     "published": "2026-12-24T05:36:11.613747+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c1217b8f5f6d4c92a7d2306cd33799bf51dfa001/skytg24/it/economia/2026/10/02/manovra-2027-dpfp-cosa-prevede/01_ansa_palazzo_chigi_dpfp_2027.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nIeri, 22 dicembre, è arrivato il via libera del Consiglio dei ministri al cosiddetto decreto legge Milleproroghe. E oggi continuano ad emergere nuovi dettagli dalla bozza. Dall’obbligo di assicurazione per danno erariale che slitta al 2028, fino alla proroga di un anno per la possibilità di contratti entro i 24 mesi con causale individuale: ecco le ultime novità.\nQuello che devi…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bozza Milleproroghe, slitta al 2028 l'obbligo di assicurazione per danno erariale",
+     "summary": "Rinvio della polizza per chi gestisce fondi pubblici, prevista in riforma Corte dei conti",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/bozza-milleproroghe-slitta-al-2028-lobbligo-di-assicurazione-per-danno-erariale_5c013f82-f511-4edb-bb1c-c4cd1326bc4d.html",
+     "published": "2026-12-23T15:40:50+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milleproroghe, slitta al 2028 l'obbligo di immersioni in coppia per sub professionisti",
+     "summary": "Come stabilisce la nuova bozza del decreto, l'entrata in vigore dell'obbligo per ricercatori e tecnici senza una specifica qualifica professionale slitta al gennaio 2028. Nello specifico, la disposizione riguarda le immersioni effettuate per attività di \"monitoraggio, osservazione diretta, valutazione specialistica\" e per lo studio di \"ambienti, strutture, opere e attrezzature subacquee\"",
+     "url": "https://tg24.sky.it/politica/2026/12/23/milleproroghe-sub-immersioni-coppia-2028",
+     "published": "2026-12-24T05:36:11.614539+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/67ec6e8ad064cf1476d0fc2fe48299855a7b8f49/skytg24/it/mondo/2026/05/19/immersione-30-metri-50-cosa-cambia/immersioni_sub_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 2.5483,
+   "headline": "Bozza Milleproroghe, slitta al 2028 l'obbligo di assicurazione per danno erariale",
+   "teaser": "Rinvio della polizza per chi gestisce fondi pubblici, prevista in riforma Corte dei conti",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/67ec6e8ad064cf1476d0fc2fe48299855a7b8f49/skytg24/it/mondo/2026/05/19/immersione-30-metri-50-cosa-cambia/immersioni_sub_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "676a338f69",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, raid su Kiev e Zaporizhzhia prima di tregua",
+     "summary": "Alla vigilia della tregua natalizia, la Russia continua a colpire l'Ucraina. Gli ultimi attacchi missilistici hanno provocato almeno dieci morti e lasciato oltre 330mila persone senza elettricità a Kiev. Zelensky parla di \"pura malvagità\". Si combatte dunque fino all'ultimo, mentre si avvicina l'entrata in vigore della sospensione temporanea delle ostilità",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/23/ucraina-raid-su-kiev-e-zaporizhzhia-prima-di-tregua-1149402",
+     "published": "2026-12-24T05:36:11.613295+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cd95a5527180f147a58d9ad8f7fcafbff427126f/skytg24/it/mondo/video/2026/12/23/1149402_1798044441509_thumb_494.0000001_1798052944401.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Alla vigilia della tregua natalizia, la Russia continua a colpire l'Ucraina. Gli ultimi attacchi missilistici hanno provocato almeno dieci morti e lasciato oltre 330mila persone senza elettricità a Kiev. Zelensky parla di \"pura malvagità\". Si combatte dunque fino all'ultimo, mentre si avvicina l'entrata in vigore della sospensione temporanea delle ostilità"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, missili su Kiev alla vigilia della tregua",
+     "summary": "In Ucraina pioggia di missili russi prima della tregua natalizia. Colpita la Croce Rossa a Kiev, mentre Zelensky chiede agli Stati Uniti uno stop fino al Natale ortodosso",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/23/ucraina-missili-su-kiev-alla-vigilia-della-tregua-1149433",
+     "published": "2026-12-24T05:36:11.612882+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d13645791c7b0349b76ced0577aa732a4a46c9f8/skytg24/it/mondo/video/2026/12/23/1149433_1798061827761_thumb_494.0000001_1798064293301.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In Ucraina pioggia di missili russi prima della tregua natalizia. Colpita la Croce Rossa a Kiev, mentre Zelensky chiede agli Stati Uniti uno stop fino al Natale ortodosso"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina Russia, iniziata la tregua: durerà fino alla sera di Natale",
+     "summary": "Al via la tregua natalizia tra Russia e Ucraina, fino alle 22:01 del 25 dicembre. Il Cremlino minaccia ritorsioni in caso di violazioni da parte di Kiev. Almeno 15 morti nei raid russi prima della tregua, colpita anche la sede della Croce Rossa a Kiev. La Finlandia ha abbattuto un velivolo sospetto entrato nel suo spazio aereo. Il capo dell'aeronautica di Helsinki: “Proveniva dalla Russia”",
+     "url": "https://tg24.sky.it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-24T05:36:11.612769+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f7d42aaea024afc8effbc5f4621cae2076d18306/skytg24/it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta/ucraina_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nÈ entrato in vigore il cessate il fuoco natalizio tra Russia e Ucraina, della durata di 48 ore. La tregua terminerà alle 22:01 (ora italiana) del 25 dicembre. Il Cremlino ha avvertito Kiev: “Le forze armate russe reagiranno immediatamente e in modo massiccio a qualsiasi tentativo di Kiev di violare il cessate il fuoco natalizio”, ha detto il portavoce di Putin, Peskov. Anche Zelensky…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Scattata la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
+     "summary": "Missili su Kiev alla vigilia della tregua. Trump: “Avevo chiesto ai russi di non attaccare\". A Kiev 10 morti e migliaia senza elettricità. Mosca: abbattuti 852 droni ucraini. Zelensky, \"avevo avvertito Trump\". Colpita la sede Croce Rossa",
+     "url": "https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html",
+     "published": "2026-12-23T23:53:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "tregua",
+      "aiuti",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Mosca",
+      "Stati Uniti",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Europa",
+      "Kiev",
+      "Donald Trump",
+      "Unione Europea",
+      "Ucraina",
+      "NATO",
+      "Vladimir Putin",
+      "onu",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798062077857_small.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Guerra Ucraina - Russia, le news di oggi. Kiev conferma: “Iniziata la prima fase del cessate il fuoco, rispetteremo gli impegni”",
+     "summary": "È la prima tregua di 48 ore fra la Russia e l'Ucraina. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso",
+     "url": "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
+     "published": "2026-12-23T23:02:01+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Guerra Russia Ucraina"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
+     "summary": "Seguiranno altri due cessate il fuoco: a Capodanno e tra il 6 e il 7 gennaio",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
+     "published": "2026-12-23T21:05:59+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\"",
+     "summary": "(Adnkronos) - Durerà 48 ore. Il Pontefice ha ribadito la solidarietà nei confronti del popolo ucraino. La strage prima del cessate il fuoco: colpita anche la Croce rossa a Kiev. Il presidente ucraino: \"Risponderemo se Mosca viola cessate il fuoco\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale_8ZmIx8TTQVYxERvvaW3fD",
+     "published": "2026-12-23T21:05:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2260c10b8f4c-2d04321df893-1000/format/medium/papa_leonexiv_zelensky_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”",
+     "summary": "L’Ucraina martoriata a poche ore dalla pausa natalizia: almeno 17 le vittime. Trump: “Avevo chiesto di non attaccare”. Abbattuto un drone sulla Finlandia",
+     "url": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/",
+     "published": "2026-12-23T19:16:15+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il Vaticano su telefonata Papa-Zelensky, 'tregua apra al cessate il fuoco'++",
+     "summary": "",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_0a46cebc-a26c-40c4-b2e8-1e1970996938.html",
+     "published": "2026-12-23T19:10:37+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Zaporizhzhia sotto attacco un'ora prima del cessate il fuoco natalizio con la Russia",
+     "summary": "Il primo di tre cessate il fuoco di 48 ore previsti per il periodo festivo è entrato in vigore",
+     "url": "https://www.rainews.it/video/2026/12/zaporizhzhia-sotto-attacco-unora-prima-del-cessate-il-fuoco-natalizio-con-la-russia-video-d274e8b5-ac36-48fe-aabd-92cc5dfcbd1a.html",
+     "published": "2026-12-24T05:15:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "attacco drone russo",
+      "Zaporizhia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/24/1798089389717_TZLOPRPRTRMADPBASEIMAGEXUKRAINECRISISATTACKZAPORIZHZHIAMORE.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.6983,
+   "headline": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\"",
+   "teaser": "(Adnkronos) - Durerà 48 ore. Il Pontefice ha ribadito la solidarietà nei confronti del popolo ucraino. La strage prima del cessate il fuoco: colpita anche la Croce rossa a Kiev. Il presidente ucraino: \"Risponderemo se Mosca viola cessate il fuoco\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/cd95a5527180f147a58d9ad8f7fcafbff427126f/skytg24/it/mondo/video/2026/12/23/1149402_1798044441509_thumb_494.0000001_1798052944401.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "af1873775e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim",
+     "summary": "L’Assemblea generale delle Nazioni Unite ha formalizzato la nomina di Catherine Pollard. Ricoprirà l’incarico di segretaria generale ad interim dal primo gennaio al 28 febbraio 2027",
+     "url": "https://tg24.sky.it/mondo/2026/12/23/onu-catherine-pollard-segretaria-generale-ad-interim",
+     "published": "2026-12-24T05:36:11.613089+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/956c571033976ddf37fd0dd2c0b70a1311671821/skytg24/it/mondo/2026/12/23/onu-catherine-pollard-segretaria-generale-ad-interim/Catherine_Pollard_getty.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'assemblea generale dell'Onu ha nominato formalmente la diplomatica guyanese Catherine Pollard (CHI È) come prossima segretaria generale ad interim delle Nazioni Unite. Pollard assumerà l’incarico il primo gennaio 2027 e lo manterrà fino al 28 febbraio dello stesso anno. L’Assemblea ha accolto la raccomandazione del Consiglio di Sicurezza, che non è ancora riuscito a individuare un nuovo…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Onu, America Latina e Caraibi rivendicano il prossimo segretario generale",
+     "summary": "Per i Paesi dell'area l'interim a Pollard non basta, stallo sul dopo Guterres",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-america-latina-e-caraibi-rivendicano-il-prossimo-segretario-generale_efa4b782-3dc9-4640-9115-a034778fe866.html",
+     "published": "2026-12-24T01:04:56+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/67b4e98f94a1bf9ce01e319aa13bfa5a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "America Latina e Caraibi hanno\nchiesto all'Assemblea generale Onu un segretario generale\ndell'area. La nota della Celac ha coinciso con la nomina per\nacclamazione della guyanese Catherine Pollard, prima donna al\nvertice, ad interim dall'1 gennaio al 28 febbraio 2027 dopo\nAntónio Guterres.\n                                    \nLetto per la presidenza di turno dall'uruguaiana Laura Dupuy\nLasserre,…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Onu, a Haiti 340mila persone hanno bisogno di aiuti urgenti",
+     "summary": "Oltre 39mila sfollati dopo l'offensiva contro le bande armate a Carrefour",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-a-haiti-340mila-persone-hanno-bisogno-di-aiuti-urgenti_2ce167c5-c8f2-4b55-9a82-431c9da81473.html",
+     "published": "2026-12-23T23:40:10+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/6a6d743696f50bf8645d8bceedd6b731.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "PORT-AU-PRINCE, 23 DIC - Circa 340mila persone hanno\nbisogno di aiuti urgenti ad Haiti, dove l'offensiva delle forze\ndi sicurezza contro le bande armate ha provocato un massiccio\nsfollamento della popolazione. L'allarme è stato lanciato\ndall'Onu a tre settimane dall'inizio delle operazioni nella\nlocalità di Carrefour, nei pressi della capitale Port-au-Prince.\n                                   …"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim",
+     "summary": "(Adnkronos) - Confermato la scelta del Consiglio di Sicurezza, che non è riuscito a individuare un nuovo segretario generale per un mandato permanente",
+     "url": "https://www.adnkronos.com/internazionale/esteri/onu-segretaria-generale-pollard_mx83tZCzN0vhZD2eqOsOF",
+     "published": "2026-12-23T21:57:37+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2260d3cfb76a-730dcf5444e6-1000/format/medium/catherine_pollard_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Per la prima volta una donna alla guida dell’Onu, Catherine Pollard segretaria generale ad interim",
+     "summary": "Originaria della Guyana, guiderà le Nazioni Unite dal primo gennaio al 28 febbraio 2027. La nomina dell’Assemblea generale dopo il via libera del Consiglio di Sicurezza",
+     "url": "https://www.rainews.it/articoli/2026/12/per-la-prima-volta-una-donna-alla-guida-dellonu-catherine-pollard-segretaria-generale-ad-interim-870fd347-e0b1-4052-b88e-983e6f1e3047.html",
+     "published": "2026-12-23T20:48:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Nazioni Unite",
+      "Palazzo di Vetro",
+      "Assemblea generale delle Nazioni Unite",
+      "Catherine Pollard"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/21/1797889808241_rainewsefbdebbfbbae.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
+     "summary": "Dal primo gennaio al 28 febbraio 2027",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_ea166e46-ec47-4968-be1d-c405758b747d.html",
+     "published": "2026-12-23T20:30:27+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "La Guida: L'anno che verrà",
+     "summary": "Uno sguardo sull'ultima parte del 2026 e un'occhiata all'anno che verrà. Nella Guida di Massimo Leoni",
+     "url": "https://tg24.sky.it/politica/video/2026/12/23/la-guida-lanno-che-verra-1149415",
+     "published": "2026-12-24T05:36:11.613190+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/03d39e29d4d812b8afef59ebed1bf9e1567d8da8/skytg24/it/politica/video/2026/12/23/1149415_1798050292159_thumb_494.0000001_1798052947622.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6211,
+   "headline": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim",
+   "teaser": "L’Assemblea generale delle Nazioni Unite ha formalizzato la nomina di Catherine Pollard. Ricoprirà l’incarico di segretaria generale ad interim dal primo gennaio al 28 febbraio 2027",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/03d39e29d4d812b8afef59ebed1bf9e1567d8da8/skytg24/it/politica/video/2026/12/23/1149415_1798050292159_thumb_494.0000001_1798052947622.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Adnkronos",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "fd7ac0ac28",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco terroristico in Mozambico: 3 morti e 50 rapiti",
+     "summary": "Acs: \"Non sappiamo se i sequestrati siano vivi o morti\". In un mese tre attacchi che hanno interessato tre comunità locali, seminando \"distruzione, sofferenza, insicurezza e paura tra la popolazione”",
+     "url": "https://tg24.sky.it/mondo/2026/12/23/attacco-terroristico-mozambico-morti",
+     "published": "2026-12-24T05:36:11.614562+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/60aa867d1b95f1b1ff9598908e9eaca13a006b3d/skytg24/it/mondo/2026/12/23/attacco-terroristico-mozambico-morti/mozambico.jfif",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Almeno tre cristiani sono stati uccisi e il numero dei fedeli rapiti potrebbe arrivare a cinquanta. È il bilancio provvisorio di un attacco compiuto il 20 dicembre nella diocesi di Lichinga, nella provincia del Niassa, che insieme a quella di Cabo Delgado costituisce l'estremo nord del Mozambico. A raccontare alla fondazione pontificia Aiuto alla Chiesa che Soffre (Acs) le violenze perpetrate…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Mozambico, attacco jihadista: tre cristiani uccisi e 50 rapiti",
+     "summary": "Le violenze del 20 dicembre nella diocesi di Lichinga. Un sacerdote denuncia l'incendio di una cappella e riferisce che non si hanno notizie delle persone sequestrate. Il bilancio delle vittime potrebbe aggravarsi",
+     "url": "https://www.rainews.it/articoli/2026/12/mozambico-attacco-jihadista-tre-cristiani-uccisi-e-50-rapiti-13fa7fcc-e7d4-4e44-a308-4e15ce510886.html",
+     "published": "2026-12-23T23:20:10+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "attacchi contro cristiani",
+      "Mozambico"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/24/1798068310242_aecffbbfdddf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Almeno tre cristiani sono stati uccisi e circa 50 fedeli sarebbero stati rapiti durante un attacco compiuto il 20 dicembre da milizie jihadiste nella diocesi di Lichinga, nella provincia del Niassa, nel nord del Mozambico. A denunciare l'accaduto è la fondazione pontificia Aiuto alla Chiesa che Soffre (Acs), che ha raccolto la testimonianza di padre Alverino Afonso, sacerdote della parrocchia di…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Mozambico: 3 cristiani uccisi e 50 rapiti in un attacco jihadista",
+     "summary": "AGI) - Nuova violenza contro le comunità di cristiani in Mozambico, dove almeno tre fedeli sono stati uccisi e una cinquantina di fedeli sono stati rapiti durante un attacco attribuito a miliziani jihadisti nella provincia settentrionale di Niassa. La denuncia arriva dalla fondazione pontificia Aiuto alla Chiesa che Soffre (Acs) , che ha raccolto la testimonianza di un sacerdote impegnato nella zona. L'attacco è avvenuto la scorsa domenica, 20 dicembre, nel villaggio di Manlias. La testimonianza Secondo quanto riferito da padre Alverino Afonso, della parrocchia di Sao Joao de Brito a Nipepe, i miliziani hanno circondato e ucciso tre cristiani che stavano pregando all'interno di una cappella, prima di incendiare e distruggere l'edificio . Padre Afonso ha inoltre riferito che circa 50 cristiani sono stati sequestrati nel corso della stessa incursione. Al momento non si conosce la loro sorte Non è possibile stabilire se siano ancora vivi. Il sacerdote ha avvertito che il numero delle vittime potrebbe essere superiore a quello finora accertato. La nuova aggressione si inserisce in una situazione di crescente insicurezza nel nord del Paese, dove le comunità cristiane sono esposte da anni alle incursioni dei gruppi armati. Attacchi ai cristiani Altri attacchi, il 5 e il 9 dicembre, avevano già provocato la distruzione di cappelle nei villaggi di Nambuaram e Muluku e nella stessa area di Nipepe. Il sacerdote ha descritto una situazione di \"distruzione, sofferenza, insicurezza e paura\", che colpisce in particolare le comunità cristiane e i loro luoghi di culto. I rapimenti e le uccisioni hanno lasciato le famiglie delle vittime e l'intera popolazione in una condizione di dolore e incertezza. La violenza jihadista interessa il Mozambico settentrionale dal 2017, quando è iniziata l' insurrezione armata nella provincia di Cabo Delgado. La crisi ha provocato migliaia di morti e costretto centinaia di migliaia di persone ad abbandonare le proprie case. Acs continua a sostenere le diocesi locali con interventi pastorali e aiuti alle comunità colpite. La fondazione richiama l'attenzione sulla necessita' di proteggere i civili e garantire la libertà religiosa, mentre la Chiesa locale cerca di mantenere la propria presenza accanto alle popolazioni più vulnerabili, nonostante le minacce e le difficoltà crescenti.",
+     "url": "https://www.agi.it/estero/news/2026-12-23/cristiani-mozambico-uccisi-rapiti-jihadisti-40586302/",
+     "published": "2026-12-23T10:52:13+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/23/104803535-757bd32e-4351-4756-8dba-466ba4efcc63.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Acs, tre cristiani uccisi e 50 fedeli rapiti in Mozambico",
+     "summary": "La denuncia della Fondazione pontificia, attacco compiuto il 20 dicembre",
+     "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/23/acs-tre-cristiani-uccisi-e-50-fedeli-rapiti-in-mozambico_ed199c5a-cf1a-4b4f-97ce-e9e1c6bc0a59.html",
+     "published": "2026-12-23T10:04:36+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6,
+   "headline": "Mozambico, attacco jihadista: tre cristiani uccisi e 50 rapiti",
+   "teaser": "Le violenze del 20 dicembre nella diocesi di Lichinga. Un sacerdote denuncia l'incendio di una cappella e riferisce che non si hanno notizie delle persone sequestrate. Il bilancio delle vittime potrebbe aggravarsi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/60aa867d1b95f1b1ff9598908e9eaca13a006b3d/skytg24/it/mondo/2026/12/23/attacco-terroristico-mozambico-morti/mozambico.jfif",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "975ce5e0f4",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Pescara, 22enne uccisa dal padre a coltellate in strada",
+     "summary": "Una ragazza di 22 anni è stata uccisa a coltellate nel centro storico di Città Sant’Angelo, in provincia di Pescara. Il padre, sospettato dell’omicidio, si è consegnato alle forze dell’ordine. Tra le possibili cause del delitto ci sarebbe un contenzioso legale in ambito familiare.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/23/omicidio-pescara-donna-uccisa-padre-1149332",
+     "published": "2026-12-24T05:36:11.614281+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/73fa57bf1ad9396390931afaa4d078254e1cd305/skytg24/it/cronaca/video/2026/12/23/1149332_1798034196876_thumb_494.0000001_1798034457940.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una ragazza di 22 anni è stata uccisa a coltellate nel centro storico di Città Sant’Angelo, in provincia di Pescara. Il padre, sospettato dell’omicidio, si è consegnato alle forze dell’ordine. Tra le possibili cause del delitto ci sarebbe un contenzioso legale in ambito familiare."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Femminicidio nel Pescarese, 22enne uccisa dal padre: uomo prima aveva assassinato moglie",
+     "summary": "L'uomo si è consegnato ai carabinieri. All'origine del delitto ci sarebbero questioni economiche. A La Spezia è stato trovato il corpo della moglie dell’assassino che agli inquirenti avrebbe confessato anche il secondo femminicidio: i due coniugi, di origine marocchina, vivevano nello Spezzino da dove lui è partito per uccidere la figlia, Fatiha El Haouzi. Come riferito dalla procuratrice della Spezia, Enrica Gabetta, nei confronti dell'uomo \"era stato aperto un fascicolo per maltrattamenti\"",
+     "url": "https://tg24.sky.it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo",
+     "published": "2026-12-24T05:36:11.613652+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d91645ebbadd32657fca661f6ee31436bbace1e1/skytg24/it/cronaca/2026/12/23/omicidio-pescara-citta-sant-angelo/collage_femminicidio_pescara_ansa.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Duplice femminicidio tra La Spezia e Pescara, dove un uomo ha ucciso rispettivamente prima la moglie e poi la figlia. A uscire per prima è stata la notizia della morte della ragazza, Fatiha El Haouzi, 22enne di origini nordafricane, morta nel centro storico di Città Sant'Angelo, nel Pescarese, dopo essere stata accoltellata in strada dal padre. L'uomo, 49 anni, si è consegnato ai carabinieri.…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Uccide la moglie in casa a La Spezia e poi la figlia 22enne in strada a Pescara: \"Mi hanno...",
+     "summary": "AGI - Nel pomeriggio di lunedì ha ucciso la moglie in Liguria, poi è partito per l'Abruzzo dove oggi ha colpito a morte la figlia, accoltellata in strada a Città Sant'Angelo (Pescara). Quindi, si è fatto arrestare. Protagonista del duplice femminicidio Mohamed El Haouzi, 49enne di origine marocchina. Le vittime sono Limouden Fatima, 40 anni, e Fatiha El Houazi, 22 anni . Il corpo della donna è stato trovato oggi in una scarpata, lungo una strada provinciale dello Spezzino, dove l'omicida risiede: è stato proprio lui a indicare ai carabinieri dove avrebbero potuto ritrovare il cadavere della donna. La 22enne invece viveva da poco nel comune abruzzese e lavorava in un hotel-ristorante. Il suo delitto è avvenuto sul corso principale del paese, dove si stava svolgendo il mercato. Il sindaco di Città Sant'Angelo, Matteo Perazzetti, ha proclamato il lutto cittadino per la oggi 23 dicembre. L'aggressione davanti ai testimoni e l'arresto Secondo quanto riferito da alcuni venditori ambulanti, l'uomo ha annunciato di voler uccidere la figlia, ha gettato il coltello e ha invitato i presenti a chiamare i carabinieri, dicendo che li avrebbe attesi sul posto. Sono subito arrivati gli operatori del 118, ma per la donna non c'era più nulla da fare. \"L'ha trascinata e l'ha colpita con violenza e cattiveria. Noi abbiamo visto la scena finale. La ragazza ha urlato subito prima di cadere a terra. Lui è rimasto qui, chiedendo di chiamare i carabinieri. Quando sono arrivati si è messo in ginocchio e si è fatto arrestare . Era lucido e cosciente\" , ha riferito uno dei testimoni. Il procuratore: «È indubbiamente un femminicidio» Sul posto i carabinieri, il procuratore capo di Pescara, Giuseppe Bellelli, e il pm Andrea Di Giovanni. \"È indubbiamente un femminicidio. È proprio la nuova fattispecie di reato. Certamente sì\" , ha detto Bellelli, confermando che il 49enne è stato portato in carcere. L'avvocata della vittima: «Voleva essere indipendente» \"La ragazza voleva lavorare, era una grande lavoratrice, era accomodante, dolce, gentile. Voleva assolutamente rendersi indipendente. Mi ha detto più volte 'io voglio lavorare, voglio essere indipendente, non voglio più avere a che fare con nessuno, voglio avere la mia vita'\", ha detto l'avvocata Frida Solito, legale della vittima. Le indagini proseguono e stando ai primi accertamenti, l'omicida avrebbe esercitato una forma di controllo sulla vita della figlia e della moglie. Era indagato per maltrattamenti, ma non si trattava di violenze fisiche. Erano maltrattamenti verbali. \"All'inizio io ero avvocato sia della mamma che della figlia. Loro non mi hanno mai parlato di maltrattamenti fisici, perciò non c'erano provvedimenti restrittivi - ha detto la legale -. La ragazza aveva il permesso di soggiorno che scadeva a marzo e mi aveva già detto di volerlo rinnovare\". Il ricordo del datore di lavoro della giovane \"Una ragazza meravigliosa, attenta, brava, spettacolare - ha sottolineato il titolare dell'hotel in cui lavorava la giovane -. Lavorava qui dalla primavera scorsa. Sapevamo dei problemi in famiglia, tanto che io le avevo messo a disposizione un avvocato penalista per aiutarla a risolvere i problemi con il padre\". Le ipotesi sul movente Il movente del duplice femminicidio potrebbe essere dovuto al fatto che Mohamed El Haouzi non avrebbe accettato di essere stato denunciato per maltrattamenti dalla moglie e dalla figlia e di essere stato rinviato a giudizio. L'omicida, con precedenti di polizia e residente in provincia di La Spezia, è stato arrestato in flagranza di reato dai carabinieri della compagnia di Montesilvano dopo aver ucciso la figlia. Secondo quanto si apprende, gli inquirenti non ritengono invece verosimile l'ipotesi di un matrimonio combinato a cui la giovane si sarebbe opposta. All'origine del duplice femminicidio sarebbero infatti i dissidi familiari e la vicenda giudiziaria legata alla denuncia per maltrattamenti presentata dalle due donne. La figlia sarebbe stata raggiunta da diverse coltellate, forse anche più di sei. L'arma del delitto è un coltello con una lama di 20 centimetri.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-23/pescara-ragazza-uccisa-strada-40583337/",
+     "published": "2026-12-23T17:45:47+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agiselection/2026/09/04/091851835-b5623033-ebf6-45c1-8b08-c5ee3db555ad.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "22enne uccisa nel Pescarese, un testimone: 'L'ha colpita con violenza, lui era lucido'",
+     "summary": "È venuto da fuori, ha atteso con freddezza il passaggio della figlia e ha annunciato le sue intenzioni, lo afferma il sindaco di Città Sant'Angelo, Matteo Perazzetti",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/22enne-uccisa-nel-pescarese-un-testimone-lha-colpita-con-violenza-lui_3b44c111-92ef-4ba7-b930-4c33ee8691d8.html",
+     "published": "2026-12-23T15:07:54+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "La Spezia, trovato cadavere della moglie dell’uomo che ha ucciso la figlia a Pescara",
+     "summary": "È stato trovato a Brugnato, in provincia di La Spezia, il corpo della moglie dell’uomo di origine marocchina di 49 anni sospettato di avere ucciso la figlia 22enne a Città...",
+     "url": "https://www.ilsole24ore.com/art/la-spezia-trovato-cadavere-moglie-dell-uomo-che-ha-ucciso-figlia-pescara-AJBS9JvC",
+     "published": "2026-12-23T12:50:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/24/Immagini/Ritagli/358dc88a12ab440a8e79a78640a219f3-U05640333285XNF-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "22enne uccisa a coltellate nel Pescarese, fermato il padre",
+     "summary": "L'uomo sarebbe arrivato in Abruzzo da un'altra regione",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/22enne-uccisa-a-coltellate-nel-pescarese-fermato-il-padre_c8669bb3-2a8b-4189-9d41-d052fa5d67e4.html",
+     "published": "2026-12-23T11:23:52+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Duplice omicidio, uccide moglie e figlia",
+     "summary": "Ci sarebbe una lunga storia di violenze in famiglia, alla base del duplice omicidio commesso da un uomo di 49 anni, di orgine marocchina, che ha prima ucciso la moglie, in provincia di La Spezia, poi ha raggiunto la figlia che si era trasferita in Abruzzo, per ammazzare anche lei. Nei confronti dell'uomo era stato aperto un fascicolo per maltrattamenti e l’udienza davanti al gip era già fissata. Si trattava di maltrattamenti verbali e nei suoi confronti non erano stati emessi provvedimenti restrittivi",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/23/duplice-omicidio-uccide-moglie-figlia-1149342",
+     "published": "2026-12-24T05:36:11.614195+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c2be18969f38150901f9e1e8f9aae2c2bfdc187c/skytg24/it/cronaca/video/2026/12/23/1149342_1798035774308_thumb_494.0000001_1798036466064.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Duplice femminicidio, uccide la figlia e la moglie",
+     "summary": "Ci sarebbe una lunga storia di violenze in famiglia, alla base del duplice omicidio commesso da un uomo di 49 anni, di origine marocchina, che ha prima ucciso la moglie, in provincia di La Spezia, poi ha raggiunto la figlia che si era trasferita in Abruzzo, per ammazzare anche lei. Nei confronti dell'uomo era stato aperto un fascicolo per maltrattamenti verbali, l’udienza davanti al gip era già fissata e nei suoi confronti non erano stati emessi provvedimenti restrittivi",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/23/duplice-femminicidio-uccide-la-figlia-e-la-moglie-1149404",
+     "published": "2026-12-24T05:36:11.613252+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3315557c1591826a41c3a7ae4dc8382ad8e0ef1c/skytg24/it/cronaca/video/2026/12/23/1149404_1798045180278_thumb_494.0000001_1798052945423.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Duplice femminicidio, uomo uccide la moglie e la figlia",
+     "summary": "Ci sarebbe una lunga storia di violenze in famiglia, alla base del duplice omicidio commesso da un uomo di 49 anni, di origine marocchina, che ha prima ucciso la moglie, in provincia di La Spezia, poi ha raggiunto la figlia che si era trasferita in Abruzzo, per ammazzare anche lei. Nei confronti dell'uomo era stato aperto un fascicolo per maltrattamenti",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/23/duplice-femminicidio-uomo-uccide-la-moglie-e-la-figlia-1149430",
+     "published": "2026-12-24T05:36:11.612972+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e6a75b9c913ef082fdc68c90f62887f99de5be0e/skytg24/it/cronaca/video/2026/12/23/1149430_1798059490472_thumb_494.0000001_1798060462250.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il doppio femminicidio, l’uomo confessa: “Mi sono vendicato perché mi hanno rovinato la vita”",
+     "summary": "Mohamed El Haouzi uccide la moglie a La Spezia e la figlia vicino a Pescara: il corpo della compagna abbandonato in strada, la ragazza di 22 anni accoltellata durante il mercato",
+     "url": "https://www.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_uomo_confessa_mi_sono_vendicato_perche_mi_hanno_rovinato_la_vita-425822615/",
+     "published": "2026-12-24T00:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il doppio femminicidio, l’incubo di Fatima Lmouden tornata dal Marocco: “Era reclusa in casa”",
+     "summary": "Si era separata dal marito ma poi aveva deciso di rientrare in Italia: “In paese era come un fantasma” dicono il sindaco e i vicini",
+     "url": "https://genova.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_incubo_di_fatima_lmouden_tornata_dal_marocco_era_reclusa_in_casa-425823122/",
+     "published": "2026-12-24T00:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ammazza la moglie in Liguria, poi va fino in Abruzzo e uccide la figlia 22enne",
+     "summary": "Il corpo della coniuge gettato lungo una strada. Il sindaco: 'Il killer ha agito con estrema lucidità'. L'uomo era indagato per maltrattamenti",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
+     "published": "2026-12-23T19:33:34+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Uccide la moglie, poi la figlia Fatiha. Il corpo della donna nascosto in una botola vicino al fiume",
+     "summary": "La confessione dell'uomo ha permesso di ritrovare il corpo della donna in una zona isolata della Val di Vara, nello Spezzino. L'avrebbe uccisa due giorni prima della figlia",
+     "url": "https://www.rainews.it/video/2026/12/uccide-la-moglie-poi-la-figlia-fatiha-il-corpo-della-donna-nascosto-in-una-botola-vicino-al-fiume-2fe384f9-829d-4ba3-b13e-ba512e700248.html",
+     "published": "2026-12-23T19:17:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "omicidio",
+      "Pescara"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798053598894_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Uccide figlia 22enne a Pescara, prima ha ammazzato la moglie in Liguria",
+     "summary": "L'uomo era indagato alla Spezia per maltrattamenti in famiglia",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/uccide-figlia-22enne-a-pescara-prima-ha-ammazzato-la-moglie-in-liguria_27f3a73f-63ab-4285-a8d2-05ba50287fa5.html",
+     "published": "2026-12-23T14:02:27+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Minaccia la moglie con un coltello, il figlio 12enne lo fa arrestare",
+     "summary": "Il ragazzino chiama il 112, la donna denuncia di essere da tempo vittima di violenze",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/minaccia-la-moglie-con-un-coltello-figlio-12enne-lo-fa-arrestare_a60adab9-c1fe-43be-8d43-bdc497de3596.html",
+     "published": "2026-12-23T14:49:12+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il datore di lavoro di Fatiha: “Ho visto il suo assassino con il coltello in mano. Per noi era una figlia, le avevamo dato una casa e un avvocato”",
+     "summary": "Dopo il femminicidio della 22enne a Città Sant’Angelo parla Bruno Carletti, titolare del ristorante Belvedere: “Era riservata ma molto generosa. Non conosceva nessuno, durante il giorno libero usciva soltanto per fare la spesa”",
+     "url": "https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_fatiha_el_haouzi_intervista_datore_lavoro-425821712/",
+     "published": "2026-12-23T14:27:54+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 7.0,
+   "headline": "Uccide la moglie in casa a La Spezia e poi la figlia 22enne in strada a Pescara: \"Mi hanno...",
+   "teaser": "AGI - Nel pomeriggio di lunedì ha ucciso la moglie in Liguria, poi è partito per l'Abruzzo dove oggi ha colpito a morte la figlia, accoltellata in strada a Città Sant'Angelo (Pescara). Quindi, si è fatto arrestare. Protagonista del duplice femminicidio Mohamed El Haouzi, 49enne di origine marocchina. Le vittime sono Limouden Fatima, 40 anni, e Fatiha El Houazi, 22 anni . Il corpo della donna è stato trovato oggi in una scarpata, lungo una strada provinciale dello Spezzino, dove l'omicida risiede: è stato proprio lui a indicare ai carabinieri dove avrebbero potuto ritrovare il cadavere della donna. La 22enne invece viveva da poco nel comune abruzzese e lavorava in un hotel-ristorante. Il suo delitto è avvenuto sul corso principale del paese, dove si stava svolgendo il mercato. Il sindaco di Città Sant'Angelo, Matteo Perazzetti, ha proclamato il lutto cittadino per la oggi 23 dicembre. L'aggressione davanti ai testimoni e l'arresto Secondo quanto riferito da alcuni venditori ambulanti, l'uomo ha annunciato di voler uccidere la figlia, ha gettato il coltello e ha invitato i presenti a chiamare i carabinieri, dicendo che li avrebbe attesi sul posto. Sono subito arrivati gli operatori del 118, ma per la donna non c'era più nulla da fare. \"L'ha trascinata e l'ha colpita con violenza e cattiveria. Noi abbiamo visto la scena finale. La ragazza ha urlato subito prima di cadere a terra. Lui è rimasto qui, chiedendo di chiamare i carabinieri. Quando sono arrivati si è messo in ginocchio e si è fatto arrestare . Era lucido e cosciente\" , ha riferito uno dei testimoni. Il procuratore: «È indubbiamente un femminicidio» Sul posto i carabinieri, il procuratore capo di Pescara, Giuseppe Bellelli, e il pm Andrea Di Giovanni. \"È indubbiamente un femminicidio. È proprio la nuova fattispecie di reato. Certamente sì\" , ha detto Bellelli, confermando che il 49enne è stato portato in carcere. L'avvocata della vittima: «Voleva essere indipendente» \"La ragazza voleva lavorare, era una grande lavoratrice, era accomodante, dolce, gentile. Voleva assolutamente rendersi indipendente. Mi ha detto più volte 'io voglio lavorare, voglio essere indipendente, non voglio più avere a che fare con nessuno, voglio avere la mia vita'\", ha detto l'avvocata Frida Solito, legale della vittima. Le indagini proseguono e stando ai primi accertamenti, l'omicida avrebbe esercitato una forma di controllo sulla vita della figlia e della moglie. Era indagato per maltrattamenti, ma non si trattava di violenze fisiche. Erano maltrattamenti verbali. \"All'inizio io ero avvocato sia della mamma che della figlia. Loro non mi hanno mai parlato di maltrattamenti fisici, perciò non c'erano provvedimenti restrittivi - ha detto la legale -. La ragazza aveva il permesso di soggiorno che scadeva a marzo e mi aveva già detto di volerlo rinnovare\". Il ricordo del datore di lavoro della giovane \"Una ragazza meravigliosa, attenta, brava, spettacolare - ha sottolineato il titolare dell'hotel in cui lavorava la giovane -. Lavorava qui dalla primavera scorsa. Sapevamo dei problemi in famiglia, tanto che io le avevo messo a disposizione un avvocato penalista per aiutarla a risolvere i problemi con il padre\". Le ipotesi sul movente Il movente del duplice femminicidio potrebbe essere dovuto al fatto che Mohamed El Haouzi non avrebbe accettato di essere stato denunciato per maltrattamenti dalla moglie e dalla figlia e di essere stato rinviato a giudizio. L'omicida, con precedenti di polizia e residente in provincia di La Spezia, è stato arrestato in flagranza di reato dai carabinieri della compagnia di Montesilvano dopo aver ucciso la figlia. Secondo quanto si apprende, gli inquirenti non ritengono invece verosimile l'ipotesi di un matrimonio combinato a cui la giovane si sarebbe opposta. All'origine del duplice femminicidio sarebbero infatti i dissidi familiari e la vicenda giudiziaria legata alla denuncia per maltrattamenti presentata dalle due donne. La figlia sarebbe stata raggiunta da diverse coltellate, forse anche più di sei. L'arma del delitto è un coltello con una lama di 20 centimetri.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/73fa57bf1ad9396390931afaa4d078254e1cd305/skytg24/it/cronaca/video/2026/12/23/1149332_1798034196876_thumb_494.0000001_1798034457940.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "Il Sole 24 Ore",
+    "la Repubblica",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "45ca983f80",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Morto in carcere il boss della 'ndrangheta Pino Piromalli",
+     "summary": "Considerato il vertice dell'omonima cosca, dopo aver trascorso 22 anni al 41 bis, nel maggio del 2021 il boss era ritornato a Gioia Tauro dove nel settembre 2025 è stato di nuovo arrestato perché coinvolto nell'inchiesta \"Res Tauro\"",
+     "url": "https://tg24.sky.it/cronaca/2026/12/23/pino-piromalli-morto-ndrangheta",
+     "published": "2026-12-24T05:36:11.612909+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d838a63c11d451b7c2b5b7fdcc55695c65194634/skytg24/it/cronaca/2026/12/23/pino-piromalli-morto-ndrangheta/piromalli_morte_ANSA.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il boss di Gioia Tauro Pino Piromalli, detto \"Facciazza\", è morto stasera a Milano dove era detenuto. Aveva 81 anni e da tempo era ammalato. Proprio per le sue precarie condizioni di salute Piromalli nell'ultimo periodo si trovava nella struttura sanitaria del carcere di Opera. Considerato il vertice dell'omonima cosca, dopo aver trascorso 22 anni al 41 bis, nel maggio del 2021 il boss era…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Morto il boss della 'ndrangheta Giuseppe Piromalli",
+     "summary": "AGI - È morto nelle scorse ore il boss di 'ndrangheta Giuseppe Piromalli, detto \"Pino Facciazza\". L'81enne, detenuto al carcere di Opera, era ricoverato nel reparto penitenziario dell'ospedale San Paolo di Milano perché da tempo malato. La scarcerazione nel 2021 e il nuovo arresto nel 2025 Il capo clan dell'omonima cosca di Gioia del Tauro (Reggio Calabria) era stato scarcerato nel 2021 dopo 22 anni di detenzione. Nel 2025 era stato nuovamente sottoposto a custodia cautelare in carcere nell'ambito dell'inchiesta \"Res Tauro\" della Dda di Reggio Calabria condotta dal Ros dei Carabinieri.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-23/morto-giuseppe-piromalli-boss-ndrangheta--40601466/",
+     "published": "2026-12-23T22:23:27+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Morto in carcere il boss della ’ndrangheta Pino Piromalli",
+     "summary": "Il boss di Gioia Tauro Pino Piromalli, detto “Facciazza”, è morto stasera a Milano dove era detenuto. Aveva 81 anni e da tempo era ammalato. Proprio per le sue precarie...",
+     "url": "https://www.ilsole24ore.com/art/morto-carcere-boss-ndrangheta-pino-piromalli-AJFc0vvC",
+     "published": "2026-12-23T21:55:44+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/24/Immagini/Ritagli/piromalli-U40316433561PaQ-1440x752@IlSole24Ore-Web.png",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Morto in carcere a Milano il boss della ’ndrangheta Pino Piromalli",
+     "summary": "Aveva 81 anni ed era ricoverato da tempo nella struttura sanitaria di Opera; era stato riarrestato a settembre 2025",
+     "url": "https://www.rainews.it/articoli/2026/12/morto-in-carcere-a-milano-il-boss-della-ndrangheta-pino-piromalli-ee581761-c4a1-4873-acf0-4d2cc5579d9d.html",
+     "published": "2026-12-23T21:51:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "muore",
+      "'ndrangheta",
+      "malato",
+      "boss",
+      "opera",
+      "Milano",
+      "Pino Piromalli"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798062852547_pino_piromalli.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il boss di Gioia Tauro Pino Piromalli, detto “Facciazza”, è morto a Milano, dove era detenuto. Aveva 81 anni e da tempo era ammalato. Proprio per le sue precarie condizioni di salute, nell’ultimo periodo si trovava nella struttura sanitaria del carcere di Opera.\nConsiderato il vertice dell’omonima cosca della ’ndrangheta, Piromalli aveva trascorso 22 anni al 41 bis. Nel maggio 2021 era tornato in…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Morto in carcere il boss della 'ndrangheta Pino Piromalli",
+     "summary": "Aveva 81 anni e da tempo era ammalato",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/morto-in-carcere-il-boss-della-ndrangheta-pino-piromalli_1fa45583-e726-4b6e-a82d-d5b6638a7df9.html",
+     "published": "2026-12-23T21:40:31+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.7483,
+   "headline": "Morto in carcere il boss della 'ndrangheta Pino Piromalli",
+   "teaser": "Considerato il vertice dell'omonima cosca, dopo aver trascorso 22 anni al 41 bis, nel maggio del 2021 il boss era ritornato a Gioia Tauro dove nel settembre 2025 è stato di nuovo arrestato perché coinvolto nell'inchiesta \"Res Tauro\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/d838a63c11d451b7c2b5b7fdcc55695c65194634/skytg24/it/cronaca/2026/12/23/pino-piromalli-morto-ndrangheta/piromalli_morte_ANSA.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "Il Sole 24 Ore",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "f9ec0f8f8e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Sanità, fondi SSN alle regioni: via libera a 143 miliardi dal Cipess",
+     "summary": "Sono 7 miliardi di euro in più rispetto al 2025. \"La dimostrazione tangibile e concreta dell’impegno del Governo per la tutela della salute dei cittadini\", dichiara il Sottosegretario di Stato, con delega al Cipess, Alessandro Morelli",
+     "url": "https://tg24.sky.it/salute-e-benessere/2026/12/23/sanita-fondi-ssn-regioni-cipess",
+     "published": "2026-12-24T05:36:11.615036+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/dbc54f808c7c45443c7ee30c9992a00644830073/social-cards/skytg24/2025/11/11/original-53ffc15e-59cd-4d34-9443-2531834562e2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il Cipess ha dato il via libera al Riparto tra le Regioni delle risorse destinate al Servizio Sanitario Nazionale (SSN) per l’anno 2026 pari a 143 miliardi di euro, ovvero 7 miliardi in più rispetto al 2025. La dimostrazione tangibile e concreta dell’impegno del Governo per la tutela della salute dei cittadini\". Lo dice in una nota il Sottosegretario di Stato, con delega al Cipess, Alessandro…"
+    }
+   ],
+   "section": "scienza",
+   "score": 1.0,
+   "headline": "Sanità, fondi SSN alle regioni: via libera a 143 miliardi dal Cipess",
+   "teaser": "Sono 7 miliardi di euro in più rispetto al 2025. \"La dimostrazione tangibile e concreta dell’impegno del Governo per la tutela della salute dei cittadini\", dichiara il Sottosegretario di Stato, con delega al Cipess, Alessandro Morelli",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/dbc54f808c7c45443c7ee30c9992a00644830073/social-cards/skytg24/2025/11/11/original-53ffc15e-59cd-4d34-9443-2531834562e2.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "6052f5eb73",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "SpaceX, riuscito il recupero completo di un razzo orbitale",
+     "summary": "Per la prima volta SpaceX ha recuperato nella stessa missione entrambi gli stadi di un razzo orbitale. La missione ha riportato sulla terraferma sia il propulsore Super Heavy, sia la navicella Starship. I due stadi del razzo orbitale erano già stati recuperati in voli separati, ma mai nella stessa missione. “La riutilizzabilità - ha commentato Elon Musk - è il passo avanti fondamentale necessario per rendere la vita multiplanetaria”.",
+     "url": "https://tg24.sky.it/tecnologia/video/2026/12/23/spacex-starship-recupero-razzo-orbitale-1149274",
+     "published": "2026-12-24T05:36:11.615446+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0af2d7d7a590d5ec0593864f89a1acac7da4c5bf/skytg24/it/tecnologia/video/2026/12/23/1149274_1798020460671_thumb_494.0000001_1798021352455.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Per la prima volta SpaceX ha recuperato nella stessa missione entrambi gli stadi di un razzo orbitale. La missione ha riportato sulla terraferma sia il propulsore Super Heavy, sia la navicella Starship. I due stadi del razzo orbitale erano già stati recuperati in voli separati, ma mai nella stessa missione. “La riutilizzabilità - ha commentato Elon Musk - è il passo avanti fondamentale necessario…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.0,
+   "headline": "SpaceX, riuscito il recupero completo di un razzo orbitale",
+   "teaser": "Per la prima volta SpaceX ha recuperato nella stessa missione entrambi gli stadi di un razzo orbitale. La missione ha riportato sulla terraferma sia il propulsore Super Heavy, sia la navicella Starship. I due stadi del razzo orbitale erano già stati recuperati in voli separati, ma mai nella stessa missione. “La riutilizzabilità - ha commentato Elon Musk - è il passo avanti fondamentale necessario per rendere la vita multiplanetaria”.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/0af2d7d7a590d5ec0593864f89a1acac7da4c5bf/skytg24/it/tecnologia/video/2026/12/23/1149274_1798020460671_thumb_494.0000001_1798021352455.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "cd8a7afc2b",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
+     "summary": "Omaggi e strascichi di polemiche per l'ultimo grande outsider del cinema americano",
+     "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
+     "published": "2026-12-23T22:57:44+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/9c527689ced4caa2f2a5f28a9d8deb69.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Non gli interessava il giudizio dei critici, né perdeva tempo a rimuginare sulle delusioni. \"Se sono soddisfatto io, mi basta\", diceva nella sua ultima intervista - dicembre 2024 alla rivista Metrograph - Clint Eastwood facendo un bilancio di oltre 70 anni di carriera. Oggi, a poche ore dalla morte nel ranch di Carmel, tra colline e querce secolari sul mare della California, Hollywood celebra un…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "\"Basta così\": Spielberg ricorda Clint Eastwood, l'amico di una vita. Hollywood gli dice addio",
+     "summary": "Dalle cene sul set alle poche parole con cui dirigeva gli attori. DiCaprio, Hilary Swank, Morgan Freeman, Schwarzenegger e i ricordi di chi ha conosciuto l'uomo dietro la leggenda",
+     "url": "https://www.rainews.it/articoli/2026/12/basta-cosi-spielberg-ricorda-clint-eastwood-lamico-di-una-vita-hollywood-gli-dice-addio-ffbb5c0f-ec57-4e05-8e8c-6c43208ac0e7.html",
+     "published": "2026-12-23T22:07:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "Cinema e serie tv",
+      "cinema",
+      "Hollywood",
+      "clint eastwood"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798013223605_rainewsebdfdcccfcdbecbcefcd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Dopo una ripresa, la maggior parte dei registi dice: “Stop”. Clint invece diceva: “Basta così”\". Steven Spielberg affida a due parole il ricordo di Clint Eastwood, morto a 96 anni nella sua casa di Carmel, in California. Due parole per raccontare il modo di fare cinema di un amico conosciuto nel 1971, cinquantacinque anni di frequentazioni, conversazioni e passioni condivise.\n“Mi piaceva…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Da Schwarzenegger a Spielberg, Hollywood piange Clint Eastwood. Trump posta su Truth il suo discorso anti-Obama",
+     "summary": "Hillary Swank, 'grazie per aver creduto in me'",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/da-schwarzenegger-a-spielberg-hollywood-piange-clint-eastwood.-trump-posta-su-truth-il-suo_5e635076-9d68-44b9-8d3a-f5bbd35edb64.html",
+     "published": "2026-12-23T13:51:13+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2020/5/24/0b8d9e7d10ab04feae7b4cdc6fa83286.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Hollywood piange Clint Eastwood, il leggendario attore e regista morto ieri a 96 anni nella sua casa in California. Da Steven Spielberg ad Arnold Schwarzenegger e Hilary Swank, il mondo del cinema ha reso omaggio all'ultimo gigante di una stagione irripetibile del grande schermo americano.\n\"Prima ancora di mettere piede in America conoscevo Clint Eastwood\", ha ricordato Schwarzenegger: \"Ero un…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Clint Eastwood, addio all’ultimo gigante dell’epoca d’oro di Hollywood",
+     "summary": "Come attore viene dalla scuola di John Wayne, Gary Cooper e Robert Mitchum. Come regista è un narratore all’antica e i suoi film hanno uno spazio tra i classici accanto a Scorsese, Spielberg e Coppola",
+     "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_morto_attore_premio_oscar-425821522/",
+     "published": "2026-12-23T13:34:18+00:00",
+     "section": "cultura",
+     "categories": [
+      "Cinema"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Clint Eastwood è morto a 96 anni",
+     "summary": "Repubblicano, critico di Trump, sosteneva i diritti dell'individuo e la libertà",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html",
+     "published": "2026-12-23T14:31:56+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cultura",
+   "score": 3.1981,
+   "headline": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
+   "teaser": "Omaggi e strascichi di polemiche per l'ultimo grande outsider del cinema americano",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/9c527689ced4caa2f2a5f28a9d8deb69.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "2945c2277b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Sci, Federica Brignone annuncia la sua ultima gara prima del ritiro",
+     "summary": "\"Ciao a tutti - il videomessaggio della campionessa, che ha annunciato la sua scelta - , come vi avevo anticipato aprirò un'ultima volta il cancelletto di partenza, e lo farò a Cortina nel SuperG di domenica 17 gennaio\"",
+     "url": "https://tg24.sky.it/sport/2026/12/23/sci-federica-brignone-ultima-gara-ritiro",
+     "published": "2026-12-24T05:36:11.614587+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ce6be80f139806f4b3d904e5d38ebc8d25264551/skytg24/it/sport/2026/11/25/federica-brignone-chi-e-medaglie-foto/Brignone_13.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ultima gara a Cortina: come promesso nel giorno dell'annuncio del suo ritiro dalla carriera agonistica, Federica Brignone parteciperà a una gara du sci per festeggiare il suo addio alla Coppa del Mondo nel SuperG del 17 gennaio. \"Ciao a tutti - il videomessaggio di Brignone, che ha annunciato la sua scelta - , come vi avevo anticipato aprirò un'ultima volta il cancelletto di partenza, e lo farò a…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Sci: due azzurri nella 2/a manche slalom Campiglio, sorpresa Pizio",
+     "summary": "Il bergamasco col pettorale 51 si è infilato al 18/o posto parziale, Vinatzer è 24/o",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/sci-due-azzurri-nella-2a-manche-slalom-campiglio-sorpresa-pizio_f3a44a54-95cd-4c9f-a633-a5e02d377bc8.html",
+     "published": "2026-12-23T20:56:10+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/87980a9faea1c53abfa2bea7fa26abae.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono due gli azzurri qualificati tra i trenta atleti ammessi alla seconda manche dello slalom di cdm di Madonna di Campiglio. Il primo è - una bella sorpresa - il 25enne bergamasco Alessandro Pizio che con l'alto pettorale 51, a conferma dell'ottima preparazione del Canalone Miramonti - si è catapultato in 18/a posizione a 1''58 di ritardo dal francese Paco Rassat che è al comando. Pizio è alla…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Sci: fenomeno Colturi, ora la sfida a Shiffrin per la Coppa del Mondo",
+     "summary": "A vent'anni la piemontese che gareggia per l'Albania è in grande ascesa",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/sci-fenomeno-colturi-ora-la-sfida-a-shiffrin-per-la-coppa-del-mondo_3c0dab5f-26ec-4404-88ab-a41be60fb03e.html",
+     "published": "2026-12-23T20:54:53+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/3/24/284e6e99d3982e3f6bfeb0ca8bc07ba9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Che fosse un talento fuori dall' ordinario l'avevano capito tutti. A partire dalla mammma Daniela Ceccarelli, oro per l'Italia in superG alle Olimpiadi di Lake Placid. Ma a questo punto serve a niente fasciarsi la testa e recriminare sul fatto che in Italia non sia stato possibile costruire una squadra intorno a Lara Colturi ed alla inseparabile mamma Daniela. In Albania - dice la storia -hanno…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Federica Brignone, l'ultimo cancelletto sarà a Cortina",
+     "summary": "L'azzurra ha scelto data e luogo per chiudere la sua carriera: in pista domenica 17 gennaio a Cortina d'Ampezzo sull'Olympia delle Tofane",
+     "url": "https://www.rainews.it/articoli/2026/12/federica-brignone-cortina-ampezzo-addio-sci-coppa-mondo-femminile-sport-olimpiadi-milano-2026-olympia-tofane-6e4c5ffe-8d16-4fcc-987d-c52ab850d064.html",
+     "published": "2026-12-23T19:32:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Sport",
+      "Coppa del Mondo di sci alpino",
+      "Addio",
+      "sport",
+      "Piazza delle Poste",
+      "Olympia delle Tofane",
+      "sci",
+      "Federica Brignone",
+      "Olimpiadi Milano Cortina 2026"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/02/15/1771167165903_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 2.52,
+   "headline": "Sci, Federica Brignone annuncia la sua ultima gara prima del ritiro",
+   "teaser": "\"Ciao a tutti - il videomessaggio della campionessa, che ha annunciato la sua scelta - , come vi avevo anticipato aprirò un'ultima volta il cancelletto di partenza, e lo farò a Cortina nel SuperG di domenica 17 gennaio\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ce6be80f139806f4b3d904e5d38ebc8d25264551/skytg24/it/sport/2026/11/25/federica-brignone-chi-e-medaglie-foto/Brignone_13.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "f3ce7b9c85",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Famiglia nel bosco, bimbi a casa a Natale ma incontri rimodulati",
+     "summary": "Il Tribunale per i minorenni dell'Aquila ha deciso che i tre bambini della famiglia Trevallion-Birmingham trascorreranno sei giorni a casa con la loro mamma e il loro papà, durante le vacanze natalizie. Il provvedimento prevede però anche una riduzione della frequenza degli incontri ordinari, che passeranno da settimanali a quindicinali. Simone Pillon, legale dei genitori, ha annunciato l'intenzione di presentare reclamo",
+     "url": "https://tg24.sky.it/cronaca/2026/12/23/famiglia-nel-bosco-natale",
+     "published": "2026-12-24T05:36:11.613594+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2de12d3d8d787cbb33b9c6f438e1aa006e5a484a/skytg24/it/cronaca/video/2026/03/24/1084998_1774364625444_thumb_494.0000001_1774366532519.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Tribunale per i minorenni dell'Aquila ha deciso che i tre bambini della famiglia Trevallion-Birmingham, conosciuta come la \"famiglia nel bosco” trascorreranno sei giorni a casa con la loro mamma e il loro papà, durante le vacanze natalizie, comprese le festività principali. Il provvedimento prevede però anche una riduzione della frequenza degli incontri ordinari, che passeranno da settimanali…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Famiglia nel bosco, sotto Natale i tre bambini a casa per sei giorni ma poi gli incontri s...",
+     "summary": "AGI - Sei giorni a casa con mamma e papà durante le vacanze natalizie , comprese le festività principali. È quanto ha deciso il Tribunale per i minorenni dell'Aquila per i tre bambini della famiglia Trevallion-Birmingham, conosciuta come la \"famiglia nel bosco\" di Palmoli (Chieti) . Il provvedimento prevede però anche una riduzione della frequenza degli incontri ordinari, che passeranno da settimanali a quindicinali. La notizia è stata comunicata dall'avvocato Simone Pillon, legale dei genitori, che ha annunciato l'intenzione di presentare reclamo. La vicenda giudiziaria iniziata nel novembre 2025 La decisione si inserisce nella complessa vicenda giudiziaria iniziata nel novembre 2025, quando i tre minori furono allontanati dai genitori e collocati in una struttura protetta. Da allora la famiglia è impegnata in un percorso di riavvicinamento, seguito dal Tribunale e dai servizi sociali, mentre le condizioni per un eventuale ritorno alla convivenza restano al centro del confronto. Incontri ridotti, la difesa annuncia reclamo La possibilità di trascorrere sei giorni insieme durante le festività rappresenta un'apertura sul piano dei rapporti familiari. Di segno diverso, secondo la valutazione della difesa, è invece la scelta di diradare gli appuntamenti ordinari , con il rischio di rallentare ulteriormente il ricongiungimento. Pillon ritiene, infatti, che la nuova disposizione non favorisca un progressivo ritorno dei bambini nella famiglia, ma vada nella direzione opposta, con conseguenze che potrebbero ricadere soprattutto sui minori. Da qui la decisione di contestare il provvedimento davanti all'autorità giudiziaria , ritenuto dalla difesa non rispondente alle esigenze dei tre bambini. Natale in famiglia, prosegue il confronto sul ricongiungimento Per Nathan Trevallion e Catherine Birmingham si apre così un Natale con la possibilità di riabbracciare i figli e trascorrere con loro alcuni giorni nella casa familiare, mentre prosegue il confronto giudiziario sulle modalità e sui tempi del ricongiungimento.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-23/famiglia-nel-bosco-figli-casa-natale--40594731/",
+     "published": "2026-12-23T21:56:43+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/23/172627285-5572f92f-9bbc-40c2-bd24-4c5ae3394325.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Famiglia nel bosco, sei giorni insieme a Natale ma incontri dimezzati. Il legale annuncia reclamo",
+     "summary": "I tre bambini trascorreranno sei giorni con i genitori durante le feste. Gli incontri ordinari passeranno da uno a settimana a uno ogni quindici giorni. Per l'avvocato Pillon è un Natale \"agrodolce\"",
+     "url": "https://www.rainews.it/video/2026/12/famiglia-nel-bosco-sei-giorni-insieme-a-natale-ma-incontri-dimezzati-il-legale-annuncia-reclamo-2e26f35f-3816-43a9-8815-0426ae831ea7.html",
+     "published": "2026-12-23T19:34:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Famiglia nel bosco",
+      "ricongiungimento",
+      "Tribunale minori"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/23/1798054648923_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Famiglia nel bosco, sei giorni insieme a Natale ma incontri dimezzati. Il legale annuncia reclamo\nI tre bambini trascorreranno sei giorni con i genitori durante le feste. Gli incontri ordinari passeranno da uno a settimana a uno ogni quindici giorni. Per l'avvocato Pillon è un Natale \"agrodolce\""
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Famiglia nel bosco, i bambini a casa per Natale: sei giorni con i genitori per le feste",
+     "summary": "(Adnkronos) - Lo annuncia l'avvocato Simone Pillon, legale di Nathan Trevallion e Catherine Birmingham. Ma gli incontri, spiega, passeranno da settimanali a quindicinali: \"Presenteremo reclamo\"",
+     "url": "https://www.adnkronos.com/cronaca/famiglia-bosco-figli-natale_74vOYdRKJglifLVkSzMdGC",
+     "published": "2026-12-23T18:11:25+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02a9-2198ee6d8f35-5af252e08a8f-1000/format/medium/famiglianelbosco_fi.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Pillon: \"I bimbi del bosco a casa a Natale, ma incontri rimodulati\"",
+     "summary": "L'avvocato: 'Più che un rientro sembra allontanamento, faremo reclamo'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/pillon-i-bimbi-del-bosco-a-casa-a-natale-ma-incontri-rimodulati_82055530-61c0-4ca6-b93c-668b35c21cb1.html",
+     "published": "2026-12-23T17:30:49+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Famiglia bosco: legale assistente sociale, 'lei vittima di gogna mediatica'",
+     "summary": "L'avvocato Bauccio, 'D'Angelo ha agito in modo imparziale'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/famiglia-bosco-legale-assistente-sociale-lei-vittima-di-gogna-mediatica_e7f797c2-3160-4ae5-9a88-4a1d120b4a9f.html",
+     "published": "2026-12-23T15:13:02+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.5877,
+   "headline": "Famiglia nel bosco, sotto Natale i tre bambini a casa per sei giorni ma poi gli incontri s...",
+   "teaser": "AGI - Sei giorni a casa con mamma e papà durante le vacanze natalizie , comprese le festività principali. È quanto ha deciso il Tribunale per i minorenni dell'Aquila per i tre bambini della famiglia Trevallion-Birmingham, conosciuta come la \"famiglia nel bosco\" di Palmoli (Chieti) . Il provvedimento prevede però anche una riduzione della frequenza degli incontri ordinari, che passeranno da settimanali a quindicinali. La notizia è stata comunicata dall'avvocato Simone Pillon, legale dei genitori, che ha annunciato l'intenzione di presentare reclamo. La vicenda giudiziaria iniziata nel novembre 2025 La decisione si inserisce nella complessa vicenda giudiziaria iniziata nel novembre 2025, quando i tre minori furono allontanati dai genitori e collocati in una struttura protetta. Da allora la famiglia è impegnata in un percorso di riavvicinamento, seguito dal Tribunale e dai servizi sociali, mentre le condizioni per un eventuale ritorno alla convivenza restano al centro del confronto. Incontri ridotti, la difesa annuncia reclamo La possibilità di trascorrere sei giorni insieme durante le festività rappresenta un'apertura sul piano dei rapporti familiari. Di segno diverso, secondo la valutazione della difesa, è invece la scelta di diradare gli appuntamenti ordinari , con il rischio di rallentare ulteriormente il ricongiungimento. Pillon ritiene, infatti, che la nuova disposizione non favorisca un progressivo ritorno dei bambini nella famiglia, ma vada nella direzione opposta, con conseguenze che potrebbero ricadere soprattutto sui minori. Da qui la decisione di contestare il provvedimento davanti all'autorità giudiziaria , ritenuto dalla difesa non rispondente alle esigenze dei tre bambini. Natale in famiglia, prosegue il confronto sul ricongiungimento Per Nathan Trevallion e Catherine Birmingham si apre così un Natale con la possibilità di riabbracciare i figli e trascorrere con loro alcuni giorni nella casa familiare, mentre prosegue il confronto giudiziario sulle modalità e sui tempi del ricongiungimento.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2de12d3d8d787cbb33b9c6f438e1aa006e5a484a/skytg24/it/cronaca/video/2026/03/24/1084998_1774364625444_thumb_494.0000001_1774366532519.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "Adnkronos",
+    "ANSA"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis",
+   "source": "ANSA",
+   "published": "2026-12-23T17:27:32+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
+   "source": "ANSA",
+   "published": "2026-12-23T17:26:47+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa sale in chiusura, Parigi +1,07%, Londra +0,97%",
+   "source": "ANSA",
+   "published": "2026-12-23T16:48:41+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Europa positiva nel finale insieme a Wall Street, Milano +1,15%",
+   "source": "ANSA",
+   "published": "2026-12-23T16:33:42+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il gas di nuovo sui livelli dello scorso mese di agosto a 67 euro",
+   "source": "ANSA",
+   "published": "2026-12-23T13:53:40+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 859,
+  "facts": 242,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (20)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (50)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (54)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (104)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (114)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (32)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (28)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (28)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
