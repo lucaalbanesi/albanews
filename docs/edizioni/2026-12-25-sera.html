@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Venerdì 25 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Venerdì 25 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="6f8dab04d6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/10/19/4a86d137a7d0a191fb249f439d0c3fd9.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">22:05 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Gucci, il Codacons porta all&#39;Antitrust il caso della borsa GG Marmont</h3>
+            <p class="teaser">Dopo un video virale della ceo Francesca Bellettini sui prezzi della borsa, l&#39;associazione dei consumatori chiede all&#39;Autorità di verificare possibili pratiche commerciali ingannevoli.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Il Codacons ha presentato un esposto all&#39;Antitrust sulla borsa GG Marmont di Gucci, la maison fiorentina che fa parte del gruppo Kering. L&#39;iniziativa arriva dopo la diffusione di un video, diventato virale, in cui la presidente e amministratrice delegata Francesca Bellettini avrebbe ripercorso l&#39;andamento di prezzi e costi del modello.</p><p>Secondo la ricostruzione riportata da AGI, la borsa sarebbe passata da circa 1.700 a 2.300 euro, mentre nello stesso periodo il costo della pelle impiegata sarebbe sceso da 80 a 40 euro al piede quadrato. L&#39;associazione cita una frase attribuita alla manager, «Abbiamo fregato il consumatore», rilanciata anche da la Repubblica.</p><p>Nell&#39;esposto il Codacons chiede all&#39;Autorità di accertare se le politiche di prezzo e il modo in cui i prodotti vengono presentati possano aver indotto in errore gli acquirenti sul valore e sulla qualità dei beni, e se esistano profili di ingannevolezza commerciale.</p><p>Ora la palla passa all&#39;Antitrust, che dovrà decidere se aprire un&#39;istruttoria. Le fonti non riportano, per il momento, repliche di Gucci o di Kering.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso mette sotto pressione la reputazione del lusso e il legame tra prezzi, costi e valore percepito, con possibili ricadute regolatorie sul settore.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Nel vostro settore quanto è difendibile, davanti a clienti e regolatori, un aumento di prezzo mentre i costi scendono? Come comunicate il valore oltre al costo?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/economia/2026/12/24/news/gucci_ad_francesca_bellettini_codacons_antitrust_frasi-425824342/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/economia/news/2026-12-24/gucci-gg-marmont-cosa-e-successo-40609829/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2ec5ef26f5">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/494257d8d5a5f6e03a20fcde4101c8d455a2609e/skytg24/it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano/MY1PTOBCDJE3KBDUTLK.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Meloni in Bosnia dai militari italiani: «La pace si difende anche con la forza»</h3>
+            <p class="teaser">La presidente del Consiglio ha visitato il contingente a Camp Butmir, Sarajevo, e in collegamento ha fatto gli auguri a tutti i militari italiani impegnati all&#39;estero.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La presidente del Consiglio Giorgia Meloni ha trascorso la vigilia di Natale a Sarajevo, in visita al contingente italiano impegnato in Bosnia-Erzegovina nella missione europea EUFOR Althea e presso il quartier generale NATO della città. Alla base di Camp Butmir è stata accolta dal comandante della missione, il generale Maurizio Fronda.</p><p>Da lì Meloni si è collegata con tutti i contingenti italiani all&#39;estero, dall&#39;Asia al Medio Oriente, dall&#39;Africa all&#39;Oceano Indiano. Il messaggio centrale, riportato da AGI: la pace «non è una frase scritta sulla carta del cioccolatino», ma richiede sacrificio, competenza e umanità, «si difende anche con la forza e ha un costo, sempre». Ha ricordato che l&#39;Italia è protagonista della pace in Bosnia da oltre trent&#39;anni e ha chiuso con gli auguri ai militari e alle loro famiglie: «Dietro le vostre spalle c&#39;è l&#39;Italia tutta in piedi».</p><p>Secondo Sky TG24, la visita arriva mentre nella politica italiana continuano a discutere la guerra in Ucraina e il decreto sugli aiuti a Kiev, con posizioni diverse sia nella maggioranza sia nelle opposizioni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il messaggio rilancia il tema della difesa e della spesa militare in una fase di dibattito interno sugli aiuti all&#39;Ucraina.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se «la pace ha un costo», quanto pesa oggi la spesa per difesa e sicurezza sulle priorità di bilancio del Paese e sulle filiere industriali coinvolte?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/24/meloni-bosnia" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/meloni-ai-militari-in-bosnia-italia-e-con-voi-auguri-1149526" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/meloni-dai-militari-italiani-in-bosnia-pace-anche-con-forza-1149596" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-24/meloni-sarajevo-visita-militari-italiani-40611839/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/meloni-visita-i-militari-in-bosnia-la-pace-non-e-una-frase-scritta-sulla-carta-di-un-cioccolatino-0e0f757d-b6bd-4633-a228-a8ddacefbb51.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/politica/meloni-bosnia-militari-missioni-internazionali_3lNZJDbAT7OG1KeOnQXLG6" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_492fa40d-55e4-457a-8c72-88469a0b5ade.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2026/12/24/news/meloni_a_sarajevo_visita_lampo_ai_militari_impegnati_in_bosnia-425824150/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_49d07cbb-d5cf-4e4d-9cea-201c0d298e91.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="088326d8b6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/88c82d7610f7c662f4d4678b179f77a425daac6a/skytg24/it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498/meloni_natale.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Gli auguri di Natale di Meloni: «Riscoprire le cose semplici»</h3>
+            <p class="teaser">In un video sui social la premier ha invitato a riscoprire famiglia e affetti, con un pensiero per chi è solo, in difficoltà o al lavoro durante le feste.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Alla vigilia di Natale la presidente del Consiglio Giorgia Meloni ha pubblicato sui social un video di auguri agli italiani. Ha definito il Natale uno dei momenti più importanti «della nostra fede, della nostra tradizione, della nostra identità» e ha invitato a riscoprire il gusto delle cose semplici, la famiglia e gli affetti.</p><p>Nel messaggio la premier ha augurato a tutti di vivere le feste «con serenità e con speranza», rivolgendo un pensiero a chi è lontano dai propri cari, a chi sta attraversando un momento difficile, a chi è solo, a chi si prende cura degli altri e a chi continuerà a lavorare per garantire servizi essenziali e sicurezza, in Italia e all&#39;estero.</p><p>Anche altri politici hanno affidato gli auguri ai social, secondo Sky TG24: il leader della Lega Salvini ha auspicato che il 2027 sia «l&#39;anno della pace», mentre il presidente del Senato La Russa ha ricordato che il Natale è prima di tutto una festa religiosa e non solo un&#39;occasione per scambiarsi regali.</p>
+      
+      <div class="box why"><b>Perché conta</b>I messaggi delle feste fissano i temi identitari su cui la maggioranza imposta la comunicazione verso il nuovo anno.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Molti leader usano gli auguri per un messaggio di valori: come gestite in azienda la comunicazione di fine anno verso dipendenti e clienti?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/giorgia-meloni-auguri-natale-1149505" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-24/giorgia-meloni-video-auguri-natale-40610640/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-natale-momento-importante-per-nostra-fede-tradizione-identita_b9556fcb-a318-418b-80e2-f415704b5771.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/2026/12/24/auguri-natale-politici-social" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="aed0e5bce0">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/887af7d759ccb43ea4c70bd7a3689e605462fe62/skytg24/it/politica/video/2026/12/24/1149521_1798115970477_thumb_494.0000001_1798116264772.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, la tregua di Natale regge tra accuse reciproche di violazioni</h3>
+            <p class="teaser">Trump dice di aver parlato con Putin e Zelensky e spera che il cessate il fuoco duri. Kiev e l&#39;Europa chiedono due settimane di tregua, Mosca prende tempo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La tregua natalizia tra Russia e Ucraina, in vigore fino alle 22 secondo Sky TG24, sta reggendo, anche se Mosca e Kiev si accusano a vicenda di averla violata. Putin parla di «lievi violazioni».</p><p>La vigilia di Natale il presidente statunitense Donald Trump ha detto, secondo quanto riportato dalla Cnn, di aver parlato sia con Zelensky sia con Putin: il cessate il fuoco è «un&#39;ottima cosa», non si vedeva da molto tempo e sarebbero previste altre due tregue. «Speriamo che regga», ha aggiunto.</p><p>Zelensky ha chiesto di estendere il cessate il fuoco per due settimane senza interruzioni; la stessa richiesta è arrivata dai leader del gruppo E5 (Francia, Germania, Italia, Polonia e Regno Unito) e dai vertici Ue António Costa e Ursula von der Leyen. Putin sostiene però di non aver ricevuto alcuna richiesta di proroga e ha messo in dubbio la «legittimità» di Zelensky a firmare un eventuale accordo di pace.</p><p>Tajani spera che la tregua regga e venga prolungata, ma dice di non vedere questa volontà da parte di Putin. Sul fronte delle tensioni, RaiNews riporta l&#39;avvertimento del governatore di Kaliningrad all&#39;Europa.</p>
+      
+      <div class="box why"><b>Perché conta</b>Una tregua stabile o prolungata influenzerebbe energia, mercati e scelte di bilancio europee sulla difesa e sulla ricostruzione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se la tregua diventasse duratura, quali scenari si aprirebbero per le aziende italiane interessate alla ricostruzione e ai mercati dell&#39;Est?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/24/tajani-speriamo-tregua-in-ucraina-regga-1149521" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/tregua-tra-ucraina-e-russia-putin-solo-lievi-violazioni-1149601" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/24/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/tregua-di-natale-putin-esclude-proroga-f84e9134-a718-403c-9c1f-3778c7fce3e5.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/diretta/guerra_ucraina_russia_news_oggi-425824945/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_5962de86-86ef-471f-accb-dc700f669401.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/cremlino-a-zelensky-non-e-stata-discussa-unestensione-della-tregua_58d441fc-7316-4cb4-858b-bfb380153250.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/ucraina-in-vigore-tregua-di-48-ore-tra-kiev-e-mosca-1149518" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/i-cori-di-natale-nella-metro-di-kiev-scandiscono-le-prime-ore-della-tregua-per-le-festivita-fef82ef3-518a-4853-a971-f3c8a96337ff.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-24/russia-ucraina-tregua-putin-40616616/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-mette-in-dubbio-la-legittimita-di-zelensky-per-firmare-la-pace_c825b34d-b4de-4e3e-a657-358ed19a7a0b.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="24ba772f5e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/22099f3bdf100c571f4050aa76633142f7f71967/skytg24/it/mondo/video/2026/12/24/1149531_1798120347255_thumb_494.0000001_1798123087887.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Betlemme torna a riempirsi per Natale, Pizzaballa richiama Gaza</h3>
+            <p class="teaser">Migliaia di fedeli, cristiani e musulmani, in piazza della Mangiatoia dopo anni di guerra. Il patriarca latino chiede al mondo di guardare anche ai palestinesi di oggi.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Dopo la cancellazione dei festeggiamenti nei primi due anni della guerra a Gaza e una ripresa in tono minore lo scorso anno, Betlemme ha ritrovato una partecipazione ampia alla vigilia di Natale. Migliaia di persone, cristiani e musulmani insieme, si sono radunate in piazza della Mangiatoia.</p><p>Le celebrazioni sono state guidate dal cardinale Pierbattista Pizzaballa, patriarca latino di Gerusalemme. RaiNews riferisce che i checkpoint a Gerusalemme sono stati aperti e collega il ritorno di pellegrini e turisti al nuovo corso del governo Eisenkot.</p><p>Nel suo messaggio Pizzaballa ha invocato speranza e unità e ha espresso solidarietà alla popolazione di Gaza, richiamando le gravi condizioni umanitarie nella Striscia. «Tutto il mondo guarda a Betlemme per ciò che è accaduto duemila anni fa. Ma io vorrei che il mondo guardasse anche alla Betlemme di oggi», ha detto, secondo AGI, invitando a considerare la vita quotidiana, le speranze e le sofferenze dei palestinesi. Ha inoltre auspicato che il Natale sia «un nuovo inizio».</p><p>Le celebrazioni sono culminate con la messa di mezzanotte nella Basilica della Natività.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il ritorno dei pellegrini è un segnale di distensione con effetti sul turismo e sull&#39;economia locale, ma la crisi umanitaria a Gaza resta aperta.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il ritorno del turismo religioso a Betlemme è un indicatore utile per leggere la stabilità della regione? Quali altri segnali guardereste?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/24/pizzaballa-il-natale-sia-un-nuovo-inizio-1149531" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/24/pizzaballa-il-natale-sia-un-nuovo-inizio-1149531" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/betlemme-pizzaballa-celebrazioni-natale-1149592" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/natale-pizzaballa-accolto-da-migliaia-di-fedeli-a-betlemme-1149598" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/il-natale-a-betlemme-aperti-i-chekpoint-a-gerusalemme-in-migliaia-alla-celebrazione-di-pizzaballa-e405ad8d-86b7-4e99-8b34-07e87bea4227.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/betlemme-fedeli-natale-pellegrini-guerra_46O8ae4nmG6vxZZgufxMj3" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-24/natale-betlemme-pizzaballa-gaza-40618860/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="e300e6a1be">
+    <summary>
+      
+        <div class="row">
+          <img src="https://images.agi.it/pictures/agi/agi/2025/12/27/064724224-340c28f8-9d01-4d0e-89f1-e475152a724c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">20:42 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Usa, maltempo alla vigilia di Natale: migliaia di voli in ritardo</h3>
+            <p class="teaser">Vento, pioggia e neve sul nord-est degli Stati Uniti nel periodo di viaggi più intenso da vent&#39;anni: centinaia di voli cancellati e circa 250mila utenze senza corrente.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: AGI</div>
+    <div class="body">
+      
+        <p>Una tempesta invernale ha colpito il nord-est e la costa orientale degli Stati Uniti proprio alla vigilia di Natale, in uno dei periodi più trafficati dell&#39;anno: secondo le autorità citate da RaiNews, il più intenso degli ultimi vent&#39;anni.</p><p>I dati di FlightAware riportati dalla Cnn, ripresi da AGI e ANSA, parlano di oltre 3mila voli in ritardo e quasi 500 cancellati tra collegamenti interni e internazionali. Forti venti e piogge hanno costretto i tre aeroporti di New York a sospendere temporaneamente le partenze; il più penalizzato è stato LaGuardia. Le cifre variano a seconda del momento della rilevazione: la sera precedente i ritardi erano circa 9.800, mentre la Repubblica parla di oltre 10mila voli in ritardo nella giornata più trafficata.</p><p>Oltre ai trasporti, il maltempo ha lasciato senza elettricità più di 248mila utenze, circa 250mila persone sulla costa orientale. Le previsioni segnalano rischio di allagamenti da New York al Maine e temporali forti dai Grandi Laghi alla Florida.</p>
+      
+      <div class="box why"><b>Perché conta</b>Disagi nei principali hub americani nel picco delle feste pesano su compagnie aeree, logistica e consegne di fine anno.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Eventi meteo estremi nei picchi di domanda: la vostra catena logistica ha piani di riserva per giorni critici come questi?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/topnews/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_80f29ccd-db60-4c8d-8977-55b03eb61fcb.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.agi.it/estero/news/2026-12-24/tempesta-usa-voli-blackout-40618625/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/esteri/2026/12/24/news/stati_uniti_milioni_americani_bloccati_alla_vigilia_natale_tempesta_pioggia_neve-425824458/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2026/12/usa-milioni-di-americani-colti-da-tempeste-di-pioggia-e-neve-nei-giorni-di-natale-migliaia-senza-elettricita--8aa2ed43-fecb-40d2-9f7e-ed895b87724c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_80f29ccd-db60-4c8d-8977-55b03eb61fcb.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="311f732ab0">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f9f1e0aa1e305c097e98c37bf22b36f0a08350a2/skytg24/it/mondo/video/2026/12/24/1149584_1798128186402_thumb_494.0000001_1798128648256.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Leone XIV nella notte di Natale: «La guerra non è un destino»</h3>
+            <p class="teaser">Nell&#39;omelia a San Pietro il Papa ha invitato a servire l&#39;umanità «dove è ferita e umiliata». Oggi la messa alle 10 e la benedizione Urbi et Orbi a mezzogiorno.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Papa Leone XIV ha celebrato nella Basilica di San Pietro la messa della notte di Natale, la sua seconda da Pontefice, a poco più di due mesi da un intervento chirurgico e dopo il recente viaggio apostolico in Sudamerica, come ricorda RaiNews. La celebrazione è stata preceduta dal canto della Kalenda; con il Papa sono entrati in Basilica dieci bambini da varie parti del mondo, che lo hanno accompagnato a svelare il Bambinello nel presepe.</p><p>Nell&#39;omelia il Pontefice ha insistito sulla pace: la guerra non è un destino ineluttabile e la pace non è un&#39;utopia. La nascita di Gesù, ha detto, porta «gioia, luce, libertà e pace» anche nei contesti di guerra. Ha invitato a «servire l&#39;umanità dove è ferita e umiliata», a riscoprire la fraternità e a riconoscere in ogni persona un dono. «Non siamo più soli, Cristo è in mezzo a noi», ha aggiunto, indicando un cammino comune per trasformare le ferite della storia in speranza.</p><p>Prima della messa il Papa era uscito a sorpresa sul sagrato per salutare i fedeli in piazza. Oggi è prevista una nuova celebrazione alle 10 in San Pietro e, a mezzogiorno, la benedizione Urbi et Orbi dalla Loggia delle Benedizioni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il richiamo alla pace del Papa si inserisce nei giorni della tregua in Ucraina e pesa sul dibattito pubblico internazionale.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>«Servire dove l&#39;umanità è ferita»: come si traduce in azienda un principio del genere, tra welfare, inclusione e responsabilità sociale?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/il-messaggio-di-papa-leone-xiv-a-natale-non-siamo-piu-soli-cristo-e-in-mezzo-a-noi-74da7fbf-f722-45e4-a6cb-fb1ec475f0ce.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/24/messa-natale-papa-leone-xiv" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/il-messaggio-di-papa-leone-xiv-a-natale-non-siamo-piu-soli-cristo-e-in-mezzo-a-noi-74da7fbf-f722-45e4-a6cb-fb1ec475f0ce.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2026-12-24/natale-leone-xiv-fedeli-40619731/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/maratona/2026/12/il-papa-a-san-pietro-per-la-messa-di-natale-2026-benedizione-urbi-et-orbi-diretta-rai-aaa9ef4c-0471-42ed-bec9-97f82df12485.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/24/-il-papa-servire-lumanita-dove-e-ferita-e-umiliata-_69e5e74e-9ebd-4ead-807e-b05845f73b73.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/natale-il-papa-la-pace-possa-crescere-e-diffondersi-in-tutto-il-mondo-ac1a45e5-a5cf-403e-b5b2-a8f57a9b5e0f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/cronaca/2026/12/24/news/messa_natale_2026_papa_leone_san_pietro-425824920/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/cronaca/santa-messa-notte-natale-papa-leone-san-pietro_3mt3lAHMp556OfJtJ6mmAL" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/natale-mondo-iniziative-piu-originali-1149584" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/papa-celebrazione-di-stanotte-ci-dice-che-non-siamo-soli-1149600" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/santa-anastasia-natale-cappelli-riapertura-basilica-affreschi-volte-pagamesimo-cristianesimo-roma-papa-damaso-costantino-grande-basilica-colosseo-9e20ac3a-f902-4e31-985f-31f98ac9dc04.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="8d901e0b7b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/397c7d098b90492b6da5d8595b4c27973ffa369a/social-cards/skytg24/2026/05/06/original-c103dee9-80d5-4d76-8c6c-2df65fb4d874-6.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Garlasco, il Riesame respinge i ricorsi degli ex legali di Sempio</h3>
+            <p class="teaser">Confermati perquisizioni e sequestri informatici a carico di Lovati, Soldani e Grassi, indagati nell&#39;inchiesta sui 45mila euro che la famiglia Sempio avrebbe versato nel 2017.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il Tribunale del Riesame di Pavia ha respinto i ricorsi di Massimo Lovati, Federico Soldani e Simone Grassi, ex avvocati di Andrea Sempio, contro il decreto di perquisizione emesso nei loro confronti dalla Procura di Pavia. Restano quindi validi i sequestri di computer, telefoni e altri dispositivi effettuati nelle scorse settimane.</p><p>I tre sono indagati nell&#39;inchiesta sui presunti pagamenti che avrebbero favorito l&#39;archiviazione della posizione di Sempio. Al centro ci sono 45mila euro in contanti che, secondo gli inquirenti, la famiglia avrebbe versato nel 2017 per accelerare la chiusura dell&#39;indagine sull&#39;omicidio di Chiara Poggi, avvenuto a Garlasco il 13 agosto 2007. Sempio è oggi accusato dalla Procura di quel delitto.</p><p>Secondo Il Sole 24 Ore, per il Riesame l&#39;analisi dei conti della famiglia esclude che quella somma sia andata ai legali come compenso, smentendo la loro versione. la Repubblica riferisce che il tribunale ritiene ragionevole l&#39;ipotesi che 31mila euro siano andati a un luogotenente dei carabinieri, Sapone.</p><p>La difesa di Lovati ha annunciato che non farà ricorso in Cassazione: un avvocato, ha detto il suo legale, «non deve nascondere nulla alla giustizia».</p>
+      
+      <div class="box why"><b>Perché conta</b>La decisione rafforza l&#39;impianto dell&#39;accusa su un filone che riguarda la correttezza della prima indagine su uno dei casi più seguiti in Italia.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il caso Garlasco riapre il tema della fiducia nelle istituzioni investigative: quanto conta la trasparenza dei processi interni anche per un&#39;organizzazione privata?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/24/garlasco-rigettato-ricorso-ex-legali-sempio-sequestri-perquisizioni" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/24/garlasco-rigettato-ricorso-ex-legali-sempio-sequestri-perquisizioni" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ilsole24ore.com/art/garlasco-riesame-versione-ex-legali-compensi-smentita-indagini-AJML5XwC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.rainews.it/video/2026/12/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-sempio-confermati-i-sequestri-0584a83d-e670-47f4-a25b-035289d16b57.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/24/news/garlasco_riesame_rigetto_ricorso_legali_andrea_sempio-425824398/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/cronaca/caso-garlasco-ultime-notizie-oggi_31ij3eaZOmubOdKpoRejU9" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="c996308319">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c4005368d1d6c0703c49af705a207dd44b2f3df0/skytg24/it/mondo/2026/12/14/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261214061806938_daa55775db1dcf1cfe082a4382dc1e03.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, scintille Usa-Cina. Trump: &#34;Valuteremo se agire&#34;. Pechino: &#34;Stop alle minacce&#34;</h3>
+            <p class="teaser">AGI - Alta tensione tra Stati Uniti e Cina su Cuba. L&#39;amministrazione americana stabilirà nel giro di poche settimane se sia necessaria un&#39;azione militare contro l&#39;isola. Lo ha dichiarato il presidente degli Stati Uniti, Donald Trump , secondo quanto riferisce Nbc News . &#34;Lo capiremo&#34; nel giro di poche settimane, ha affermato il capo della Casa Bianca. &#34;Non lo sappiamo, ma nelle prossime settimane lo stabiliremo&#34; , ha spiegato il presidente americano in merito a un eventuale intervento militare degli Stati Uniti contro Cuba. &#34;Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo&#34; , ha aggiunto riferendosi ai cubani, senza fornire ulteriori spiegazioni. Nel punto stampa a Mar-a-Lago, Trump ha rincarato la dose definendo Cuba una &#34;nazione fallita&#34; : &#34;Non vogliamo che abbiano armi, non vogliamo che abbiano forze militari tali da rappresentare una qualsiasi minaccia, anche solo una piccola minaccia per gli Stati Uniti. Quindi staremo a vedere cosa succederà con Cuba nei prossimi tempi&#34; . La replica di Pechino: &#34;Cessino le minacce di ricorso alla forza&#34; Immediata la reazione della Cina , che ha dichiarato che Washington dovrebbe porre fine a qualsiasi minaccia di ricorso alla forza contro Cuba, in seguito alle parole del presidente statunitense Usa. &#34;Gli Stati Uniti dovrebbero ascoltare gli appelli della comunità internazionale e cessare immediatamente le minacce di ricorso alla forza contro Cuba, così come ogni forma di blocco e sanzione&#34; , ha affermato il portavoce del ministero degli Esteri, Guo Jiakun , durante un briefing con la stampa. &#34;La Cina continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell&#39;opposizione a qualsiasi interferenza esterna&#34; , ha ammonito il portavoce. Il pressing di Washington, i contatti di Rubio e le esercitazioni a Guantanamo Con le sue dichiarazioni, Trump sembra escludere la prospettiva di un intervento contro l&#39;isola prima della fine dell&#39;anno. Tuttavia, l&#39;offensiva diplomatica e militare è in pieno corso. &#34;Abbiamo parlato con Cuba, Marco [Rubio] ha parlato molto con Cuba. Lui conosce la lingua. La conosce in due sensi: sia la lingua sia l&#39;atteggiamento. E staremo a vedere cosa succederà&#34; , ha aggiunto Trump parlando del Segretario di Stato. Di Cuba, ha proseguito, &#34;hanno parlato per 60 anni altri presidenti. Non hanno mai fatto nulla, mentre noi abbiamo ridotto Cuba in uno stato molto indebolito e abbiamo preso il controllo del Venezuela. Il Venezuela sosteneva Cuba, ora non la sostiene più&#34; . Dalla cattura del presidente venezuelano Nicolás Maduro , all&#39;inizio del 2026, Washington ha continuato ad aumentare la pressione sull&#39;Avana, alleata di Caracas. Trump ha più volte evocato la possibilità di &#34;prendere&#34; l&#39;isola comunista, che la sua amministrazione considera una minaccia per la sicurezza degli Stati Uniti. Washington ha inoltre imposto un blocco petrolifero pressoché totale e inasprito le sanzioni contro i dirigenti cubani e diversi enti governativi. A settembre, Trump aveva dichiarato all&#39;Assemblea Generale delle Nazioni Unite che la sua amministrazione stava perseguendo un &#34;cambiamento fondamentale&#34; sull&#39;isola, prevedendo che il governo comunista cubano &#34;cadrà&#34; . Martedì, inoltre, le forze armate americane hanno annunciato di essere impegnate in esercitazioni militari nei pressi della base navale di Guantanamo . Già venerdì scorso, interrogato sulla possibilità di rovesciare i vertici dell&#39;Avana, Trump aveva affermato che a Cuba sarebbe accaduto &#34;qualcosa di molto spettacolare e positivo&#34; nei prossimi due anni o forse &#34;anche prima&#34; . E alla domanda se il cambio di regime fosse un suo obiettivo, giovedì ha ribadito: &#34;Vedremo cosa succederà con Cuba&#34; . La risposta dell&#39;Avana e la preoccupazione dell&#39;Onu Sul fronte cubano, il presidente Miguel Díaz-Canel aveva promesso &#34;l&#39;inferno sulla terra&#34; a qualsiasi eventuale aggressore. &#34;Non esiste alcuna ragione militare, di sicurezza o di qualsiasi altra natura che giustifichi un&#39;aggressione militare americana contro Cuba&#34; , aveva sottolineato Díaz-Canel, aggiungendo che una simile azione costituirebbe &#34;un crimine contro l&#39;umanità&#34; . A fare eco è stato l&#39;ambasciatore cubano presso l&#39;Onu, Ernesto Soberón Guzmán , secondo cui il suo Paese è pronto ad affrontare una potenziale operazione militare statunitense sul territorio cubano. Per Guzmán non vi è alcuna giustificazione e lanciarne una costituirebbe una violazione del diritto internazionale. &#34;Il governo degli Stati Uniti deve comprendere che Cuba è un paese indipendente e sovrano, e che non ha il diritto di dirci cosa dobbiamo fare&#34; , ha dichiarato Guzmán in un&#39;intervista alla Cbs News . Ciononostante, l&#39;ambasciatore ha affermato di non ritenere che nel 2027 ci saranno truppe statunitensi sul territorio cubano: &#34;Ne dubito fortemente&#34; , ha detto. &#34;Noi siamo qui e intendiamo rimanerci per molto, molto tempo&#34; . Intanto, anche il segretario generale dell&#39;Onu, António Guterres , ha espresso ieri &#34;profonda preoccupazione per la retorica sempre più violenta&#34; su Cuba Alta tensione tra Stati Uniti e Cina su Cuba. L&#39;amministrazione americana stabilirà nel giro di poche settimane se sia necessaria un&#39;azione militare contro l&#39;isola. Lo ha dichiarato il presidente degli Stati Uniti, Donald Trump , secondo quanto riferisce Nbc News . &#34;Lo capiremo&#34; nel giro di poche settimane, ha affermato il capo della Casa Bianca. &#34;Non lo sappiamo, ma nelle prossime settimane lo stabiliremo&#34; , ha spiegato il presidente americano in merito a un eventuale intervento militare degli Stati Uniti contro Cuba. &#34;Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo&#34; , ha aggiunto riferendosi ai cubani, senza fornire ulteriori spiegazioni. Nel punto stampa a Mar-a-Lago, Trump ha rincarato la dose definendo Cuba una &#34;nazione fallita&#34; : &#34;Non vogliamo che abbiano armi, non vogliamo che abbiano forze militari tali da rappresentare una qualsiasi minaccia, anche solo una piccola minaccia per gli Stati Uniti. Quindi staremo a vedere cosa succederà con Cuba nei prossimi tempi&#34; . La replica di Pechino: &#34;Cessino le minacce di ricorso alla forza&#34; Immediata la reazione della Cina , che ha dichiarato che Washington dovrebbe porre fine a qualsiasi minaccia di ricorso alla forza contro Cuba, in seguito alle parole del presidente statunitense, il quale ha affermato che deciderà nel &#34;corso delle prossime due settimane&#34; se sia necessario avviare operazioni militari. &#34;Gli Stati Uniti dovrebbero ascoltare gli appelli della comunità internazionale e cessare immediatamente le minacce di ricorso alla forza contro Cuba, così come ogni forma di blocco e sanzione&#34; , ha affermato il portavoce del ministero degli Esteri, Guo Jiakun , durante un briefing con la stampa. &#34;La Cina continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell&#39;opposizione a qualsiasi interferenza esterna&#34; , ha ammonito il portavoce. Il pressing di Washington, i contatti di Rubio e le esercitazioni a Guantanamo Con le sue dichiarazioni, Trump sembra escludere la prospettiva di un intervento contro l&#39;isola prima della fine dell&#39;anno. Tuttavia, l&#39;offensiva diplomatica e militare è in pieno corso. &#34;Abbiamo parlato con Cuba, Marco [Rubio] ha parlato molto con Cuba. Lui conosce la lingua. La conosce in due sensi: sia la lingua sia l&#39;atteggiamento. E staremo a vedere cosa succederà&#34; , ha aggiunto Trump parlando del Segretario di Stato. Di Cuba, ha proseguito, &#34;hanno parlato per 60 anni altri presidenti. Non hanno mai fatto nulla, mentre noi abbiamo ridotto Cuba in uno stato molto indebolito e abbiamo preso il controllo del Venezuela. Il Venezuela sosteneva Cuba, ora non la sostiene più&#34; . Dalla cattura del presidente venezuelano Nicolás Maduro , all&#39;inizio del 2026, Washington ha continuato ad aumentare la pressione sull&#39;Avana, alleata di Caracas. Trump ha più volte evocato la possibilità di &#34;prendere&#34; l&#39;isola comunista, che la sua amministrazione considera una minaccia per la sicurezza degli Stati Uniti. Washington ha inoltre imposto un blocco petrolifero pressoché totale e inasprito le sanzioni contro i dirigenti cubani e diversi enti governativi. A settembre, Trump aveva dichiarato all&#39;Assemblea Generale delle Nazioni Unite che la sua amministrazione stava perseguendo un &#34;cambiamento fondamentale&#34; sull&#39;isola, prevedendo che il governo comunista cubano &#34;cadrà&#34; . Martedì, inoltre, le forze armate americane hanno annunciato di essere impegnate in esercitazioni militari nei pressi della base navale di Guantanamo . Già venerdì scorso, interrogato sulla possibilità di rovesciare i vertici dell&#39;Avana, Trump aveva affermato che a Cuba sarebbe accaduto &#34;qualcosa di molto spettacolare e positivo&#34; nei prossimi due anni o forse &#34;anche prima&#34; . E alla domanda se il cambio di regime fosse un suo obiettivo, giovedì ha ribadito: &#34;Vedremo cosa succederà con Cuba&#34; . La risposta dell&#39;Avana e la preoccupazione dell&#39;Onu Sul fronte cubano, il presidente Miguel Díaz-Canel aveva promesso &#34;l&#39;inferno sulla terra&#34; a qualsiasi eventuale aggressore. &#34;Non esiste alcuna ragione militare, di sicurezza o di qualsiasi altra natura che giustifichi un&#39;aggressione militare americana contro Cuba&#34; , aveva sottolineato Díaz-Canel, aggiungendo che una simile azione costituirebbe &#34;un crimine contro l&#39;umanità&#34; . A fare eco è stato l&#39;ambasciatore cubano presso l&#39;Onu, Ernesto Soberón Guzmán , secondo cui il suo Paese è pronto ad affrontare una potenziale operazione militare statunitense sul territorio cubano. Per Guzmán non vi è alcuna giustificazione e lanciarne una costituirebbe una violazione del diritto internazionale. &#34;Il governo degli Stati Uniti deve comprendere che Cuba è un paese indipendente e sovrano, e che non ha il diritto di dirci cosa dobbiamo fare&#34; , ha dichiarato Guzmán in un&#39;intervista alla Cbs News . Ciononostante, l&#39;ambasciatore ha affermato di non ritenere che nel 2027 ci saranno truppe statunitensi sul territorio cubano: &#34;Ne dubito fortemente&#34; , ha detto. &#34;Noi siamo qui e intendiamo rimanerci per molto, molto tempo&#34; . Intanto, anche il segretario generale dell&#39;Onu, António Guterres , ha espresso ieri &#34;profonda preoccupazione per la retorica sempre più violenta&#34; su Cuba. Alta tensione tra Stati Uniti e Cina su Cuba. L&#39;amministrazione americana stabilirà nel giro di poche settimane se sia necessaria un&#39;azione militare contro l&#39;isola. Lo ha dichiarato il presidente degli Stati Uniti, Donald Trump , secondo quanto riferisce Nbc News . &#34;Lo capiremo&#34; nel giro di poche settimane, ha affermato il capo della Casa Bianca. &#34;Non lo sappiamo, ma nelle prossime settimane lo stabiliremo&#34; , ha spiegato il presidente americano in merito a un eventuale intervento militare degli Stati Uniti contro Cuba. &#34;Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo&#34; , ha aggiunto riferendosi ai cubani, senza fornire ulteriori spiegazioni. Nel punto stampa a Mar-a-Lago, Trump ha rincarato la dose definendo Cuba una &#34;nazione fallita&#34; : &#34;Non vogliamo che abbiano armi, non vogliamo che abbiano forze militari tali da rappresentare una qualsiasi minaccia, anche solo una piccola minaccia per gli Stati Uniti. Quindi staremo a vedere cosa succederà con Cuba nei prossimi tempi&#34; . La replica di Pechino: &#34;Cessino le minacce di ricorso alla forza&#34; Immediata la reazione della Cina , che ha dichiarato che Washington dovrebbe porre fine a qualsiasi minaccia di ricorso alla forza contro Cuba, in seguito alle parole del presidente statunitense, il quale ha affermato che deciderà nel &#34;corso delle prossime due settimane&#34; se sia necessario avviare operazioni militari. &#34;Gli Stati Uniti dovrebbero ascoltare gli appelli della comunità internazionale e cessare immediatamente le minacce di ricorso alla forza contro Cuba, così come ogni forma di blocco e sanzione&#34; , ha affermato il portavoce del ministero degli Esteri, Guo Jiakun , durante un briefing con la stampa. &#34;La Cina continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell&#39;opposizione a qualsiasi interferenza esterna&#34; , ha ammonito il portavoce. Il pressing di Washington, i contatti di Rubio e le esercitazioni a Guantanamo Con le sue dichiarazioni, Trump sembra escludere la prospettiva di un intervento contro l&#39;isola prima della fine dell&#39;anno. Tuttavia, l&#39;offensiva diplomatica e militare è in pieno corso. &#34;Abbiamo parlato con Cuba, Marco [Rubio] ha parlato molto con Cuba. Lui conosce la lingua. La conosce in due sensi: sia la lingua sia l&#39;atteggiamento. E staremo a vedere cosa succederà&#34; , ha aggiunto Trump parlando del Segretario di Stato. Di Cuba, ha proseguito, &#34;hanno parlato per 60 anni altri presidenti. Non hanno mai fatto nulla, mentre noi abbiamo ridotto Cuba in uno stato molto indebolito e abbiamo preso il controllo del Venezuela. Il Venezuela sosteneva Cuba, ora non la sostiene più&#34; . Dalla cattura del presidente venezuelano Nicolás Maduro , all&#39;inizio del 2026, Washington ha continuato ad aumentare la pressione sull&#39;Avana, alleata di Caracas. Trump ha più volte evocato la possibilità di &#34;prendere&#34; l&#39;isola comunista, che la sua amministrazione considera una minaccia per la sicurezza degli Stati Uniti. Washington ha inoltre imposto un blocco petrolifero pressoché totale e inasprito le sanzioni contro i dirigenti cubani e diversi enti governativi. A settembre, Trump aveva dichiarato all&#39;Assemblea Generale delle Nazioni Unite che la sua amministrazione stava perseguendo un &#34;cambiamento fondamentale&#34; sull&#39;isola, prevedendo che il governo comunista cubano &#34;cadrà&#34; . Martedì, inoltre, le forze armate americane hanno annunciato di essere impegnate in esercitazioni militari nei pressi della base navale di Guantanamo . Già venerdì scorso, interrogato sulla possibilità di rovesciare i vertici dell&#39;Avana, Trump aveva affermato che a Cuba sarebbe accaduto &#34;qualcosa di molto spettacolare e positivo&#34; nei prossimi due anni o forse &#34;anche prima&#34; . E alla domanda se il cambio di regime fosse un suo obiettivo, giovedì ha ribadito: &#34;Vedremo cosa succederà con Cuba&#34; . La risposta dell&#39;Avana e la preoccupazione dell&#39;Onu Sul fronte cubano, il presidente Miguel Díaz-Canel aveva promesso &#34;l&#39;inferno sulla terra&#34; a qualsiasi eventuale aggressore. &#34;Non esiste alcuna ragione militare, di sicurezza o di qualsiasi altra natura che giustifichi un&#39;aggressione militare americana contro Cuba&#34; , aveva sottolineato Díaz-Canel, aggiungendo che una simile azione costituirebbe &#34;un crimine contro l&#39;umanità&#34; . A fare eco è stato l&#39;ambasciatore cubano presso l&#39;Onu, Ernesto Soberón Guzmán , secondo cui il suo Paese è pronto ad affrontare una potenziale operazione militare statunitense sul territorio cubano. Per Guzmán non vi è alcuna giustificazione e lanciarne una costituirebbe una violazione del diritto internazionale. &#34;Il governo degli Stati Uniti deve comprendere che Cuba è un paese indipendente e sovrano, e che non ha il diritto di dirci cosa dobbiamo fare&#34; , ha dichiarato Guzmán in un&#39;intervista alla Cbs News . Ciononostante, l&#39;ambasciatore ha affermato di non ritenere che nel 2027 ci saranno truppe statunitensi sul territorio cubano: &#34;Ne dubito fortemente&#34; , ha detto. &#34;Noi siamo qui e intendiamo rimanerci per molto, molto tempo&#34; . Intanto, anche il segretario generale dell&#39;Onu, António Guterres , ha espresso ieri &#34;profonda preoccupazione per la retorica sempre più violenta&#34; su Cuba.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo&#34;, ha detto il presidente Usa riferendosi ai cubani, in un&#39;intervista a Nbc News</p><p>Sky TG24: Attenzione puntata su Cuba in questo Natale 2026. Con la Cina che entra nella questione: Washington dovrebbe porre fine a ogni minaccia di ricorso alla forza contro L&#39;Avana, afferma Pechino dopo che il presidente americano Donald Trump ha affermato che deciderà, nel &#34;corso delle…</p><p>RaiNews: Entro poche settimane Washington deciderà se serva un’azione militare, gli Stati Uniti starebbero valutando anche la distruzione dell’arsenale cubano e azioni contro i vertici del regime, in uno scenario paragonato al blitz in Venezuela</p><p>AGI: AGI - Alta tensione tra Stati Uniti e Cina su Cuba. L&#39;amministrazione americana stabilirà nel giro di poche settimane se sia necessaria un&#39;azione militare contro l&#39;isola. Lo ha dichiarato il presidente degli Stati Uniti, Donald Trump , secondo quanto riferisce Nbc News . &#34;Lo…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/24/trump-cuba-news" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/24/trump-cuba-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/cuba-trump-valuteremo-intervento-nelle-prossime-settimane-1149602" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/25/cuba-usa-cina-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/tg1-lo-prete-trump-cuba-e-un-paese-fallito-dialogo-con-lavana-tramite-rubio-a02526d9-f23b-43ec-8691-b2ae8e9fd756.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-25/cuba-scontro-usa-cina-minacce-40624696/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/news/alta_tensione_su_cuba_cina_e_russia_ammoniscono_trump_ci_saranno_conseguenze_a_un_attacco_usa-425825089/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_03ef217f-6038-4574-86df-34372b9b6588.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/tecnologia/video/2026/12/25/cina-minaccia-ritorsioni-dopo-restrizioni-usa-ai-chip-1149619" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9b6427ed57">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c348543bcf80d8f119a4a81dd698def60f33a5c4/skytg24/it/mondo/2026/12/25/uk-re-carlo-iii-natale/MESSAGGIO_CARLO_AI_frame_381.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Il discorso di Natale di Carlo III: “La tecnologia non eclissi la luce della nostra umanità”</h3>
+            <p class="teaser">Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Nuove tecnologie si sviluppano a un ritmo sempre più serrato, con il potere di rivoluzionare il mondo&#34; e la capacità di &#34;apportare un bene immenso, ma anche di causare grandi danni&#34;, ha sottolineato il sovrano britannico</p><p>Sky TG24: Nel tradizionale messaggio di Natale, re Carlo III ha esortato a non permettere che il progresso tecnologico oscuri la nostra umanità, sottolineando le enormi potenzialità delle nuove tecnologie - come l&#39;intelligenza artificiale - ma anche i loro rischi. In mattinata il sovrano…</p><p>RaiNews: Il sovrano mette in guardia dai rischi delle tecnologie ed esalta i valori che nessun codice informatico può riprodurre: compassione e generosità</p><p>la Repubblica: Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/natale-re-carlo-ai-non-oscuri-umanita-1149676" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/regno-unito-messaggio-di-natale-2026-re-carlo-iii-da-highgrove-camilla-assente-alla-messa-769fdbb5-735f-4f3d-8bd3-55bea4828368.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/news/il_discorso_di_natale_di_carlo_iii_la_tecnologia_non_eclissi_la_luce_della_nostra_umanita-425825813/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-25/re-carlo-natale-intelligenza-artificiale-40630376/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/video-lintelligenza-artificiale-nel-messaggio-di-natale-di-re-carlo-non-oscuri-la-nostra-umanita-eaf3541a-f71e-4e0e-90f2-a77cc6be4fab.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_e1f0a749-6c80-4609-9653-d35d88235468.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="f0a950ea3c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/bb7a433a24e135441244283da06e8ec9f6d343e8/skytg24/it/mondo/2026/12/24/finlandia-velivolo-russia/abbattimento_velivolo_finlandia_ansa.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Finlandia: drone abbattuto il 23 dicembre era missile russo. &#34;Violazione grave&#34;</h3>
+            <p class="teaser">La ministra degli Esteri finlandese Elina Valtonen ha convocato l&#39;ambasciatore russo ribadendo la richiesta alle autorità di Mosca di fornire spiegazioni</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La ministra degli Esteri finlandese Elina Valtonen ha convocato l&#39;ambasciatore russo ribadendo la richiesta alle autorità di Mosca di fornire spiegazioni</p><p>Sky TG24: La Nato rafforzerà le difese sul fianco orientale dopo la violazione dello spazio aereo finlandese del 23 dicembre. Secondo il presidente Alexander Stubb, l&#39;oggetto abbattuto dall&#39;aeronautica militare finlandese era con ogni probabilità un missile da crociera russo. Il…</p><p>Sky TG24: La tregua tra Ucraina e Russia è stata oscurata tra provocazioni e accuse reciproche. La Finlandia fa sapere che il missile che il 23 dicembre ha varcato il confine è russo</p><p>AGI: AGI - Un missile da crociera russo carico di esplosivo avrebbe sorvolato per circa 35 minuti la Finlandia prima di essere abbattuto dall&#39;aeronautica militare di Helsinki. E&#39; quanto emerge dalle prime indagini sulla violazione dello spazio aereo finlandese del 23 dicembre, un…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/finlandia-missile-russo" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/finlandia-missile-russo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/incursione-aerea-in-finlandia-la-nato-rafforza-le-difese-1149672" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/finlandia-missile-russo-1149677" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-25/finlandia-missile-russo--40628120/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="201edd4a92">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/fd817dc56c2b5ceb47e512661dd363210096e668/skytg24/it/economia/2026/03/26/bernardo-mingrone-nexi/nexi_.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Nexi, attacco informatico: rubati dati delle carte relativi a 42 mila transazioni</h3>
+            <p class="teaser">Sottratti anche codici di sicurezza e recapiti dei clienti. L’intrusione scoperta il 10 dicembre, resa nota undici giorni dopo. La società assicura di aver informato tutti i clienti coinvolti</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Le analisi condotte hanno consentito di circoscrivere l’accaduto e di rilevare, con un elevato grado di certezza, la sottrazione di alcuni dati relativi a transazioni di pagamento, tra cui dati delle carte. In un numero limitato di casi sono stati coinvolti anche il codice di…</p><p>ANSA: &#39;Già informati tutti i clienti interessati dalla vicenda&#39;</p><p>ANSA: &#39;Sottrazione di alcuni dati relativi a transazioni di pagamento&#39;</p><p>Adnkronos: (Adnkronos) - &#34;Grazie ai protocolli di autenticazione forte dei pagamenti, la sola conoscenza dei dati coinvolti non è sufficiente a completare le transazioni&#34;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/economia/nexi-furto-carte-codice-cvv_6QhpKEBBg0yDTGssCtBQyh" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/economia/2026/12/25/news/nexi_attacco_informatico_rubati_dati_carte_codici_sicurezza-425825621/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/nexi-sottratti-dati-delle-carte-di-credito-e-in-alcuni-casi-anche-i-cvv-13b653bb-043e-4039-9865-3897ca0dad53.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2817088b41">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b020b03832e34592f1c161352e765358bbb4669b/skytg24/it/cronaca/2026/12/11/urbania-studente-accoltellato-scuola/carabinieri_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Torre del Greco, spari nella notte di Natale: feriti uno studente e un&#39;anziana</h3>
+            <p class="teaser">Poco dopo la mezzanotte sconosciuti a bordo di un&#39;auto hanno esploso diversi colpi d&#39;arma da fuoco in via Santa Maria La Bruna. Sono rimasti feriti uno studente di 20 anni al piede sinistro e una donna di 82 anni al braccio sinistro</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il fatto è accaduto a Torre del Greco, quaranta minuti dopo la mezzanotte. I carabinieri della sezione radiomobile locale sono intervenuti in via Santa Maria La Bruna, all&#39;altezza del civico 180, per l&#39;esplosione di colpi d&#39;arma da fuoco. Secondo una prima ricostruzione,…</p><p>Sky TG24: La sua vicenda era balzata alle cronache a seguito della denuncia della famiglia che ha attribuito a un errore commesso dall&#39;equipe ospedaliera durante il parto il calvario della figlia, da giorni finita in coma fino alla morte accertata nelle ultime ore. A denunciare…</p><p>RaiNews: Poco dopo la mezzanotte sconosciuti a bordo di un&#39;auto hanno esploso diversi colpi d&#39;arma da fuoco in via Santa Maria La Bruna. Sono rimasti feriti uno studente di 20 anni al piede sinistro e una donna di 82 anni al braccio sinistro</p><p>RaiNews: I carabinieri della sezione radiomobile di Torre del Greco stanno ricostruendo la dinamica e la matrice dell&#39;episodio, verificando anche eventuali telecamere di videosorveglianza. Non si esclude che i due siano stati colpiti per errore</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/25/spari-da-auto-nel-napoletano-feriti" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/25/spari-da-auto-nel-napoletano-feriti" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/25/napoli-morta-neonata" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/torre-del-greco-spari-nella-notte-di-natale-feriti-uno-studente-e-unanziana-8b370f6c-e20e-4c64-8758-49a1dbed5bc4.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/tg2-piero-vitiello-torre-del-greco-spari-tra-la-gente-nella-notte-di-natale-feriti-uno-studente-e-unanziana-d28e6e0e-65fb-4bf3-982e-ac2b63ee8bc5.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-25/napoli-notte-natale-spari-feriti-40623937/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 133 · 669 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-25-sera.html">25/12 sera</a><a href="../edizioni/2026-12-25-mattino.html">25/12 mattino</a><a href="../edizioni/2026-12-24-sera.html">24/12 sera</a><a href="../edizioni/2026-12-24-mattino.html">24/12 mattino</a><a href="../edizioni/2026-12-23-sera.html">23/12 sera</a><a href="../edizioni/2026-12-23-mattino.html">23/12 mattino</a><a href="../edizioni/2026-12-22-sera.html">22/12 sera</a><a href="../edizioni/2026-12-22-mattino.html">22/12 mattino</a><a href="../edizioni/2026-12-21-sera.html">21/12 sera</a><a href="../edizioni/2026-12-21-mattino.html">21/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
