@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-25",
  "generated_at": "2026-12-25T05:36:02.047524+00:00",
  "local_time": "06:36",
@@ -52,8 +52,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/19/4a86d137a7d0a191fb249f439d0c3fd9.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Codacons presenta un esposto all'Antitrust sul caso della borsa GG Marmont di Gucci, fa sapere l'associazione in una nota, chiedendo di verificare se le politiche di prezzo e le modalità di presentazione dei prodotti della maison fiorentina (parte del gruppo Kering) abbiano potuto indurre in errore gli acquirenti circa il valore e la qualità dei beni, e se sussistano possibili violazioni degli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -89,12 +88,12 @@
    ],
    "section": "economia",
    "score": 2.9197,
-   "headline": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
-   "teaser": "L'associazione cita la ceo Bellettini: 'Abbiamo fregato il consumatore'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Gucci, il Codacons porta all'Antitrust il caso della borsa GG Marmont",
+   "teaser": "Dopo un video virale della ceo Francesca Bellettini sui prezzi della borsa, l'associazione dei consumatori chiede all'Autorità di verificare possibili pratiche commerciali ingannevoli.",
+   "body": "Il Codacons ha presentato un esposto all'Antitrust sulla borsa GG Marmont di Gucci, la maison fiorentina che fa parte del gruppo Kering. L'iniziativa arriva dopo la diffusione di un video, diventato virale, in cui la presidente e amministratrice delegata Francesca Bellettini avrebbe ripercorso l'andamento di prezzi e costi del modello.\n\nSecondo la ricostruzione riportata da AGI, la borsa sarebbe passata da circa 1.700 a 2.300 euro, mentre nello stesso periodo il costo della pelle impiegata sarebbe sceso da 80 a 40 euro al piede quadrato. L'associazione cita una frase attribuita alla manager, «Abbiamo fregato il consumatore», rilanciata anche da la Repubblica.\n\nNell'esposto il Codacons chiede all'Autorità di accertare se le politiche di prezzo e il modo in cui i prodotti vengono presentati possano aver indotto in errore gli acquirenti sul valore e sulla qualità dei beni, e se esistano profili di ingannevolezza commerciale.\n\nOra la palla passa all'Antitrust, che dovrà decidere se aprire un'istruttoria. Le fonti non riportano, per il momento, repliche di Gucci o di Kering.",
+   "why_it_matters": "Il caso mette sotto pressione la reputazione del lusso e il legame tra prezzi, costi e valore percepito, con possibili ricadute regolatorie sul settore.",
+   "talking_point": "Nel vostro settore quanto è difendibile, davanti a clienti e regolatori, un aumento di prezzo mentre i costi scendono? Come comunicate il valore oltre al costo?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/19/4a86d137a7d0a191fb249f439d0c3fd9.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -139,18 +138,17 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/24/1798145810490_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Buonasera a tutti e buena noche! Welcome everyone!\". Così il Papa ha salutato la folla in piazza San Pietro in un'uscita a sorpresa prima di celebrare la messa della notte di Natale. \"In questa notte santa - ha detto - è così bello poter celebrare la nostra fede, Dio fatto uomo, Dio con noi, benvenuti tutti, spero che possiate seguire la santa messa dagli schermi comunque siamo tutti uniti per…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 1.9923,
-   "headline": "Messa di Natale, il Papa a sorpresa sul sagrato di San Pietro: \"Benvenuti\"",
-   "teaser": "Il saluto ai numerosi fedeli riuniti in piazza prima della celebrazione",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Il Papa a sorpresa sul sagrato saluta i fedeli in piazza",
+   "teaser": "Prima della messa della notte di Natale, il Pontefice è uscito sul sagrato di San Pietro per salutare in più lingue la folla che seguiva la celebrazione dai maxischermi.",
+   "body": "Fuori programma alla vigilia di Natale in Vaticano: prima di celebrare la messa della notte, il Papa è uscito a sorpresa sul sagrato della Basilica di San Pietro per salutare i fedeli radunati in piazza.\n\n«Buonasera a tutti e buena noche! Welcome everyone!», ha detto rivolgendosi alla folla in italiano, spagnolo e inglese. Ha poi ricordato il significato della notte santa, definendo bello poter celebrare insieme la fede nel «Dio fatto uomo», e ha augurato ai presenti di poter seguire la messa dagli schermi allestiti in piazza, sottolineando che tutti erano comunque uniti.\n\nIl saluto, riportato da RaiNews e confermato dal Sole 24 Ore, ha preceduto la celebrazione all'interno della Basilica.",
+   "why_it_matters": "Il gesto conferma lo stile di comunicazione diretta del Pontefice, attento anche al pubblico internazionale presente a Roma nelle feste.",
+   "talking_point": "Un leader che esce dal protocollo per parlare a chi è rimasto fuori: quanto conta questo tipo di gesto nella comunicazione di un vertice aziendale?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/12/24/1798145810490_.png",
    "image_credit": "RaiNews",
    "reader_outlet": "RaiNews",
@@ -188,8 +186,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2023/2/23/f931081a73edeffd3faa6981a67633b6.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Ministro dell'Ambiente e della\nSicurezza energetica, Gilberto Pichetto, ha firmato il decreto\nche introduce modifiche al quadro attuativo degli incentivi per\nle Comunità energetiche rinnovabili (Cer) e le configurazioni di\nautoconsumo per la condivisione dell'energia rinnovabile, con\nl'obiettivo di semplificare le procedure e agevolare la\nrealizzazione degli interventi.\n                       …"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -202,18 +199,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/418d7a2313b9a9c19d46d2a895d67239.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' ancora in prognosi riservata\nall'ospedale San Gerardo di Monza il 92enne di Paderno Dugnano\n(Milano) ferito in modo grave nell'incendio che ieri mattina ha\nprovocato la morte di tre ospiti di una residenza per anziani di\nCabiate, nel Comasco. Al Niguarda è ricoverata anche la badante\nin servizio nella struttura, 57enne di nazionalità peruviana.\n                                    \nLe tre…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 1.9195,
-   "headline": "Comunità energetiche, semplificato l'accesso agli incentivi",
-   "teaser": "Pichetto, 'vogliamo favorre la realizzazione degli impianti'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Comunità energetiche, firmato il decreto che semplifica gli incentivi",
+   "teaser": "Il ministro Pichetto ha firmato un decreto che modifica le regole di accesso alla tariffa incentivante per le Comunità energetiche rinnovabili, con più flessibilità su modalità e tempi.",
+   "body": "Il ministro dell'Ambiente e della Sicurezza energetica, Gilberto Pichetto, ha firmato un decreto che modifica il quadro attuativo degli incentivi per le Comunità energetiche rinnovabili (Cer) e per le configurazioni di autoconsumo che condividono energia da fonti rinnovabili.\n\nL'obiettivo dichiarato è semplificare le procedure e rendere più facile la realizzazione degli impianti. Il provvedimento, secondo quanto riportato da ANSA e Il Sole 24 Ore, interviene in particolare sulle modalità e sulle tempistiche con cui si accede alla tariffa incentivante, introducendo maggiore flessibilità per i soggetti beneficiari.\n\n«Vogliamo favorire la realizzazione degli impianti», ha spiegato il ministro. Le fonti non indicano ancora nel dettaglio quali scadenze o requisiti cambino concretamente.",
+   "why_it_matters": "Regole più flessibili possono sbloccare investimenti di imprese, enti locali e cittadini nella produzione condivisa di energia rinnovabile.",
+   "talking_point": "La vostra azienda ha valutato di entrare in una comunità energetica o in uno schema di autoconsumo? Con regole più semplici il conto torna?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2023/2/23/f931081a73edeffd3faa6981a67633b6.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -236,8 +232,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/494257d8d5a5f6e03a20fcde4101c8d455a2609e/skytg24/it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano/MY1PTOBCDJE3KBDUTLK.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Presidente del Consiglio, Giorgia Meloni, è giunta a Sarajevo per visitare il Contingente italiano presente in Bosnia-Erzegovina nell'ambito della missione europea EUFOR ALTHEA e del NATO Headquarters Sarajevo. Meloni ha raggiunto la base di Camp Butmir, sede del quartier generale della missione, accolta dal Comandante della missione, Generale Maurizio Fronda.\nDopo aver ricevuto gli onori,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -250,8 +245,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b6f2e61dcb2cc266ef69e098ffd70280d321a13e/skytg24/it/politica/2026/12/24/meloni-bosnia/MY1PTOJZZUCL1LW5GM.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La presidente del Consiglio, Giorgia Meloni, ha visitato oggi il contingente italiano presente in Bosnia-Erzegovina nell'ambito della missione europea EUFOR ALTHEA e del NATO Headquarters Sarajevo. Meloni ha raggiunto la base di Camp Butmir, sede del quartier generale della missione, dove è stata accolta dal comandante della missione, Generale Maurizio Fronda. Nell'ambito della visita, Meloni si…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -264,8 +258,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/74b7f801731666cd35045ec41ad0859913200d1d/skytg24/it/politica/video/2026/12/24/1149526_1798117947161_thumb_494.0000001_1798118243562.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il saluto e gli auguri di Natale della Presidente del Consiglio Giorgia Meloni al contingente italiano in Bosnia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -392,12 +385,12 @@
    ],
    "section": "politica",
    "score": 6.7189,
-   "headline": "Bosnia-Erzegovina, Meloni a militari italiani: \"Pace si difende anche con forza\"",
-   "teaser": "La presidente del Consiglio, in visita a Camp Butmir, sede del quartier generale della missione europea Eufor Aathea, si è rivolta in collegamento a tutti i militari italiani impegnati nelle missioni internazionali di pace",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Meloni in Bosnia dai militari italiani: «La pace si difende anche con la forza»",
+   "teaser": "La presidente del Consiglio ha visitato il contingente a Camp Butmir, Sarajevo, e in collegamento ha fatto gli auguri a tutti i militari italiani impegnati all'estero.",
+   "body": "La presidente del Consiglio Giorgia Meloni ha trascorso la vigilia di Natale a Sarajevo, in visita al contingente italiano impegnato in Bosnia-Erzegovina nella missione europea EUFOR Althea e presso il quartier generale NATO della città. Alla base di Camp Butmir è stata accolta dal comandante della missione, il generale Maurizio Fronda.\n\nDa lì Meloni si è collegata con tutti i contingenti italiani all'estero, dall'Asia al Medio Oriente, dall'Africa all'Oceano Indiano. Il messaggio centrale, riportato da AGI: la pace «non è una frase scritta sulla carta del cioccolatino», ma richiede sacrificio, competenza e umanità, «si difende anche con la forza e ha un costo, sempre». Ha ricordato che l'Italia è protagonista della pace in Bosnia da oltre trent'anni e ha chiuso con gli auguri ai militari e alle loro famiglie: «Dietro le vostre spalle c'è l'Italia tutta in piedi».\n\nSecondo Sky TG24, la visita arriva mentre nella politica italiana continuano a discutere la guerra in Ucraina e il decreto sugli aiuti a Kiev, con posizioni diverse sia nella maggioranza sia nelle opposizioni.",
+   "why_it_matters": "Il messaggio rilancia il tema della difesa e della spesa militare in una fase di dibattito interno sugli aiuti all'Ucraina.",
+   "talking_point": "Se «la pace ha un costo», quanto pesa oggi la spesa per difesa e sicurezza sulle priorità di bilancio del Paese e sulle filiere industriali coinvolte?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/494257d8d5a5f6e03a20fcde4101c8d455a2609e/skytg24/it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano/MY1PTOBCDJE3KBDUTLK.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -424,8 +417,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/88c82d7610f7c662f4d4678b179f77a425daac6a/skytg24/it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498/meloni_natale.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In un video diffuso sui social alla vigilia di Natale, la presidente del Consiglio Giorgia Meloni ha rivolto i suoi auguri agli italiani. \"Tra poche ore celebreremo uno dei momenti più importanti della nostra fede, della nostra tradizione, della nostra identità\", ha affermato la premier, invitando a riscoprire le cose semplici, la famiglia e gli affetti. Un pensiero speciale è stato rivolto a chi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -438,8 +430,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/1faf23c5782470ae9b1ebb3d74ab6073f535dd9d/skytg24/it/politica/video/2026/12/24/1149505_1798110996730_thumb_494.0000001_1798111282520.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In un video diffuso sui social alla vigilia di Natale, la presidente del Consiglio Giorgia Meloni ha rivolto i suoi auguri agli italiani. \"Tra poche ore celebreremo uno dei momenti più importanti della nostra fede, della nostra tradizione, della nostra identità\", ha affermato la premier, invitando a riscoprire le cose semplici, la famiglia e gli affetti. Un pensiero speciale è stato rivolto a chi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -485,12 +476,12 @@
    ],
    "section": "politica",
    "score": 3.5483,
-   "headline": "Auguri di Natale della premier Giorgia Meloni: \"Riscoprire le cose semplici\". VIDEO",
-   "teaser": "In un video diffuso sui social alla vigilia di Natale, la presidente del Consiglio Giorgia Meloni ha rivolto i suoi auguri agli italiani. \"Tra poche ore celebreremo uno dei momenti più importanti della nostra fede, della nostra tradizione, della nostra identità\", ha affermato la premier, invitando a riscoprire le cose semplici, la famiglia e gli affetti. Un pensiero speciale è stato rivolto a chi è solo, in difficoltà o lontano da casa, e un ringraziamento a chi continua a lavorare per garantire i servizi essenziali e la sicurezza in Italia e all'estero",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Gli auguri di Natale di Meloni: «Riscoprire le cose semplici»",
+   "teaser": "In un video sui social la premier ha invitato a riscoprire famiglia e affetti, con un pensiero per chi è solo, in difficoltà o al lavoro durante le feste.",
+   "body": "Alla vigilia di Natale la presidente del Consiglio Giorgia Meloni ha pubblicato sui social un video di auguri agli italiani. Ha definito il Natale uno dei momenti più importanti «della nostra fede, della nostra tradizione, della nostra identità» e ha invitato a riscoprire il gusto delle cose semplici, la famiglia e gli affetti.\n\nNel messaggio la premier ha augurato a tutti di vivere le feste «con serenità e con speranza», rivolgendo un pensiero a chi è lontano dai propri cari, a chi sta attraversando un momento difficile, a chi è solo, a chi si prende cura degli altri e a chi continuerà a lavorare per garantire servizi essenziali e sicurezza, in Italia e all'estero.\n\nAnche altri politici hanno affidato gli auguri ai social, secondo Sky TG24: il leader della Lega Salvini ha auspicato che il 2027 sia «l'anno della pace», mentre il presidente del Senato La Russa ha ricordato che il Natale è prima di tutto una festa religiosa e non solo un'occasione per scambiarsi regali.",
+   "why_it_matters": "I messaggi delle feste fissano i temi identitari su cui la maggioranza imposta la comunicazione verso il nuovo anno.",
+   "talking_point": "Molti leader usano gli auguri per un messaggio di valori: come gestite in azienda la comunicazione di fine anno verso dipendenti e clienti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/88c82d7610f7c662f4d4678b179f77a425daac6a/skytg24/it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498/meloni_natale.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -514,8 +505,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/887af7d759ccb43ea4c70bd7a3689e605462fe62/skytg24/it/politica/video/2026/12/24/1149521_1798115970477_thumb_494.0000001_1798116264772.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tajani: spero che tregua regga e venga prolungata ma non vedo volontà da parte di Putin"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -528,8 +518,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/fbeedb02d85893de40f3f81b3bfed827.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La vigilia di Natale il presidente\nstatunitense Donald Trump ha dichiarato di aver parlato sia con\nZelensky che con il presidente russo Vladimir Putin. Lo riporta\nla Cnn. \"Ho parlato con il presidente Zelensky e con il\npresidente Putin; ora c'è un cessate il fuoco, il che è\nun'ottima cosa. Era da molto tempo che non si arrivava a una\nsituazione del genere; sono previsti altri due cessate il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -542,8 +531,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4ad9224eef1b026e0b047b6ca431d655770547a1/skytg24/it/mondo/video/2026/12/24/1149601_1798151187494_thumb_494.0000001_1798151279276.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tregua tra Ucraina e Russia, Putin: solo lievi violazioni\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -754,12 +742,12 @@
    ],
    "section": "esteri",
    "score": 5.8711,
-   "headline": "Guerra Ucraina - Russia, le news di oggi. Trump: “Ho parlato con Zelensky e Putin, speriamo regga tregua”. Accuse reciproche tra Kiev e Mosca per la violazione della tregua",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, la tregua di Natale regge tra accuse reciproche di violazioni",
+   "teaser": "Trump dice di aver parlato con Putin e Zelensky e spera che il cessate il fuoco duri. Kiev e l'Europa chiedono due settimane di tregua, Mosca prende tempo.",
+   "body": "La tregua natalizia tra Russia e Ucraina, in vigore fino alle 22 secondo Sky TG24, sta reggendo, anche se Mosca e Kiev si accusano a vicenda di averla violata. Putin parla di «lievi violazioni».\n\nLa vigilia di Natale il presidente statunitense Donald Trump ha detto, secondo quanto riportato dalla Cnn, di aver parlato sia con Zelensky sia con Putin: il cessate il fuoco è «un'ottima cosa», non si vedeva da molto tempo e sarebbero previste altre due tregue. «Speriamo che regga», ha aggiunto.\n\nZelensky ha chiesto di estendere il cessate il fuoco per due settimane senza interruzioni; la stessa richiesta è arrivata dai leader del gruppo E5 (Francia, Germania, Italia, Polonia e Regno Unito) e dai vertici Ue António Costa e Ursula von der Leyen. Putin sostiene però di non aver ricevuto alcuna richiesta di proroga e ha messo in dubbio la «legittimità» di Zelensky a firmare un eventuale accordo di pace.\n\nTajani spera che la tregua regga e venga prolungata, ma dice di non vedere questa volontà da parte di Putin. Sul fronte delle tensioni, RaiNews riporta l'avvertimento del governatore di Kaliningrad all'Europa.",
+   "why_it_matters": "Una tregua stabile o prolungata influenzerebbe energia, mercati e scelte di bilancio europee sulla difesa e sulla ricostruzione.",
+   "talking_point": "Se la tregua diventasse duratura, quali scenari si aprirebbero per le aziende italiane interessate alla ricostruzione e ai mercati dell'Est?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/887af7d759ccb43ea4c70bd7a3689e605462fe62/skytg24/it/politica/video/2026/12/24/1149521_1798115970477_thumb_494.0000001_1798116264772.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -785,8 +773,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/22099f3bdf100c571f4050aa76633142f7f71967/skytg24/it/mondo/video/2026/12/24/1149531_1798120347255_thumb_494.0000001_1798123087887.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Migliaia di persone, cristiani e musulmani insieme, si sono radunate nella piazza della Mangiatoia a Betlemme per la vigilia di Natale, in un clima di rinnovata speranza dopo anni di guerre e tensioni in Medio Oriente. Ad aprire le celebrazioni è stato il patriarca latino di Gerusalemme, il cardinale Pierbattista Pizzaballa."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -799,8 +786,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6d0533a2a7795699eb04fe1f3fd0be83be2bc56c/skytg24/it/mondo/video/2026/12/24/1149592_1798134008918_thumb_494.0000001_1798134388355.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il cardinale Pierbattista Pizzaballa, patriarca latino di Gerusalemme, è arrivato a Betlemme per guidare le celebrazioni del Natale. Nel suo messaggio ha invocato speranza e unità, esprimendo solidarietà alla popolazione palestinese di Gaza e richiamando l’attenzione sulle gravi condizioni umanitarie nella Striscia. Le celebrazioni proseguono con iniziative nelle strade della città e culminano…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -813,8 +799,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/21b7169b26d49627893a9ad3d4d2bda248883c7c/skytg24/it/mondo/video/2026/12/24/1149598_1798142992944_thumb_494.0000001_1798148167692.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Natale, Pizzaballa accolto da migliaia di fedeli a Betlemme\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -871,12 +856,12 @@
    ],
    "section": "esteri",
    "score": 4.3877,
-   "headline": "Natale, Pizzaballa accolto da migliaia di fedeli a Betlemme",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Betlemme torna a riempirsi per Natale, Pizzaballa richiama Gaza",
+   "teaser": "Migliaia di fedeli, cristiani e musulmani, in piazza della Mangiatoia dopo anni di guerra. Il patriarca latino chiede al mondo di guardare anche ai palestinesi di oggi.",
+   "body": "Dopo la cancellazione dei festeggiamenti nei primi due anni della guerra a Gaza e una ripresa in tono minore lo scorso anno, Betlemme ha ritrovato una partecipazione ampia alla vigilia di Natale. Migliaia di persone, cristiani e musulmani insieme, si sono radunate in piazza della Mangiatoia.\n\nLe celebrazioni sono state guidate dal cardinale Pierbattista Pizzaballa, patriarca latino di Gerusalemme. RaiNews riferisce che i checkpoint a Gerusalemme sono stati aperti e collega il ritorno di pellegrini e turisti al nuovo corso del governo Eisenkot.\n\nNel suo messaggio Pizzaballa ha invocato speranza e unità e ha espresso solidarietà alla popolazione di Gaza, richiamando le gravi condizioni umanitarie nella Striscia. «Tutto il mondo guarda a Betlemme per ciò che è accaduto duemila anni fa. Ma io vorrei che il mondo guardasse anche alla Betlemme di oggi», ha detto, secondo AGI, invitando a considerare la vita quotidiana, le speranze e le sofferenze dei palestinesi. Ha inoltre auspicato che il Natale sia «un nuovo inizio».\n\nLe celebrazioni sono culminate con la messa di mezzanotte nella Basilica della Natività.",
+   "why_it_matters": "Il ritorno dei pellegrini è un segnale di distensione con effetti sul turismo e sull'economia locale, ma la crisi umanitaria a Gaza resta aperta.",
+   "talking_point": "Il ritorno del turismo religioso a Betlemme è un indicatore utile per leggere la stabilità della regione? Quali altri segnali guardereste?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/22099f3bdf100c571f4050aa76633142f7f71967/skytg24/it/mondo/video/2026/12/24/1149531_1798120347255_thumb_494.0000001_1798123087887.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -936,8 +921,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/24/1798117872252_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'ondata di maltempo che sta interessando gli Stati Uniti sta causando gravi disagi in alcuni aeroporti: alle 21:30 di mercoledì sera, ora della costa orientale degli Stati Uniti (ossia le 3:30 di questa mattina), circa 9.800 voli erano in ritardo e 450 erano stati cancellati in tutto il Paese. Lo rende noto la Cnn, citando dati del servizio FlightAware. L'Amministrazione federale dell'aviazione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -950,18 +934,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/2/23/351181a969af90a8ba947c38c0c54da7.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un'ondata di maltempo si abbatte\nsulla costa orientale degli Stati Uniti in una delle giornate\npiù trafficate dell'anno negli aeroporti. Quasi 500 voli sono\nstati cancellati e più di 3.000 sono in ritardo. Forti venti e\npiogge hanno costretto i tre scali di New York a sospendere\ntemporaneamente le partenze, causando disagi a migliaia di\npasseggeri.\n                                    \nSulle…"
+     "fulltext_allowed": true
     }
    ],
    "section": "esteri",
    "score": 3.8217,
-   "headline": "Stati Uniti, milioni di americani bloccati alla vigilia di Natale dalle tempeste di pioggia e neve",
-   "teaser": "Rischio allagamenti da New York al Maine, temporali forti dai Grandi Laghi alla Florida. Solo nella giornata di ieri, la più trafficata oltre 10mila voli in ritardo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Usa, maltempo alla vigilia di Natale: migliaia di voli in ritardo",
+   "teaser": "Vento, pioggia e neve sul nord-est degli Stati Uniti nel periodo di viaggi più intenso da vent'anni: centinaia di voli cancellati e circa 250mila utenze senza corrente.",
+   "body": "Una tempesta invernale ha colpito il nord-est e la costa orientale degli Stati Uniti proprio alla vigilia di Natale, in uno dei periodi più trafficati dell'anno: secondo le autorità citate da RaiNews, il più intenso degli ultimi vent'anni.\n\nI dati di FlightAware riportati dalla Cnn, ripresi da AGI e ANSA, parlano di oltre 3mila voli in ritardo e quasi 500 cancellati tra collegamenti interni e internazionali. Forti venti e piogge hanno costretto i tre aeroporti di New York a sospendere temporaneamente le partenze; il più penalizzato è stato LaGuardia. Le cifre variano a seconda del momento della rilevazione: la sera precedente i ritardi erano circa 9.800, mentre la Repubblica parla di oltre 10mila voli in ritardo nella giornata più trafficata.\n\nOltre ai trasporti, il maltempo ha lasciato senza elettricità più di 248mila utenze, circa 250mila persone sulla costa orientale. Le previsioni segnalano rischio di allagamenti da New York al Maine e temporali forti dai Grandi Laghi alla Florida.",
+   "why_it_matters": "Disagi nei principali hub americani nel picco delle feste pesano su compagnie aeree, logistica e consegne di fine anno.",
+   "talking_point": "Eventi meteo estremi nei picchi di domanda: la vostra catena logistica ha piani di riserva per giorni critici come questi?",
+   "ai_written": true,
    "image": "https://images.agi.it/pictures/agi/agi/2025/12/27/064724224-340c28f8-9d01-4d0e-89f1-e475152a724c.jpg",
    "image_credit": "AGI",
    "reader_outlet": "ANSA",
@@ -986,8 +969,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5cadf35ff6865263e58ab23badfba4ee71c9cfe3/skytg24/it/mondo/2026/12/24/messa-natale-papa-leone-xiv/papa-leone-natale2.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Papa Leone XIV ha celebrato la messa di Natale nella Basilica di San Pietro. Con il Papa sono entrati nella Basilica anche dieci bambini provenienti da ogni parte del mondo i quali, al termine della processione, hanno accompagnato Leone a svelare il bambinello nella mangiatoia del presepe della Basilica. \n\"Bambino porta gioia, libertà e pace in contesti guerra\"\nLa nascita di Gesù avvenne in un…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1004,8 +986,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/24/1798148385677_rainewsbecffddfbbcacec.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Papa Leone XIV ha celebrato giovedì, nella Basilica di San Pietro, la tradizionale Messa nella Notte di Natale, la sua seconda da Pontefice. Una delle celebrazioni più solenni dell’anno liturgico, inserita in un intenso calendario di appuntamenti natalizi, a poco più di due mesi dall’intervento chirurgico e dopo il recente viaggio apostolico in Sudamerica.\nAll’interno della Basilica, alla…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1153,12 +1134,12 @@
    ],
    "section": "cronaca",
    "score": 6.7189,
-   "headline": "Papa Leone: \"Servire l'umanità dove è ferita e umiliata. La pace del Natale cresca e si diffonda in tutto il mondo\"",
-   "teaser": "(Adnkronos) - Il Pontefice a sorpresa sul sagrato di San Pietro saluta i fedeli: \"Bello celebrare insieme la nostra fede\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Leone XIV nella notte di Natale: «La guerra non è un destino»",
+   "teaser": "Nell'omelia a San Pietro il Papa ha invitato a servire l'umanità «dove è ferita e umiliata». Oggi la messa alle 10 e la benedizione Urbi et Orbi a mezzogiorno.",
+   "body": "Papa Leone XIV ha celebrato nella Basilica di San Pietro la messa della notte di Natale, la sua seconda da Pontefice, a poco più di due mesi da un intervento chirurgico e dopo il recente viaggio apostolico in Sudamerica, come ricorda RaiNews. La celebrazione è stata preceduta dal canto della Kalenda; con il Papa sono entrati in Basilica dieci bambini da varie parti del mondo, che lo hanno accompagnato a svelare il Bambinello nel presepe.\n\nNell'omelia il Pontefice ha insistito sulla pace: la guerra non è un destino ineluttabile e la pace non è un'utopia. La nascita di Gesù, ha detto, porta «gioia, luce, libertà e pace» anche nei contesti di guerra. Ha invitato a «servire l'umanità dove è ferita e umiliata», a riscoprire la fraternità e a riconoscere in ogni persona un dono. «Non siamo più soli, Cristo è in mezzo a noi», ha aggiunto, indicando un cammino comune per trasformare le ferite della storia in speranza.\n\nPrima della messa il Papa era uscito a sorpresa sul sagrato per salutare i fedeli in piazza. Oggi è prevista una nuova celebrazione alle 10 in San Pietro e, a mezzogiorno, la benedizione Urbi et Orbi dalla Loggia delle Benedizioni.",
+   "why_it_matters": "Il richiamo alla pace del Papa si inserisce nei giorni della tregua in Ucraina e pesa sul dibattito pubblico internazionale.",
+   "talking_point": "«Servire dove l'umanità è ferita»: come si traduce in azienda un principio del genere, tra welfare, inclusione e responsabilità sociale?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f9f1e0aa1e305c097e98c37bf22b36f0a08350a2/skytg24/it/mondo/video/2026/12/24/1149584_1798128186402_thumb_494.0000001_1798128648256.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1185,8 +1166,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/397c7d098b90492b6da5d8595b4c27973ffa369a/social-cards/skytg24/2026/05/06/original-c103dee9-80d5-4d76-8c6c-2df65fb4d874-6.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il tribunale del Riesame di Pavia, secondo quanto appreso dall'Adnkronos, ha rigettato il ricorso dei tre ex legali di Andrea Sempio - Masimo Lovati, Federico Soldani e Simone Grassi - contro il decreto di perquisizione emesso dalla Procura di Pavia nei loro confronti. Confermati dunque i sequestri e le perquisizioni.\nLe perquisizioni delle scorse settimane\nNelle scorse settimane le abitazioni di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -1221,8 +1201,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/24/1798140456208_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Restano sotto sequestro i dispositivi elettronici degli ex avvocati di Andrea Sempio. Il Tribunale del Riesame di Pavia ha respinto i ricorsi di Federico Soldani, Simone Grassi e Massimo Lovati, confermando la legittimità delle perquisizioni informatiche disposte dalla Procura. I tre sono indagati nell'inchiesta sui presunti pagamenti che avrebbero favorito l'archiviazione della posizione di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1235,8 +1214,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/9/b02280d33c3bde54edbc1867ecc58adc.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Tribunale del Riesame ha respinto i ricorsi presentati da Federico Soldani, Simone Grassi e Massimo Lovati, ex avvocati di Andrea Sempio (accusato dalla Procura di Pavia del delitto di Chiara Poggi il 13 agosto 2007 a Garlasco), contro il decreto di perquisizione emesso nei loro confronti. La notizia, anticipata da 'Mattino 5', trova conferma negli ambienti giudiziari.\nPer il Tribunale del…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -1271,12 +1249,12 @@
    ],
    "section": "cronaca",
    "score": 6.6877,
-   "headline": "Caso Garlasco, Riesame Pavia rigetta ricorso ex legali di Sempio: confermati sequestri e perquisizioni",
-   "teaser": "(Adnkronos) - Il legale di Lovati: \"Non ricorreremo in Cassazione, avvocato non deve nascondere nulla alla giustizia\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Sempio",
+   "teaser": "Confermati perquisizioni e sequestri informatici a carico di Lovati, Soldani e Grassi, indagati nell'inchiesta sui 45mila euro che la famiglia Sempio avrebbe versato nel 2017.",
+   "body": "Il Tribunale del Riesame di Pavia ha respinto i ricorsi di Massimo Lovati, Federico Soldani e Simone Grassi, ex avvocati di Andrea Sempio, contro il decreto di perquisizione emesso nei loro confronti dalla Procura di Pavia. Restano quindi validi i sequestri di computer, telefoni e altri dispositivi effettuati nelle scorse settimane.\n\nI tre sono indagati nell'inchiesta sui presunti pagamenti che avrebbero favorito l'archiviazione della posizione di Sempio. Al centro ci sono 45mila euro in contanti che, secondo gli inquirenti, la famiglia avrebbe versato nel 2017 per accelerare la chiusura dell'indagine sull'omicidio di Chiara Poggi, avvenuto a Garlasco il 13 agosto 2007. Sempio è oggi accusato dalla Procura di quel delitto.\n\nSecondo Il Sole 24 Ore, per il Riesame l'analisi dei conti della famiglia esclude che quella somma sia andata ai legali come compenso, smentendo la loro versione. la Repubblica riferisce che il tribunale ritiene ragionevole l'ipotesi che 31mila euro siano andati a un luogotenente dei carabinieri, Sapone.\n\nLa difesa di Lovati ha annunciato che non farà ricorso in Cassazione: un avvocato, ha detto il suo legale, «non deve nascondere nulla alla giustizia».",
+   "why_it_matters": "La decisione rafforza l'impianto dell'accusa su un filone che riguarda la correttezza della prima indagine su uno dei casi più seguiti in Italia.",
+   "talking_point": "Il caso Garlasco riapre il tema della fiducia nelle istituzioni investigative: quanto conta la trasparenza dei processi interni anche per un'organizzazione privata?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/397c7d098b90492b6da5d8595b4c27973ffa369a/social-cards/skytg24/2026/05/06/original-c103dee9-80d5-4d76-8c6c-2df65fb4d874-6.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1303,18 +1281,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/809744330984687456402c1b4247766274c1d94a/skytg24/it/salute-e-benessere/2024/12/16/influenza-picco-esperti/influenza_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Crescono i casi di infezioni respiratorie acute in Italia. Secondo le stime di RespiVirNet, nel periodo dal 14 al 20 dicembre si sono registrati circa 835mila casi attribuibili ai diversi virus circolanti, per un totale di circa 5,5 milioni di casi dall'inizio della sorveglianza. Il 23,5% dei campioni analizzati è infatti risultato positivo ai virus influenzali. E la percentuale di positività più…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 1.0,
-   "headline": "Influenza, in Italia 853mila casi in 7 giorni: 5.5 milioni dall'inizio della stagione",
-   "teaser": "Secondo le stime di RespiVirNet, nel periodo dal 14 al 20 dicembre si sono registrati circa 835mila casi attribuibili ai diversi virus circolanti, per un totale di circa 5,5 milioni di casi dall'inizio della sorveglianza. Il 23,5% dei campioni analizzati è infatti risultato positivo ai virus influenzali. La percentuale di positività più elevata è stata attribuita al Covid (17,6%) e ai Rhinovirus (10,6%).",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Infezioni respiratorie in crescita: oltre 800mila casi in una settimana",
+   "teaser": "Secondo RespiVirNet, tra il 14 e il 20 dicembre i casi di infezioni respiratorie acute in Italia sono stati circa 835mila, per circa 5,5 milioni da inizio stagione.",
+   "body": "Crescono in Italia le infezioni respiratorie acute. Secondo le stime della sorveglianza RespiVirNet riportate da Sky TG24, nella settimana dal 14 al 20 dicembre si sono registrati circa 835mila casi attribuibili ai diversi virus in circolazione; il titolo dell'articolo indica invece 853mila, quindi il dato esatto va verificato. Dall'inizio della sorveglianza il totale sale a circa 5,5 milioni di casi.\n\nSul fronte dei virus, il 23,5% dei campioni analizzati è risultato positivo ai virus influenzali. Tra gli altri agenti, la fonte indica una positività del 17,6% al Covid e del 10,6% ai Rhinovirus.\n\nIl dato arriva in piena settimana di feste, quando spostamenti e riunioni familiari favoriscono la circolazione dei virus.",
+   "why_it_matters": "Il picco stagionale si traduce in assenze dal lavoro e pressione su medici di base e pronto soccorso proprio nelle settimane di festa.",
+   "talking_point": "Con il picco influenzale tra Natale e Capodanno, come gestite in azienda assenze, continuità operativa e lavoro da remoto?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/809744330984687456402c1b4247766274c1d94a/skytg24/it/salute-e-benessere/2024/12/16/influenza-picco-esperti/influenza_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1336,18 +1313,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4f2c0f396aadb9457e2ba852d2b821c0344dd919/skytg24/it/tecnologia/2024/02/28/yahoo-mail-non-funziona/GettyImages-1246687382.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il servizio di posta elettronica di Yahoo, \"Yahoo! Mail\", sta riscontrando alcuni problemi da questa mattina. La piattaforma Downdetector, che monitora tali incidenti in tempo reale, ha registrato segnalazioni da parte di migliaia di utenti, principalmente in paesi europei. Secondo i dati raccolti dalla piattaforma, le problematiche principali segnalate dagli utenti riguardano l'accesso al…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 1.0,
-   "headline": "Mail Yahoo! down, disservizi in tutta Europa",
-   "teaser": "La piattaforma Downdetector, che monitora tali incidenti in tempo reale, ha registrato segnalazioni da parte di migliaia di utenti, principalmente in Paesi europei",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Yahoo Mail in tilt, segnalazioni da migliaia di utenti in Europa",
+   "teaser": "Problemi al servizio di posta di Yahoo, soprattutto nell'accesso: Downdetector ha raccolto migliaia di segnalazioni, in prevalenza da Paesi europei.",
+   "body": "Il servizio di posta elettronica Yahoo! Mail ha registrato malfunzionamenti, secondo quanto riporta Sky TG24. La piattaforma Downdetector, che monitora in tempo reale i disservizi online, ha raccolto segnalazioni da parte di migliaia di utenti, soprattutto in Paesi europei.\n\nIn base ai dati della piattaforma, i problemi segnalati riguardano principalmente l'accesso al servizio. Le fonti non riportano al momento spiegazioni da parte dell'azienda né tempi di ripristino.",
+   "why_it_matters": "Anche brevi interruzioni dei servizi di posta pesano su utenti e piccole attività che li usano per comunicazioni e accessi ad altri servizi.",
+   "talking_point": "Quanto dipendiamo da un singolo fornitore per email e accessi? Esiste un piano B se il servizio principale si ferma per qualche ora?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4f2c0f396aadb9457e2ba852d2b821c0344dd919/skytg24/it/tecnologia/2024/02/28/yahoo-mail-non-funziona/GettyImages-1246687382.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1369,8 +1345,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b7cb8196c636bdd1c29a0f24efc47de38c469831/skytg24/it/spettacolo/cinema/2026/12/24/gerardo-scala-morto/scala.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È morto a 77 anni Gerardo Scala, attore e regista napoletano diventato popolare grazie ai versi recitati nei film di Luciano De Crescenzo. Nei panni del poeta della comitiva del professor Bellavista, aveva trasformato alcune delle sue battute in piccoli classici della comicità partenopea, entrati nella memoria del pubblico. Tra queste, la celebre invocazione a San Gennaro e il riferimento a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1383,18 +1358,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/24/44e933db260e5b84a05672b7548d603e.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' scomparso l'attore e regista\nnapoletano Gerardo Scala, l'indimenticabile poeta di 'Così parlò\nBellavista' aveva 77 anni.  Nei film di Luciano De Crescenzo\ndivertiva l'allegra comitiva del professore con i suoi versi\n(\"San Genna' non ti crucciare, tu lo sai, ti voglio bene... ma\n'na finta 'e Maradona squaglia ò sangue dint'e vene!\") divenuti\ndei tormentoni per più generazioni. La sua è stata…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cultura",
    "score": 2.35,
-   "headline": "È morto l'attore Gerardo Scala, il poeta di Così parlò Bellavista",
-   "teaser": "L'attore napoletano aveva 77 anni. Soprannominato \"‘O professore\" era conosciuto soprattutto per il ruolo di Luigino il poeta nel film di Luciano De Crescenzo del 1984",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morto Gerardo Scala, il poeta di «Così parlò Bellavista»",
+   "teaser": "L'attore e regista napoletano aveva 77 anni. Era noto per i versi recitati nei film di Luciano De Crescenzo, diventati tormentoni per più generazioni.",
+   "body": "È morto a 77 anni Gerardo Scala, attore e regista napoletano, soprannominato «'O professore». Il grande pubblico lo ricorda soprattutto per il ruolo di Luigino, il poeta della comitiva del professor Bellavista nel film di Luciano De Crescenzo del 1984, «Così parlò Bellavista».\n\nNei film di De Crescenzo i suoi versi divertivano gli amici del professore e alcune battute sono diventate piccoli classici della comicità partenopea, ripetuti da diverse generazioni. Tra le più celebri, l'invocazione a San Gennaro con il riferimento a Maradona, citata da ANSA e Sky TG24 come uno dei suoi tormentoni.",
+   "why_it_matters": "Se ne va un volto legato a un film diventato parte della cultura popolare napoletana e italiana.",
+   "talking_point": "Certi personaggi minori diventano più memorabili dei protagonisti: cosa rende un messaggio semplice capace di durare per decenni?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b7cb8196c636bdd1c29a0f24efc47de38c469831/skytg24/it/spettacolo/cinema/2026/12/24/gerardo-scala-morto/scala.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1432,8 +1406,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/2/12/ac7d27d061da246e8e853333aa2925a1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' Leonardo Bonucci l'ultimo in lizza alla vigilia di Natale per sedere sulla panchina del Lecce dopo le dimissioni di Eusebio Di Francesco. La nuova idea riguarda l'ex Juve ora collaboratore del ct Roberto Mancini in Nazionale, ruolo incompatibile con la panchina di un club in Serie A. In fase di stallo - secondo le ultime indiscrezioni - la pista che porta a Fabio Liverani che potrebbe…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1448,18 +1421,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-22624338ef30-d6e6c0a05a03-1000/format/medium/bonucci_lecce_ipa_fg.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'ex difensore della Juve è attualmente impegnato nello staff di Mancini\nLeonardo Bonucci potrebbe essere il nuovo allenatore del Lecce. Come riportato da La Gazzetta dello Sport, l'ex difensore della Juventus, e attuale collaboratore di Roberto Mancini in Nazionale, è in pole position per succedere al dimissionario Eusebio Di Francesco sulla panchina salentina.\nLa società avrebbe scelto quindi…"
+     "fulltext_allowed": true
     }
    ],
    "section": "sport",
    "score": 1.8792,
-   "headline": "Lecce, idea Bonucci per il dopo Di Francesco",
-   "teaser": "In fase di stallo la pista che porta a Fabio Liverani",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Lecce, Bonucci in pole per la panchina dopo Di Francesco",
+   "teaser": "Il club salentino punta sull'ex difensore della Juventus, oggi nello staff di Mancini in Nazionale: per accettare dovrebbe lasciare l'incarico azzurro. In stallo la pista Liverani.",
+   "body": "Leonardo Bonucci è l'ultimo nome emerso per la panchina del Lecce dopo le dimissioni di Eusebio Di Francesco. Secondo quanto riportato dalla Gazzetta dello Sport e ripreso da Adnkronos e ANSA, l'ex difensore della Juventus sarebbe in pole position per guidare la squadra salentina.\n\nC'è però un nodo: Bonucci è attualmente collaboratore tecnico del ct Roberto Mancini in Nazionale, ruolo incompatibile con la guida di un club di Serie A. Per accettare dovrebbe quindi interrompere l'esperienza azzurra, come sottolinea anche la Repubblica.\n\nSempre secondo le indiscrezioni, sarebbe in fase di stallo la pista che porta a Fabio Liverani, nome circolato nei giorni scorsi. Non risultano ancora annunci ufficiali da parte della società.",
+   "why_it_matters": "La scelta del nuovo allenatore inciderà sulla corsa salvezza del Lecce e potrebbe cambiare lo staff tecnico della Nazionale.",
+   "talking_point": "Affidare la guida a un profilo di grande esperienza ma alla prima prova da numero uno: quando conviene scommettere su un leader esordiente?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/2/12/ac7d27d061da246e8e853333aa2925a1.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "Adnkronos",
@@ -1483,8 +1455,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a0397f7509f7934ea5bc915fc61e6fe02322ddb7/skytg24/it/cronaca/2026/12/24/duplice-femminicidio-moglie-figlia-liguria-abruzzo-ultime-notizie/duplice_femminicidio_ansa_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Nei confronti del padre era stato aperto un fascicolo per maltrattamenti e l'udienza davanti al gip era già fissata. Si trattava di maltrattamenti verbali, non di atti di violenza, e non sono stati emessi provvedimenti restrittivi nei suoi confronti\". A dirlo all'ANSA è la procuratrice de La Spezia, Enrica Gabetta, parlando del duplice femminicidio di madre e figlia avvenuto fra lunedì e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1497,8 +1468,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cd7e263ecd54581c4cbb58b84c2f9d687457836f/skytg24/it/cronaca/video/2026/12/24/1149589_1798129600247_thumb_494.0000001_1798131119946.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il caso del duplice femminicidio. Era stato denunciato per maltrattamenti, il 49enne che a La Spezia ha ucciso la moglie e poi è andato in Abruzzo ad accoltellare a morte la figlia. Le donne si erano allontanate da casa proprio a causa di continui soprusi e vessazioni da parte del padre-padrone"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -1526,8 +1496,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/358dc88a12ab440a8e79a78640a219f3.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Per me l'importante è stare lontano da lui\". È quanto avrebbe ripetuto in più occasioni Fatiha El Haouzi, la ragazza di 22 anni uccisa ieri dal padre nel centro storico di Città Sant'Angelo, in provincia di Pescara. La giovane, assistita in Abruzzo dall'avvocata Frida Solito, non voleva più avere nulla a che fare con il padre e sarebbe stata anche disposta a rinunciare alle iniziative…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1561,12 +1530,12 @@
    ],
    "section": "cronaca",
    "score": 4.6877,
-   "headline": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia: cosa sappiamo",
-   "teaser": "Mohamed El Haouzi avrebbe ucciso a coltellate la consorte lunedì nello Spezzino, per poi fare lo stesso 48 ore dopo con la figlia che si era trasferita a Città Sant'Angelo. Il movente, secondo le prime ricostruzioni, sarebbe da far risalire alla denuncia per maltrattamenti presentata a febbraio dalle due donne, che erano poi state trasferite in una struttura protetta: il 26 gennaio si sarebbe dovuta tenere l'udienza preliminare",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Duplice femminicidio tra La Spezia e Pescara, l'uomo conferma la confessione",
+   "teaser": "Un 49enne denunciato per maltrattamenti ha ucciso la moglie nello Spezzino e poi la figlia di 22 anni a Città Sant'Angelo. Ha confermato la confessione davanti al pm.",
+   "body": "Un uomo di 49 anni, Mohamed El Haouzi, ha confermato al pubblico ministero la confessione per l'uccisione della moglie e della figlia. Secondo le ricostruzioni, avrebbe colpito la moglie con diverse coltellate nello Spezzino e circa 48 ore dopo avrebbe raggiunto in Abruzzo la figlia Fatiha, 22 anni, uccidendola nel centro storico di Città Sant'Angelo, in provincia di Pescara. Le fonti riportano che la madre avrebbe rivelato dove viveva la ragazza; la Repubblica ipotizza che possa esservi stata costretta.\n\nLe due donne avevano lasciato casa per i continui soprusi e a febbraio avevano denunciato l'uomo per maltrattamenti, venendo poi accolte in una struttura protetta. La procuratrice della Spezia, Enrica Gabetta, ha spiegato all'ANSA che l'udienza davanti al gip era già fissata e che si trattava di maltrattamenti verbali, senza provvedimenti restrittivi nei confronti dell'uomo. Secondo Sky TG24, l'udienza preliminare era prevista per il 26 gennaio e il movente sarebbe legato proprio alla denuncia.\n\nLa ragazza, assistita da un'avvocata, ripeteva di voler restare lontana dal padre. L'udienza di convalida dovrebbe tenersi il 26 dicembre; l'autopsia sarà fissata la settimana prossima.",
+   "why_it_matters": "Il caso riapre il dibattito sull'efficacia delle tutele per chi denuncia maltrattamenti quando non vengono disposte misure restrittive.",
+   "talking_point": "Molte aziende hanno attivato percorsi di supporto per dipendenti vittime di violenza domestica: la nostra organizzazione ha strumenti e referenti chiari su questo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a0397f7509f7934ea5bc915fc61e6fe02322ddb7/skytg24/it/cronaca/2026/12/24/duplice-femminicidio-moglie-figlia-liguria-abruzzo-ultime-notizie/duplice_femminicidio_ansa_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1634,5 +1603,6 @@
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-25T05:38:22.236032+00:00"
 }
