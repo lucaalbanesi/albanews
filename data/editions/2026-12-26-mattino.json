@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-26",
  "generated_at": "2026-12-26T05:36:04.062198+00:00",
  "local_time": "06:36",
@@ -52,18 +52,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0ac0aaf29eddf086431b5df789400afed0aba64f/skytg24/it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio/cenone_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nFesteggiare sì, ma con moderazione. È questa la linea scelta da molti italiani per il Natale 2026, anche per quanto riguarda il menù delle feste. Il 32,5% delle famiglie ha scelto di ridurre di almeno una portata il classico cenone natalizio, complice l’aumento dei prezzi dei prodotti e delle materie prime, come emerge dalle stime pubblicate alcuni giorni fa da Federconsumatori.…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 1.0,
-   "headline": "Menu Natale e Capodanno, il 32,5% delle famiglie riduce di almeno una portata il cenone",
-   "teaser": "Festeggiare sì, ma con moderazione. È questa la linea scelta da molti italiani per il Natale 2026 , anche per quanto riguarda il menù delle feste. Il 32,5% delle famiglie ha scelto di ridurre di almeno una portata il classico cenone natalizio, complice l’ aumento dei prezzi dei prodotti e delle materie prime, come emerge dalle stime pubblicate alcuni giorni fa da Federconsumatori. Particolare attenzione dunque al risparmio e a evitare inutili e costosi sprechi.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cenone più leggero: un terzo delle famiglie taglia almeno una portata",
+   "teaser": "Secondo stime di Federconsumatori, il 32,5% delle famiglie italiane ha ridotto di almeno una portata il menù delle feste per effetto dei rincari.",
+   "body": "Le feste si celebrano, ma con il freno tirato. Secondo le stime diffuse nei giorni scorsi da Federconsumatori, il 32,5% delle famiglie italiane ha deciso di eliminare almeno una portata dal tradizionale cenone di Natale.\n\nLa scelta è legata soprattutto all'aumento dei prezzi dei prodotti alimentari e delle materie prime, che spinge molti nuclei a fare più attenzione alla spesa e a limitare gli sprechi, considerati inutili e costosi.\n\nIl quadro che emerge è quello di consumi festivi più misurati: si mantiene la ricorrenza, ma si ridimensiona il menù. Il servizio estende il discorso anche al menù di Capodanno.",
+   "why_it_matters": "Il dato segnala una pressione persistente dei prezzi alimentari sui bilanci familiari, con effetti diretti su grande distribuzione e filiera agroalimentare.",
+   "talking_point": "I rincari stanno cambiando le abitudini di consumo anche nelle occasioni simboliche: come stiamo leggendo la propensione alla spesa dei nostri clienti per il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0ac0aaf29eddf086431b5df789400afed0aba64f/skytg24/it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio/cenone_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -85,18 +84,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d0b0566b102eb7a96b7cb71c4604143d89760cdf/skytg24/it/economia/2026/12/25/bonus-caregiver-a-chi-spetta/caregiver_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nL'Italia ha per la prima volta una legge che riconosce giuridicamente il ruolo del caregiver familiari e il valore sociale dell'assistenza prestata ai propri parenti, e al contempo introduce tutele differenziate tra conviventi e non conviventi a seconda dell'intensità e del carico di cura. Il provvedimento, proposto e fortemente voluto dalla ministra per le Disabilità Alessandra…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 1.0,
-   "headline": "Bonus caregiver fino a 400 euro, approvata la legge: a chi spetta il contributo",
-   "teaser": "L'Italia ha per la prima volta una legge che riconosce giuridicamente il ruolo del caregiver familiari e il valore sociale dell'assistenza prestata ai propri parenti, e al contempo introduce tutele differenziate tra conviventi e non conviventi a seconda dell'intensità e del carico di cura. Il provvedimento, proposto e fortemente voluto dalla ministra per le Disabilità Alessandra Locatelli, è stato però anche molto criticato : in Senato è stato approvato con 86 voti della maggioranza e 53 contrari di tutta l'opposizione, compresa Azione. Sono circa 12 milioni , secondo le stime, gli italiani e le italiane che si prendono cura di un familiare malato, con disabilità o non autosufficiente. Un numero che è destinato a crescere con l'invecchiamento della popolazione.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Caregiver familiari, approvata la prima legge: contributo fino a 400 euro",
+   "teaser": "L'Italia riconosce per la prima volta per legge il ruolo dei caregiver familiari, con tutele diverse tra conviventi e non. Il testo è passato al Senato tra le critiche.",
+   "body": "Per la prima volta l'Italia ha una legge che dà riconoscimento giuridico ai caregiver familiari, cioè a chi assiste un parente, e ne sottolinea il valore sociale. Il provvedimento prevede tutele differenziate tra chi convive con la persona assistita e chi no, modulate in base all'intensità e al carico di cura. Tra le misure c'è un contributo che può arrivare fino a 400 euro.\n\nIl testo è stato proposto e sostenuto con forza dalla ministra per le Disabilità Alessandra Locatelli. Non sono però mancate le critiche: al Senato è stato approvato con 86 voti della maggioranza e 53 contrari.\n\nRestano da chiarire nel dettaglio i requisiti per accedere al contributo e le modalità di erogazione.",
+   "why_it_matters": "La legge introduce un riconoscimento formale e un sostegno economico per milioni di persone che assistono familiari, con riflessi su welfare e conciliazione vita-lavoro.",
+   "talking_point": "Con il riconoscimento legale dei caregiver, le aziende dovranno ripensare flessibilità e welfare per i dipendenti che assistono un familiare: siamo pronti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/d0b0566b102eb7a96b7cb71c4604143d89760cdf/skytg24/it/economia/2026/12/25/bonus-caregiver-a-chi-spetta/caregiver_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -118,18 +116,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/25865d99b8a650c5895e6493bc16a8f5a7a72546/skytg24/it/economia/2026/12/02/gas-prezzo-bollette-inverno-2026-2027-rincari/gas_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nDiverse novità in tema di bollette e più in generale di energia – a partire dal tetto al prezzo del gas per la produzione dell’elettricità - scatteranno a partire dal 1° gennaio 2027. Sono quelle contenute nel Dl Bollette bis, varato dal governo di Giorgia Meloni lo scorso novembre, che proprio in questi giorni è diventato ufficialmente legge, dopo l’approvazione definitiva da parte…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 1.0,
-   "headline": "Decreto Bollette, cosa cambia da gennaio 2027 con il price cap al prezzo del gas?",
-   "teaser": "Diverse novità in tema di bollette e più in generale di energia – a partire dal tetto al prezzo del gas per la produzione dell’elettricità - scatteranno a partire dal 1° gennaio 2027 . Sono quelle contenute nel Dl Bollette bis , varato dal governo di Giorgia Meloni lo scorso novembre, che proprio in questi giorni è diventato ufficialmente legge, dopo l’approvazione definitiva da parte della Camera dei Deputati (quella al Senato c’era già stata). Il ministro dell’Ambiente e della Sicurezza energetica, Gilberto Pichetto Fratin, parla della conversione in legge come dell’ultimo tassello nel piano dell’esecutivo \"per ridurre, attraverso tutti gli strumenti disponibili, il costo dell'energia elettrica che grava su famiglie e imprese \".",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Dl Bollette bis è legge: price cap sul gas da gennaio 2027",
+   "teaser": "Dal 1° gennaio 2027 scattano le novità del Dl Bollette bis, tra cui un tetto al prezzo del gas usato per produrre elettricità. La Camera ha dato il via libera definitivo.",
+   "body": "Il Dl Bollette bis, approvato dal governo Meloni a novembre, è diventato legge con il voto definitivo della Camera dei Deputati, dopo il via libera già arrivato dal Senato.\n\nIl provvedimento introduce diverse novità in materia di bollette ed energia che entreranno in vigore dal 1° gennaio 2027. La misura principale è un tetto al prezzo del gas impiegato per la produzione di energia elettrica, pensato per contenere i costi in bolletta.\n\nLe fonti disponibili non riportano ancora il dettaglio del meccanismo né l'entità del risparmio atteso per famiglie e imprese.",
+   "why_it_matters": "Un tetto al prezzo del gas per la generazione elettrica può incidere sul costo dell'energia per famiglie e imprese e sui margini dei produttori.",
+   "talking_point": "Il price cap sul gas per l'elettricità dal 2027 cambierà le nostre previsioni sui costi energetici o ci aspettiamo effetti limitati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/25865d99b8a650c5895e6493bc16a8f5a7a72546/skytg24/it/economia/2026/12/02/gas-prezzo-bollette-inverno-2026-2027-rincari/gas_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -151,8 +148,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c90f97354d55dd4ef94ee140ef95015c1b369937/skytg24/it/politica/2026/12/24/auguri-natale-politici-social/collage_ipa_ig_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLa premier ha pubblicato due messaggi di auguri, sia il 24 che il 25 dicembre. Il leader della Lega, Matteo Salvini: \"A Natale riprendetevi il tempo, e dedicatelo alle persone che amate\". Mentre il presidente del Senato, La Russa, ha ricordato: \"Il santo Natale è una festa religiosa, non dimentichiamolo, non è solo occasione di scambiarsi i regali o prendere gli alberi più belli e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -183,18 +179,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-22640cab59c9-cde22f1c3f95-1000/format/medium/meloni_natale_26_x.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Foto sorridente della premier davanti all'albero. La segretaria dem: \"2027 sia anno riscatto e speranza\"\nUna foto sorridente davanti all'albero di Natale, accompagnata dalla scritta 'Buon Santo Natale'. Così la presidente del Consiglio Giorgia Meloni rivolge i suoi auguri agli italiani attraverso il proprio profilo X.\n\"Buon Natale a tutte e a tutti. A chi lo trascorrerà a casa, con i propri cari,…"
+     "fulltext_allowed": true
     }
    ],
    "section": "politica",
    "score": 3.1377,
-   "headline": "Natale, da Meloni a Schlein: gli auguri dei politici italiani sui social",
-   "teaser": "(Adnkronos) - Foto sorridente della premier davanti all'albero. La segretaria dem: \"2027 sia anno riscatto e speranza\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Natale sui social: gli auguri dei leader politici italiani",
+   "teaser": "Da Meloni a Schlein, passando per Salvini e La Russa, i principali esponenti politici hanno affidato ai social i messaggi di auguri natalizi.",
+   "body": "I leader politici italiani hanno scelto i social per gli auguri di Natale. La presidente del Consiglio Giorgia Meloni ha pubblicato due messaggi, il 24 e il 25 dicembre: dopo la visita al contingente italiano in Bosnia, ha postato su X una foto sorridente davanti all'albero con la scritta \"Buon Santo Natale\".\n\nIl leader della Lega Matteo Salvini ha diffuso un video girato al ministero delle Infrastrutture, in cui imposta lo smartphone in modalità aereo, invitando a riprendersi il tempo per dedicarlo alle persone care.\n\nIl presidente del Senato La Russa ha ricordato che il Natale è anzitutto una festa religiosa e non solo un'occasione per scambiarsi regali.\n\nLa segretaria del Pd Schlein ha augurato che il 2027 sia un anno di cambiamento; secondo Adnkronos ha parlato di un anno di \"riscatto e speranza\".",
+   "why_it_matters": "I messaggi delle feste sono anche comunicazione politica e anticipano i temi con cui i partiti si presentano al 2027.",
+   "talking_point": "Anche Salvini invita alla 'modalità aereo': quanto pesa il diritto alla disconnessione nella nostra cultura aziendale durante le feste?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c90f97354d55dd4ef94ee140ef95015c1b369937/skytg24/it/politica/2026/12/24/auguri-natale-politici-social/collage_ipa_ig_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -218,18 +213,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2937fbb238eba469a90ebf227abb23e21f8163bc/skytg24/it/cronaca/2026/05/10/napoli-ragazzo-aggredito/aggressione_napoli_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nIl personale della polizia municipale avrà più poteri di controllo. Lo prevede un decreto interministeriale dello scorso novembre, pubblicato nella Gazzetta Ufficiale n.297 di martedì 22 dicembre, firmato dai ministri dell’Interno, delle Infrastrutture e dei Trasporti e dell’Economia e delle Finanze (Matteo Piantedosi, Matteo Salvini e Giancarlo Giorgetti). In sintesi, la polizia…"
+     "fulltext_allowed": true
     }
    ],
    "section": "politica",
    "score": 1.0,
-   "headline": "Polizia locale, più controlli su migranti (e veicoli rubati): cosa cambia da giugno 2027",
-   "teaser": "Il personale della polizia municipale avrà più poteri di controllo . Lo prevede un decreto interministeriale dello scorso novembre , pubblicato nella Gazzetta Ufficiale n.297 di martedì 22 dicembre, firmato dai ministri dell’Interno, delle Infrastrutture e dei Trasporti e dell’Economia e delle Finanze ( Matteo Piantedosi, Matteo Salvini e Giancarlo Giorgetti ). In sintesi, la polizia municipale potrà accedere ai dati relativi a veicoli rubati, documenti rubati e alle informazioni sui permessi di soggiorno , compiti finora affidati soltanto alle forze dell’ordine.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Polizia locale, da giugno 2027 accesso a banche dati su veicoli e permessi",
+   "teaser": "Un decreto interministeriale pubblicato in Gazzetta Ufficiale amplia i poteri di controllo della polizia municipale: accesso ai dati su veicoli e documenti rubati e permessi di soggiorno.",
+   "body": "La polizia municipale avrà maggiori poteri di controllo. Lo stabilisce un decreto interministeriale di novembre, pubblicato nella Gazzetta Ufficiale n. 297 di martedì 22 dicembre e firmato dai ministri dell'Interno Matteo Piantedosi, delle Infrastrutture e dei Trasporti Matteo Salvini e dell'Economia Giancarlo Giorgetti.\n\nIn sintesi, gli agenti della polizia locale potranno consultare i dati sui veicoli rubati, sui documenti rubati e le informazioni relative ai permessi di soggiorno. Le novità saranno operative da giugno 2027.\n\nLe fonti non indicano ancora le modalità tecniche di accesso alle banche dati.",
+   "why_it_matters": "Estende ai Comuni strumenti di controllo finora più limitati, con effetti su sicurezza urbana, organizzazione degli enti locali e gestione dei dati.",
+   "talking_point": "Più accesso ai dati per le polizie locali significa anche più tema privacy e sicurezza informatica: come si bilanciano efficacia e protezione delle informazioni?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/2937fbb238eba469a90ebf227abb23e21f8163bc/skytg24/it/cronaca/2026/05/10/napoli-ragazzo-aggredito/aggressione_napoli_ansa.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -251,8 +245,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/93b9188cb7b0a75f1796bbce057d68cd7b424a12/skytg24/it/mondo/video/2026/12/25/1149618_1798194200187_thumb_494.0000001_1798194479848.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Russia e Ucraina si accusano reciprocamente di aver violato la tregua natalizia di 48 ore, la prima delle tre pause nei combattimenti concordate per le festività. Mosca denuncia 346 violazioni da parte ucraina, mentre Kiev riferisce di attacchi russi in alcune zone del fronte. Secondo il governatore della regione di Zaporizhzhia, quattro persone sono rimaste ferite in 516 attacchi russi contro 47…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -265,8 +258,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/077526f38ccbaf672c3e904a8b2302dbaf5bd551/skytg24/it/mondo/video/2026/12/25/guerra-ucraina-accuse-reciproche-di-tregua-violata-1149622/download_1.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Russia e Ucraina si accusano reciprocamente di aver violato il cessate il fuoco in figore per 48 pre fino alla mezzanotte di oggi. Donald Trump promette a Kiev l'invio di missili patriot"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -279,8 +271,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4ca9b609592155e9a5fc91d9ffa93e0ed4c907e2/skytg24/it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261221232247976_6852fac8e735888421a87164006566fe.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nIl cessate il fuoco negoziato dagli Stati Uniti tra Russia e Ucraina è scaduto alle 22 del 25 dicembre. Missili su Kiev allo scadere della tregua, ma anche durante il cessate il fuoco ci sono state reciproche accuse di violazione. Il ministero della Difesa di Mosca punta il dito contro Kiev per aver infranto, in oltre 3.556 occasioni, la tregua natalizia, entrata in vigore la sera del…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -424,12 +415,12 @@
    ],
    "section": "esteri",
    "score": 6.7189,
-   "headline": "Ucraina, tregua di Natale scade e Russia colpisce Kiev: subito attacco con missili",
-   "teaser": "(Adnkronos) - Stubb, presidente della Finlandia: \"Mercoledì abbattuto un missile russo\". Un aereo di Mosca sconfina",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Finita la tregua di Natale, Mosca e Kiev si accusano di violazioni",
+   "teaser": "Scaduto il cessate il fuoco di 48 ore mediato dagli Stati Uniti, missili su Kiev. Russia e Ucraina si rinfacciano violazioni; Trump promette a Kiev missili Patriot.",
+   "body": "Si è chiusa alle 22 del 25 dicembre la tregua natalizia di 48 ore tra Russia e Ucraina, negoziata dagli Stati Uniti e prima di tre pause nei combattimenti concordate per le festività. Allo scadere del cessate il fuoco sono stati segnalati missili su Kiev.\n\nAnche durante la tregua le due parti si sono accusate a vicenda. Il ministero della Difesa russo denuncia violazioni ucraine, ma le cifre riportate divergono: si parla di 346 episodi in un servizio, di oltre 3.000 secondo ANSA e di oltre 3.556 in un altro resoconto. Kiev, da parte sua, segnala attacchi russi in diverse zone del fronte.\n\nSecondo il governatore della regione di Zaporizhzhia, in 24 ore ci sono stati 516 attacchi russi contro 47 località, con quattro feriti; un raid con droni nella stessa area ha causato la morte di una donna.\n\nSul piano diplomatico, Donald Trump ha promesso a Kiev l'invio di missili Patriot. Restano in calendario altre due pause concordate per le feste.",
+   "why_it_matters": "La tenuta delle tregue festive è un test per i negoziati mediati da Washington e per le prospettive di stabilità energetica e geopolitica in Europa.",
+   "talking_point": "Tregue brevi e subito contestate: che scenari stiamo considerando per l'Est Europa nella pianificazione 2027 tra rischio, energia e supply chain?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/93b9188cb7b0a75f1796bbce057d68cd7b424a12/skytg24/it/mondo/video/2026/12/25/1149618_1798194200187_thumb_494.0000001_1798194479848.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -456,8 +447,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fa33612d9a15763570dc05ada62c61da901bd2e1/skytg24/it/mondo/video/2026/12/25/1149640_1798204200225_thumb_494.0000001_1798206217680.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sulla crisi in Medioriente è tornato a parlare il Capo Missione e Comandante Forza Unifil Gen. Diodato Abagnara: \"La situazione in Libano è ancora complessa\" ha detto, precisando che \"la presenza delle forze Unifil sul terreno rappresenta un fattore determinante per il dialogo tra le parti per impedire un'escalation che possa riportare alla guerra nel sud del Libano\""
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -470,8 +460,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/105a4b45ffc03b1357aa93f014cae5766a860087/skytg24/it/mondo/2025/10/09/israele-palestina-guerra-gaza-9-ottobre-diretta/gaza_ansa.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nIsraele ha fissato al 15 aprile la scadenza per il disarmo di Hamas. Lo riferisce l'emittente israeliana Channel 13, citando una fonte della Difesa. Dopo quella data, se necessario, le forze armate israeliane (Idf) riprenderanno l'offensiva militare nella Striscia di Gaza. Intanto il premier israeliano Eisenkot ha incontrato il suo predecessore Benjamin Netanyahu. Il colloquio è…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -521,8 +510,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/25/1798231766403_rainewsbaddefdffebde.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Media Houthi: 'attacchi contro i porti di Ras Isa e As-Salif'\nI media vicini agli Houthi riferiscono di attacchi aerei avvenuti all'alba contro i portidi Ras Isa e as-Salif, nel governatorato di Hodeidah. Lo scrive Al-Jazeera.\nQuello contro Ras Isa è il secondo attacco in meno di 24 ore. Come riportato in precedenza, due fonti militari yemenite avevano riferito all'agenzia Reuters che ieri…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -571,12 +559,12 @@
    ],
    "section": "esteri",
    "score": 5.6877,
-   "headline": "Medio Oriente, media: Israele fissa al 15 aprile disarmo di Hamas",
-   "teaser": "Lo riferisce l'emittente israeliana Channel 13, citando una fonte della Difesa. Dopo quella data, se necessario, le forze armate israeliane riprenderanno l'offensiva militare nella Striscia di Gaza",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Israele fissa al 15 aprile la scadenza per il disarmo di Hamas",
+   "teaser": "Secondo Channel 13, dopo il 15 aprile l'esercito israeliano potrebbe riprendere l'offensiva a Gaza. In Libano Unifil parla di situazione ancora complessa.",
+   "body": "Israele ha stabilito il 15 aprile come termine per il disarmo di Hamas. Lo riporta l'emittente israeliana Channel 13, citando una fonte della Difesa: dopo quella data, se necessario, le forze armate israeliane potrebbero riprendere l'offensiva nella Striscia di Gaza.\n\nSecondo AGI, la scadenza è stata comunicata dal primo ministro Gadi Eisenkot e dal ministro della Difesa Avigdor Lieberman a Tony Blair e Nikolay Mladenov, esponenti del Board of Peace istituito dal presidente americano Donald Trump. Eisenkot ha poi incontrato il predecessore Benjamin Netanyahu per circa 90 minuti; dopo il colloquio con Trump ha annunciato con gli Usa un forum strategico centrato sugli obiettivi di guerra.\n\nSul fronte libanese, il comandante di Unifil, generale Diodato Abagnara, ha definito la situazione \"ancora complessa\" e la presenza dei caschi blu decisiva per evitare un'escalation nel sud del Paese. L'ambasciatore israeliano all'Onu ha invece affermato che la fine della missione Unifil apre una nuova era. L'esercito israeliano dichiara di aver distrutto cinque tunnel di Hezbollah.",
+   "why_it_matters": "Una scadenza esplicita aumenta il rischio di ripresa del conflitto a Gaza, con ricadute su stabilità regionale, rotte commerciali e prezzi dell'energia.",
+   "talking_point": "Con un ultimatum fissato ad aprile, quanto è esposta la nostra attività a una nuova escalation in Medio Oriente, tra logistica, energia e mercati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/fa33612d9a15763570dc05ada62c61da901bd2e1/skytg24/it/mondo/video/2026/12/25/1149640_1798204200225_thumb_494.0000001_1798206217680.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -602,8 +590,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c348543bcf80d8f119a4a81dd698def60f33a5c4/skytg24/it/mondo/2026/12/25/uk-re-carlo-iii-natale/MESSAGGIO_CARLO_AI_frame_381.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In un messaggio natalizio in cui ha fatto riferimento ai profondi cambiamenti provocati dall'intelligenza artificiale, re Carlo III ha esortato a non permettere che la tecnologia \"eclissi\" la nostra umanità.\"Nuove tecnologie si sviluppano a un ritmo sempre più serrato, con il potere di rivoluzionare il mondo\" e la capacità di \"apportare un bene immenso, ma anche di causare grandi danni\", ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -616,8 +603,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f222e46fe0063cde1989bdd14bdf52391bfebe1a/skytg24/it/mondo/video/2026/12/25/1149676_1798215209001_thumb_494.0000001_1798215276427.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nel tradizionale messaggio di Natale, re Carlo III ha esortato a non permettere che il progresso tecnologico oscuri la nostra umanità, sottolineando le enormi potenzialità delle nuove tecnologie - come l'intelligenza artificiale - ma anche i loro rischi. In mattinata il sovrano britannico aveva partecipato alla tradizionale funzione religiosa a Sandringham insieme alla famiglia reale. Assente la…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -685,12 +671,12 @@
    ],
    "section": "esteri",
    "score": 5.6877,
-   "headline": "Londra, il discorso di Natale di Carlo III: “La tecnologia non eclissi la luce della nostra umanità”",
-   "teaser": "Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Re Carlo III a Natale: la tecnologia non eclissi l'umanità",
+   "teaser": "Nel tradizionale messaggio natalizio il sovrano britannico ha avvertito che le nuove tecnologie possono fare grande bene ma anche grandi danni, invitando a non perdere i valori umani.",
+   "body": "Nel messaggio di Natale, preregistrato a Highgrove House, re Carlo III ha dedicato una riflessione all'accelerazione tecnologica. Le nuove tecnologie, ha detto, si sviluppano a un ritmo sempre più rapido e hanno il potere di rivoluzionare il mondo, con la capacità di produrre un bene immenso ma anche gravi danni. Da qui l'invito a non lasciare che la tecnologia \"eclissi\" la nostra umanità.\n\nIl riferimento è stato letto come un richiamo all'intelligenza artificiale, anche se, come sottolineano AGI e la Repubblica, il re non l'ha nominata esplicitamente. Il sovrano ha citato anche San Marco, sul rischio di perdere l'anima per guadagnare il mondo; secondo la Repubblica ha aggiunto che ci sono valori che non si possono scrivere in un codice informatico.\n\nIn mattinata Carlo aveva partecipato con la famiglia reale alla tradizionale funzione religiosa a Sandringham. Assente la regina Camilla, convalescente per un'influenza.",
+   "why_it_matters": "Il tema dei rischi dell'IA entra nel discorso istituzionale più seguito del Regno Unito, segno di quanto il dibattito pubblico sulla tecnologia si stia allargando.",
+   "talking_point": "Anche il re parla di limiti della tecnologia: come stiamo governando l'adozione dell'IA in azienda, tra produttività e valori che non vogliamo delegare?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c348543bcf80d8f119a4a81dd698def60f33a5c4/skytg24/it/mondo/2026/12/25/uk-re-carlo-iii-natale/MESSAGGIO_CARLO_AI_frame_381.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -716,8 +702,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fd817dc56c2b5ceb47e512661dd363210096e668/skytg24/it/economia/2026/03/26/bernardo-mingrone-nexi/nexi_.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Desideriamo informare che lo scorso 10 dicembre abbiamo rilevato un accesso non autorizzato a uno dei nostri sistemi e abbiamo immediatamente adottato le necessarie misure di contenimento. Le analisi condotte hanno consentito di circoscrivere l’accaduto e di rilevare, con un elevato grado di certezza, la sottrazione di alcuni dati relativi a transazioni di pagamento, tra cui dati delle carte. In…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -730,8 +715,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2021/9/3/8101770960af69b467b73fc5fbe6b267.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Lo scorso 10 dicembre abbiamo rilevato un accesso non autorizzato a uno dei nostri sistemi e abbiamo immediatamente adottato le necessarie misure di contenimento. Le analisi condotte hanno consentito di circoscrivere l'accaduto e di rilevare, con un elevato grado di certezza, la sottrazione di alcuni dati relativi a transazioni di pagamento, tra cui dati delle carte\". Lo scrive sul proprio sito…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -795,12 +779,12 @@
    ],
    "section": "cronaca",
    "score": 5.4877,
-   "headline": "Nexi, attacco informatico: rubati dati delle carte relativi a 42 mila transazioni",
-   "teaser": "Sottratti anche codici di sicurezza e recapiti dei clienti. L’intrusione scoperta il 10 dicembre, resa nota undici giorni dopo. La società assicura di aver informato tutti i clienti coinvolti",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Nexi, attacco informatico: sottratti dati di carte da 42mila transazioni",
+   "teaser": "Nexi ha comunicato un accesso non autorizzato a un suo sistema, rilevato il 10 dicembre, con furto di dati di pagamento. In pochi casi coinvolti anche i CVV.",
+   "body": "Il gruppo Nexi ha reso noto sul proprio sito di aver rilevato, il 10 dicembre, un accesso non autorizzato a uno dei suoi sistemi e di aver subito adottato misure di contenimento.\n\nLe analisi, secondo la società, hanno permesso di circoscrivere l'incidente e di accertare con elevata probabilità la sottrazione di alcuni dati relativi a transazioni di pagamento, compresi dati delle carte. In un numero limitato di casi sono stati coinvolti anche i codici di sicurezza (CVV) e, in un numero ancora più ridotto, i dati di contatto. Secondo ANSA, l'incidente riguarda circa 42mila transazioni e tutti i clienti interessati sono già stati informati.\n\nNexi sostiene che non ci sia allarme per l'uso delle carte: grazie ai protocolli di autenticazione forte dei pagamenti, conoscere i dati sottratti non basterebbe a completare operazioni. La Repubblica conferma il numero di transazioni coinvolte.",
+   "why_it_matters": "Un incidente in uno dei principali operatori europei dei pagamenti riaccende l'attenzione su cybersicurezza, fiducia dei consumatori e obblighi di comunicazione.",
+   "talking_point": "Il caso Nexi mostra il peso dell'autenticazione forte: quanto sono pronti i nostri processi e fornitori a gestire e comunicare un data breach?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/fd817dc56c2b5ceb47e512661dd363210096e668/skytg24/it/economia/2026/03/26/bernardo-mingrone-nexi/nexi_.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -826,8 +810,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/aadb582d6dbc0601e893282b0fd5b263fe50ce8c/skytg24/it/cronaca/2026/09/13/cagliari-incidente-scooter-muore-17enne/scooter.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un autista di bus è stato aggredito ieri sera a Taranto. L'azienda Kyma Mobilità, che gestisce il servizio di trasporto pubblico in tutto il territorio comunale tarantino, \"esprime la più totale solidarietà e vicinanza al proprio operatore d’esercizio, vittima di una ignobile aggressione avvenuta nella serata di ieri, 24 dicembre, mentre svolgeva regolarmente il proprio turno di lavoro alla guida…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -844,8 +827,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/25/1798224287651_bus.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un dosso affrontato male, almeno secondo un passeggero. Sarebbe bastato questo a scatenare la violenza contro un autista di autobus, colpito ripetutamente alla testa e al volto e morso a una mano fino a rischiare di perdere un dito. È successo a Taranto, poco prima delle 19 della vigilia di Natale, durante l'ultima corsa della giornata di un autobus della linea 24 di Kyma Mobilità, nel quartiere…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -864,8 +846,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/25/1798226811416_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un dosso affrontato male, almeno secondo un passeggero. Sarebbe bastato questo a scatenare la violenza contro un autista di autobus di 54 anni, picchiato e morso fino a rischiare di perdere un dito. È successo a Taranto, poco prima delle 19 della vigilia di Natale. A bordo dell'ultima corsa della giornata, diretta dal centro verso la periferia, ci sono poche persone. Un uomo seduto in fondo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -916,12 +897,12 @@
    ],
    "section": "cronaca",
    "score": 5.3877,
-   "headline": "Taranto, brutale aggressione a autista del bus: preso a pugni e quasi gli staccano un dito a morsi",
-   "teaser": "E’ successo ieri durante l’ultima corsa al quartiere Paolo VI",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Taranto, autista di bus picchiato e morso alla vigilia di Natale",
+   "teaser": "Un conducente di 54 anni della linea 24 di Kyma Mobilità è stato aggredito nel quartiere Paolo VI. Nessuno è intervenuto; acquisiti i filmati per identificare gli autori.",
+   "body": "Alla vigilia di Natale, poco prima delle 19, un autista di autobus di 54 anni è stato aggredito a Taranto durante l'ultima corsa della linea 24 di Kyma Mobilità, nel quartiere periferico Paolo VI.\n\nSecondo RaiNews, la violenza sarebbe scattata per un dosso affrontato in modo giudicato brusco da un passeggero. Il conducente è stato colpito più volte alla testa e al volto e morso a una mano, rischiando di perdere un dito. Le ricostruzioni differiscono sul numero degli aggressori: RaiNews parla di un uomo seduto in fondo al mezzo, AGI di un gruppetto di persone. Nessuno dei presenti è intervenuto in sua difesa.\n\nNonostante le ferite, l'autista è riuscito a riportare il bus in deposito ed è stato poi medicato al pronto soccorso. Sono stati acquisiti i filmati per identificare i responsabili.\n\nKyma Mobilità ha espresso solidarietà al dipendente, definendo l'aggressione un gesto vile e intollerabile, compiuto \"con inaudita violenza\".",
+   "why_it_matters": "Le aggressioni al personale del trasporto pubblico pongono un tema di sicurezza sul lavoro e di continuità del servizio per le aziende di mobilità.",
+   "talking_point": "Le aggressioni ai lavoratori a contatto col pubblico sono in crescita: quali tutele concrete offriamo al nostro personale di front line?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/aadb582d6dbc0601e893282b0fd5b263fe50ce8c/skytg24/it/cronaca/2026/09/13/cagliari-incidente-scooter-muore-17enne/scooter.jfif",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -952,18 +933,17 @@
      ],
      "image": "https://www.rainews.it/dl/img/2025/12/21/1766298637909_food.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A ridosso del Natale il ministero della Salute ha pubblicato una serie di richiami alimentari che riguardano alcuni dei prodotti tipici delle feste. Tra questi, il panettone bianco venduto nei supermercati Eurospin, sette varietà di panettoni artigianali e gli omini di pan di zenzero. A preoccupare è soprattutto la presenza di allergeni non dichiarati sulle confezioni. Diverso il caso di alcuni…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 0.8767,
-   "headline": "Natale, richiamati panettoni e dolci per allergeni non dichiarati e rischio biologico",
-   "teaser": "Contaminazione da escrementi di topo per alcuni dolci mediorientali. Richiamati anche dodici lotti di ravioli alla borragine",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Richiami alimentari natalizi: panettoni e dolci ritirati dal ministero",
+   "teaser": "Il ministero della Salute ha pubblicato richiami per panettoni, omini di pan di zenzero e dolci mediorientali, per allergeni non dichiarati e rischio biologico.",
+   "body": "A ridosso delle feste il ministero della Salute ha diffuso una serie di richiami alimentari che riguardano prodotti tipici del Natale.\n\nTra questi figurano il panettone bianco venduto nei supermercati Eurospin, sette varietà di panettoni artigianali e alcuni omini di pan di zenzero. Il problema principale è la presenza di allergeni non indicati in etichetta.\n\nDiverso il caso di alcuni dolci mediorientali, richiamati per contaminazione da escrementi di topo, quindi per rischio biologico. Sono stati ritirati anche dodici lotti di ravioli alla borragine.\n\nChi ha acquistato i prodotti interessati può verificare lotti e indicazioni negli avvisi pubblicati dal ministero.",
+   "why_it_matters": "I richiami toccano prodotti ad alto consumo nelle feste e ricordano a produttori e distributori il peso dei controlli su etichettatura e igiene.",
+   "talking_point": "I richiami per allergeni non dichiarati sono frequenti: quanto è solido il controllo qualità sui fornitori nella nostra filiera?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2025/12/21/1766298637909_food.jpg",
    "image_credit": "RaiNews",
    "reader_outlet": "RaiNews",
@@ -985,8 +965,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a15bd1f4d054b9976c60e5e4fe1885167e2aa09f/skytg24/it/tecnologia/video/2026/12/25/cina-minaccia-ritorsioni-dopo-restrizioni-usa-ai-chip-1149619/download.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuovo scontro tra Cina e Stati Uniti sul fronte tecnologico. Da Washington arriva il via libera a nuove restrizioni alle esportazioni di chip avanzati. Pechino minaccia contromisure"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1001,18 +980,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-2263fc159581-0d7e608485b3-1000/format/medium/federica_brignone_jannik_sinner_e_kimi_antonelli.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ci sono anni passati alla storia per una vittoria, altri ricordati per l'exploit di un campione. Il 2026 dello sport italiano è un mix tra le due cose. Ed è costellato di successi memorabili\nCi sono anni passati alla storia per una vittoria epica, altri entrati nei libri per l'exploit di un campione. Il 2026 dello sport italiano è un mix tra le due cose. E sarà ricordato per una serie di successi…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 2.05,
-   "headline": "Cina minaccia ritorsioni dopo restrizioni Usa ai chip",
-   "teaser": "Nuovo scontro tra Cina e Stati Uniti sul fronte tecnologico. Da Washington arriva il via libera a nuove restrizioni alle esportazioni di chip avanzati. Pechino minaccia contromisure",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Chip, nuove restrizioni Usa all'export: Pechino minaccia ritorsioni",
+   "teaser": "Washington ha dato il via libera a nuove limitazioni all'esportazione di chip avanzati verso la Cina, che annuncia possibili contromisure.",
+   "body": "Si apre un nuovo fronte nello scontro tecnologico tra Stati Uniti e Cina. Washington ha approvato nuove restrizioni alle esportazioni di chip avanzati e Pechino ha risposto minacciando contromisure.\n\nLe fonti disponibili non specificano quali prodotti o aziende siano interessati dalle nuove regole né quali ritorsioni la Cina stia valutando.",
+   "why_it_matters": "Le restrizioni sui semiconduttori incidono sulle catene di fornitura globali dell'elettronica e possono innescare risposte cinesi su materie prime e mercati.",
+   "talking_point": "Un'escalation Usa-Cina sui chip potrebbe toccare forniture e prezzi dell'hardware: abbiamo mappato la nostra dipendenza da componenti sensibili?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a15bd1f4d054b9976c60e5e4fe1885167e2aa09f/skytg24/it/tecnologia/video/2026/12/25/cina-minaccia-ritorsioni-dopo-restrizioni-usa-ai-chip-1149619/download.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -1035,8 +1013,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/af67de254c247da68792e3d9f799bd6f062aeffb/skytg24/it/spettacolo/2026/12/25/bianca-guaccero-giovanni-pernice-matrimonio/guaccero-getty.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"9 settembre 2024 … ti ho incontrato per la prima volta. E oggi 24 dicembre 2026 ti dico “sì”! E non sono mai stata sicura di una cosa come quella di diventare tua moglie! Perciò da oggi il Natale, sarà ancora più speciale. Questa vigilia non la dimenticherò mai! Ti amo …sempre e per sempre accanto a te\": è con queste semplici frasi affidate al suo profilo Instagram che Bianca Guaccero annuncia…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1051,18 +1028,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-22644220727f-e484b1fd37ec-1000/format/medium/guaccero_pernice_insta.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il post della conduttrice: \"Non sono mai stata sicura di una cosa come quella di diventare tua moglie\"\nBianca Guaccero e Giovanni Pernice sposi. C'è il matrimonio nel futuro della conduttrice e del ballerino, compagni di vita dopo il trionfo insieme nell'edizione 2024 di Ballando con le stelle. \"9 settembre 2024 … ti ho incontrato per la prima volta. E oggi 24 dicembre 2026 ti dico 'sì'! E non…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cultura",
    "score": 2.05,
-   "headline": "Bianca Guaccero e Giovanni Pernice si sposano. Il post su Instagram",
-   "teaser": "La coppia, nata nel 2024 sul palco del programma Ballando con le Stelle dove hanno trionfato come vincitori, annuncia la lieta novella. Il romantico post dell'attrice, showgirl, conduttrice televisiva e cantante italiana sul suo profilo Instagram",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bianca Guaccero e Giovanni Pernice annunciano le nozze",
+   "teaser": "La conduttrice ha annunciato su Instagram, alla vigilia di Natale, il sì al ballerino conosciuto a Ballando con le Stelle 2024, edizione che vinsero insieme.",
+   "body": "Bianca Guaccero e Giovanni Pernice si sposeranno. L'annuncio è arrivato dalla stessa conduttrice con un post su Instagram alla vigilia di Natale.\n\nNel messaggio Guaccero ricorda il primo incontro, il 9 settembre 2024, e racconta di aver detto \"sì\" il 24 dicembre 2026, aggiungendo che da ora il Natale sarà ancora più speciale.\n\nLa coppia si è formata nel 2024 sul palco di Ballando con le Stelle, dove i due hanno vinto l'edizione in coppia.",
+   "why_it_matters": "È una delle notizie di costume più seguite delle feste, legata a un programma di punta della televisione pubblica.",
+   "talking_point": "Ballando con le Stelle continua a generare storie seguite anche fuori dallo schermo: quanto conta oggi il racconto personale nella comunicazione di un brand?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/af67de254c247da68792e3d9f799bd6f062aeffb/skytg24/it/spettacolo/2026/12/25/bianca-guaccero-giovanni-pernice-matrimonio/guaccero-getty.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1085,8 +1061,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5de7ca5c823b804c42047bcca618785a6e42865d/skytg24/it/sport/2026/12/25/clarence-munyai-morto/SKYPAOLINI_20261225190051326_0dcd8e1eb39246a6c9ad337101684c5d.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lutto nel mondo dell'atletica. Clarence Munyai, velocista sudafricano detentore del record nazionale nei 200 metri, è morto all'età di 28 anni. La notizia è stata diffusa dalla federazione del Sudafrica di atletica leggera, senza però precisare le cause del decesso.\nNel marzo 2018, all'età di 20 anni, aveva stabilito il record sudafricano dei 200 metri con il tempo di 19\"69, un primato che da…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1103,8 +1078,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/25/1798235161303_rainewsdcdeebacadcd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Clarence Munyai, detentore del record nazionale sudafricano dei 200 metri, è morto all’età di 28 anni. Lo ha comunicato la sua famiglia, come riporta il Guardian.\nMunyai aveva stabilito il record nel 2018, facendo registrare un tempo di 19,69 secondi a Pretoria, e aveva conquistato la medaglia di bronzo nei 200 metri ai Campionati africani del 2022, disputati a Mauritius.\n\"Clarence era un figlio,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1119,8 +1093,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-2264951f71fd-9263ed43d18a-1000/format/medium/sudafrica_munyai_afp_2512.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'atleta 28enne è deceduto. All'inizio dell'anno si era unito agli Enhanced Games\nClarence Munyai, velocista sudafricano detentore del record nazionale nei 200 metri, è morto all'età di 28 anni. Il decesso dell'atleta è stato confermato nel giorno di Natale dalla federazione sudafricana, Athletics South Africa. \"Clarence era un figlio, un fratello e un familiare molto amato. La sua scomparsa ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1138,12 +1111,12 @@
    ],
    "section": "sport",
    "score": 3.15,
-   "headline": "Atletica, morto a 28 anni il velocista sudafricano Clarence Munyai",
-   "teaser": "La Federazione di atletica del Sudafrica non ha diffuso le cause del decesso dell'atleta che prese parte anche ai Giochi olimpici del 2016 e del 2021",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morto a 28 anni il velocista sudafricano Clarence Munyai",
+   "teaser": "Detentore del record sudafricano dei 200 metri, due volte olimpionico, era tra i partecipanti alla prima edizione degli Enhanced Games. Le cause non sono state rese note.",
+   "body": "Clarence Munyai, velocista sudafricano e primatista nazionale dei 200 metri, è morto a 28 anni. La notizia è stata confermata nel giorno di Natale dalla federazione Athletics South Africa, che non ha reso note le cause del decesso; la famiglia lo ha ricordato in un messaggio riportato dal Guardian.\n\nNel marzo 2018, a 20 anni, Munyai aveva stabilito a Pretoria il record sudafricano dei 200 metri con 19\"69. Ha partecipato alle Olimpiadi di Rio 2016 e di Tokyo 2021 e ha vinto il bronzo nei 200 metri ai Campionati africani del 2022 a Mauritius.\n\nAll'inizio dell'anno si era unito agli Enhanced Games, competizione in cui è consentito l'uso di sostanze dopanti, partecipando alla prima edizione disputata a maggio. Le fonti non collegano la partecipazione al decesso.",
+   "why_it_matters": "La scomparsa di un atleta di vertice coinvolto negli Enhanced Games riporta al centro il dibattito sulla salute degli sportivi e sui limiti del doping consentito.",
+   "talking_point": "Il caso Munyai riapre il dibattito sugli Enhanced Games: che rischi reputazionali corrono gli sponsor che si associano a format sportivi controversi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5de7ca5c823b804c42047bcca618785a6e42865d/skytg24/it/sport/2026/12/25/clarence-munyai-morto/SKYPAOLINI_20261225190051326_0dcd8e1eb39246a6c9ad337101684c5d.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1168,8 +1141,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c743b41e33dc842ee0cb6882b6fcb6fc1dbf2241/skytg24/it/mondo/video/2026/12/25/1149672_1798213596134_thumb_494.0000001_1798214605283.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Nato rafforzerà le difese sul fianco orientale dopo la violazione dello spazio aereo finlandese del 23 dicembre. Secondo il presidente Alexander Stubb, l'oggetto abbattuto dall'aeronautica militare finlandese era con ogni probabilità un missile da crociera russo. Il segretario generale della Nato Mark Rutte ha espresso piena solidarietà alla Finlandia, ribadendo il sostegno dell'Alleanza…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1182,8 +1154,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/47e59b717fed6d535b5a852a58664c9fa9f3f7f1/skytg24/it/mondo/2026/12/25/finlandia-missile-russo/GettyImages-2310730850.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Un velivolo appartenente alle Forze armate russe è sospettato di aver violato lo spazio aereo finlandese sopra il Golfo di Finlandia, al largo della costa di Porvoo, nella serata di venerdì 25 dicembre 2026\". Lo ha affermato il ministero della Difesa finlandese in una nota. \"Prendiamo molto sul serio questa presunta violazione territoriale; è stata immediatamente avviata un'indagine\", ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1196,8 +1167,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/25/c537550bddfb1159d8068f3e1c50c079.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Un velivolo appartenente alle Forze armate russe è sospettato di aver violato lo spazio aereo finlandese sopra il Golfo di Finlandia, al largo della costa di Porvoo, nella serata di venerdì 25 dicembre 2026\". Lo afferma il ministero della Difesa finlandese in una nota. \"Prendiamo molto sul serio questa presunta violazione territoriale; è stata immediatamente avviata un'indagine\", ha dichiarato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1296,12 +1266,12 @@
    ],
    "section": "esteri",
    "score": 5.6755,
-   "headline": "Finlandia, russo il missile da crociera abbattuto mercoledì. E un caccia di Mosca ha viola...",
-   "teaser": "AGI - Un missile da crociera russo carico di esplosivo avrebbe sorvolato per circa 35 minuti la Finlandia prima di essere abbattuto dall'aeronautica militare di Helsinki. È quanto emerge dalle prime indagini sulla violazione dello spazio aereo finlandese del 23 dicembre, un episodio definito \"molto grave ed eccezionale\" dal presidente Alexander Stubb, che ha scatenato una raffica di condanne da parte degli alleati europei e dalla Nato Helsinki ha convocato l'ambasciatore russo, pur escludendo al momento che si sia trattato di un attacco intenzionale. La Finlandia sospetta inoltre che un aereo delle forze armate russe abbia violato il suo spazio aereo venerdì sera nel Golfo di Finlandia, al largo di Porvoo. Lo ha reso noto il ministero della Difesa finlandese. \"Prendiamo molto sul serio la sospetta violazione del nostro territorio e le indagini sono state avviate immediatamente\", ha dichiarato il ministro della Difesa, Antti Hakkanen. Le indagini sono affidate alla Guardia di frontiera, che si occuperà anche di eventuali ulteriori comunicazioni sull'accaduto. Stubb: «Un missile da crociera russo Kh-101 carico di esplosivo» L'oggetto abbattuto sulla Finlandia centrale \"era con ogni probabilità un missile da crociera russo Kh-101 e conteneva esplosivo\" , ha annunciato Stubb in conferenza stampa. \"Non abbiamo motivo di ritenere che si sia trattato di un atto deliberatamente diretto contro la Finlandia\", ha tuttavia precisato il capo dello Stato. La ministra degli Esteri, Elina Valtonen, ha annunciato sui social di aver convocato l'ambasciatore di Mosca per chiedere \"spiegazioni alle autorità russe in merito alla grave ed eccezionale violazione dello spazio aereo finlandese avvenuta il 23 dicembre\". Il Paese nordico, tra i più convinti sostenitori dell'Ucraina e che condivide con la Russia un confine lungo 1.340 chilometri, aveva già denunciato in passato violazioni del proprio spazio aereo da parte di droni e altri velivoli russi, ma mai di missili. Le indagini sulla violazione dello spazio aereo finlandese Secondo la Guardia di frontiera finlandese, che sta ancora indagando sull'accaduto, la violazione è durata circa 35 minuti . Per seguire la traiettoria dell'oggetto sono stati fatti decollare i caccia finlandesi. Il comandante dell'aeronautica militare, Timo Herranen, ha rivelato che il controllo del traffico aereo della regione di San Pietroburgo aveva avvertito le autorità finlandesi prima ancora che l'oggetto entrasse nello spazio aereo del Paese. Stubb ha riferito di essere stato in contatto con altri governi e con il segretario generale della Nato, Mark Rutte, mentre le autorità di frontiera finlandesi hanno avuto interlocuzioni con quelle russe. Dal Cremlino, per il momento, nessun commento. Interpellato dall'Afp, il portavoce Dmitri Peskov ha spiegato che non si sarebbe espresso \"finché non sarà stata condotta un'indagine adeguata\" . Nato e Unione europea condannano Mosca Nessun dubbio, invece, tra gli alleati di Helsinki sull'origine del missile. Rutte ha parlato dell' \"ennesimo incidente pericoloso\" provocato dalla guerra della Russia contro l'Ucraina, mentre l'Alta rappresentante dell'Ue per la Politica estera, Kaja Kallas, ha puntato il dito contro il Cremlino. \"È l'ultima di una serie sempre più lunga di provocazioni irresponsabili da parte di Mosca\", ha denunciato, elogiando la \"risposta rapida e decisa\" della Finlandia. \"Queste provocazioni non fanno che rafforzare l'unità europea e la nostra determinazione ad aiutare l'Ucraina a prevalere\", ha scritto su X la presidente della Commissione europea, Ursula von der Leyen. Sulla stessa linea il ministro degli Esteri tedesco, Johann Wadephul, che ha assicurato che la Finlandia e la Nato sono \"vigili e pronte a reagire\" . Tajani: «Escalation inaccettabile». Le reazioni di Francia e Canada Il vicepremier e ministro degli Esteri, Antonio Tajani, l'ha definita una \"escalation inaccettabile\" che ha condannata con forza. \"Continuiamo a essere al fianco dei nostri alleati più esposti sul fronte orientale\", ha assicurato il titolare della Farnesina. Dalla diplomazia francese è arrivata una condanna \"con la massima fermezza\". Dura anche la condanna del premier canadese Mark Carney. \"Quest'ultima provocazione russa costituisce un ulteriore, netto avvertimento: la sua illegale guerra di aggressione rappresenta una minaccia per tutti noi\", ha scritto su X, assicurando che \"il sostegno del Canada alla Finlandia, all'Ucraina e ai nostri alleati della Nato rimarrà incrollabile\" . La Finlandia denuncia i rischi della guerra russa in Ucraina \"La guerra di aggressione della Russia in Ucraina è arrivata alle porte del nostro Paese e sta dando luogo a situazioni irresponsabili e pericolose come questa\", ha avvertito il premier finlandese, Petteri Orpo. Da Kiev, il ministro degli Esteri Andriy Sybiha ha offerto la disponibilità dell'Ucraina ad aiutare Helsinki a rafforzare le proprie difese aeree. Droni, intelligence e sicurezza nel Mar Baltico Entrata nella Nato nel 2023 sulla scia dell'invasione russa dell'Ucraina, la Finlandia ha dovuto fare i conti quest'anno con diversi sconfinamenti di droni nel proprio territorio . Proprio questo mese Helsinki aveva annunciato l'acquisizione di un sistema anti-drone per far fronte alle ripercussioni del conflitto. Sempre a dicembre, i servizi di intelligence finlandesi Supo hanno accusato i servizi segreti russi di aver tentato di prendere il controllo degli account sull'applicazione di messaggistica Signal di funzionari governativi impegnati nella politica estera e di sicurezza. Diversi anche gli allarmi sul fronte della sicurezza marittima . A novembre un drone ucraino ha colpito una nave da guerra russa nel Golfo di Finlandia, il braccio più orientale del Mar Baltico e un'importante rotta marittima per Mosca. Nello stesso mese, sempre nel Golfo, un attacco con droni ucraini ha colpito anche il cargo russo Sparta II, sottoposto a sanzioni da parte di Kiev e Washington e sospettato di trasportare materiale militare.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Finlandia: abbattuto missile russo, a Natale nuova violazione aerea",
+   "teaser": "Per il presidente Stubb l'oggetto abbattuto il 23 dicembre era un missile da crociera russo. Il 25 un aereo militare di Mosca è sospettato di nuova violazione; la Nato rafforza le difese.",
+   "body": "Secondo il presidente finlandese Alexander Stubb, l'oggetto abbattuto dall'aeronautica di Helsinki nella notte del 23 dicembre, inizialmente ritenuto un drone, era con ogni probabilità un missile da crociera russo del tipo Kh-101, carico di esplosivo. Dalle prime indagini, riferisce AGI, il missile avrebbe sorvolato la Finlandia per circa 35 minuti. Stubb ha definito l'episodio \"molto grave ed eccezionale\" e Helsinki ha convocato l'ambasciatore russo.\n\nLa sera del 25 dicembre il ministero della Difesa finlandese ha poi segnalato un nuovo caso: un velivolo delle forze armate russe è sospettato di aver violato lo spazio aereo sopra il Golfo di Finlandia, al largo di Porvoo. È stata avviata un'indagine.\n\nLa Nato ha parlato di un \"ennesimo pericoloso incidente\" e annunciato il rafforzamento delle difese sul fianco orientale. Il segretario generale Mark Rutte ha espresso piena solidarietà alla Finlandia, ribadendo il sostegno dell'Alleanza all'Ucraina. Condanne sono arrivate anche dagli alleati europei.",
+   "why_it_matters": "Un missile russo su territorio Nato alza il livello di tensione nel Nord Europa e può spingere nuove spese per la difesa.",
+   "talking_point": "Con incidenti ripetuti sul fianco Nord-orientale, come cambia la percezione del rischio Paese e l'agenda europea sulla spesa per la difesa?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c743b41e33dc842ee0cb6882b6fcb6fc1dbf2241/skytg24/it/mondo/video/2026/12/25/1149672_1798213596134_thumb_494.0000001_1798214605283.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1345,5 +1315,6 @@
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-26T05:38:34.486019+00:00"
 }
