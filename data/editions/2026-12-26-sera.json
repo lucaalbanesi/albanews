@@ -1,0 +1,984 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T17:35:55.942938+00:00",
+ "local_time": "18:35",
+ "top": [],
+ "sections": {
+  "esteri": [
+   "c3e7927411",
+   "ab52f3b0e5"
+  ],
+  "cronaca": [
+   "09b3d48280",
+   "a139a67967",
+   "d3a42ccbe7"
+  ]
+ },
+ "stories": [
+  {
+   "id": "09b3d48280",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Pistoia, trovato morto Jonatan Bartoletti: 5 volte vincitore del Palio di Siena",
+     "summary": "Soprannominato Scompiglio, il fantino pistoiese è stato trovato morto nella sua abitazione a Casalguidi. Cinque volte vincitore del Palio di Siena, Bartoletti aveva 45 anni e aveva corso il suo ultimo Palio lo scorso agosto. Attualmente, sono in corso accertamenti da parte delle forze dell'ordine per chiarire le circostanze e le cause del decesso",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto",
+     "published": "2026-12-26T17:35:59.305197+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/df9dadb944d64f256a8d7b736b9885a3b964deba/skytg24/it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto/bartoletti_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lutto nel mondo del Palio di Siena. Jonatan Bartoletti, detto Scompiglio, è stato trovato morto nella sua abitazione a Casalguidi, in provincia di Pistoia. Cinque volte vincitore del Palio di Siena, il fantino aveva 45 anni. Con alle spalle 34 carriere in piazza del Campo, Bartoletti aveva corso il suo ultimo Palio lo scorso agosto. Attualmente, sono in corso accertamenti da parte delle forze…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Palio di Siena, trovato morto Jonatan Bartoletti detto Scompiglio",
+     "summary": "AGI - Lutto nel mondo del Palio di Siena. Jonatan Bartoletti, detto Scompiglio , uno dei protagonisti delle carriere di Piazza del Campo degli ultimi vent'anni, è stato trovato senza vita questa mattina nella sua abitazione a Casalguidi, in provincia di Pistoia. Aveva 45 anni. Sono in corso accertamenti da parte delle forze dell'ordine per chiarire le circostanze e le cause del decesso. La carriera di Scompiglio: 34 Palii e cinque vittorie Nato a Pistoia il 30 aprile 1981, Bartoletti aveva disputato 34 Palii, indossando il giubbetto di undici contrade e conquistando cinque vittorie . Il suo esordio in Piazza del Campo, il 16 agosto 2007, coincise con il primo successo, ottenuto per il Leocorno in sella a Brento. Tornò a vincere il 16 agosto 2012 per il Valdimontone con Lo Specialista, mentre nel 2016 consegnò il proprio nome alla storia della festa senese, centrando il cappotto per la Lupa con Preziosa Penelope e interrompendo un digiuno di vittorie che per la contrada durava da 27 anni . L'ultimo trionfo con la Giraffa e la carriera nella Chiocciola L'ultimo successo risale al 2 luglio 2017, quando portò al trionfo la Giraffa con Sarbana. Aveva corso la sua ultima carriera lo scorso 18 agosto, difendendo i colori della Chiocciola in sella ad Arestetulesu. Bartoletti, che gestiva una scuderia nel territorio di Monteriggioni, lascia la compagna e un figlio. Il cordoglio delle istituzioni La sindaca di Siena \"Con commozione e sconcerto, Siena saluta per l'ultima volta Jonatan Bartoletti, detto Scompiglio\". Lo dice la sindaca di Siena, Nicoletta Fabio , ha espresso il proprio cordoglio per la scomparsa del fantino. \"La cita e le Contrade perdono un grande interprete della Piazza, un protagonista del Palio, cinque volte vittorioso nel Campo\". Di Bartoletti, ha aggiunto Fabio, \"ricorderemo la straordinaria determinazione, la forza di volontà e la dedizione al lavoro, ma anche la gentilezza e la generosità. Con queste qualità, professionali e umane, è entrato nella storia del Palio, delle Contrade e di Siena, nella quale resterà per sempre\". L'amministrazione comunale di Pistoia Cordoglio anche dall'amministrazione comunale di Pistoia, che ha ricordato gli esordi del fantino nella Giostra dell'Orso, dove nel 2000, appena diciannovenne, aveva conquistato lo Speron d'Oro con i colori del Rione del Drago. Nel 2016 il Comune gli aveva conferito un riconoscimento per meriti sportivi. Il governatore della Toscana \"Il talento di Jonatan Bartoletti, per tutti Scompiglio, ha scritto pagine indimenticabili della storia del Palio di Siena\", ha aggiunto il presidente della Regione Toscana, Eugenio Giani , ricordando lo \"straordinario cappotto del 2016 con la Contrada della Lupa, in sella a Preziosa Penelope\". \"La scomparsa a soli 45 anni di questo grande fantino pistoiese mi addolora profondamente. Mi stringo con affetto alla sua famiglia e a tutti coloro che gli hanno voluto bene\", conclude.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-26/palio-siena-morto-jonatan-bartoletti-40642993/",
+     "published": "2026-12-26T17:35:06+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/120430126-21eb2358-5643-4fb5-8894-e07c8df1979a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Jonatan Bartoletti detto Scompiglio: chi era il fantino del Palio Siena trovato morto a 45 anni",
+     "summary": "(Adnkronos) - Il corpo rinvenuto nella mattinata di Santo Stefano nell'abitazione di Casalguidi, in provincia di Pistoia. A dare l'allarme sarebbe stata la madre. Cinque le vittorie in Piazza del Campo, tra cui il cappotto del 2016 con la Lupa e Preziosa Penelope. Ancora da chiarire le cause del decesso",
+     "url": "https://www.adnkronos.com/cronaca/jonatan-bartoletti-detto-scompiglio-fantino-palio-chi-era_7exRHjjKrAxsYE4p1UT87Y",
+     "published": "2026-12-26T16:06:05+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22665f0b4fc3-91a3257bfa3d-1000/format/medium/jonatan_bartoletti_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il corpo rinvenuto nella mattinata di Santo Stefano nell'abitazione di Casalguidi, in provincia di Pistoia. A dare l'allarme sarebbe stata la madre. Cinque le vittorie in Piazza del Campo, tra cui il cappotto del 2016 con la Lupa e Preziosa Penelope. Ancora da chiarire le cause del decesso\nLutto nel mondo del Palio di Siena per la morte di Jonatan Bartoletti, conosciuto in Piazza del Campo con il…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Trovato morto Jonatan Bartoletti detto Scompiglio, fantino del Palio di Siena",
+     "summary": "L’uomo, 45 anni, era uno dei protagonisti più conosciuti del Palio di Siena: aveva conquistato cinque vittorie su 34 partecipazioni.",
+     "url": "https://www.ilsole24ore.com/art/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-palio-siena-AJEBJVxC",
+     "published": "2026-12-26T13:44:51+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/il-fantino-jonatan-bartoletti-U78554532203wcy-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Siena, trovato morto il fantino Scompiglio: aveva vinto cinque volte il Palio",
+     "summary": "Jonatan Bartoletti aveva 45 anni, è stato trovato senza vita nella sua abitazione nel Pistoiese. Nel 2016 aveva centrato una storica doppietta",
+     "url": "https://www.rainews.it/articoli/2026/12/siena-trovato-morto-il-fantino-scompiglio-aveva-vinto-cinque-volte-il-palio-61e61c9a-2af4-44e1-aff1-3736219d114c.html",
+     "published": "2026-12-26T13:35:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Trovato morto in casa",
+      "Palio di Siena",
+      "Provincia di Pistoia",
+      "Siena",
+      "Scompiglio",
+      "Jonatan Bartoletti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798285160419_rainewsbceaedfedeeaf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Palio di Siena in lutto, è morto Scompiglio: il fantino Jonatan Bartoletti aveva solo 45 anni",
+     "summary": "Città incredula per la prematura scomparsa del cinque volte vincitore in Piazza del Campo, il cui corpo è stato trovato senza vita in casa: da chiarire le cause del decesso",
+     "url": "https://www.rainews.it/video/2026/12/palio-di-siena-in-lutto-e-morto-scompiglio-il-fantino-jonatan-bartoletti-aveva-solo-45-anni-22c9e8e6-d275-459a-ab48-76cda47c1855.html",
+     "published": "2026-12-26T13:34:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Trovato morto in casa",
+      "Palio di Siena",
+      "Siena",
+      "pistoia",
+      "Scompiglio",
+      "Jonatan Bartoletti"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798291061256_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trovato morto Jonatan Bartoletti detto Scompiglio, fantino del Palio di Siena",
+     "summary": "Cinque volte vincitore in piazza del Campo",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-del-palio-di-siena_1e578a2e-a2c7-4c2c-aa9f-db5809b5b9c9.html",
+     "published": "2026-12-26T13:24:06+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Jonatan Bartoletti, il fantino “Scompiglio” del Palio di Siena, trovato morto in casa a Pistoia",
+     "summary": "Aveva 45 anni. Ancora da chiarire le cause del decesso. Cinque volte vincitore, nel 2016 aveva firmato il doppio successo consecutivo con la Lupa",
+     "url": "https://firenze.repubblica.it/cronaca/2026/12/26/news/palio_siena_morto_jonatan_bartoletti_scompiglio-425826668/",
+     "published": "2026-12-26T11:46:19+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Trovato morto Jonatan Bartoletti detto Scompiglio, il fantino del palio di Siena aveva 45 anni",
+     "summary": "(Adnkronos) - Ancora da chiarire cause e dinamiche",
+     "url": "https://www.adnkronos.com/cronaca/fantino-palio-siena-jonatan-bartoletti-scompiglio_5A69rNcoYrHNC9gT1pQo8m",
+     "published": "2026-12-26T11:23:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2265fe205ce4-2df82fe017dd-1000/format/medium/jonatan_bartoletti_fi.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 7.7755,
+   "headline": "Trovato morto Jonatan Bartoletti detto Scompiglio, il fantino del palio di Siena aveva 45 anni",
+   "teaser": "(Adnkronos) - Ancora da chiarire cause e dinamiche",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/df9dadb944d64f256a8d7b736b9885a3b964deba/skytg24/it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto/bartoletti_ansa.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "Adnkronos",
+    "Il Sole 24 Ore",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "a139a67967",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Incendio nel Cagliaritano, chi erano le tre persone morte intossicate a Maracalagonis",
+     "summary": "Tre membri della stessa famiglia hanno perso la vita nella tragedia avvenuta alle prime ore del mattino a Maracalagonis, Comune della Città Metropolitana di Cagliari, a una ventina di chilometri dal capoluogo. Si tratta di Ignazio Pinna di 51 anni, un lavoro come corriere, Stefania Caboni di 47 anni, dipendente di McDonalds, e il piccolo Jacopo Pinna di 8 anni. Scampato al rogo un altro figlio di 15 anni, che era rimasto a dormire fuori casa",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/incendio-cagliari-chi-sono-le-vittime",
+     "published": "2026-12-26T17:35:59.305496+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/458cfad6ba3d77dac6e3f34785d5a7a34ee7d3d5/skytg24/it/cronaca/2026/12/26/incendio-cagliari-chi-sono-le-vittime/incendio_morti_maracalagonis_cagliari_ANSA__FB.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si chiamavano Ignazio Pinna di 51 anni, un lavoro come corriere, Stefania Caboni di 47 anni, dipendente di McDonalds, e il piccolo Jacopo Pinna di 8 anni le tre vittime della tragedia avvenuta alle prime ore del mattino a Maracalagonis, Comune della Città Metropolitana di Cagliari, a una ventina di chilometri dal capoluogo.\nIl figlio scampato alla tragedia\nScampato alla tragedia un altro figlio…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Padre, madre e figlio di 8 anni morti intossicati in un incendio nel Cagliaritano",
+     "summary": "La donna morta col marito e il figlio avrebbe chiamato nella notte segnalando che era scoppiato un incendio in un'abitazione di via Palach a Maracalagonis, a una ventina di chilometri da Cagliari. Sul posto le squadre sono arrivate in pochi minuti e si sono messe al lavoro per domare le fiamme. Il rogo è stato spento in pochi istanti ma l'intervento tempestivo si è rivelato inutile: i tre sarebbero morti per le esalazioni",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/cagliari-morti-intossicati",
+     "published": "2026-12-26T17:35:59.305389+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0936f983e8fc8fab686e408054d613de05f238f3/skytg24/it/cronaca/2026/12/26/cagliari-morti-intossicati/morti_intossicati_cagliaritano_ANSA_1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una famiglia di tre persone - padre, madre e il loro figlio di 8 anni - è morta durante la notte a Maracalagonis, Comune della Città metropolitana di Cagliari, a seguito di un incendio divampato nella loro abitazione. I tre sono morti per intossicazione. Non sono chiare le cause di quanto accaduto. Sul posto i vigili del fuoco e le forze dell'ordine (CHI ERANO LE VITTIME DELL'INCENDIO).\nCosa è…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Madre, padre e figlio morti intossicati nel Cagliaritano",
+     "summary": "Tragedia di Natale la notte scorsa nel cagliaritano, dove padre, madre e un figlio di otto anni sono morti intossicati nell'incendio della loro abitazione. Sono in corso le indagini per chiarire le cause del rogo: tra le ipotesi un corto circuito",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/26/madre-padre-e-figlio-morti-intossicati-nel-cagliaritano-1149743",
+     "published": "2026-12-26T17:35:59.305216+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bb38dcc493d93ce2094230e63157463796c17775/skytg24/it/cronaca/video/2026/12/26/1149743_1798285017795_thumb_494.0000001_1798285809567.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tragedia di Natale la notte scorsa nel cagliaritano, dove padre, madre e un figlio di otto anni sono morti intossicati nell'incendio della loro abitazione. Sono in corso le indagini per chiarire le cause del rogo: tra le ipotesi un corto circuito"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
+     "summary": "Incendio divampato nella loro abitazione. Tragedia nella notte a Maracalagonis",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
+     "published": "2026-12-26T13:34:01+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Maracalagonis, famiglia distrutta dal rogo in casa nella notte di Santo Stefano",
+     "summary": "La madre ha chiamato i soccorsi, ma per lei, il marito e il figlio di 8 anni non c’è stato nulla da fare: sono morti intossicati dalle esalazioni",
+     "url": "https://www.rainews.it/video/2026/12/tragedia-cagliari-maracalagonis-famiglia-distrutta-da-rogo-in-casa-nella-notte-di-santo-stefano-desoletg2-3fd9200a-bb58-49ae-84d8-4eb16fa7b5b0.html",
+     "published": "2026-12-26T12:46:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "morti in incendio",
+      "Incendio in casa",
+      "Cagliari",
+      "Tg2"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798288397463_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Incendio in casa, morti padre, madre e figlio di 8 anni. Salvo il figlio più grande",
+     "summary": "Le vittime sarebbero morte per le esalazioni di fumo. L'ipotesi di un cortocircuito. La sindaca annulla tutte le manifestazioni natalizie",
+     "url": "https://www.rainews.it/articoli/2026/12/prima-lincendio-poi-le-esalazioni-tre-le-vittime-marito-moglie-e-figlio-di-8-anni-285d1886-6e55-4b64-a61f-701cc8d71a06.html",
+     "published": "2026-12-26T12:46:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Incendio abitazione",
+      "Maracalagonis Cagliari"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798275049748_mara_foto.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Muoiono padre madre e figlio di 8 anni, ipotesi corto circuito",
+     "summary": "Salvo il secondo figlio della coppia, un ragazzo di 15 anni che dormiva da parenti. Il dolore della comunità",
+     "url": "https://www.rainews.it/video/2026/12/maracalagonis-muoiono-padre-madre-e-figlio-di-8-anni-ipotesi-corto-circuito-d21e977d-a84e-45e3-9b19-936d1366361a.html",
+     "published": "2026-12-26T09:25:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Corto circuito",
+      "Sardegna"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798277265284_vigili.PNG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Incendio nel Cagliaritano: muoiono padre, madre e figlio di 8 anni",
+     "summary": "AGI - Tragedia nella notte a Maracalagonis, vicino a Cagliari, dove padre, madre e un figlio di otto anni sono morti nell' incendio della loro abitazione. Intorno alle due una squadra del Comando provinciale dei vigili del fuoco è intervenuta per il rogo in una casa. Salvo un altro figlio, quindicenne Dopo aver spento le fiamme individuate in cucina, i Vigili del fuoco hanno ritrovato i corpi senza vita delle tre persone. Le vittime sarebbero morte a causa delle esalazioni di fumo. Un altro figlio 15enne si è salvato perché dormiva da parenti per le feste. I Carabinieri della stazione di Maracalagonis e della compagnia di Quartu hanno avviato le indagini per stabilire le cause dell'incendio. Non si escludono le cause elettriche.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-26/incendio-cagliari-madre-padre-figlio-40640581/",
+     "published": "2026-12-26T08:53:40+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2016/05/06/104644564-ab640c8c-699d-4040-b4fa-bcc2edd07d94.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tre morti nel Cagliaritano, sindaca 'perdita immensa, dolore straziante'",
+     "summary": "L'incendio in casa probabilmente causato da un corto circuito",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/tre-morti-nel-cagliaritano-sindaca-perdita-immensa-dolore-straziante_95300087-8454-4fd8-b47a-25cfa372189c.html",
+     "published": "2026-12-26T08:41:12+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
+     "summary": "I tre sarebbero morti per le esalazioni di fumo e non per ustioni",
+     "url": "https://www.ilsole24ore.com/art/padre-madre-e-figlio-8-anni-morti-intossicati-cagliaritano-AJ6mANxC",
+     "published": "2026-12-26T08:22:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/pompieri-1-U63367756306ENj-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Padre, madre e figlio di 8 anni morti intossicati in incendio in casa nel Cagliaritano",
+     "summary": "(Adnkronos) - E' accaduto in un'abitazione a Maracalagonis intorno alle due. Non si esclude un'origine elettrica",
+     "url": "https://www.adnkronos.com/cronaca/incendio-casa-maracalagonis-cagliari-famiglia_5IhhpPp14VvAdoC7R0c3Wu",
+     "published": "2026-12-26T08:12:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2265bdfb2094-f453a3c1d58d-1000/format/medium/incendio_maracalagonis.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 6.8189,
+   "headline": "Padre, madre e figlio di 8 anni morti intossicati in incendio in casa nel Cagliaritano",
+   "teaser": "(Adnkronos) - E' accaduto in un'abitazione a Maracalagonis intorno alle due. Non si esclude un'origine elettrica",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/458cfad6ba3d77dac6e3f34785d5a7a34ee7d3d5/skytg24/it/cronaca/2026/12/26/incendio-cagliari-chi-sono-le-vittime/incendio_morti_maracalagonis_cagliari_ANSA__FB.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Il Sole 24 Ore",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "c3e7927411",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Nave da guerra americana al largo coste cubane. Il video",
+     "summary": "Come mostra un video girato il 24 dicembre, una unità navale USA è stata segnalata a 12 chilometri da Playa Covarrubias, a circa 10 ore di viaggio da L'Avana. I passeggeri hanno notato anche la presenza di elicotteri a bordo dell'unità navale militare",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/nave-da-guerra-americana-al-largo-coste-cubane-il-video-1149719",
+     "published": "2026-12-26T17:35:59.305903+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f4174c2fccfb7b22a427e1b50b5249899d9ae426/skytg24/it/mondo/video/2026/12/26/1149719_1798267460072_thumb_494.0000001_1798269452771.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Come mostra un video girato il 24 dicembre, una unità navale USA è stata segnalata a 12 chilometri da Playa Covarrubias, a circa 10 ore di viaggio da L'Avana. I passeggeri hanno notato anche la presenza di elicotteri a bordo dell'unità navale militare"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, avvistata nave da guerra Usa al largo dell'isola",
+     "summary": "Come riporta l'agenzia, l'avvistamento è stato effettuato da alcuni passeggeri a bordo di una nave da crociera",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/cuba-avvistata-nave-da-guerra-usa-al-largo-dellisola-1149718",
+     "published": "2026-12-26T17:35:59.305884+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c9b25ec6f23d73e03ed3237109e8bc768e7b45e6/skytg24/it/mondo/video/2026/12/26/1149718_1798267459792_thumb_494.0000001_1798269452861.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Come riporta l'agenzia, l'avvistamento è stato effettuato da alcuni passeggeri a bordo di una nave da crociera"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba: cresce la tensione con Usa, avvistata nave da guerra",
+     "summary": "La nave da guerra della marina statunitense Hershel \"Woody\" Williams è stata avvistata durante le vacanze natalizie al largo della costa di Cuba, mentre crescono i timori di un possibile attacco militare statunitense. Il presidente degli Stati Uniti Donald Trump ha dichiarato che la sua amministrazione valuterà nelle prossime settimane se intraprendere un'azione militare contro Cuba. Il Pentagono ha recentemente intensificato i voli di sorveglianza vicino all'isola e sta inviando centinaia di Marines e forze di operazioni speciali alla base navale statunitense di Guantanamo Bay, nel sud-est di Cuba",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/cuba-cresce-la-tensione-con-usa-avvistata-nave-da-guerra-1149737",
+     "published": "2026-12-26T17:35:59.305325+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2ffca811b2965c437fa18b6df0217e68f2a8153f/skytg24/it/mondo/video/2026/12/26/1149737_1798283185340_thumb_494.0000001_1798283744474.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La nave da guerra della marina statunitense Hershel \"Woody\" Williams è stata avvistata durante le vacanze natalizie al largo della costa di Cuba, mentre crescono i timori di un possibile attacco militare statunitense. Il presidente degli Stati Uniti Donald Trump ha dichiarato che la sua amministrazione valuterà nelle prossime settimane se intraprendere un'azione militare contro Cuba. Il Pentagono…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, avvistata nave da guerra Usa. L'Avana: \"Se qualcuno fa passo falso trova l'inferno\"",
+     "summary": "Dopo l'avvistamento della nave da guerra della Marina statunitense Hershel \"Woody\" Williams al largo delle coste cubane, il presidente cubano Miguel Díaz-Canel ha avvertito che qualsiasi aggressione militare contro l'isola scatenerebbe \"un inferno\". Intanto, secondo i media statunitensi, la Federal Aviation Administration ha annunciato modifiche alle rotte dei voli diretti a Miami dall’estero durante le festività per “operazioni speciali”",
+     "url": "https://tg24.sky.it/mondo/2026/12/26/usa-cuba-nave-guerra",
+     "published": "2026-12-26T17:35:59.304705+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a9944324494452a7f492b1e441e18006c0854b94/skytg24/it/mondo/2026/12/26/usa-cuba-nave-guerra/Screenshot_2026-12-26_070949.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump valuta l'offensiva, nave da guerra Usa al largo di Cuba",
+     "summary": "A bordo soldati ed elicotteri, si teme per il 3 gennaio. La Cina minaccia una risposta. L'Avana: 'Troveranno l'inferno'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+     "published": "2026-12-26T16:28:24+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Cuba, sulla nave da guerra Usa a 12 chilometri dalla costa gli elicotteri del blitz per Maduro",
+     "summary": "Sulla Uss Hershel “Woody” Williams i cavalli di battaglia della Delta Force, da sempre incaricata delle spedizioni più rischiose, che lo scorso anno si sono occupati del raid in Venezuela che ha portato all’arresto del presidente",
+     "url": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_sulla_nave_guerra_usa_elicotteri_blitz_maduro_arresto_venezuela-425826974/",
+     "published": "2026-12-26T16:17:16+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Cuba: avvistata una nave militare Usa al largo dell'isola (VIDEO)",
+     "summary": "AGI - Una nave da guerra americana è stata avvistata al largo delle coste di Cuba . Lo riferisce la Reuters. Si tratterebbe della 'Woody' Williams e lo testimonia un video che mostra la nave e 12 miglia da Playa Covarrubias. Ci sarebbero anche elicotteri a bordo. Sulla base dei dati di tracciamento, l'imbarcazione da guerra sarebbe passata vicino ad una nave da crociera da cui sono state riprese le immagini. La conferma del Pentagono: esercitazione al largo di Cuba La nave da guerra Usa avvistata al largo delle coste dell'isola di Cuba sta \"conducendo una serie di attività di addestramento marittimo e anfibio nei Caraibi, anche nelle vicinanze della base navale statunitense di Guantanamo\". È quanto ha riferito un funzionario del Comando Sud (USSOUTHCOM) all'emittente americana ABC News, dopo che la USS Hershel 'Woody' Williams è stata filmata nell'area da passeggeri di una nave da crociera che navigava al largo della punta orientale di Cuba, il 24 dicembre. US Navy warship Hershel “Woody” Williams was spotted off the Cuban coast as tensions rise amid fears of a possible US strike. https://t.co/HNf1LP14hm — Al Jazeera English (@AJEnglish) December 26, 2026 > Possibile una azione militare contro l'isola L'amministrazione americana stabilirà nel giro di poche settimane se sia necessaria un'azione militare contro l'isola. Lo ha dichiarato il presidente degli Stati Uniti, Donald Trump. \"Lo capiremo\" nel giro di poche settimane, ha affermato il capo della Casa Bianca. \"Non lo sappiamo, ma nelle prossime settimane lo stabiliremo\", ha spiegato il presidente americano in merito a un eventuale intervento militare degli Stati Uniti contro Cuba. \"Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo\", ha aggiunto riferendosi ai cubani, senza fornire ulteriori spiegazioni. La replica della Cina: \"Cessino le minacce di ricorso alla forza\" Immediata la reazione della Cina, che ha dichiarato che Washington dovrebbe porre fine a qualsiasi minaccia di ricorso alla forza contro Cuba, in seguito alle parole del presidente statunitense Usa. \" Gli Stati Uniti dovrebbero ascoltare gli appelli della comunità internazionale e cessare immediatamente le minacce di ricorso alla forza contro Cuba, così come ogni forma di blocco e sanzione \", ha affermato il portavoce del ministero degli Esteri, Guo Jiakun, durante un briefing con la stampa. \" La Cina continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell'opposizione a qualsiasi interferenza esterna \", ha ammonito il portavoce.",
+     "url": "https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/",
+     "published": "2026-12-26T16:02:37+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/061907426-f404925a-b317-4828-97d2-4ef1851e53f0.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Nave militare USA a 12 km da Cuba, allerta nell'isola caraibica. Trump prospetta evento drastico",
+     "summary": "La Cina avverte: \"Usa cessino ogni minaccia\". Secondo diversi analisti Trump cerca diversivi quando sta per insediarsi il nuovo Congresso a maggioranza democratica",
+     "url": "https://www.rainews.it/video/2026/12/nave-militare-usa-a-12-km-di-mare-da-cuba-allerta-nellisola-caraibica-trump-prospetta-evento-drastico-b4ffae92-617d-48de-ad54-77868905662c.html",
+     "published": "2026-12-26T14:39:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Nave militare",
+      "USA",
+      "l'avana",
+      "Cuba"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798289122554_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Cuba, nave da guerra Usa avvistata al largo delle coste dell'isola. Il presidente Díaz-Canel: \"Troveranno l'inferno\"",
+     "summary": "(Adnkronos) - La USS Hershel 'Woody' Williams è stata ripresa in video il 24 dicembre a 10 ore dall'Avana. Paura e sirene a Guantanamo. Il Pentagono: \"Sono esercitazioni\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-attacco-trump-guantanamo_4y2FYOKDkG6A96kOIyDNGJ",
+     "published": "2026-12-26T06:37:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2265f687ffb4-a4eabd9b1f84-1000/format/medium/havana_cuba_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "++ Díaz-Canel, 'se qualcuno fa un passo falso con Cuba troverà l'inferno' ++",
+     "summary": "Popolazione invitata a 'restare in allerta' anche durante le festività",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_80e26886-06b2-4902-9735-8a3b90dd4e9e.html",
+     "published": "2026-12-26T10:12:46+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 6.6983,
+   "headline": "Cuba, nave da guerra Usa avvistata al largo delle coste dell'isola. Il presidente Díaz-Canel: \"Troveranno l'inferno\"",
+   "teaser": "(Adnkronos) - La USS Hershel 'Woody' Williams è stata ripresa in video il 24 dicembre a 10 ore dall'Avana. Paura e sirene a Guantanamo. Il Pentagono: \"Sono esercitazioni\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f4174c2fccfb7b22a427e1b50b5249899d9ae426/skytg24/it/mondo/video/2026/12/26/1149719_1798267460072_thumb_494.0000001_1798269452771.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "la Repubblica",
+    "AGI",
+    "RaiNews",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "d3a42ccbe7",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Roma, 19enne rapinato e accoltellato da banda di ragazzi a Termini",
+     "summary": "Vittima uno studente straniero, ricoverato in codice rosso all'Umberto I in prognosi riservata ma non in pericolo di vita. L'aggressione è avvenuta tra le 00:20 e le 00:40, secondo i carabinieri della Compagnia Roma Centro e del Nucleo Scalo Termini",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/roma-studente-accoltellato-termini",
+     "published": "2026-12-26T17:35:59.305365+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ac8edd06923483c72defe57ea0ea385a5e55c5d8/skytg24/it/cronaca/2026/12/26/roma-studente-accoltellato-termini/5873058651763838996.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata a piazza dei Cinquecento, nei pressi del capolinea dei bus della stazione Termini a Roma, e poi rapinato di orologio e cellulare. Vittima uno studente straniero di 19 anni, ricoverato in codice rosso all'Umberto I in prognosi riservata ma non in pericolo di vita. L'aggressione è avvenuta tra le 00:20 e…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Roma, studente 19enne rapinato e accoltellato a Termini",
+     "summary": "Uno studente di 19 anni è stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata a piazza dei Cinquecento, nei pressi del capolinea dei bus della stazione Termini a Roma. Il motivo dell’aggressione era una rapina e al giovane sono stati sottratti orologio e cellulare. Il ragazzo è al momento ricoverato in codice rosso all'Umberto I in prognosi riservata ma non in pericolo di vita. L'aggressione è avvenuta in piena notte: sono in corso le indagini per risalire ai colpevoli",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/26/roma-studente-19enne-rapinato-e-accoltellato-a-termini-1149795",
+     "published": "2026-12-26T17:35:59.304629+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0d20fe7ecba4e53fb28bd5d59d6b597f020f93d4/skytg24/it/cronaca/video/2026/12/26/1149795_1798297574248_thumb_494.0000001_1798298127947.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Uno studente di 19 anni è stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata a piazza dei Cinquecento, nei pressi del capolinea dei bus della stazione Termini a Roma. Il motivo dell’aggressione era una rapina e al giovane sono stati sottratti orologio e cellulare. Il ragazzo è al momento ricoverato in codice rosso all'Umberto I in prognosi riservata ma non…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Studente 19enne accoltellato dal branco alla stazione Termini",
+     "summary": "Il giovane con la fidanzata alla fermata del bus, rapinato dell'orologio e del cellulare",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html",
+     "published": "2026-12-26T17:15:52+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/26/d7fab78c0e8f8d1fc58b2d55d904e12d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Stavano aspettando un autobus per tornare a casa quando sono stati avvicinati e accerchiati da una decina di giovani. Una breve colluttazione e infine le coltellate per rubargli un cellulare e un orologio, una copia di un Rolex. Una violenta aggressione, consumata nel giro di pochi secondi, nel cuore della notte a pochi passi dalla stazione Termini di Roma, in piazza dei Cinquecento. A finire in…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Studente 19enne rapinato e accoltellato da banda di ragazzi a Termini",
+     "summary": "Giovane straniero in codice rosso all'Umberto I, non è in pericolo di vita",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-banda-di-ragazzi-a-termini_f32ae210-2ffc-4ae4-9dc0-7369a9474ea6.html",
+     "published": "2026-12-26T15:39:41+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Studente palestinese rapinato e accoltellato da una gang mentre aspettava un autobus a Termini",
+     "summary": "Il giovane di nazionalità palestinese è in codice rosso all'Umberto I, ma non è in pericolo di vita. L'aggressione avvenuta dopo la mezzanotte al capolinea dei bus",
+     "url": "https://www.rainews.it/articoli/2026/12/studente-19enne-rapinato-e-accoltellato-da-una-gang-a-termini-mentre-aspettava-un-autobus-f389fa44-7e7e-494f-a9cc-0ea6ff90dd48.html",
+     "published": "2026-12-26T13:00:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "studente accoltellato",
+      "Rapina",
+      "piazza dei cinquecento",
+      "stazione Termini",
+      "Roma",
+      "Gang",
+      "Umberto I"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/01/14/1768427203353_rainewsfebddda.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Studente palestinese accoltellato e rapinato alla fermata del bus a Termini",
+     "summary": "Stava aspettando l'autobus con la fidanzata il giovane che ieri dopo la mezzanotte è stato accerchiato da una gang di nordafricani a Roma, ricoverato in gravi condizioni non è in pericolo di vita. Indagini sui responsabili",
+     "url": "https://www.rainews.it/video/2026/12/studente-palestinese-accoltellato-e-rapinato-alla-fermata-del-bus-a-termini-adf6f88a-a09d-4094-b383-38d1fd67cc80.html",
+     "published": "2026-12-26T12:48:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rapina",
+      "Aggressione",
+      "termini"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798289464435_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Roma, studente di 19 anni rapinato e accoltellato alla stazione Termini da un gruppo di ragazzini",
+     "summary": "AGI - Rapinato e accoltellato un ragazzo straniero di 19 anni a Roma. E' successo la notte scorsa, qualche minuto dopo la mezzanotte, in piazza dei Cinquecento, nei pressi del capolinea degli autobus, quando sono intervenuti i carabinieri della compagnia Roma Centro e quelli del Nucleo Scalo Termini. Studente di 19 anni accerchiato e accoltellato da un gruppo di giovani In particolare, tra le ore 00.20 e le ore 00.40, un gruppo, composto da una dozzina di giovani, probabilmente nordafricani, ha accerchiato uno studente straniero di 19 anni , mentre era in compagnia della fidanzata in attesa dell'autobus, colpendolo con diverse coltellate in varie parti del corpo , per poi derubarlo dell'orologio e del cellulare. Il 19enne è stato subito soccorso dal personale medico del 118 e trasportato in codice rosso al pronto soccorso del Policlinico Umberto I , dove è stato ricoverato cosciente, in prognosi riservata, ma non in pericolo di morte. I carabinieri della settima sezione rilievi del Nucleo Investigativo di via In Selci stanno conducendo gli accertamenti per individuare gli autori dell'aggressione.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-26/roma-termini-studente-accoltellato-rapina-40642814/",
+     "published": "2026-12-26T11:54:12+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2023/09/30/110055179-35768ea7-c47d-4744-af3a-df2650fa10d1.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Roma, studente 19enne rapinato e accoltellato da 10 giovani a Termini",
+     "summary": "(Adnkronos) - Il ragazzo, che era al capolinea degli autobus insieme alla fidanzata, è stato trasportato in codice rosso al pronto soccorso dell'ospedale Umberto I: è in prognosi riservata, ma non in pericolo di vita. La banda voleva portargli via cellulare e orologio",
+     "url": "https://www.adnkronos.com/cronaca/roma-19-accoltellato-banda_7EgTxDmGy7Jqzc2syN1v7f",
+     "published": "2026-12-26T11:05:47+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2265f3a66f49-c5d16f489449-1000/format/medium/carabinieri_piazza500_accoltellato_roma.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Aggredito e rapinato dal branco davanti alla stazione Termini: ricoverato in codice rosso",
+     "summary": "Caccia a un gruppo di giovani probabilmente di nazionalità nordafricana. Con la vittima, un 19enne di nazionalità palestinese, c’era anche la fidanzata che non è stata colpita",
+     "url": "https://roma.repubblica.it/cronaca/2026/12/26/news/aggressione_rapina_davanti_stazione_termini_grave_studente_palestinese-425826579/",
+     "published": "2026-12-26T11:04:37+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Accoltellato in strada a Livorno, 18enne in codice rosso",
+     "summary": "Il ferimento nella tarda serata di Natale, indagano i carabinieri",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/accoltellato-in-strada-a-livorno-18enne-in-codice-rosso_a091b0ac-6aae-462a-975d-269978e64049.html",
+     "published": "2026-12-26T12:11:55+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 6.6983,
+   "headline": "Roma, studente 19enne rapinato e accoltellato a Termini",
+   "teaser": "Uno studente di 19 anni è stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata a piazza dei Cinquecento, nei pressi del capolinea dei bus della stazione Termini a Roma. Il motivo dell’aggressione era una rapina e al giovane sono stati sottratti orologio e cellulare. Il ragazzo è al momento ricoverato in codice rosso all'Umberto I in prognosi riservata ma non in pericolo di vita. L'aggressione è avvenuta in piena notte: sono in corso le indagini per risalire ai colpevoli",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ac8edd06923483c72defe57ea0ea385a5e55c5d8/skytg24/it/cronaca/2026/12/26/roma-studente-accoltellato-termini/5873058651763838996.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "ab52f3b0e5",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, i cittadini di Kiev celebrano il Natale in strada durante la tregua. FOTO",
+     "summary": "Canti natalizi, abiti tradizionali, grandi stelle di Betlemme decorate: nella capitale si è svolta la tradizionale “Processione natalizia delle stelle”. Centinaia di persone hanno sfilato tra le vie della città, mentre tra Russia e Ucraina è in corso la tregua della guerra per il Natale cattolico",
+     "url": "https://tg24.sky.it/mondo/2026/12/25/ucraina-kiev-processione-natale",
+     "published": "2026-12-26T17:35:59.306535+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/48ff01f4f775621295a628935dee91d42080bb44/skytg24/it/mondo/2026/12/25/ucraina-kiev-processione-natale/ucraina-kiev-natale-processione-ansa2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Canti natalizi, abiti tradizionali, grandi stelle di Betlemme decorate: nella capitale si è svolta la tradizionale “Processione natalizia delle stelle”. Centinaia di persone hanno sfilato tra le vie della città, mentre tra Russia e Ucraina è in corso la tregua della guerra per il Natale cattolico\n- A Kiev migliaia di ucraini sono scesi in strada per celebrare il 25 dicembre e il Natale cattolico.…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, droni russi su Zaporizhzhia: morta donna. Dopo la tregua esplosioni a Kiev",
+     "summary": "Missili su Kiev allo scadere del cessate il fuoco, ma anche durante la tregua non sono mancate le reciproche accuse di violazione. Raid russo sull'area di Zaporizhzhia: una vittima. Aereo militare russo sospettato di aver violato lo spazio aereo finlandese",
+     "url": "https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-26T17:35:59.306322+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4ca9b609592155e9a5fc91d9ffa93e0ed4c907e2/skytg24/it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261221232247976_6852fac8e735888421a87164006566fe.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nIl cessate il fuoco negoziato dagli Stati Uniti tra Russia e Ucraina è scaduto alle 22 del 25 dicembre. Missili su Kiev allo scadere della tregua, ma anche durante il cessate il fuoco ci sono state reciproche accuse di violazione. Il ministero della Difesa di Mosca punta il dito contro Kiev per aver infranto, in oltre 3.556 occasioni, la tregua natalizia, entrata in vigore la sera del…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, esplosioni a Kiev poco dopo fine della tregua",
+     "summary": "Si è conclusa alle 22 la fragile tregua natalizia tra Ucraina e Russia, interrotta più volte dalla denuncia da entrambe le parti di violazioni e subito dopo la fine delle ostilità a Kiev sono state udite esplosioni. Intanto in Finlandia si sospetta una nuova violazione dello spazio aereo",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/ucraina-esplosioni-a-kiev-poco-dopo-fine-della-tregua-1149708",
+     "published": "2026-12-26T17:35:59.306156+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cc9f20acc1594a74b959600a569e840bea9c9221/skytg24/it/mondo/video/2026/12/26/1149708_1798241012658_thumb_494.0000001_1798264692753.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si è conclusa alle 22 la fragile tregua natalizia tra Ucraina e Russia, interrotta più volte dalla denuncia da entrambe le parti di violazioni e subito dopo la fine delle ostilità a Kiev sono state udite esplosioni. Intanto in Finlandia si sospetta una nuova violazione dello spazio aereo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, attacco russo subito dopo tregua",
+     "summary": "Finita la tregua di Natale, la Russia torna a colpire Kiev: un morto e almeno tredici feriti, gran parte della capitale è senz'acqua. E sale la tensione in Finlandia: dopo il missile abbattuto mercoledì, Helsinki denuncia un nuovo sospetto sconfinamento russo",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-attacco-russo-subito-dopo-tregua-1149736",
+     "published": "2026-12-26T17:35:59.305235+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/afba9077a569e67f7af7fe5b4f29f22810a5e358/skytg24/it/mondo/video/2026/12/26/1149736_1798282964455_thumb_494.0000001_1798285156647.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra in Ucraina, attacco russo ad una centrale di Kiev",
+     "summary": "Le forze armate russe hanno lanciato un attacco coordinato contro l'Ucraina con armi ad alta precisione dopo la scadenza della prima fase del cessate il fuoco che era stato concordato. Secondo un comunicato rilasciato dal ministero della difesa russo Mosca ha attaccato una centrale termoelettrica a Kiev. Le forze russe hanno anche attaccato una nave da carico in mare che trasportava rifornimenti militari al porto di Odessa. La tregua concordata prevede che Russia e Ucraina sospendano gli attacchi anche in occasione del Capodanno e del Natale ortodosso",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/guerra-in-ucraina-attacco-russo-ad-una-centrale-di-kiev-1149756",
+     "published": "2026-12-26T17:35:59.305073+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3a47cb1085c7899bed0298864d511c320a0abde3/skytg24/it/mondo/video/2026/12/26/1149756_1798288359086_thumb_494.0000001_1798290226120.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Zelensky: \"3mila case di Kiev al freddo. Mosca prepara massiccio attacco\". LIVE",
+     "summary": "Il presidente ucraino ha dichiarato che oltre 3.000 edifici residenziali a Kiev sono senza riscaldamento, mentre la Russia sta \"preparando un nuovo massiccio attacco contro l'Ucraina\". Il ministero della Difesa di Mosca ha dichiarato che le Forze armate russe proseguiranno \"l'operazione militare speciale\" anche dopo \"la scadenza del cessate il fuoco\". L'annuncio è avvenuto a seguito di una nuova ondata di attacchi missilistici a Kiev",
+     "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-26T17:35:59.304492+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/aefeed256aa16a10053f5d655d7da7bdbfa92765/skytg24/it/mondo/2025/12/27/guerra-ucraina-russia-ultime-notizie-diretta/zelensky_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina, Zelensky: \"Russia prepara grande offensiva per fine anno\". Morti e feriti in raid dopo tregua di Natale",
+     "summary": "(Adnkronos) - A Kiev in migliaia senza acqua e riscaldamento",
+     "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-newsoggi-26-dicembre_1wcRxKR2DbLYHBA7lQlDUx",
+     "published": "2026-12-26T14:55:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22667a272c80-47c64b04a834-1000/format/medium/ucraina_attacco26.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Zelensky: \"Mosca prepara nuovi raid\". Missili su Kiev dopo la tregua di Natale, un morto e...",
+     "summary": "AGI - Kiev è stata colpita da due ondate di attacchi missilistici dopo la scadenza della tregua concordata per Natale tra Ucraina e Russia. Il bilancio è di un morto e almeno 14 feriti. I raid hanno provocato danni a edifici in alcuni quartieri e l'interruzione della corrente elettrica e acqua in gran parte della città. Un quartiere residenziale di Vinnytsia , città dell'Ucraina centro-occidentale nella regione della Podolia, ha subito un attacco aereo nella notte che ha provocato danni ingenti. Secondo quanto riportato di Ukrinform, a rendere nota la notizia è stato il sindaco della città. Tremila edifici a Kiev senza riscaldamento A Kiev, in particolare, oltre 3.000 edifici residenziali sono rimasti senza riscaldamento. Lo ha riferito il presidente ucraino, Volodymyr Zelensky: \"Un nuovo attacco è iniziato meno di un'ora dopo la fine del cessate il fuoco\", ha scritto il leader di Kiev su X, \"da ieri fino a questa mattina, i russi hanno impiegato 11 missili balistici e decine di droni a propulsione a getto. Ancora una volta, hanno colpito impianti energetici, sistemi di approvvigionamento idrico e infrastrutture logistiche. Hanno inoltre utilizzato missili balistici di fabbricazione nordcoreana contro le infrastrutture energetiche\", prosegue il post del presidente ucraino, in cui riferisce che \"sono state colpite centrali elettriche, il sistema di trasmissione dell'energia elettrica e una delle stazioni di pompaggio che rifornisce Kiev di acqua\". \"A causa di questo attacco e del precedente, almeno 3.000 condomini a Kiev sono rimasti senza riscaldamento. Purtroppo, si registrano delle vittime\", ha aggiunto Zelensky secondo cui Vladimir \"Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici della parte americana e rendere la vita estremamente difficile alle persone nelle città e comunità, persino durante un periodo di tregua concordato\". Altre due tregue in programma Sono in programma altre due tregue nei prossimi giorni, sempre da 48 ore: una per Capodanno e l'ultima il 6 e 7 gennaio, in occasione del Natale ortodosso in Russia. Ma secondo il leader di Kiev, Mosca si sta preparando a un nuovo massiccio attacco contro l'Ucraina: \"Informeremo i nostri partner e ci aspettiamo che la parte americana assuma un ruolo più attivo nel sostenere gli sforzi diplomatici e nel prevenire un'escalation\", si legge nel post di Zelensky. \"Un cessate il fuoco deve portare un sollievo concreto alla popolazione. La tattica russa, volta a vanificare sia il cessate il fuoco che la diplomazia, deve ricevere una risposta ferma e giusta\", ha ammonito il presidente ucraino. Le accuse di Kiev a Mosca durante la tregua Nel primo giorno del cessate il fuoco temporaneo — entrato in vigore mercoledì sera — le forze russe hanno continuato a tentare assalti, hanno impiegato un gran numero di droni d'attacco e hanno bombardato le posizioni ucraine. Nel secondo giorno una donna è rimasta uccisa a Zaporizhzhia. \"Nonostante il cessate il fuoco, nelle ultime 24 ore il nemico non ha interrotto le operazioni d'assalto, gli attacchi massicci con droni kamikaze, né i bombardamenti contro le posizioni delle nostre truppe e i centri abitati. Nel respingere tali attacchi, le forze di difesa ucraine hanno inflitto perdite al nemico\" , si legge nella nota rilanciata dalle agenzie. A essere colpite sono state le regioni di Kherson , Donetsk — dove sono state uccise due persone — e dove sono rimasti feriti quattro civili . La replica di Mosca: \"3.556 violazioni ucraine\" Dura la controaccusa della Russia , che ha puntato il dito contro l'Ucraina sostenendo che Kiev abbia violato oltre 3.000 volte la tregua temporanea di Natale. \"Complessivamente, durante il cessate il fuoco, sono state registrate 3.556 violazioni della tregua da parte ucraina\" , ha dichiarato il ministero della Difesa russo in un comunicato, citato dalle agenzie di stampa russe. Stato Maggiore e Forze Armate: continue violazioni della tregua Nelle ultime 24 ore, il 24 dicembre, sono stati registrati 101 scontri a fuoco tra le Forze di Difesa ucraine e gli invasori russi sulla linea del fronte. Lo riporta Ukrinform che cita un post dello Stato Maggiore delle Forze Armate ucraine riguardante la situazione alle ore 8:00 di venerdì 25 dicembre. \" Nonostante il cessate il fuoco dichiarato - è scritto in un post - il nemico ha continuato le sue operazioni di assalto, con massicci attacchi con droni kamikaze e bombardamenti nelle ultime 24 ore \". I russi riporta ancora Ukrinform, hanno schierato 4.033 droni kamikaze e condotto 655 attacchi di bombardamento contro aree popolate e posizioni militari ucraine, di cui nove utilizzando sistemi di lancio multiplo di razzi. Trump: \"Gli Usa invieranno missili Patriot all'Ucraina\" Sul fronte degli aiuti militari, gli Stati Uniti invieranno missili Patriot all'Ucraina. Lo ha annunciato il presidente Donald Trump in conferenza stampa a Mar-a-Lago , aggiungendo che \"ne hanno disperatamente bisogno\" . \"Li aiuteremo a ottenere alcuni missili Patriot. Gliene forniremo un po'. Li stiamo mandando in Europa. Li stiamo mandando alla Nato. La Nato li paga, ma faremo in modo che ricevano dei Patriot. Sì, ne hanno un bisogno disperato\" , ha concluso Trump.",
+     "url": "https://www.agi.it/estero/news/2026-12-25/ucraina-tregua-natale-accuse-kiev-mosca-40626573/",
+     "published": "2026-12-26T14:45:40+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/060737269-451efa8f-b9de-437e-ad49-db3e653fa7d1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, 'oltre 3mila edifici a Kiev senza riscaldamento dopo i raid russi'",
+     "summary": "'Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html",
+     "published": "2026-12-26T13:12:51+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ucraina, attacchi russi dopo la tregua. Tensione tra Mosca e la Finlandia",
+     "summary": "Rimane alta la tensione fra Russia e NATO. La Finlandia denuncia una nuova violazione del proprio spazio aereo ieri sera al largo della costa di Porvoo da parte di un velivolo militare di Mosca",
+     "url": "https://www.rainews.it/video/2026/12/ucraina-attacchi-russi-dopo-la-tregua-tensione-tra-mosca-e-la-finlandia-d8fe884b-b4cc-4743-a318-16dff1276ff7.html",
+     "published": "2026-12-26T12:36:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Guerra",
+      "Ucraina"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798288863968_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mosca, operazione speciale militare continua dopo la scadenza della tregua",
+     "summary": "Lo afferma il ministero della Difesa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_c1c66587-b198-4c9d-8076-f578ea5743d2.html",
+     "published": "2026-12-26T09:58:32+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Il palazzo in fiamme dopo il raid missilistico su Kiev",
+     "summary": "Appena terminata la tregua natalizia, ripresi con intensità i bombardamenti russi sull'Ucraina",
+     "url": "https://www.rainews.it/video/2026/12/il-palazzo-in-fiamme-dopo-il-raid-missilistico-su-kiev-video-078b2b73-d5c7-4826-8944-b7adf4f65a6a.html",
+     "published": "2026-12-26T08:56:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Attacchi multipli russi",
+      "Kiev"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798275371936_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
+     "summary": "Lo riferisce il Servizio statale per le emergenze",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_a8465749-8a58-48b9-8d64-718e39db454b.html",
+     "published": "2026-12-26T08:32:54+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Finlandia convoca ambasciatore russo per missile",
+     "summary": "La tregua tra Ucraina e Russia è stata oscurata tra provocazioni e accuse reciproche. La Finlandia fa sapere che il missile che il 23 dicembre ha varcato il confine è russo",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/25/finlandia-missile-russo-1149677",
+     "published": "2026-12-26T17:35:59.306610+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a265941a28e14fc97b644c973b9abea05b1ab2a8/skytg24/it/mondo/video/2026/12/25/1149677_1798216526258_thumb_494.0000001_1798216950068.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.7711,
+   "headline": "Zelensky: \"Mosca prepara nuovi raid\". Missili su Kiev dopo la tregua di Natale, un morto e...",
+   "teaser": "AGI - Kiev è stata colpita da due ondate di attacchi missilistici dopo la scadenza della tregua concordata per Natale tra Ucraina e Russia. Il bilancio è di un morto e almeno 14 feriti. I raid hanno provocato danni a edifici in alcuni quartieri e l'interruzione della corrente elettrica e acqua in gran parte della città. Un quartiere residenziale di Vinnytsia , città dell'Ucraina centro-occidentale nella regione della Podolia, ha subito un attacco aereo nella notte che ha provocato danni ingenti. Secondo quanto riportato di Ukrinform, a rendere nota la notizia è stato il sindaco della città. Tremila edifici a Kiev senza riscaldamento A Kiev, in particolare, oltre 3.000 edifici residenziali sono rimasti senza riscaldamento. Lo ha riferito il presidente ucraino, Volodymyr Zelensky: \"Un nuovo attacco è iniziato meno di un'ora dopo la fine del cessate il fuoco\", ha scritto il leader di Kiev su X, \"da ieri fino a questa mattina, i russi hanno impiegato 11 missili balistici e decine di droni a propulsione a getto. Ancora una volta, hanno colpito impianti energetici, sistemi di approvvigionamento idrico e infrastrutture logistiche. Hanno inoltre utilizzato missili balistici di fabbricazione nordcoreana contro le infrastrutture energetiche\", prosegue il post del presidente ucraino, in cui riferisce che \"sono state colpite centrali elettriche, il sistema di trasmissione dell'energia elettrica e una delle stazioni di pompaggio che rifornisce Kiev di acqua\". \"A causa di questo attacco e del precedente, almeno 3.000 condomini a Kiev sono rimasti senza riscaldamento. Purtroppo, si registrano delle vittime\", ha aggiunto Zelensky secondo cui Vladimir \"Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici della parte americana e rendere la vita estremamente difficile alle persone nelle città e comunità, persino durante un periodo di tregua concordato\". Altre due tregue in programma Sono in programma altre due tregue nei prossimi giorni, sempre da 48 ore: una per Capodanno e l'ultima il 6 e 7 gennaio, in occasione del Natale ortodosso in Russia. Ma secondo il leader di Kiev, Mosca si sta preparando a un nuovo massiccio attacco contro l'Ucraina: \"Informeremo i nostri partner e ci aspettiamo che la parte americana assuma un ruolo più attivo nel sostenere gli sforzi diplomatici e nel prevenire un'escalation\", si legge nel post di Zelensky. \"Un cessate il fuoco deve portare un sollievo concreto alla popolazione. La tattica russa, volta a vanificare sia il cessate il fuoco che la diplomazia, deve ricevere una risposta ferma e giusta\", ha ammonito il presidente ucraino. Le accuse di Kiev a Mosca durante la tregua Nel primo giorno del cessate il fuoco temporaneo — entrato in vigore mercoledì sera — le forze russe hanno continuato a tentare assalti, hanno impiegato un gran numero di droni d'attacco e hanno bombardato le posizioni ucraine. Nel secondo giorno una donna è rimasta uccisa a Zaporizhzhia. \"Nonostante il cessate il fuoco, nelle ultime 24 ore il nemico non ha interrotto le operazioni d'assalto, gli attacchi massicci con droni kamikaze, né i bombardamenti contro le posizioni delle nostre truppe e i centri abitati. Nel respingere tali attacchi, le forze di difesa ucraine hanno inflitto perdite al nemico\" , si legge nella nota rilanciata dalle agenzie. A essere colpite sono state le regioni di Kherson , Donetsk — dove sono state uccise due persone — e dove sono rimasti feriti quattro civili . La replica di Mosca: \"3.556 violazioni ucraine\" Dura la controaccusa della Russia , che ha puntato il dito contro l'Ucraina sostenendo che Kiev abbia violato oltre 3.000 volte la tregua temporanea di Natale. \"Complessivamente, durante il cessate il fuoco, sono state registrate 3.556 violazioni della tregua da parte ucraina\" , ha dichiarato il ministero della Difesa russo in un comunicato, citato dalle agenzie di stampa russe. Stato Maggiore e Forze Armate: continue violazioni della tregua Nelle ultime 24 ore, il 24 dicembre, sono stati registrati 101 scontri a fuoco tra le Forze di Difesa ucraine e gli invasori russi sulla linea del fronte. Lo riporta Ukrinform che cita un post dello Stato Maggiore delle Forze Armate ucraine riguardante la situazione alle ore 8:00 di venerdì 25 dicembre. \" Nonostante il cessate il fuoco dichiarato - è scritto in un post - il nemico ha continuato le sue operazioni di assalto, con massicci attacchi con droni kamikaze e bombardamenti nelle ultime 24 ore \". I russi riporta ancora Ukrinform, hanno schierato 4.033 droni kamikaze e condotto 655 attacchi di bombardamento contro aree popolate e posizioni militari ucraine, di cui nove utilizzando sistemi di lancio multiplo di razzi. Trump: \"Gli Usa invieranno missili Patriot all'Ucraina\" Sul fronte degli aiuti militari, gli Stati Uniti invieranno missili Patriot all'Ucraina. Lo ha annunciato il presidente Donald Trump in conferenza stampa a Mar-a-Lago , aggiungendo che \"ne hanno disperatamente bisogno\" . \"Li aiuteremo a ottenere alcuni missili Patriot. Gliene forniremo un po'. Li stiamo mandando in Europa. Li stiamo mandando alla Nato. La Nato li paga, ma faremo in modo che ricevano dei Patriot. Sì, ne hanno un bisogno disperato\" , ha concluso Trump.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a265941a28e14fc97b644c973b9abea05b1ab2a8/skytg24/it/mondo/video/2026/12/25/1149677_1798216526258_thumb_494.0000001_1798216950068.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos",
+    "AGI",
+    "ANSA",
+    "RaiNews"
+   ]
+  }
+ ],
+ "markets": [],
+ "stats": {
+  "articles": 621,
+  "facts": 148,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (19)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (19)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (9)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (66)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (2)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (3)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (21)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (27)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)"
+ }
+}
