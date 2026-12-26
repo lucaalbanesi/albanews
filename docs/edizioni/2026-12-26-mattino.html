@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Sabato 26 dicembre 2026 · mattino</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Sabato 26 dicembre 2026 · <b>edizione del mattino</b> · ore 06:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="c996308319">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c4005368d1d6c0703c49af705a207dd44b2f3df0/skytg24/it/mondo/2026/12/14/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261214061806938_daa55775db1dcf1cfe082a4382dc1e03.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Trump: decisione su un&#39;azione militare contro Cuba entro poche settimane</h3>
+            <p class="teaser">Il presidente Usa dice a Nbc News che Washington valuterà a breve se intervenire militarmente a Cuba. Pechino chiede di fermare ogni minaccia di uso della forza contro L&#39;Avana.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Donald Trump ha detto in un&#39;intervista a Nbc News che l&#39;amministrazione americana stabilirà nelle prossime settimane se sia necessaria un&#39;azione militare contro Cuba. &#34;Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo&#34;, ha spiegato il presidente, senza indicare una decisione già presa. Alcune testate riportano un orizzonte più preciso, &#34;le prossime due settimane&#34;.</p><p>Secondo RaiNews, Trump ha definito Cuba un &#34;paese fallito&#34; e ha indicato che il dialogo con L&#39;Avana passa per Rubio. La stessa fonte riferisce che Washington starebbe valutando anche la distruzione dell&#39;arsenale cubano e azioni contro i vertici del regime, in uno scenario accostato al blitz in Venezuela: sono indiscrezioni, non annunci ufficiali.</p><p>La reazione della Cina è stata immediata: Pechino ha chiesto agli Stati Uniti di porre fine a qualsiasi minaccia di ricorso alla forza contro L&#39;Avana, aprendo un nuovo fronte di attrito tra le due potenze.</p><p>Ora la palla resta alla Casa Bianca: la finestra di poche settimane indicata da Trump è il prossimo passaggio da seguire.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un&#39;escalation nei Caraibi alimenterebbe la tensione tra Stati Uniti e Cina, con effetti su rischio geopolitico, mercati e rapporti commerciali.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se Washington passasse all&#39;azione su Cuba, quanto ne risentirebbero i nostri rapporti con fornitori e mercati esposti alla tensione Usa-Cina?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/24/trump-cuba-news" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/24/trump-cuba-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/24/cuba-trump-valuteremo-intervento-nelle-prossime-settimane-1149602" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/25/cuba-usa-cina-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/tg1-lo-prete-trump-cuba-e-un-paese-fallito-dialogo-con-lavana-tramite-rubio-a02526d9-f23b-43ec-8691-b2ae8e9fd756.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-25/cuba-scontro-usa-cina-minacce-40624696/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/news/alta_tensione_su_cuba_cina_e_russia_ammoniscono_trump_ci_saranno_conseguenze_a_un_attacco_usa-425825089/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_03ef217f-6038-4574-86df-34372b9b6588.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/tecnologia/video/2026/12/25/cina-minaccia-ritorsioni-dopo-restrizioni-usa-ai-chip-1149619" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9b6427ed57">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c348543bcf80d8f119a4a81dd698def60f33a5c4/skytg24/it/mondo/2026/12/25/uk-re-carlo-iii-natale/MESSAGGIO_CARLO_AI_frame_381.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Re Carlo III a Natale: la tecnologia non oscuri l&#39;umanità</h3>
+            <p class="teaser">Nel tradizionale messaggio natalizio il sovrano britannico ha richiamato opportunità e rischi delle nuove tecnologie, con un riferimento implicito all&#39;intelligenza artificiale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Re Carlo III ha dedicato buona parte del suo messaggio televisivo di Natale alle nuove tecnologie, invitando a non permettere che il progresso &#34;eclissi&#34; ciò che ci rende umani. Il sovrano ha osservato che le innovazioni avanzano a un ritmo sempre più rapido e possono portare un grande beneficio ma anche provocare danni seri.</p><p>Pur senza nominare esplicitamente l&#39;intelligenza artificiale, il riferimento è stato letto da tutte le testate come un richiamo all&#39;IA. Il re ha contrapposto alla tecnologia valori come la compassione e la generosità, che a suo dire nessun codice informatico può riprodurre, e ha citato il Vangelo di Marco sul rischio di guadagnare il mondo perdendo la propria anima.</p><p>In mattinata Carlo aveva partecipato con la famiglia reale alla tradizionale funzione religiosa a Sandringham. Assente la regina Camilla, in convalescenza per un&#39;influenza.</p><p>Il messaggio si inserisce in un dibattito pubblico sempre più ampio sugli effetti sociali dell&#39;IA, che vede governi e istituzioni interrogarsi su come governarne lo sviluppo.</p>
+      
+      <div class="box why"><b>Perché conta</b>Quando un capo di Stato porta l&#39;IA nel discorso di Natale, il tema esce dalla cerchia degli addetti ai lavori e pesa sul dibattito pubblico e regolatorio.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il re parla di valori che nessun codice può riprodurre: nella nostra adozione dell&#39;IA, quali attività abbiamo deciso di lasciare alle persone?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/natale-re-carlo-ai-non-oscuri-umanita-1149676" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/regno-unito-messaggio-di-natale-2026-re-carlo-iii-da-highgrove-camilla-assente-alla-messa-769fdbb5-735f-4f3d-8bd3-55bea4828368.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/news/il_discorso_di_natale_di_carlo_iii_la_tecnologia_non_eclissi_la_luce_della_nostra_umanita-425825813/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-25/re-carlo-natale-intelligenza-artificiale-40630376/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/video-lintelligenza-artificiale-nel-messaggio-di-natale-di-re-carlo-non-oscuri-la-nostra-umanita-eaf3541a-f71e-4e0e-90f2-a77cc6be4fab.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_e1f0a749-6c80-4609-9653-d35d88235468.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="201edd4a92">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/fd817dc56c2b5ceb47e512661dd363210096e668/skytg24/it/economia/2026/03/26/bernardo-mingrone-nexi/nexi_.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Nexi, accesso abusivo ai sistemi: rubati dati di 42 mila transazioni</h3>
+            <p class="teaser">La società ha rilevato l&#39;intrusione il 10 dicembre e l&#39;ha comunicata il 21. Sottratti dati delle carte e in alcuni casi il CVV; secondo Nexi i clienti interessati sono già stati avvisati.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Nexi ha confermato di aver individuato il 10 dicembre un accesso non autorizzato a uno dei suoi sistemi e di aver subito adottato misure di contenimento. Le verifiche hanno accertato, &#34;con un elevato grado di certezza&#34;, il furto di alcuni dati relativi a transazioni di pagamento, compresi dati delle carte. In un numero limitato di casi è stato sottratto anche il codice di sicurezza CVV e, in un numero ancora più ridotto, i dati di contatto.</p><p>L&#39;incidente era stato reso noto con un&#39;informativa del 21 dicembre. Dopo le notizie uscite oggi, la società ha precisato in una nota che le transazioni coinvolte sono circa 42 mila, un numero definito &#34;estremamente&#34; contenuto, e che tutti i clienti interessati sono già stati informati.</p><p>Nexi sostiene che non ci sia motivo di allarme: grazie ai protocolli di autenticazione forte dei pagamenti, conoscere i dati sottratti non basta per completare un&#39;operazione. RaiNews osserva però che il numero dei clienti coinvolti non è stato reso noto e invita a controllare i movimenti dei conti e a diffidare di contatti sospetti, che potrebbero sfruttare i dati rubati per truffe.</p>
+      
+      <div class="box why"><b>Perché conta</b>Riguarda uno dei principali operatori di pagamento in Italia: tocca la fiducia nei pagamenti digitali e richiama l&#39;attenzione su tempi e trasparenza nella comunicazione degli incidenti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Undici giorni tra scoperta e comunicazione: i nostri piani di risposta agli incidenti informatici prevedono tempi e messaggi chiari verso clienti e partner?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/economia/nexi-furto-carte-codice-cvv_6QhpKEBBg0yDTGssCtBQyh" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/economia/2026/12/25/news/nexi_attacco_informatico_rubati_dati_carte_codici_sicurezza-425825621/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/nexi-sottratti-dati-delle-carte-di-credito-e-in-alcuni-casi-anche-i-cvv-13b653bb-043e-4039-9865-3897ca0dad53.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2817088b41">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b020b03832e34592f1c161352e765358bbb4669b/skytg24/it/cronaca/2026/12/11/urbania-studente-accoltellato-scuola/carabinieri_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Notte di Natale violenta nel Napoletano: feriti due passanti</h3>
+            <p class="teaser">Colpi sparati da un&#39;auto hanno ferito uno studente di 20 anni e una donna di 82. Nella stessa notte spari a Posillipo e un ordigno davanti a una pizzeria a Torre Annunziata.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Poco dopo la mezzanotte di Natale, a Torre del Greco, sconosciuti a bordo di un&#39;auto hanno esploso diversi colpi d&#39;arma da fuoco in via Santa Maria La Bruna. Sono rimasti feriti due passanti: uno studente di 20 anni, incensurato, colpito al piede sinistro, e una donna di 82 anni, ferita al braccio sinistro.</p><p>Secondo una prima ricostruzione, entrambi potrebbero essere stati colpiti per errore e non essere i veri destinatari degli spari. I carabinieri della sezione radiomobile stanno ricostruendo dinamica e movente, anche attraverso le immagini delle telecamere di videosorveglianza della zona.</p><p>Non è stato l&#39;unico episodio della notte. A Posillipo, a Napoli, sono stati trovati una decina di bossoli vicino a un locale notturno, senza feriti. A Torre Annunziata è esploso un ordigno davanti a una pizzeria. Su tutti e tre i casi indagano i carabinieri.</p>
+      
+      <div class="box why"><b>Perché conta</b>La serie di episodi in poche ore riporta al centro il tema della sicurezza nell&#39;area napoletana, con ricadute su commercio, turismo e percezione della città.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto pesa la percezione di sicurezza di un territorio nelle scelte di investimento o di apertura di nuove sedi?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/25/spari-da-auto-nel-napoletano-feriti" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/25/spari-da-auto-nel-napoletano-feriti" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/25/napoli-morta-neonata" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/torre-del-greco-spari-nella-notte-di-natale-feriti-uno-studente-e-unanziana-8b370f6c-e20e-4c64-8758-49a1dbed5bc4.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/tg2-piero-vitiello-torre-del-greco-spari-tra-la-gente-nella-notte-di-natale-feriti-uno-studente-e-unanziana-d28e6e0e-65fb-4bf3-982e-ac2b63ee8bc5.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-25/napoli-notte-natale-spari-feriti-40623937/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="f0a950ea3c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/bb7a433a24e135441244283da06e8ec9f6d343e8/skytg24/it/mondo/2026/12/24/finlandia-velivolo-russia/abbattimento_velivolo_finlandia_ansa.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Finlandia: l&#39;oggetto abbattuto il 23 dicembre era un missile russo</h3>
+            <p class="teaser">Il presidente Stubb parla di un missile da crociera Kh-101 carico di esplosivo, ma esclude per ora un attacco deliberato. Helsinki convoca l&#39;ambasciatore russo, la Nato rafforza il fianco orientale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il presidente finlandese Alexander Stubb ha dichiarato che l&#39;oggetto abbattuto dalla difesa aerea la notte del 23 dicembre era un missile da crociera russo del tipo Kh-101, carico di esplosivo. Inizialmente era stato descritto come un drone. Dalle prime indagini emerge che il missile avrebbe sorvolato il territorio finlandese per circa 35 minuti prima di essere colpito.</p><p>Stubb ha definito l&#39;episodio &#34;molto grave ed eccezionale&#34;, precisando però che al momento non ci sono elementi per ritenerlo un attacco deliberato contro la Finlandia; le indagini proseguono in contatto con gli alleati. La ministra degli Esteri Elina Valtonen ha convocato l&#39;ambasciatore russo, chiedendo a Mosca spiegazioni.</p><p>La Nato ha parlato di &#34;ennesimo pericoloso incidente&#34;. Il segretario generale Mark Rutte ha espresso piena solidarietà a Helsinki e ha annunciato che l&#39;Alleanza continuerà a rafforzare le difese lungo il fianco orientale, ribadendo il sostegno all&#39;Ucraina. Condanne sono arrivate anche da diversi alleati europei.</p><p>L&#39;episodio cade mentre la tregua tra Ucraina e Russia viene messa in ombra da provocazioni e accuse reciproche.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un missile russo sul territorio di un Paese Nato alza il livello di rischio in Europa e rafforza la spinta su spese e investimenti per la difesa.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con la Nato che rafforza il fianco orientale, come stiamo leggendo l&#39;aumento della spesa europea per la difesa: rischio, opportunità o entrambi?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/finlandia-missile-russo" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/finlandia-missile-russo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/incursione-aerea-in-finlandia-la-nato-rafforza-le-difese-1149672" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/finlandia-missile-russo-1149677" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-25/finlandia-missile-russo--40628120/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6f8dab04d6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/10/19/4a86d137a7d0a191fb249f439d0c3fd9.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">22:05 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Gucci, il Codacons porta all&#39;Antitrust il caso della borsa GG Marmont</h3>
+            <p class="teaser">Dopo un video virale della ceo Francesca Bellettini sui prezzi della borsa, l&#39;associazione dei consumatori chiede all&#39;Autorità di verificare possibili pratiche commerciali ingannevoli.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Il Codacons ha presentato un esposto all&#39;Antitrust sulla borsa GG Marmont di Gucci, la maison fiorentina che fa parte del gruppo Kering. L&#39;iniziativa arriva dopo la diffusione di un video, diventato virale, in cui la presidente e amministratrice delegata Francesca Bellettini avrebbe ripercorso l&#39;andamento di prezzi e costi del modello.</p><p>Secondo la ricostruzione riportata da AGI, la borsa sarebbe passata da circa 1.700 a 2.300 euro, mentre nello stesso periodo il costo della pelle impiegata sarebbe sceso da 80 a 40 euro al piede quadrato. L&#39;associazione cita una frase attribuita alla manager, «Abbiamo fregato il consumatore», rilanciata anche da la Repubblica.</p><p>Nell&#39;esposto il Codacons chiede all&#39;Autorità di accertare se le politiche di prezzo e il modo in cui i prodotti vengono presentati possano aver indotto in errore gli acquirenti sul valore e sulla qualità dei beni, e se esistano profili di ingannevolezza commerciale.</p><p>Ora la palla passa all&#39;Antitrust, che dovrà decidere se aprire un&#39;istruttoria. Le fonti non riportano, per il momento, repliche di Gucci o di Kering.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso mette sotto pressione la reputazione del lusso e il legame tra prezzi, costi e valore percepito, con possibili ricadute regolatorie sul settore.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Nel vostro settore quanto è difendibile, davanti a clienti e regolatori, un aumento di prezzo mentre i costi scendono? Come comunicate il valore oltre al costo?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/economia/2026/12/24/news/gucci_ad_francesca_bellettini_codacons_antitrust_frasi-425824342/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/economia/news/2026-12-24/gucci-gg-marmont-cosa-e-successo-40609829/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2ec5ef26f5">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/494257d8d5a5f6e03a20fcde4101c8d455a2609e/skytg24/it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano/MY1PTOBCDJE3KBDUTLK.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Meloni in Bosnia dai militari italiani: «La pace si difende anche con la forza»</h3>
+            <p class="teaser">La presidente del Consiglio ha visitato il contingente a Camp Butmir, Sarajevo, e in collegamento ha fatto gli auguri a tutti i militari italiani impegnati all&#39;estero.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La presidente del Consiglio Giorgia Meloni ha trascorso la vigilia di Natale a Sarajevo, in visita al contingente italiano impegnato in Bosnia-Erzegovina nella missione europea EUFOR Althea e presso il quartier generale NATO della città. Alla base di Camp Butmir è stata accolta dal comandante della missione, il generale Maurizio Fronda.</p><p>Da lì Meloni si è collegata con tutti i contingenti italiani all&#39;estero, dall&#39;Asia al Medio Oriente, dall&#39;Africa all&#39;Oceano Indiano. Il messaggio centrale, riportato da AGI: la pace «non è una frase scritta sulla carta del cioccolatino», ma richiede sacrificio, competenza e umanità, «si difende anche con la forza e ha un costo, sempre». Ha ricordato che l&#39;Italia è protagonista della pace in Bosnia da oltre trent&#39;anni e ha chiuso con gli auguri ai militari e alle loro famiglie: «Dietro le vostre spalle c&#39;è l&#39;Italia tutta in piedi».</p><p>Secondo Sky TG24, la visita arriva mentre nella politica italiana continuano a discutere la guerra in Ucraina e il decreto sugli aiuti a Kiev, con posizioni diverse sia nella maggioranza sia nelle opposizioni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il messaggio rilancia il tema della difesa e della spesa militare in una fase di dibattito interno sugli aiuti all&#39;Ucraina.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se «la pace ha un costo», quanto pesa oggi la spesa per difesa e sicurezza sulle priorità di bilancio del Paese e sulle filiere industriali coinvolte?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/24/giorgia-meloni-bosnia-contingente-italiano" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/24/meloni-bosnia" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/meloni-ai-militari-in-bosnia-italia-e-con-voi-auguri-1149526" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/meloni-dai-militari-italiani-in-bosnia-pace-anche-con-forza-1149596" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-24/meloni-sarajevo-visita-militari-italiani-40611839/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/meloni-visita-i-militari-in-bosnia-la-pace-non-e-una-frase-scritta-sulla-carta-di-un-cioccolatino-0e0f757d-b6bd-4633-a228-a8ddacefbb51.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/politica/meloni-bosnia-militari-missioni-internazionali_3lNZJDbAT7OG1KeOnQXLG6" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_492fa40d-55e4-457a-8c72-88469a0b5ade.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2026/12/24/news/meloni_a_sarajevo_visita_lampo_ai_militari_impegnati_in_bosnia-425824150/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_49d07cbb-d5cf-4e4d-9cea-201c0d298e91.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="088326d8b6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/88c82d7610f7c662f4d4678b179f77a425daac6a/skytg24/it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498/meloni_natale.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Gli auguri di Natale di Meloni: «Riscoprire le cose semplici»</h3>
+            <p class="teaser">In un video sui social la premier ha invitato a riscoprire famiglia e affetti, con un pensiero per chi è solo, in difficoltà o al lavoro durante le feste.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 25/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Alla vigilia di Natale la presidente del Consiglio Giorgia Meloni ha pubblicato sui social un video di auguri agli italiani. Ha definito il Natale uno dei momenti più importanti «della nostra fede, della nostra tradizione, della nostra identità» e ha invitato a riscoprire il gusto delle cose semplici, la famiglia e gli affetti.</p><p>Nel messaggio la premier ha augurato a tutti di vivere le feste «con serenità e con speranza», rivolgendo un pensiero a chi è lontano dai propri cari, a chi sta attraversando un momento difficile, a chi è solo, a chi si prende cura degli altri e a chi continuerà a lavorare per garantire servizi essenziali e sicurezza, in Italia e all&#39;estero.</p><p>Anche altri politici hanno affidato gli auguri ai social, secondo Sky TG24: il leader della Lega Salvini ha auspicato che il 2027 sia «l&#39;anno della pace», mentre il presidente del Senato La Russa ha ricordato che il Natale è prima di tutto una festa religiosa e non solo un&#39;occasione per scambiarsi regali.</p>
+      
+      <div class="box why"><b>Perché conta</b>I messaggi delle feste fissano i temi identitari su cui la maggioranza imposta la comunicazione verso il nuovo anno.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Molti leader usano gli auguri per un messaggio di valori: come gestite in azienda la comunicazione di fine anno verso dipendenti e clienti?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/24/giorgia-meloni-auguri-natale-1149505" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-24/giorgia-meloni-video-auguri-natale-40610640/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-natale-momento-importante-per-nostra-fede-tradizione-identita_b9556fcb-a318-418b-80e2-f415704b5771.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/2026/12/24/auguri-natale-politici-social" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+  <h2 class="sec">In primo piano</h2>
+  
+  <details class="story" data-id="fcaa5cdda9">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/93b9188cb7b0a75f1796bbce057d68cd7b424a12/skytg24/it/mondo/video/2026/12/25/1149618_1798194200187_thumb_494.0000001_1798194479848.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Ucraina, tregua di Natale scade e Russia colpisce Kiev: subito attacco con missili</h3>
+          <p class="teaser">(Adnkronos) - Stubb, presidente della Finlandia: &#34;Mercoledì abbattuto un missile russo&#34;. Un aereo di Mosca sconfina</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Russia e Ucraina si accusano reciprocamente di aver violato la tregua natalizia di 48 ore, la prima delle tre pause nei combattimenti concordate per le festività. Mosca denuncia 346 violazioni da parte ucraina, mentre Kiev riferisce di attacchi russi in alcune zone del fronte.…</p><p>Sky TG24: Russia e Ucraina si accusano reciprocamente di aver violato il cessate il fuoco in figore per 48 pre fino alla mezzanotte di oggi. Donald Trump promette a Kiev l&#39;invio di missili patriot</p><p>Sky TG24: Missili su Kiev allo scadere del cessate il fuoco, ma anche durante la tregua non sono mancate le reciproche accuse di violazione. Raid russo sull&#39;area di Zaporizhzhia: una vittima. Aereo militare russo sospettato di aver violato lo spazio aereo finlandese</p><p>ANSA: Due giorni di relativa calma al fronte e accuse reciproche di violazioni</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/25/mosca-kiev-accuse-reciproche-di-violazione-della-tregua-1149618" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/25/mosca-kiev-accuse-reciproche-di-violazione-della-tregua-1149618" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/guerra-ucraina-accuse-reciproche-di-tregua-violata-1149622" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_2d5c3a25-7e04-4b2c-b748-12a22dffd443.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/mosca-oltre-3.000-violazioni-del-cessate-il-fuoco-da-parte-ucraina_747bb279-c68a-4d4e-a3b9-aa4f865f2ded.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/maratona/2026/12/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua-aabd013b-295e-4b09-8ebb-155350b13a3a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/offensiva-russa-dopo-la-tregua-colpita-kiev-lesplosione-del-missile-video-1e068b6e-2086-40ca-ade0-d2e3106eac4e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_2ba0399e-39e9-4191-be40-14b6d9917f0e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-25/ucraina-tregua-natale-accuse-kiev-mosca-40626573/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="673182931e">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/fa33612d9a15763570dc05ada62c61da901bd2e1/skytg24/it/mondo/video/2026/12/25/1149640_1798204200225_thumb_494.0000001_1798206217680.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Medio Oriente, media: Israele fissa al 15 aprile disarmo di Hamas</h3>
+          <p class="teaser">Lo riferisce l&#39;emittente israeliana Channel 13, citando una fonte della Difesa. Dopo quella data, se necessario, le forze armate israeliane riprenderanno l&#39;offensiva militare nella Striscia di Gaza</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Sulla crisi in Medioriente è tornato a parlare il Capo Missione e Comandante Forza Unifil Gen. Diodato Abagnara: &#34;La situazione in Libano è ancora complessa&#34; ha detto, precisando che &#34;la presenza delle forze Unifil sul terreno rappresenta un fattore determinante per il dialogo…</p><p>Sky TG24: Lo riferisce l&#39;emittente israeliana Channel 13, citando una fonte della Difesa. Dopo quella data, se necessario, le forze armate israeliane riprenderanno l&#39;offensiva militare nella Striscia di Gaza</p><p>RaiNews: L&#39;ambasciatore israeliano all&#39;ONU: &#34;La fine della missione UNIFIL in Libano apre una nuova era&#34;. L&#39;incontro Eisenkot-Netanyahu durato 90 minuti. Libano, Idf: distrutti cinque tunnel di Hezbollah nel sud</p><p>AGI: AGI - Israele ha fissato al 15 aprile la scadenza per il disarmo di Hamas . Lo riferisce l&#39;emittente israeliana Channel 13, citando una fonte della Difesa. Dopo quella data, se necessario, le forze armate israeliane (Idf) riprenderanno l&#39;offensiva militare nella Striscia di…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/25/medioriente-unifil-libano-1149640" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/25/medioriente-unifil-libano-1149640" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/25/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/israele-fissa-al-15-aprile-la-scadenza-per-il-disarmo-di-hamas-1197d53d-7f5f-4558-ae45-e318caa33a49.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-25/gaza-israele-disarmo-aprile-hamas-40637312/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/news/israele_disarmo_di_hamas_entro_il_15_aprile-425826106/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="cdb46d4c21">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/c348543bcf80d8f119a4a81dd698def60f33a5c4/skytg24/it/mondo/2026/12/25/uk-re-carlo-iii-natale/MESSAGGIO_CARLO_AI_frame_381.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Londra, il discorso di Natale di Carlo III: “La tecnologia non eclissi la luce della nostra umanità”</h3>
+          <p class="teaser">Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Nuove tecnologie si sviluppano a un ritmo sempre più serrato, con il potere di rivoluzionare il mondo&#34; e la capacità di &#34;apportare un bene immenso, ma anche di causare grandi danni&#34;, ha sottolineato il sovrano britannico</p><p>Sky TG24: Nel tradizionale messaggio di Natale, re Carlo III ha esortato a non permettere che il progresso tecnologico oscuri la nostra umanità, sottolineando le enormi potenzialità delle nuove tecnologie - come l&#39;intelligenza artificiale - ma anche i loro rischi. In mattinata il sovrano…</p><p>la Repubblica: Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”</p><p>AGI: AGI - In un messaggio natalizio in cui ha fatto riferimento ai profondi cambiamenti provocati dall&#39;intelligenza artificiale, re Carlo III ha esortato a non permettere che la tecnologia &#34;eclissi&#34; la nostra umanità . &#34;Nuove tecnologie si sviluppano a un ritmo sempre più serrato,…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/natale-re-carlo-ai-non-oscuri-umanita-1149676" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/25/news/il_discorso_di_natale_di_carlo_iii_la_tecnologia_non_eclissi_la_luce_della_nostra_umanita-425825813/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-25/re-carlo-natale-intelligenza-artificiale-40630376/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/video-lintelligenza-artificiale-nel-messaggio-di-natale-di-re-carlo-non-oscuri-la-nostra-umanita-eaf3541a-f71e-4e0e-90f2-a77cc6be4fab.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_e1f0a749-6c80-4609-9653-d35d88235468.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="12452681f8">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/c743b41e33dc842ee0cb6882b6fcb6fc1dbf2241/skytg24/it/mondo/video/2026/12/25/1149672_1798213596134_thumb_494.0000001_1798214605283.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Finlandia, russo il missile da crociera abbattuto mercoledì. E un caccia di Mosca ha viola...</h3>
+          <p class="teaser">AGI - Un missile da crociera russo carico di esplosivo avrebbe sorvolato per circa 35 minuti la Finlandia prima di essere abbattuto dall&#39;aeronautica militare di Helsinki. È quanto emerge dalle prime indagini sulla violazione dello spazio aereo finlandese del 23 dicembre, un episodio definito &#34;molto grave ed eccezionale&#34; dal presidente Alexander Stubb, che ha scatenato una raffica di condanne da parte degli alleati europei e dalla Nato Helsinki ha convocato l&#39;ambasciatore russo, pur escludendo al momento che si sia trattato di un attacco intenzionale. La Finlandia sospetta inoltre che un aereo delle forze armate russe abbia violato il suo spazio aereo venerdì sera nel Golfo di Finlandia, al largo di Porvoo. Lo ha reso noto il ministero della Difesa finlandese. &#34;Prendiamo molto sul serio la sospetta violazione del nostro territorio e le indagini sono state avviate immediatamente&#34;, ha dichiarato il ministro della Difesa, Antti Hakkanen. Le indagini sono affidate alla Guardia di frontiera, che si occuperà anche di eventuali ulteriori comunicazioni sull&#39;accaduto. Stubb: «Un missile da crociera russo Kh-101 carico di esplosivo» L&#39;oggetto abbattuto sulla Finlandia centrale &#34;era con ogni probabilità un missile da crociera russo Kh-101 e conteneva esplosivo&#34; , ha annunciato Stubb in conferenza stampa. &#34;Non abbiamo motivo di ritenere che si sia trattato di un atto deliberatamente diretto contro la Finlandia&#34;, ha tuttavia precisato il capo dello Stato. La ministra degli Esteri, Elina Valtonen, ha annunciato sui social di aver convocato l&#39;ambasciatore di Mosca per chiedere &#34;spiegazioni alle autorità russe in merito alla grave ed eccezionale violazione dello spazio aereo finlandese avvenuta il 23 dicembre&#34;. Il Paese nordico, tra i più convinti sostenitori dell&#39;Ucraina e che condivide con la Russia un confine lungo 1.340 chilometri, aveva già denunciato in passato violazioni del proprio spazio aereo da parte di droni e altri velivoli russi, ma mai di missili. Le indagini sulla violazione dello spazio aereo finlandese Secondo la Guardia di frontiera finlandese, che sta ancora indagando sull&#39;accaduto, la violazione è durata circa 35 minuti . Per seguire la traiettoria dell&#39;oggetto sono stati fatti decollare i caccia finlandesi. Il comandante dell&#39;aeronautica militare, Timo Herranen, ha rivelato che il controllo del traffico aereo della regione di San Pietroburgo aveva avvertito le autorità finlandesi prima ancora che l&#39;oggetto entrasse nello spazio aereo del Paese. Stubb ha riferito di essere stato in contatto con altri governi e con il segretario generale della Nato, Mark Rutte, mentre le autorità di frontiera finlandesi hanno avuto interlocuzioni con quelle russe. Dal Cremlino, per il momento, nessun commento. Interpellato dall&#39;Afp, il portavoce Dmitri Peskov ha spiegato che non si sarebbe espresso &#34;finché non sarà stata condotta un&#39;indagine adeguata&#34; . Nato e Unione europea condannano Mosca Nessun dubbio, invece, tra gli alleati di Helsinki sull&#39;origine del missile. Rutte ha parlato dell&#39; &#34;ennesimo incidente pericoloso&#34; provocato dalla guerra della Russia contro l&#39;Ucraina, mentre l&#39;Alta rappresentante dell&#39;Ue per la Politica estera, Kaja Kallas, ha puntato il dito contro il Cremlino. &#34;È l&#39;ultima di una serie sempre più lunga di provocazioni irresponsabili da parte di Mosca&#34;, ha denunciato, elogiando la &#34;risposta rapida e decisa&#34; della Finlandia. &#34;Queste provocazioni non fanno che rafforzare l&#39;unità europea e la nostra determinazione ad aiutare l&#39;Ucraina a prevalere&#34;, ha scritto su X la presidente della Commissione europea, Ursula von der Leyen. Sulla stessa linea il ministro degli Esteri tedesco, Johann Wadephul, che ha assicurato che la Finlandia e la Nato sono &#34;vigili e pronte a reagire&#34; . Tajani: «Escalation inaccettabile». Le reazioni di Francia e Canada Il vicepremier e ministro degli Esteri, Antonio Tajani, l&#39;ha definita una &#34;escalation inaccettabile&#34; che ha condannata con forza. &#34;Continuiamo a essere al fianco dei nostri alleati più esposti sul fronte orientale&#34;, ha assicurato il titolare della Farnesina. Dalla diplomazia francese è arrivata una condanna &#34;con la massima fermezza&#34;. Dura anche la condanna del premier canadese Mark Carney. &#34;Quest&#39;ultima provocazione russa costituisce un ulteriore, netto avvertimento: la sua illegale guerra di aggressione rappresenta una minaccia per tutti noi&#34;, ha scritto su X, assicurando che &#34;il sostegno del Canada alla Finlandia, all&#39;Ucraina e ai nostri alleati della Nato rimarrà incrollabile&#34; . La Finlandia denuncia i rischi della guerra russa in Ucraina &#34;La guerra di aggressione della Russia in Ucraina è arrivata alle porte del nostro Paese e sta dando luogo a situazioni irresponsabili e pericolose come questa&#34;, ha avvertito il premier finlandese, Petteri Orpo. Da Kiev, il ministro degli Esteri Andriy Sybiha ha offerto la disponibilità dell&#39;Ucraina ad aiutare Helsinki a rafforzare le proprie difese aeree. Droni, intelligence e sicurezza nel Mar Baltico Entrata nella Nato nel 2023 sulla scia dell&#39;invasione russa dell&#39;Ucraina, la Finlandia ha dovuto fare i conti quest&#39;anno con diversi sconfinamenti di droni nel proprio territorio . Proprio questo mese Helsinki aveva annunciato l&#39;acquisizione di un sistema anti-drone per far fronte alle ripercussioni del conflitto. Sempre a dicembre, i servizi di intelligence finlandesi Supo hanno accusato i servizi segreti russi di aver tentato di prendere il controllo degli account sull&#39;applicazione di messaggistica Signal di funzionari governativi impegnati nella politica estera e di sicurezza. Diversi anche gli allarmi sul fronte della sicurezza marittima . A novembre un drone ucraino ha colpito una nave da guerra russa nel Golfo di Finlandia, il braccio più orientale del Mar Baltico e un&#39;importante rotta marittima per Mosca. Nello stesso mese, sempre nel Golfo, un attacco con droni ucraini ha colpito anche il cargo russo Sparta II, sottoposto a sanzioni da parte di Kiev e Washington e sospettato di trasportare materiale militare.</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La Nato rafforzerà le difese sul fianco orientale dopo la violazione dello spazio aereo finlandese del 23 dicembre. Secondo il presidente Alexander Stubb, l&#39;oggetto abbattuto dall&#39;aeronautica militare finlandese era con ogni probabilità un missile da crociera russo. Il…</p><p>Sky TG24: &#34;Un velivolo appartenente alle Forze armate russe è sospettato di aver violato lo spazio aereo finlandese&#34; fa sapere il ministero della Difesa in una nota. La nuova incursione dopo che il presidente Stubb ha dichiarato che l&#39;oggetto abbattuto dalla difesa aerea del Paese…</p><p>ANSA: Presidente Stubb: &#39;Era un missile di Mosca l&#39;oggetto abbattuto la notte del 23 dicembre&#39;. Nato: &#39;Ennesimo pericoloso incidente&#39;</p><p>AGI: AGI - Un missile da crociera russo carico di esplosivo avrebbe sorvolato per circa 35 minuti la Finlandia prima di essere abbattuto dall&#39;aeronautica militare di Helsinki. È quanto emerge dalle prime indagini sulla violazione dello spazio aereo finlandese del 23 dicembre, un…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/25/incursione-aerea-in-finlandia-la-nato-rafforza-le-difese-1149672" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/25/incursione-aerea-in-finlandia-la-nato-rafforza-le-difese-1149672" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/25/finlandia-missile-russo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-25/finlandia-missile-russo--40628120/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_2be23f2c-f575-4d57-a3fa-34e1bb25f537.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/finlandia-abbattuto-un-missile-russo-si-pensava-fosse-un-drone-6d708ad2-f482-4432-bb59-dde83db1a438.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_e92a5e8f-653a-4ad8-a129-184547f0b376.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/25/finlandia-missile-russo-1149677" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6db8c3d966">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/fd817dc56c2b5ceb47e512661dd363210096e668/skytg24/it/economia/2026/03/26/bernardo-mingrone-nexi/nexi_.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Cronaca · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Nexi, attacco informatico: rubati dati delle carte relativi a 42 mila transazioni</h3>
+          <p class="teaser">Sottratti anche codici di sicurezza e recapiti dei clienti. L’intrusione scoperta il 10 dicembre, resa nota undici giorni dopo. La società assicura di aver informato tutti i clienti coinvolti</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Le analisi condotte hanno consentito di circoscrivere l’accaduto e di rilevare, con un elevato grado di certezza, la sottrazione di alcuni dati relativi a transazioni di pagamento, tra cui dati delle carte. In un numero limitato di casi sono stati coinvolti anche il codice di…</p><p>ANSA: &#39;Sottrazione di alcuni dati relativi a transazioni di pagamento&#39;</p><p>AGI: AGI - Il gruppo Nexi ha reso noto sul proprio sito di aver &#34;rilevato un accesso non autorizzato a uno dei nostri sistemi lo scorso 10 dicembre&#34;. Il gruppo ha assicurato di aver &#34;immediatamente adottato le necessarie misure di contenimento. Le analisi condotte hanno consentito di…</p><p>ANSA: &#39;Già informati tutti i clienti interessati dalla vicenda&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/economia/news/2026-12-25/nexi-hacker-dati-rubati-transazioni-40634585/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/economia/nexi-furto-carte-codice-cvv_6QhpKEBBg0yDTGssCtBQyh" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/economia/2026/12/25/news/nexi_attacco_informatico_rubati_dati_carte_codici_sicurezza-425825621/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="50259a6c14">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0ac0aaf29eddf086431b5df789400afed0aba64f/skytg24/it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio/cenone_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Menu Natale e Capodanno, il 32,5% delle famiglie riduce di almeno una portata il cenone</h3>
+            <p class="teaser">Festeggiare sì, ma con moderazione. È questa la linea scelta da molti italiani per il Natale 2026 , anche per quanto riguarda il menù delle feste. Il 32,5% delle famiglie ha scelto di ridurre di almeno una portata il classico cenone natalizio, complice l’ aumento dei prezzi dei prodotti e delle materie prime, come emerge dalle stime pubblicate alcuni giorni fa da Federconsumatori. Particolare attenzione dunque al risparmio e a evitare inutili e costosi sprechi.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Festeggiare sì, ma con moderazione. È questa la linea scelta da molti italiani per il Natale 2026 , anche per quanto riguarda il menù delle feste. Il 32,5% delle famiglie ha scelto di ridurre di almeno una portata il classico cenone natalizio, complice l’ aumento dei prezzi dei…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="111c2b10ad">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/d0b0566b102eb7a96b7cb71c4604143d89760cdf/skytg24/it/economia/2026/12/25/bonus-caregiver-a-chi-spetta/caregiver_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Bonus caregiver fino a 400 euro, approvata la legge: a chi spetta il contributo</h3>
+            <p class="teaser">L&#39;Italia ha per la prima volta una legge che riconosce giuridicamente il ruolo del caregiver familiari e il valore sociale dell&#39;assistenza prestata ai propri parenti, e al contempo introduce tutele differenziate tra conviventi e non conviventi a seconda dell&#39;intensità e del carico di cura. Il provvedimento, proposto e fortemente voluto dalla ministra per le Disabilità Alessandra Locatelli, è stato però anche molto criticato : in Senato è stato approvato con 86 voti della maggioranza e 53 contrari di tutta l&#39;opposizione, compresa Azione. Sono circa 12 milioni , secondo le stime, gli italiani e le italiane che si prendono cura di un familiare malato, con disabilità o non autosufficiente. Un numero che è destinato a crescere con l&#39;invecchiamento della popolazione.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;Italia ha per la prima volta una legge che riconosce giuridicamente il ruolo del caregiver familiari e il valore sociale dell&#39;assistenza prestata ai propri parenti, e al contempo introduce tutele differenziate tra conviventi e non conviventi a seconda dell&#39;intensità e del…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/economia/2026/12/25/bonus-caregiver-a-chi-spetta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/25/bonus-caregiver-a-chi-spetta" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="b3356d2adb">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/25865d99b8a650c5895e6493bc16a8f5a7a72546/skytg24/it/economia/2026/12/02/gas-prezzo-bollette-inverno-2026-2027-rincari/gas_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Decreto Bollette, cosa cambia da gennaio 2027 con il price cap al prezzo del gas?</h3>
+            <p class="teaser">Diverse novità in tema di bollette e più in generale di energia – a partire dal tetto al prezzo del gas per la produzione dell’elettricità - scatteranno a partire dal 1° gennaio 2027 . Sono quelle contenute nel Dl Bollette bis , varato dal governo di Giorgia Meloni lo scorso novembre, che proprio in questi giorni è diventato ufficialmente legge, dopo l’approvazione definitiva da parte della Camera dei Deputati (quella al Senato c’era già stata). Il ministro dell’Ambiente e della Sicurezza energetica, Gilberto Pichetto Fratin, parla della conversione in legge come dell’ultimo tassello nel piano dell’esecutivo &#34;per ridurre, attraverso tutti gli strumenti disponibili, il costo dell&#39;energia elettrica che grava su famiglie e imprese &#34;.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Diverse novità in tema di bollette e più in generale di energia – a partire dal tetto al prezzo del gas per la produzione dell’elettricità - scatteranno a partire dal 1° gennaio 2027 . Sono quelle contenute nel Dl Bollette bis , varato dal governo di Giorgia Meloni lo scorso…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/economia/2026/12/25/decreto-bollette-gas-elettricita-2027" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/25/decreto-bollette-gas-elettricita-2027" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="b04dfb7e3e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c90f97354d55dd4ef94ee140ef95015c1b369937/skytg24/it/politica/2026/12/24/auguri-natale-politici-social/collage_ipa_ig_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Natale, da Meloni a Schlein: gli auguri dei politici italiani sui social</h3>
+            <p class="teaser">(Adnkronos) - Foto sorridente della premier davanti all&#39;albero. La segretaria dem: &#34;2027 sia anno riscatto e speranza&#34;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La premier ha pubblicato due messaggi di auguri, sia il 24 che il 25 dicembre. Il leader della Lega, Matteo Salvini: &#34;A Natale riprendetevi il tempo, e dedicatelo alle persone che amate&#34;. Mentre il presidente del Senato, La Russa, ha ricordato: &#34;Il santo Natale è una festa…</p><p>AGI: AGI - Dopo la visita di ieri al contingente italiano in Bosnia, Giorgia Meloni &#39;posta&#39; un selfie sorridente davanti a un albero di Natale, quindi gli auguri di &#34;un Buon Santo Natale&#34; . Matteo Salvini, invece, riflette sull&#39;importanza del tempo da dedicare a sé stessi e ai propri…</p><p>Adnkronos: (Adnkronos) - Foto sorridente della premier davanti all&#39;albero. La segretaria dem: &#34;2027 sia anno riscatto e speranza&#34;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/24/auguri-natale-politici-social" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/24/auguri-natale-politici-social" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-25/natale-auguri-politici-social-40629855/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/politica/natale-auguri-social-politici-italiani_2WwnZnAfN3XgPR9fZj8DfT" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4668dde40b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2937fbb238eba469a90ebf227abb23e21f8163bc/skytg24/it/cronaca/2026/05/10/napoli-ragazzo-aggredito/aggressione_napoli_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Polizia locale, più controlli su migranti (e veicoli rubati): cosa cambia da giugno 2027</h3>
+            <p class="teaser">Il personale della polizia municipale avrà più poteri di controllo . Lo prevede un decreto interministeriale dello scorso novembre , pubblicato nella Gazzetta Ufficiale n.297 di martedì 22 dicembre, firmato dai ministri dell’Interno, delle Infrastrutture e dei Trasporti e dell’Economia e delle Finanze ( Matteo Piantedosi, Matteo Salvini e Giancarlo Giorgetti ). In sintesi, la polizia municipale potrà accedere ai dati relativi a veicoli rubati, documenti rubati e alle informazioni sui permessi di soggiorno , compiti finora affidati soltanto alle forze dell’ordine.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il personale della polizia municipale avrà più poteri di controllo . Lo prevede un decreto interministeriale dello scorso novembre , pubblicato nella Gazzetta Ufficiale n.297 di martedì 22 dicembre, firmato dai ministri dell’Interno, delle Infrastrutture e dei Trasporti e…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/25/migranti-polizia-municipale-controlli-permessi-soggiorno" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/25/migranti-polizia-municipale-controlli-permessi-soggiorno" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="a99db5101b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/aadb582d6dbc0601e893282b0fd5b263fe50ce8c/skytg24/it/cronaca/2026/09/13/cagliari-incidente-scooter-muore-17enne/scooter.jfif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Taranto, brutale aggressione a autista del bus: preso a pugni e quasi gli staccano un dito a morsi</h3>
+            <p class="teaser">E’ successo ieri durante l’ultima corsa al quartiere Paolo VI</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;azienda Kyma Mobilità, che gestisce il servizio di trasporto pubblico in tutto il territorio comunale tarantino, &#34;esprime la più totale solidarietà e vicinanza al proprio operatore d’esercizio, vittima di una ignobile aggressione avvenuta nella serata di ieri, 24 dicembre,…</p><p>RaiNews: Il conducente, 54 anni, è riuscito a riportare il mezzo in deposito nonostante le ferite. Nessuno è intervenuto in sua difesa</p><p>RaiNews: Il conducente, 54 anni, riesce a riportare il mezzo in deposito nonostante le ferite. Acquisiti i filmati per identificare gli autori. Kyma Mobilità, &#39;gesto vile&#39;</p><p>AGI: AGI - Aggredito a pugni a Taranto da un gruppetto di persone mentre svolgeva il suo lavoro di conducente di un mezzo pubblico . È accaduto nel quartiere periferico Paolo VI. L&#39;autista - impegnato sulla linea 24 -, è stato ferito al volto ed è stato medicato al pronto soccorso…</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/taranto-autista-del-bus-preso-a-pugni-e-morsi-per-un-dosso-acquisiti-i-filmati-56cb8504-7907-49e7-b972-f8bf1027ffc3.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/25/taranto-aggredito-autista-bus" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/taranto-autista-del-bus-preso-a-pugni-e-morsi-per-un-dosso-acquisiti-i-filmati-56cb8504-7907-49e7-b972-f8bf1027ffc3.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/taranto-autista-del-bus-picchiato-e-preso-a-morsi-per-un-dosso-nessuno-interviene-14f026f3-4698-4a2f-b595-3195b37861f1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2026-12-25/autista-bus-ferito-taranto-40635723/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/cronaca/taranto-autista-bus-aggressione-24-dicembre_1AvM4uWb3lNimqjK856Zgh" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://bari.repubblica.it/cronaca/2026/12/25/news/taranto_brutale_aggressione_a_autista_del_bus_preso_a_pugni_e_quasi_gli_staccano_un_dito_a_morsi-425825552/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Scienza e salute</h2>
+  
+  <details class="story" data-id="4d945feca5">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.rainews.it/dl/img/2025/12/21/1766298637909_food.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">17:51 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Natale, richiamati panettoni e dolci per allergeni non dichiarati e rischio biologico</h3>
+            <p class="teaser">Contaminazione da escrementi di topo per alcuni dolci mediorientali. Richiamati anche dodici lotti di ravioli alla borragine</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: RaiNews</div>
+    <div class="body">
+      
+        <p>RaiNews: Contaminazione da escrementi di topo per alcuni dolci mediorientali. Richiamati anche dodici lotti di ravioli alla borragine</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/natale-richiamati-panettoni-e-dolci-per-allergeni-non-dichiarati-e-rischio-biologico-edcc05ed-2e30-4c82-9bc6-c76692a5206b.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.rainews.it/articoli/2026/12/natale-richiamati-panettoni-e-dolci-per-allergeni-non-dichiarati-e-rischio-biologico-edcc05ed-2e30-4c82-9bc6-c76692a5206b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Tecnologia</h2>
+  
+  <details class="story" data-id="bba35eef3f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a15bd1f4d054b9976c60e5e4fe1885167e2aa09f/skytg24/it/tecnologia/video/2026/12/25/cina-minaccia-ritorsioni-dopo-restrizioni-usa-ai-chip-1149619/download.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cina minaccia ritorsioni dopo restrizioni Usa ai chip</h3>
+            <p class="teaser">Nuovo scontro tra Cina e Stati Uniti sul fronte tecnologico. Da Washington arriva il via libera a nuove restrizioni alle esportazioni di chip avanzati. Pechino minaccia contromisure</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Nuovo scontro tra Cina e Stati Uniti sul fronte tecnologico. Da Washington arriva il via libera a nuove restrizioni alle esportazioni di chip avanzati. Pechino minaccia contromisure</p><p>Adnkronos: (Adnkronos) - Ci sono anni passati alla storia per una vittoria, altri ricordati per l&#39;exploit di un campione. Il 2026 dello sport italiano è un mix tra le due cose. Ed è costellato di successi memorabili</p>
+      
+      
+      
+      <a class="readmore" href="https://www.adnkronos.com/sport/brignone-sinner-antonelli-milano-cortina-coppa-davis-2026-sport-momenti_2tTapasRfzCEecp3JD9Iiy" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/tecnologia/video/2026/12/25/cina-minaccia-ritorsioni-dopo-restrizioni-usa-ai-chip-1149619" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/sport/brignone-sinner-antonelli-milano-cortina-coppa-davis-2026-sport-momenti_2tTapasRfzCEecp3JD9Iiy" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cultura</h2>
+  
+  <details class="story" data-id="5f71d6bba6">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/af67de254c247da68792e3d9f799bd6f062aeffb/skytg24/it/spettacolo/2026/12/25/bianca-guaccero-giovanni-pernice-matrimonio/guaccero-getty.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Bianca Guaccero e Giovanni Pernice si sposano. Il post su Instagram</h3>
+            <p class="teaser">La coppia, nata nel 2024 sul palco del programma Ballando con le Stelle dove hanno trionfato come vincitori, annuncia la lieta novella. Il romantico post dell&#39;attrice, showgirl, conduttrice televisiva e cantante italiana sul suo profilo Instagram</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La coppia, nata nel 2024 sul palco del programma Ballando con le Stelle dove hanno trionfato come vincitori, annuncia la lieta novella. Il romantico post dell&#39;attrice, showgirl, conduttrice televisiva e cantante italiana sul suo profilo Instagram</p><p>Adnkronos: (Adnkronos) - Il post della conduttrice: &#34;Non sono mai stata sicura di una cosa come quella di diventare tua moglie&#34;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/spettacolo/2026/12/25/bianca-guaccero-giovanni-pernice-matrimonio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/spettacolo/2026/12/25/bianca-guaccero-giovanni-pernice-matrimonio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/spettacoli/guaccero-pernice-matrimonio-sposi-ballando-annuncio_6DXXM0Cvfow91q9pFhkvXw" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Sport</h2>
+  
+  <details class="story" data-id="e42b490777">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5de7ca5c823b804c42047bcca618785a6e42865d/skytg24/it/sport/2026/12/25/clarence-munyai-morto/SKYPAOLINI_20261225190051326_0dcd8e1eb39246a6c9ad337101684c5d.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Atletica, morto a 28 anni il velocista sudafricano Clarence Munyai</h3>
+            <p class="teaser">La Federazione di atletica del Sudafrica non ha diffuso le cause del decesso dell&#39;atleta che prese parte anche ai Giochi olimpici del 2016 e del 2021</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La Federazione di atletica del Sudafrica non ha diffuso le cause del decesso dell&#39;atleta che prese parte anche ai Giochi olimpici del 2016 e del 2021</p><p>RaiNews: Due volte olimpionico (Rio 2016 e Tokyo 2021) e bronzo ai Campionati africani del 2022, aveva partecipato lo scorso maggio alla prima edizione degli Enhanced Games, competizione dove è permesso l&#39;utilizzo delle sostanze dopanti</p><p>Adnkronos: (Adnkronos) - L&#39;atleta 28enne è deceduto. All&#39;inizio dell&#39;anno si era unito agli Enhanced Games</p><p>ANSA: Prese parte anche ai Giochi olimpici del 2016 e del 2021</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai-b3626ab3-b3b3-42e9-be5d-5fda14e8baf9.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/sport/2026/12/25/clarence-munyai-morto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai-b3626ab3-b3b3-42e9-be5d-5fda14e8baf9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/sport/munyai-morto-record-200-metri-sudafrica_LvOhYbG9MNn4z96MSpDfw" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai_31e90d2a-37ce-4542-9d73-784736b4f4a8.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>15 fatti scelti tra 148 · 643 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-26-mattino.html">26/12 mattino</a><a href="../edizioni/2026-12-25-sera.html">25/12 sera</a><a href="../edizioni/2026-12-25-mattino.html">25/12 mattino</a><a href="../edizioni/2026-12-24-sera.html">24/12 sera</a><a href="../edizioni/2026-12-24-mattino.html">24/12 mattino</a><a href="../edizioni/2026-12-23-sera.html">23/12 sera</a><a href="../edizioni/2026-12-23-mattino.html">23/12 mattino</a><a href="../edizioni/2026-12-22-sera.html">22/12 sera</a><a href="../edizioni/2026-12-22-mattino.html">22/12 mattino</a><a href="../edizioni/2026-12-21-sera.html">21/12 sera</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
