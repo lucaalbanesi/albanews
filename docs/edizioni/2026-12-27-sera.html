@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Domenica 27 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Domenica 27 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="bf2bc5803c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/22/3ffd9b99fc2e10e0f73ab8c7d038f85e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:00 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Primarie del centrosinistra: si discute di date, filtri e regole</h3>
+            <p class="teaser">Il campo largo prepara le primarie: la data oscilla tra fine febbraio e inizio marzo, mentre nel Pd prende piede l&#39;idea di un filtro per le candidature.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Il centrosinistra comincia a definire come si svolgeranno le primarie della coalizione. L&#39;organizzazione vera e propria partirà subito dopo le festività, ma le ipotesi sulle regole circolano già da tempo in modo informale.</p><p>Sul calendario, secondo Il Sole 24 Ore, si guarda più al 28 che al 14 febbraio, anche se cresce l&#39;ipotesi di spostare il voto all&#39;inizio di marzo. Nessun partito si è ancora esposto ufficialmente, ma da Pd e Movimento 5 Stelle arrivano le prime indicazioni.</p><p>Secondo l&#39;ANSA, negli ambienti parlamentari dem si ragiona su un filtro &#34;serietà&#34; per le candidature, come già avvenuto in passato. Alleanza Verdi e Sinistra pensa invece a un giro sul territorio dedicato al programma.</p><p>Il prossimo passaggio è una direzione del Pd attesa a gennaio, che dovrebbe avviare formalmente la macchina organizzativa.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le regole delle primarie decideranno chi guiderà lo schieramento di opposizione alle prossime elezioni politiche.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Filtri d&#39;accesso e partecipazione aperta: nelle selezioni interne di un&#39;organizzazione, quanto conta la legittimazione del processo rispetto alla rapidità della scelta?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/26/campo-largo-alla-prova-delle-primarie-il-nodo-di-filtri-e-regole_ec7c7d3f-b155-4cdb-abee-6fbb16597380.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ilsole24ore.com/art/campo-largo-prova-primarie-nodo-filtri-e-regole-partecipazione-AJVrZkxC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/26/campo-largo-alla-prova-delle-primarie-il-nodo-di-filtri-e-regole_ec7c7d3f-b155-4cdb-abee-6fbb16597380.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/sport/2026/12/27/news/antonelli_doualla_protagonisti_sport_2027-425824869/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6799e9c84d">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/15/11f296e25e4855500f464c0f2947bbca.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">01:00 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Decreto aiuti all&#39;Ucraina: Lega frena sulle armi prima del voto</h3>
+            <p class="teaser">Martedì 29 dicembre il Consiglio dei ministri rinnova il decreto sugli aiuti a Kiev. La Lega lo voterà ma chiede di rinviare nuovi invii di armi al prossimo governo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Martedì 29 dicembre è in programma l&#39;ultimo Consiglio dei ministri dell&#39;anno, chiamato a rinnovare il decreto che fa da cornice agli aiuti all&#39;Ucraina, compresi quelli militari. Per il centrodestra, che si avvia alla campagna elettorale, è un passaggio delicato.</p><p>Secondo ANSA e la Repubblica, Matteo Salvini darà il via libera al decreto ma ribadirà in Consiglio la contrarietà a nuovi invii di armi prima del voto, sostenendo che debba decidere il nuovo governo. Forza Italia e Antonio Tajani non condividono questa linea, e tra i due alleati si è aperto uno scontro.</p><p>Giorgia Meloni, riferisce l&#39;ANSA, si dice convinta che la coalizione troverà anche stavolta &#34;una sintesi&#34;. Il Sole 24 Ore riassume la situazione così: decreto sì, armi incerte, e segnala anche un certo imbarazzo del Pd sul voto.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il rinnovo del decreto definisce la continuità del sostegno italiano a Kiev e misura la tenuta della maggioranza prima delle elezioni.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Come si gestisce un impegno pluriennale verso un partner quando il proprio vertice sta per cambiare e c&#39;è chi vuole rimandare ogni decisione?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/politica/2026/12/27/news/armi_kiev_scontro_lite_salvini_fi-425827655/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ilsole24ore.com/art/kiev-decreto-si-armi-forse-imbarazzo-pd-voto-AJbhmkxC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="3970a14d18">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4ca9b609592155e9a5fc91d9ffa93e0ed4c907e2/skytg24/it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261221232247976_6852fac8e735888421a87164006566fe.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, scaduta la tregua di Natale: raid russi su Kiev</h3>
+            <p class="teaser">Finito il cessate il fuoco mediato dagli Stati Uniti, la Russia ha colpito Kiev e Zaporizhzhia. Tensioni anche con Finlandia e Polonia per presunte violazioni dello spazio aereo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il cessate il fuoco tra Russia e Ucraina negoziato dagli Stati Uniti è scaduto alle 22 del 25 dicembre. Già durante la tregua le due parti si erano accusate di violazioni: il ministero della Difesa russo sostiene che Kiev l&#39;abbia infranta in oltre 3.556 occasioni.</p><p>Subito dopo la scadenza sono state udite esplosioni a Kiev. Secondo Sky TG24 l&#39;attacco ha causato un morto e almeno tredici feriti e ha lasciato senz&#39;acqua gran parte della capitale. Mosca afferma di aver colpito con armi di precisione una centrale termoelettrica della città e una nave da carico diretta al porto di Odessa con rifornimenti militari. Un raid di droni nell&#39;area di Zaporizhzhia ha ucciso una donna.</p><p>Volodymyr Zelensky accusa Mosca di aver attaccato prima e dopo la tregua e di &#34;vanificare la diplomazia&#34;, e avverte del rischio di nuovi attacchi su vasta scala prima di Capodanno.</p><p>Cresce intanto la tensione sul fianco orientale della Nato. La Finlandia, dopo aver abbattuto un missile mercoledì, denuncia un nuovo sospetto sconfinamento di un aereo militare russo. Il premier polacco Donald Tusk segnala la violazione dello spazio aereo da parte di un drone, probabilmente russo.</p>
+      
+      <div class="box why"><b>Perché conta</b>La fine rapida della tregua riduce le attese su un accordo e mantiene alta l&#39;incertezza su energia e sicurezza in Europa.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con gli sconfinamenti in Finlandia e Polonia, quanto pesa oggi il rischio geopolitico nei piani di investimento verso l&#39;Europa orientale?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/ucraina-esplosioni-a-kiev-poco-dopo-fine-della-tregua-1149708" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-attacco-russo-subito-dopo-tregua-1149736" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-in-ucraina-attacco-russo-ad-una-centrale-di-kiev-1149756" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/la-guerra-russo-ucraina-tregua-finita-kiev-torna-sotto-attacco-mosca-guerra-va-avanti-zelensky-putin-prepara-massici-raid-prima-di-capodanno-in-migliaia-senza-acqua-e-luce-45b6ebbc-19ce-4055-9fb6-b337c0710cd9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/maratona/2026/12/tregua-finita-lucraina-torna-sotto-le-bombe-missile-russo-in-finlandia-europa-in-allarme-e61d6159-4e75-454b-a0f2-168654963568.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/allarme-raid-in-ucraina-prima-di-capodanno-sconfina-un-drone-russo-in-polonia-ef373a4b-c094-4867-ad33-1c11bf320a86.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/diretta/guerra_ucraina_russia_news_oggi-425827760/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/internazionale/esteri/ucraina-russia-attacco-droni-polonia_4nfHRKNSYs1Btp2em8McJL" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/internazionale/esteri/ucraina-russia-newsoggi-26-dicembre_1wcRxKR2DbLYHBA7lQlDUx" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-25/ucraina-tregua-natale-accuse-kiev-mosca-40626573/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_94ede4e6-83eb-45a1-9871-c5c469d23bcc.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_80b99bd7-1807-4bb7-90f6-8e0be0294845.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6d8ea183b5">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f4174c2fccfb7b22a427e1b50b5249899d9ae426/skytg24/it/mondo/video/2026/12/26/1149719_1798267460072_thumb_494.0000001_1798269452771.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Nave da guerra Usa al largo di Cuba, sale la tensione</h3>
+            <p class="teaser">Una nave della Marina statunitense è stata avvistata vicino alle coste cubane mentre Trump valuta un&#39;azione militare. Díaz-Canel avverte: un&#39;aggressione scatenerebbe &#34;un inferno&#34;.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La nave della Marina statunitense Hershel &#34;Woody&#34; Williams è stata avvistata al largo di Cuba durante le festività. Secondo un video del 24 dicembre, l&#39;unità si trovava a 12 chilometri da Playa Covarrubias, a circa dieci ore di viaggio dall&#39;Avana. A notarla, con elicotteri a bordo, sono stati alcuni passeggeri di una nave da crociera.</p><p>L&#39;avvistamento arriva in un momento di forte tensione. Donald Trump ha detto che la sua amministrazione valuterà nelle prossime settimane un&#39;eventuale azione militare contro l&#39;isola, e il Pentagono ha intensificato i voli di sorveglianza nella zona. La Federal Aviation Administration ha annunciato che i voli dall&#39;estero diretti in Florida seguiranno rotte diverse a causa di &#34;operazioni speciali&#34;.</p><p>Il presidente cubano Miguel Díaz-Canel ha avvertito che qualsiasi aggressione scatenerebbe &#34;un inferno&#34; e che il Paese si sta preparando, senza &#34;né resa né sorprese&#34;. Secondo l&#39;ANSA è arrivato anche un monito da Pechino, mentre negli Stati Uniti emerge la contrarietà di una parte del mondo Maga.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un&#39;escalation nei Caraibi inciderebbe su traffico aereo, turismo e rapporti tra Washington, L&#39;Avana e Pechino.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se la crisi con Cuba si aggravasse, quali rotte, fornitori o mercati dell&#39;area caraibica rischierebbero disagi per noi o per i nostri clienti?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/26/nave-da-guerra-americana-al-largo-coste-cubane-il-video-1149719" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/26/nave-da-guerra-americana-al-largo-coste-cubane-il-video-1149719" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/cuba-avvistata-nave-da-guerra-usa-al-largo-dellisola-1149718" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/cuba-cresce-la-tensione-con-usa-avvistata-nave-da-guerra-1149737" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/26/usa-cuba-nave-guerra" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/cuba-avvistata-nave-militare-usa-1149862" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_80e26886-06b2-4902-9735-8a3b90dd4e9e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="47e36c0a7b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/25b8022ea26b32bcad238c571caad09f4b0974b2/skytg24/it/mondo/2026/12/27/guerra-iran-usa-trump-news-diretta/ansa-israele.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Tel Aviv, scontri alla protesta contro il governo Eisenkot</h3>
+            <p class="teaser">Migliaia di persone hanno manifestato a Tel Aviv contro il governo Eisenkot, occupando l&#39;autostrada Ayalon. Decine di feriti e arresti, con bilanci diversi secondo le fonti.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Una manifestazione contro il governo guidato da Eisenkot, convocata su appello di Netanyahu secondo RaiNews, si è trasformata in scontri con la polizia a Tel Aviv. Migliaia di dimostranti hanno forzato i blocchi e occupato l&#39;autostrada Ayalon; la polizia è intervenuta anche con agenti a cavallo. RaiNews riferisce che nel corteo si è sentito gridare &#34;Via gli arabi&#34;.</p><p>I bilanci divergono. Il servizio di emergenza israeliano, citato da Haaretz e ripreso da ANSA e Sky TG24, parla di 67 feriti, fra cui 16 agenti, e 35 ricoverati. RaiNews riporta in seguito un totale di 123 feriti. Anche i numeri della polizia sono cambiati nel corso della notte: prima 29 arresti e 31 agenti feriti, poi 45 arresti e 43 agenti feriti, di cui 13 in ospedale.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le tensioni interne in Israele aggiungono instabilità politica in una regione già segnata dai conflitti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quando la polarizzazione politica sfocia in piazza, come cambia la valutazione del rischio-Paese per chi opera o investe in Israele?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/26/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/26/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/israele-migliaia-contro-eisenkot-scontri-con-polizia-feriti-video-7723a436-b9eb-4984-a3af-ac00af1ae3ec.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/caos-a-tel-aviv-scontri-e-tensione-alle-proteste-carica-la-polizia-a-cavallo-7b9802e0-80c3-4b25-bca6-56ce9e49769c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/maratona/2026/12/tel-aviv-in-migliaia-manifestano-contro-il-governo-eisenkot-su-appello-di-netanyahu-dd596bd4-1062-47cc-93b1-af2d766c998d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/tel-aviv-i-manifestanti-anti-governativi-invadono-autostrada-ayalon-3b31e8c4-37d7-423b-8104-ff943fc35ead.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/israele-migliaia-in-piazza-contro-il-governo-eisenkot-su-appello-di-netanyahu-tensioni-a-tel-aviv-28f6061a-3349-4f1a-b9da-c61b64ce59c6.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/eisenkot-difendere-a-oltranza-il-diritto-di-manifestare-ma-respingere-le-menzogne_6ab73d88-7a4c-4e8a-8242-da18e4db6d5a.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="5263065a39">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/df9dadb944d64f256a8d7b736b9885a3b964deba/skytg24/it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto/bartoletti_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Morto Jonatan Bartoletti, detto Scompiglio, cinque volte vincitore del Palio</h3>
+            <p class="teaser">Il fantino pistoiese, 45 anni, è stato trovato senza vita il giorno di Santo Stefano. Aveva corso 34 Palii a Siena, vincendone cinque. Le cause sono in corso di accertamento.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il mondo del Palio di Siena è in lutto per Jonatan Bartoletti, il fantino conosciuto come Scompiglio. È stato trovato senza vita la mattina di Santo Stefano: la maggior parte delle fonti indica la sua abitazione di Casalguidi, nel Pistoiese, mentre RaiNews parla della sua casa di Serravalle Pistoiese. Secondo Adnkronos a dare l&#39;allarme sarebbe stata la madre. Aveva 45 anni e lascia la compagna e un figlio piccolo.</p><p>Le forze dell&#39;ordine stanno svolgendo accertamenti per chiarire circostanze e cause della morte.</p><p>Nato a Pistoia, Bartoletti aveva corso 34 volte in piazza del Campo, vincendo cinque Palii con quattro contrade diverse. Esordì vincendo il 16 agosto 2007 per il Leocorno, nel cosiddetto Palio di James Bond, quando in città c&#39;era Daniel Craig per le riprese di Quantum of Solace. Nel 2016 firmò il cappotto, cioè la vittoria in entrambi i Palii dell&#39;anno, con la Lupa. L&#39;ultima corsa risale allo scorso agosto.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il Palio perde uno dei fantini più vincenti degli ultimi vent&#39;anni, figura centrale per Siena e le sue contrade.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il Palio vive di talenti individuali e istituzioni secolari: cosa può insegnare a un&#39;azienda sul legame tra fuoriclasse e organizzazione?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/26/morto-jonatan-bartoletti-scompiglio-carriera-palio-siena-foto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/26/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-del-palio-di-siena_1e578a2e-a2c7-4c2c-aa9f-db5809b5b9c9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/serravalle-pistoiese-toscana-suicidio-fantino-palio-siena--284f92f7-3937-46b7-991b-dca4cdd73ee6.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2026-12-26/palio-siena-morto-jonatan-bartoletti-40642993/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/cronaca/jonatan-bartoletti-detto-scompiglio-fantino-palio-chi-era_7exRHjjKrAxsYE4p1UT87Y" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ilsole24ore.com/art/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-palio-siena-AJEBJVxC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.adnkronos.com/cronaca/fantino-palio-siena-jonatan-bartoletti-scompiglio_5A69rNcoYrHNC9gT1pQo8m" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="e8dee9233b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ac8edd06923483c72defe57ea0ea385a5e55c5d8/skytg24/it/cronaca/2026/12/26/roma-studente-accoltellato-termini/5873058651763838996.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Roma, studente accoltellato e rapinato a Termini: due fermati</h3>
+            <p class="teaser">Un diciannovenne è stato circondato da un gruppo di giovani e accoltellato a piazza dei Cinquecento. I carabinieri hanno fermato due uomini di 28 e 30 anni; si cercano altri complici.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Uno studente di 19 anni è stato aggredito nella notte di Natale in piazza dei Cinquecento, vicino al capolinea dei bus della stazione Termini a Roma. Era con la fidanzata quando una decina di giovani lo ha accerchiato, picchiato e accoltellato per rubargli orologio e cellulare.</p><p>Il ragazzo, straniero, che RaiNews indica come palestinese, è ricoverato in codice rosso all&#39;Umberto I in prognosi riservata, ma non è in pericolo di vita.</p><p>I carabinieri della Compagnia Roma Centro e del Comando Piazza Venezia hanno fermato due cittadini egiziani di 28 e 30 anni. Secondo RaiNews, a far individuare uno dei sospettati è stata una felpa con il numero 83. Le indagini proseguono per identificare gli altri partecipanti: si cercano almeno altre sei persone.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;episodio riporta l&#39;attenzione sulla sicurezza nell&#39;area della stazione Termini, snodo per pendolari e turisti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Sicurezza nei grandi nodi di trasporto: quanto incide sulla scelta delle sedi di lavoro e sugli spostamenti dei dipendenti?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/26/roma-studente-accoltellato-termini" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/26/roma-studente-accoltellato-termini" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/26/roma-studente-19enne-rapinato-e-accoltellato-a-termini-1149795" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/26/aggressione-roma-1149848" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-accoltellato-dal-branco-alla-stazione-termini-fermate-due_766687a2-cc42-4194-9115-2901e1d70590.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/roma-termini-19enne-accoltellato-una-felpa-con-il-numero-83-incastra-un-sospettato-db621d6f-b128-49be-a477-ac94f2fa3c71.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/lazio/notizie/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-banda-di-ragazzi-a-termini_f32ae210-2ffc-4ae4-9dc0-7369a9474ea6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/26/accoltellato-in-strada-a-livorno-18enne-in-codice-rosso_a091b0ac-6aae-462a-975d-269978e64049.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-26/roma-termini-studente-accoltellato-rapina-40642814/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/cronaca/roma-19-accoltellato-banda_7EgTxDmGy7Jqzc2syN1v7f" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="ce5b10c758">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/44afcbaebb60f431a1d08094efb4104e032edf15/skytg24/it/sport/2026/12/26/ciclismo-lutto-ernesto-colnago/IPA85111353.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Morto Ernesto Colnago, l&#39;artigiano delle bici dei campioni</h3>
+            <p class="teaser">Il fondatore dell&#39;omonimo marchio di biciclette è morto a 94 anni dopo una breve malattia. Le sue bici hanno accompagnato campioni da Merckx a Pogačar.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È morto a 94 anni, dopo una breve malattia, Ernesto Colnago, fondatore della casa produttrice di biciclette che porta il suo nome. La Federciclismo lo ricorda come &#34;il sarto delle biciclette dei campioni&#34;, un artigiano, imprenditore e innovatore simbolo del Made in Italy.</p><p>Dalla Brianza, e dalla sua Cambiago, Colnago ha costruito le bici di campioni come Eddy Merckx, Giuseppe Saronni e Tadej Pogačar. Secondo RaiNews ha rivoluzionato i telai con la piegatura a freddo, introdotto la forcella Precisa e vinto le classiche con il modello C40.</p><p>Ha portato la bicicletta oltre lo sport, facendone un oggetto di culto: tra le sue collaborazioni c&#39;è quella con Ferrari, e tra le sue creazioni una bici in oro per Giovanni Paolo II.</p>
+      
+      <div class="box why"><b>Perché conta</b>Scompare il fondatore di uno dei marchi italiani più riconosciuti nel ciclismo mondiale.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Colnago ha unito artigianato e innovazione tecnica: come si mantiene questo equilibrio quando un marchio di nicchia diventa globale?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/addio-a-ernesto-colnago-il-geniale-sarto-delle-biciclette-d96b2c32-78ab-4a2a-85e8-117bbe5a1c5e.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/sport/2026/12/26/ciclismo-lutto-ernesto-colnago" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/addio-a-ernesto-colnago-il-geniale-sarto-delle-biciclette-d96b2c32-78ab-4a2a-85e8-117bbe5a1c5e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/photogallery/2026/12/ernesto-colnago-dalle-bici-con-ferrari-a-quella-in-oro-per-giovanni-paolo-ii-c7823539-c373-47fc-b8bc-467d3858ecde.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclismo-morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_946af898-edfc-47fb-a1f3-65a9be08d255.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_bfe30255-18db-4377-a6b3-bdfe1bdb07f1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/sport/ciclismo/2026/12/26/news/ernesto_colnago_morto_ciclismo_biciclette_merckx_pogacar-425827753/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="a2d6f084a8">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Libano, chi era Bilal Abu Issa, capo di Stato maggiore di Hezbollah ucciso da Israele</h3>
+            <p class="teaser">Il raid aereo israeliano è avvenuto nella località di Dohat al Hoss, a sud di Beirut. Entrato in Hezbollah a metà degli anni Ottanta, ha ricoperto diversi incarichi militari fino alla nomina ai vertici dell’organizzazione nel 2025, dopo l’uccisione del suo predecessore Haytham Ali Tabatabai</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il raid aereo israeliano è avvenuto nella località di Dohat al Hoss, a sud di Beirut. Entrato in Hezbollah a metà degli anni Ottanta, ha ricoperto diversi incarichi militari fino alla nomina ai vertici dell’organizzazione nel 2025, dopo l’uccisione del suo predecessore Haytham…</p><p>Sky TG24: Hezbollah ha annunciato che l&#39;esercito israeliano ha ucciso il suo comandante militare, Bilal Abu Issa (Mohammed Ali Sharf), in un raid avvenuto sabato nella regione del Monte Libano, a sud di Beirut. Si tratta dell&#39;attacco più vicino alla capitale libanese dal cessate il fuoco…</p><p>AGI: AGI - Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d&#39;informazione israeliano Ynet . &#34;Hezbollah annuncia al popolo della…</p><p>la Repubblica: E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell&#39;aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/raid-israeliano-a-sud-di-beirut-ucciso-capo-di-hezbollah-1149897" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-27/libano-ucciso-capo-hezbollah-aeroporto-beirut-40662720/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/lidf-uccide-il-comandante-di-hezbollah-chi-era-abu-issa-e-cosa-rischia-ora-il-paese-dei-cedri-libano-8f34f911-6aaf-4cf9-80e3-691b862dd577.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/escalation-in-libano-ucciso-abu-issa-comandante-di-hezbollah-aoun-israele-ha-violato-accordo-f92a9e49-f431-416b-af3d-40dec45c4921.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/imminente-attacco-in-libano-lidf-ordina-levacuazione-di-un-villaggio_eee85136-eaa4-452f-8b9a-86ae8942b7b8.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6fbbf23182">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/798144ce65ab434a03b313f3f9c1bde537a40312/skytg24/it/mondo/video/2026/12/26/1149803_1798302106536_thumb_494.0000001_1798302233858.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Guerra Russia Ucraina, morto al fronte l’atleta ostacolista Viktor Solianov</h3>
+            <p class="teaser">Campione nazionale sui 110 metri ostacoli nel 2020 e sui 60 metri ostacoli indoor nel biennio 2020-2021, Solianov aveva 29 anni. A comunicare la sua morte è stata la Federazione ucraina di atletica leggera</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;I russi hanno attaccato l&#39;Ucraina prima della tregua di Natale e subito dopo&#34;, ha denunciato Zelensky, accusando Mosca di &#34;vanificare la diplomazia” e avvertendo del rischio di nuovi attacchi su vasta scala prima di Capodanno. Intanto, il premier polacco Donald Tusk ha…</p><p>Sky TG24: Volodimir Zelensky sostiene che Mosca stia pianificando una massiccia aggressione prima della tregua di capodanno, nel frattempo almeno 4 persone sono morte in Ucraina nelle ultime ore per attacchi russi.</p><p>Sky TG24: Campione nazionale sui 110 metri ostacoli nel 2020 e sui 60 metri ostacoli indoor nel biennio 2020-2021, Solianov aveva 29 anni. A comunicare la sua morte è stata la Federazione ucraina di atletica leggera</p><p>RaiNews: E&#39; stato ucciso nel conflitto con la Russia. Aveva vinto tre volte il campionato ucraino: nel 2020 i 110 ostacoli. Nel 2020 e 2021 i 60 metri</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-russia-prepara-massiccia-aggressione-1149906" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/27/guerra-russia-ucraina-morto-atleta-ostacolista-viktor-solianov" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/atletica-viktor-solianov-muore-fronte-ucraino-guerra-sport-ucraina-russia--ecbf76c7-d958-476d-8ca0-152b965c7092.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-27/guerra-ucraina-russia-zelensky-attacco-capodanno-40662963/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/27/atletica-muore-al-fronte-campione-ostacoli-ucraino-viktor-solianov_0d9f493a-c294-4cc2-9815-392732f6ba1d.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4f7448f292">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Serbia al voto, elezioni per il nuovo presidente</h3>
+            <p class="teaser">La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura Radomir Saicic, sostenuto dal movimento studentesco Student List, che ha ottenuto una larga maggioranza alle elezioni parlamentari di ottobre. Il presidente serbo dispone di poteri limitati, mentre la guida dell’esecutivo spetta al governo e al primo ministro.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura…</p><p>Sky TG24: Nel Paese si vota fino alle 20: non sono previsti exit poll e le proiezioni, basate sullo spoglio reale, usciranno in tarda serata. Alle 12 ha votato il 12,32%, dato in calo rispetto alle elezioni parlamentari dello scorso 25 ottobre, quando la percentuale alla stessa ora era…</p><p>ANSA: Il voto vede protagonista il movimento degli studenti</p><p>RaiNews: Gli elettori di Belgrado sperano in un cambiamento. In tre si contendono la carica che fu di Vučić, dopo la svolta studentesca di ottobre</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/serbia-al-voto-per-il-presidente-code-ai-seggi-fin-dal-mattino-f5c523c9-4e82-44cd-b8ef-0510e7f1aa7c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-27/serbia-voto-presidente-lista-studenti-saicic-40662166/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="98cc12daf3">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ff264b3a96e4a505c18f9de7abe4b603043abb62/skytg24/it/cronaca/2026/12/27/cremona-ragazzo-accoltellato/accoltellamento_cremona_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cremona, lite tra giovani in piazza a Martignana di Po: 23enne accoltellato è gravissimo</h3>
+            <p class="teaser">La vittima è ricoverata in prognosi riservata nel reparto di Terapie Intensive dell’ospedale di Cremona. Il 23enne sarebbe stato colpito da un fendente all’addome durante una lite con altre due persone: uno di loro, un 30enne, è stato arrestato</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La vittima è ricoverata in prognosi riservata nel reparto di Terapie Intensive dell’ospedale di Cremona. Il 23enne sarebbe stato colpito da un fendente all’addome durante una lite con altre due persone: uno di loro, un 30enne, è stato arrestato</p><p>ANSA: In provincia di Cremona la sera di Santo Stefano, arrestato uno dei due aggressori</p><p>RaiNews: È già stato arrestato uno dei due presunti responsabili: si tratta di un trentenne di origine straniera, residente a Casalmaggiore ma domiciliato a Martignana. Forse lo spaccio tra le ipotesi per la lite</p><p>Adnkronos: (Adnkronos) - Il giovane è stato trasportato in codice rosso all&#39;ospedale Maggiore. La lite, scoppiata poco prima della mezzanotte, avrebbe coinvolto tre ragazzi</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/27/cremona-ragazzo-accoltellato" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/lite-tra-giovani-in-piazza-a-martignana-di-po-23enne-accoltellato-d64e66d8-1125-4400-b3ae-d3f85db5646f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/cremona-rissa-ragazzo-accoltellato_3BooSWI1dqL02eJEnXUVzn" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/27/news/cremona_lite_giovani_accoltellato_ragazzo_gravissimo-425828415/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="404c893bb7">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cf52a00e037a6563e86c65b8248d61d86f982199/skytg24/it/cronaca/video/2026/12/26/1149799_1798298794365_thumb_494.0000001_1798299256363.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Giallo Ricina, un anno dopo morte Sara e Antonella a Pietracatella manca ancora la verità</h3>
+            <p class="teaser">Dopo un anno di indagini, centinaia di testimonianze, perquisizioni, sequestri e accertamenti scientifici condotti in Italia e in Germania, la Procura di Larino non ha ancora individuato il responsabile di quello che gli inquirenti ipotizzano essere un duplice omicidio volontario</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: E&#39; stato un Natale di dolore e angoscia per Pietracatella, il paese di Antonella Di ielsi e Sara Di Vita, madre e figlia uccise con la ricina secondo gli investigatori, che a distanza di un anno, però, non sono ancora riusciti ad individuare i presunti responsabili</p><p>Sky TG24: Dopo un anno di indagini, centinaia di testimonianze, perquisizioni, sequestri e accertamenti scientifici condotti in Italia e in Germania, la Procura di Larino non ha ancora individuato il responsabile di quello che gli inquirenti ipotizzano essere un duplice omicidio volontario</p><p>Sky TG24: Il giallo della ricina. Esattamente un anno fa, a Campobasso, moriva Sara Di Vita; il giorno dopo sarebbe toccato purtroppo a sua madre Antonella Di Ielsi. Avvelenate con la ricina, avrebbero accertato poi le indagini, ancora lontane però dall&#39;individuare il responsabile</p><p>Sky TG24: A un anno dalla morte di madre e figlia a Pietracatella, in provincia di Campobasso, nessuna traccia di ricina nei 368 campioni analizzati. Intervistato da Sky Tg24, il tossicologo Carlo Locatelli, direttore del Centro antiveleni dell’Istituto Maugeri di Pavia, non esclude che…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/video/2026/12/26/il-natale-di-pietracatella-nel-ricordo-di-antonella-e-sara-1149799" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/26/il-natale-di-pietracatella-nel-ricordo-di-antonella-e-sara-1149799" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/27/giallo-ricina-pietracatella-un-anno-dopo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/27/giallo-ricina-dopo-un-anno-la-verita-sembra-ancora-lontana-1149907" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/27/giallo-ricina-locatelli-veleno-forse-assunto-fuori-casa-e-per-caso-1149915" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/pietracatella-un-anno-di-indagini-e-il-delitto-della-ricina-non-ha-ancora-un-colpevole-3f0b8710-1004-4262-bd2b-a205266bc73d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ricina-a-pietracatella-dopo-un-anno-il-veleno-ha-un-nome-ma-lassassino-no-2d5c56da-34f0-4441-b00c-b064042a3de7.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/pietracatella-giallo-avvelenamento-ricina-un-anno-dopo_3BobQhCKSTen89FTycfAdh" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 171 · 632 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-27-sera.html">27/12 sera</a><a href="../edizioni/2026-12-27-mattino.html">27/12 mattino</a><a href="../edizioni/2026-12-26-sera.html">26/12 sera</a><a href="../edizioni/2026-12-26-mattino.html">26/12 mattino</a><a href="../edizioni/2026-12-25-sera.html">25/12 sera</a><a href="../edizioni/2026-12-25-mattino.html">25/12 mattino</a><a href="../edizioni/2026-12-24-sera.html">24/12 sera</a><a href="../edizioni/2026-12-24-mattino.html">24/12 mattino</a><a href="../edizioni/2026-12-23-sera.html">23/12 sera</a><a href="../edizioni/2026-12-23-mattino.html">23/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
