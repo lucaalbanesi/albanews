@@ -1,0 +1,1690 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T05:36:20.118507+00:00",
+ "local_time": "06:36",
+ "top": [
+  "3970a14d18",
+  "5263065a39",
+  "e8dee9233b",
+  "6d8ea183b5",
+  "54609e0f7e"
+ ],
+ "sections": {
+  "economia": [
+   "bf2bc5803c",
+   "474e67b3a5",
+   "d42650c56b"
+  ],
+  "politica": [
+   "6799e9c84d",
+   "a484a79029"
+  ],
+  "esteri": [
+   "47e36c0a7b"
+  ],
+  "scienza": [
+   "60b86eb458"
+  ],
+  "tecnologia": [
+   "618a58965c"
+  ],
+  "cultura": [
+   "c30071577c"
+  ],
+  "sport": [
+   "ce5b10c758"
+  ]
+ },
+ "stories": [
+  {
+   "id": "bf2bc5803c",
+   "articles": [
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Campo largo alla prova delle primarie, il nodo dei filtri e le regole di partecipazione",
+     "summary": "Tra le date ci si starebbe orientando più sul 28 che sul 14 febbraio. Ma prende quota sempre più l’idea di svolgerle a inizio di marzo",
+     "url": "https://www.ilsole24ore.com/art/campo-largo-prova-primarie-nodo-filtri-e-regole-partecipazione-AJVrZkxC",
+     "published": "2026-12-26T19:01:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/c28369e47a22969275ea740e2c4daab3-U08553671867fuG-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Campo largo alla prova delle primarie, il nodo di filtri e regole",
+     "summary": "Avs pensa a tour per programma. Verso direzione Pd a gennaio per far partire la macchina",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/campo-largo-alla-prova-delle-primarie-il-nodo-di-filtri-e-regole_ec7c7d3f-b155-4cdb-abee-6fbb16597380.html",
+     "published": "2026-12-26T17:40:48+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/3ffd9b99fc2e10e0f73ab8c7d038f85e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La macchina organizzativa delle primarie si metterà in moto subito dopo le feste. Ma le regole, informalmente, sono già sul tavolo da un po': nessuno dei partiti di centrosinistra si è ancora sbilanciato ma, soprattutto dal Pd e dal M5s, alcune indicazioni iniziano a filtrare. In ambienti parlamentari dem si sta facendo strada l'idea di prevedere, come già accaduto in passato, un filtro \"serietà\"…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Quando il prodigio è una regola",
+     "summary": "In questo millennio i giovani stanno mettendo in pratica le lezioni di Calvino: leggerezza, rapidità, esattezza, visibilità, molteplicità. La sesta, la coerenza, è quella da imparare nel 2027: confermarsi quando tutto il mondo ti aspetta al varco. Come Kimi Antonelli",
+     "url": "https://www.repubblica.it/sport/2026/12/27/news/antonelli_doualla_protagonisti_sport_2027-425824869/",
+     "published": "2026-12-27T05:00:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Sport",
+      "anno che verra"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 3.4909,
+   "headline": "Campo largo alla prova delle primarie, il nodo di filtri e regole",
+   "teaser": "Avs pensa a tour per programma. Verso direzione Pd a gennaio per far partire la macchina",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/3ffd9b99fc2e10e0f73ab8c7d038f85e.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Il Sole 24 Ore",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "474e67b3a5",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Renault ferma oltre 1.100 auto Alpine per rischio incendio",
+     "summary": "I proprietari di questi 1.152 esemplari di Alpine A390 - veicoli elettrici a trazione integrale - sono stati avvisati giovedì e venerdì. Il marchio ha individuato un difetto nell'inverter del motore posteriore, che potrebbe causare un surriscaldamento",
+     "url": "https://tg24.sky.it/motori/2026/12/26/renault-fermo-alpine",
+     "published": "2026-12-27T05:36:22.583322+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e8b5ad0cac00acf77a009735ddd015b059ca5bc8/skytg24/it/motori/2026/12/26/renault-fermo-alpine/5873058651763838972.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il costruttore automobilistico Renault ha chiesto di non utilizzare più oltre 1.100 vetture Alpine A390 a causa di un difetto in un componente che comporta il rischio di incendio del motore; la notizia è stata resa nota oggi. I proprietari di questi 1.152 esemplari di Alpine A390 - veicoli elettrici a trazione integrale - sono stati avvisati giovedì e venerdì. Il marchio ha individuato un difetto…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Renault, rischio incendio per oltre 1.100 Alpine A390",
+     "summary": "AGI - Il costruttore automobilistico Renault ha chiesto di non utilizzare più oltre 1.100 vetture Alpine A390 a causa di un difetto in un componente che comporta il rischio di incendio del motore ; la notizia è stata resa nota oggi. Alpine A390, oltre 1.100 vetture a rischio incendio I proprietari di questi 1.152 esemplari di Alpine A390 - veicoli elettrici a trazione integrale - sono stati avvisati giovedì e venerdì. Il marchio ha individuato un difetto nell'inverter del motore posteriore , che potrebbe causare un surriscaldamento. \"Chiediamo ai nostri clienti di non utilizzare il veicolo, poiché non possiamo escludere il rischio di un principio di incendio\", ha spiegato all'AFP una portavoce di Renault Group. \"Siamo consapevoli del disagio, proprio in questo periodo di festività, e ci stiamo adoperando per trovare soluzioni per le persone coinvolte\", ha aggiunto. Renault chiarisce il numero dei veicoli coinvolti Secondo Renault, la cifra di circa 1.800 veicoli interessati , riportata da diversi organi di stampa, includeva anche auto non ancora in circolazione. Alpine, vendite in crescita nel 2026 Alpine rappresenta il marchio di lusso del gruppo, accanto a Renault e Dacia. Dopo aver venduto 11.000 unità nel 2025 , il brand ha raggiunto quota 15.000 nei primi undici mesi del 2026 .",
+     "url": "https://www.agi.it/economia/news/2026-12-26/renault-alpine-rischio-incendio--40643880/",
+     "published": "2026-12-26T13:17:49+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/131533496-129f7de0-c05d-4970-b0f4-2aa69d82f2c6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 2.15,
+   "headline": "Renault ferma oltre 1.100 auto Alpine per rischio incendio",
+   "teaser": "I proprietari di questi 1.152 esemplari di Alpine A390 - veicoli elettrici a trazione integrale - sono stati avvisati giovedì e venerdì. Il marchio ha individuato un difetto nell'inverter del motore posteriore, che potrebbe causare un surriscaldamento",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/e8b5ad0cac00acf77a009735ddd015b059ca5bc8/skytg24/it/motori/2026/12/26/renault-fermo-alpine/5873058651763838972.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI"
+   ]
+  },
+  {
+   "id": "d42650c56b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Condono edilizio, ecco quante pratiche ogni dipendente comunale si troverà a smaltire",
+     "summary": "La Legge di Bilancio per il 2027 - dopo una lunga trattativa, varie versioni apparse come potenziali forme definitive e poi accantonate, e mole polemiche - contiene al suo interno una misura pensata per chiudere le pratiche relative ai condoni edilizi degli scorsi decenni e ancora pendenti. Un carico di lavoro potenzialmente enorme, e che potrebbe pesare in modo significativo sui Comuni chiamati a gestire queste pratiche.",
+     "url": "https://tg24.sky.it/economia/2026/12/26/condono-edilizio-pratiche-dipendente-comunale",
+     "published": "2026-12-27T05:36:22.584464+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2f740d6821418c44f7df2211d9bffc63b16ea5a0/skytg24/it/economia/2024/02/25/bonus-casa-ristrutturazione-2024/superbonus_ipa_6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nLa Legge di Bilancio per il 2027 - dopo una lunga trattativa, varie versioni apparse come potenziali forme definitive e poi accantonate, e mole polemiche - contiene al suo interno una misura pensata per chiudere le pratiche relative ai condoni edilizi degli scorsi decenni e ancora pendenti. Un carico di lavoro potenzialmente enorme, e che potrebbe pesare in modo significativo sui…"
+    }
+   ],
+   "section": "economia",
+   "score": 1.0,
+   "headline": "Condono edilizio, ecco quante pratiche ogni dipendente comunale si troverà a smaltire",
+   "teaser": "La Legge di Bilancio per il 2027 - dopo una lunga trattativa, varie versioni apparse come potenziali forme definitive e poi accantonate, e mole polemiche - contiene al suo interno una misura pensata per chiudere le pratiche relative ai condoni edilizi degli scorsi decenni e ancora pendenti. Un carico di lavoro potenzialmente enorme, e che potrebbe pesare in modo significativo sui Comuni chiamati a gestire queste pratiche.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2f740d6821418c44f7df2211d9bffc63b16ea5a0/skytg24/it/economia/2024/02/25/bonus-casa-ristrutturazione-2024/superbonus_ipa_6.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "6799e9c84d",
+   "articles": [
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Scontro sul dl Kiev: lite tra Salvini e FI sugli aiuti dopo il voto",
+     "summary": "Il leghista martedì darà l’ok al decreto ma in cdm insisterà sul no all’invio di armi: decida il nuovo governo. Tajani contrario",
+     "url": "https://www.repubblica.it/politica/2026/12/27/news/armi_kiev_scontro_lite_salvini_fi-425827655/",
+     "published": "2026-12-27T00:00:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Kiev: decreto sì, armi forse. Imbarazzo del Pd sul voto",
+     "summary": "Il decreto sì, le armi ni. Martedì 29 dicembre è atteso in Consiglio dei ministri, l’ultimo dell’anno e ultima fatica del governo Meloni prima di qualche giorno di pausa, il...",
+     "url": "https://www.ilsole24ore.com/art/kiev-decreto-si-armi-forse-imbarazzo-pd-voto-AJbhmkxC",
+     "published": "2026-12-26T19:42:38+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/ilsolematera_20261226203414109_699406495c498b43295bd1566fbd27ed-U18030226722SIs-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Attesa per il decreto sugli aiuti Ucraina, altolà della Lega sulle armi",
+     "summary": "Primo step per proseguire col sostegno a Kiev. Salvini non vuole altri invii prima del voto",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html",
+     "published": "2026-12-26T19:03:43+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/11f296e25e4855500f464c0f2947bbca.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'appuntamento è per martedì mattina, ultimo Consiglio dei ministri prima della fine dell'anno e, forse, il tornante più insidioso prima di lanciare il centrodestra nella corsa elettorale. Va rinnovato il decreto che fa da cornice all'invio di aiuti, anche militari, a Kiev. \nNonostante i dubbi della Lega. Ma Giorgia Meloni è sicura che anche questa volta la coalizione saprà trovare \"una sintesi\",…"
+    }
+   ],
+   "section": "politica",
+   "score": 3.1591,
+   "headline": "Kiev: decreto sì, armi forse. Imbarazzo del Pd sul voto",
+   "teaser": "Il decreto sì, le armi ni. Martedì 29 dicembre è atteso in Consiglio dei ministri, l’ultimo dell’anno e ultima fatica del governo Meloni prima di qualche giorno di pausa, il...",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/11f296e25e4855500f464c0f2947bbca.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "la Repubblica",
+    "Il Sole 24 Ore",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "a484a79029",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Rush finale per la manovra e il 29 ultimo CDM",
+     "summary": "Tappe serrate come da tradizione per il rush finale della finanziaria che entro il 31 dicembre deve essere legge per evitare l'esercizio provvisorio",
+     "url": "https://tg24.sky.it/politica/video/2026/12/26/rush-finale-per-la-manovra-e-il-29-ultimo-cdm-1149771",
+     "published": "2026-12-27T05:36:22.582684+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b12be66e2f544f2424c30cdf9cc63de8cc1c2464/skytg24/it/politica/video/2026/12/26/1149771_1798296853701_thumb_494.0000001_1798299255508.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tappe serrate come da tradizione per il rush finale della finanziaria che entro il 31 dicembre deve essere legge per evitare l'esercizio provvisorio"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, Le misure principali della legge di bilancio",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/26/manovra-2027-le-misure-principali-della-legge-di-bilancio-1149835",
+     "published": "2026-12-27T05:36:22.582429+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/41133bfb9bfd1498111a359f8418baa2ccc1fe18/skytg24/it/politica/video/2026/12/26/1149835_1798308412115_thumb_494.0000001_1798309747528.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Manovra 2027, Le misure principali della legge di bilancio\nPolitica"
+    }
+   ],
+   "section": "politica",
+   "score": 1.15,
+   "headline": "Rush finale per la manovra e il 29 ultimo CDM",
+   "teaser": "Tappe serrate come da tradizione per il rush finale della finanziaria che entro il 31 dicembre deve essere legge per evitare l'esercizio provvisorio",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b12be66e2f544f2424c30cdf9cc63de8cc1c2464/skytg24/it/politica/video/2026/12/26/1149771_1798296853701_thumb_494.0000001_1798299255508.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "3970a14d18",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, droni russi su Zaporizhzhia: morta donna. Dopo la tregua esplosioni a Kiev",
+     "summary": "Missili su Kiev allo scadere del cessate il fuoco, ma anche durante la tregua non sono mancate le reciproche accuse di violazione. Raid russo sull'area di Zaporizhzhia: una vittima. Aereo militare russo sospettato di aver violato lo spazio aereo finlandese",
+     "url": "https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-27T05:36:22.584556+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4ca9b609592155e9a5fc91d9ffa93e0ed4c907e2/skytg24/it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261221232247976_6852fac8e735888421a87164006566fe.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nIl cessate il fuoco negoziato dagli Stati Uniti tra Russia e Ucraina è scaduto alle 22 del 25 dicembre. Missili su Kiev allo scadere della tregua, ma anche durante il cessate il fuoco ci sono state reciproche accuse di violazione. Il ministero della Difesa di Mosca punta il dito contro Kiev per aver infranto, in oltre 3.556 occasioni, la tregua natalizia, entrata in vigore la sera del…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, esplosioni a Kiev poco dopo fine della tregua",
+     "summary": "Si è conclusa alle 22 la fragile tregua natalizia tra Ucraina e Russia, interrotta più volte dalla denuncia da entrambe le parti di violazioni e subito dopo la fine delle ostilità a Kiev sono state udite esplosioni. Intanto in Finlandia si sospetta una nuova violazione dello spazio aereo",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/ucraina-esplosioni-a-kiev-poco-dopo-fine-della-tregua-1149708",
+     "published": "2026-12-27T05:36:22.584345+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cc9f20acc1594a74b959600a569e840bea9c9221/skytg24/it/mondo/video/2026/12/26/1149708_1798241012658_thumb_494.0000001_1798264692753.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si è conclusa alle 22 la fragile tregua natalizia tra Ucraina e Russia, interrotta più volte dalla denuncia da entrambe le parti di violazioni e subito dopo la fine delle ostilità a Kiev sono state udite esplosioni. Intanto in Finlandia si sospetta una nuova violazione dello spazio aereo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, attacco russo subito dopo tregua",
+     "summary": "Finita la tregua di Natale, la Russia torna a colpire Kiev: un morto e almeno tredici feriti, gran parte della capitale è senz'acqua. E sale la tensione in Finlandia: dopo il missile abbattuto mercoledì, Helsinki denuncia un nuovo sospetto sconfinamento russo",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-attacco-russo-subito-dopo-tregua-1149736",
+     "published": "2026-12-27T05:36:22.583389+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/afba9077a569e67f7af7fe5b4f29f22810a5e358/skytg24/it/mondo/video/2026/12/26/1149736_1798282964455_thumb_494.0000001_1798285156647.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Finita la tregua di Natale, la Russia torna a colpire Kiev: un morto e almeno tredici feriti, gran parte della capitale è senz'acqua. E sale la tensione in Finlandia: dopo il missile abbattuto mercoledì, Helsinki denuncia un nuovo sospetto sconfinamento russo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra in Ucraina, attacco russo ad una centrale di Kiev",
+     "summary": "Le forze armate russe hanno lanciato un attacco coordinato contro l'Ucraina con armi ad alta precisione dopo la scadenza della prima fase del cessate il fuoco che era stato concordato. Secondo un comunicato rilasciato dal ministero della difesa russo Mosca ha attaccato una centrale termoelettrica a Kiev. Le forze russe hanno anche attaccato una nave da carico in mare che trasportava rifornimenti militari al porto di Odessa. La tregua concordata prevede che Russia e Ucraina sospendano gli attacchi anche in occasione del Capodanno e del Natale ortodosso",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/guerra-in-ucraina-attacco-russo-ad-una-centrale-di-kiev-1149756",
+     "published": "2026-12-27T05:36:22.583225+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3a47cb1085c7899bed0298864d511c320a0abde3/skytg24/it/mondo/video/2026/12/26/1149756_1798288359086_thumb_494.0000001_1798290226120.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, nuovi raid di Mosca: scaduta la tregua",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803",
+     "published": "2026-12-27T05:36:22.582599+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/798144ce65ab434a03b313f3f9c1bde537a40312/skytg24/it/mondo/video/2026/12/26/1149803_1798302106536_thumb_494.0000001_1798302233858.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Polonia: spazio aereo violato da Russia. Zelensky: Mosca prepara raid",
+     "summary": "\"I russi hanno attaccato l'Ucraina prima della tregua di Natale e subito dopo\", ha denunciato Zelensky, accusando Mosca di \"vanificare la diplomazia” e avvertendo del rischio di nuovi attacchi su vasta scala prima di Capodanno. Intanto, il premier polacco Donald Tusk ha denunciato una violazione dello spazio aereo del Paese da parte di un drone, probabilmente russo",
+     "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-27T05:36:22.582065+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1b4f5e57b07732d6cc41c3a4dd554aadc91ddd14/skytg24/it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-2310786441.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Tregua finita, Kiev torna sotto attacco. Mosca: \"Guerra va avanti\"",
+     "summary": "Zelensky: \"Putin prepara massici raid prima di Capodanno\". In migliaia senza acqua e luce",
+     "url": "https://www.rainews.it/articoli/2026/12/la-guerra-russo-ucraina-tregua-finita-kiev-torna-sotto-attacco-mosca-guerra-va-avanti-zelensky-putin-prepara-massici-raid-prima-di-capodanno-in-migliaia-senza-acqua-e-luce-45b6ebbc-19ce-4055-9fb6-b337c0710cd9.html",
+     "published": "2026-12-27T04:42:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "Mosca",
+      "Russia",
+      "Ucraina",
+      "Kiev",
+      "Zelensky",
+      "Putin"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798244525293_AFPEBUKHvHighResUkraineRussiaConflictWar.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ucraina: blackout a Dnipro dopo attacco russo. Missile russo in Finlandia, Europa in allarme",
+     "summary": "Il ministero della Difesa di Mosca conferma che 'l'operazione militare speciale' continua, malgrado gli appelli a un cessate il fuoco duraturo. Zelensky avverte: \"La Russia prepara raid massicci prima di Capodanno\"",
+     "url": "https://www.rainews.it/maratona/2026/12/tregua-finita-lucraina-torna-sotto-le-bombe-missile-russo-in-finlandia-europa-in-allarme-e61d6159-4e75-454b-a0f2-168654963568.html",
+     "published": "2026-12-27T04:38:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "tregua",
+      "aiuti",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Mosca",
+      "Stati Uniti",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Europa",
+      "Kiev",
+      "Donald Trump",
+      "Unione Europea",
+      "Ucraina",
+      "NATO",
+      "Vladimir Putin",
+      "onu",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798347742154_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Allarme raid in Ucraina prima di Capodanno. Sconfina un drone russo in Polonia",
+     "summary": "Tensione anche sui cieli del Baltico",
+     "url": "https://www.rainews.it/video/2026/12/allarme-raid-in-ucraina-prima-di-capodanno-sconfina-un-drone-russo-in-polonia-ef373a4b-c094-4867-ad33-1c11bf320a86.html",
+     "published": "2026-12-27T00:58:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Guerra Ucraina",
+      "Ucraina"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798327499048_SON_musilli_Ucraina.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Guerra Ucraina - Russia, le news di oggi. Nuovo raid russo a Zaporizhzhia, 4 feriti. Blackout a Dnipro dopo attacco russo",
+     "summary": "Il presidente ucraino: “Mosca prepara un massiccio attacco”",
+     "url": "https://www.repubblica.it/esteri/2026/12/27/diretta/guerra_ucraina_russia_news_oggi-425827760/",
+     "published": "2026-12-26T23:08:16+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Guerra Russia Ucraina"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina, Zelensky: \"Russia prepara un massiccio attacco\". Drone sospetto nello spazio aereo polacco",
+     "summary": "(Adnkronos) - Missili sulla capitale subito dopo la fine della tregua di Natale: morti e feriti. Colpite le infrastrutture civili. Varsavia denuncia ln'incursione di un drone nel suo spazio aereo e intercetta un aereo militare russo sul Mar Baltico",
+     "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-attacco-droni-polonia_4nfHRKNSYs1Btp2em8McJL",
+     "published": "2026-12-26T22:02:33+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2266de87682d-863f2aca64dd-1000/format/medium/ucraina_attacco_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Polonia, intercettato aereo russo sul Mar Baltico. Zelensky avverte: \"Russia prepara grande offensiva\"",
+     "summary": "(Adnkronos) - Morti e feriti in raid dopo tregua di Natale. A Kiev in migliaia senza acqua e riscaldamento",
+     "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-newsoggi-26-dicembre_1wcRxKR2DbLYHBA7lQlDUx",
+     "published": "2026-12-26T14:55:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22667a272c80-47c64b04a834-1000/format/medium/ucraina_attacco26.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Zelensky: \"Mosca prepara nuovi raid\". Missili su Kiev dopo la tregua di Natale, un morto e...",
+     "summary": "AGI - Kiev è stata colpita da due ondate di attacchi missilistici dopo la scadenza della tregua concordata per Natale tra Ucraina e Russia. Il bilancio è di un morto e almeno 14 feriti. I raid hanno provocato danni a edifici in alcuni quartieri e l'interruzione della corrente elettrica e acqua in gran parte della città. Un quartiere residenziale di Vinnytsia , città dell'Ucraina centro-occidentale nella regione della Podolia, ha subito un attacco aereo nella notte che ha provocato danni ingenti. Secondo quanto riportato di Ukrinform, a rendere nota la notizia è stato il sindaco della città. Tremila edifici a Kiev senza riscaldamento A Kiev, in particolare, oltre 3.000 edifici residenziali sono rimasti senza riscaldamento. Lo ha riferito il presidente ucraino, Volodymyr Zelensky: \"Un nuovo attacco è iniziato meno di un'ora dopo la fine del cessate il fuoco\", ha scritto il leader di Kiev su X, \"da ieri fino a questa mattina, i russi hanno impiegato 11 missili balistici e decine di droni a propulsione a getto. Ancora una volta, hanno colpito impianti energetici, sistemi di approvvigionamento idrico e infrastrutture logistiche. Hanno inoltre utilizzato missili balistici di fabbricazione nordcoreana contro le infrastrutture energetiche\", prosegue il post del presidente ucraino, in cui riferisce che \"sono state colpite centrali elettriche, il sistema di trasmissione dell'energia elettrica e una delle stazioni di pompaggio che rifornisce Kiev di acqua\". \"A causa di questo attacco e del precedente, almeno 3.000 condomini a Kiev sono rimasti senza riscaldamento. Purtroppo, si registrano delle vittime\", ha aggiunto Zelensky secondo cui Vladimir \"Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici della parte americana e rendere la vita estremamente difficile alle persone nelle città e comunità, persino durante un periodo di tregua concordato\". Altre due tregue in programma Sono in programma altre due tregue nei prossimi giorni, sempre da 48 ore: una per Capodanno e l'ultima il 6 e 7 gennaio, in occasione del Natale ortodosso in Russia. Ma secondo il leader di Kiev, Mosca si sta preparando a un nuovo massiccio attacco contro l'Ucraina: \"Informeremo i nostri partner e ci aspettiamo che la parte americana assuma un ruolo più attivo nel sostenere gli sforzi diplomatici e nel prevenire un'escalation\", si legge nel post di Zelensky. \"Un cessate il fuoco deve portare un sollievo concreto alla popolazione. La tattica russa, volta a vanificare sia il cessate il fuoco che la diplomazia, deve ricevere una risposta ferma e giusta\", ha ammonito il presidente ucraino. Le accuse di Kiev a Mosca durante la tregua Nel primo giorno del cessate il fuoco temporaneo — entrato in vigore mercoledì sera — le forze russe hanno continuato a tentare assalti, hanno impiegato un gran numero di droni d'attacco e hanno bombardato le posizioni ucraine. Nel secondo giorno una donna è rimasta uccisa a Zaporizhzhia. \"Nonostante il cessate il fuoco, nelle ultime 24 ore il nemico non ha interrotto le operazioni d'assalto, gli attacchi massicci con droni kamikaze, né i bombardamenti contro le posizioni delle nostre truppe e i centri abitati. Nel respingere tali attacchi, le forze di difesa ucraine hanno inflitto perdite al nemico\" , si legge nella nota rilanciata dalle agenzie. A essere colpite sono state le regioni di Kherson , Donetsk — dove sono state uccise due persone — e dove sono rimasti feriti quattro civili . La replica di Mosca: \"3.556 violazioni ucraine\" Dura la controaccusa della Russia , che ha puntato il dito contro l'Ucraina sostenendo che Kiev abbia violato oltre 3.000 volte la tregua temporanea di Natale. \"Complessivamente, durante il cessate il fuoco, sono state registrate 3.556 violazioni della tregua da parte ucraina\" , ha dichiarato il ministero della Difesa russo in un comunicato, citato dalle agenzie di stampa russe. Stato Maggiore e Forze Armate: continue violazioni della tregua Nelle ultime 24 ore, il 24 dicembre, sono stati registrati 101 scontri a fuoco tra le Forze di Difesa ucraine e gli invasori russi sulla linea del fronte. Lo riporta Ukrinform che cita un post dello Stato Maggiore delle Forze Armate ucraine riguardante la situazione alle ore 8:00 di venerdì 25 dicembre. \" Nonostante il cessate il fuoco dichiarato - è scritto in un post - il nemico ha continuato le sue operazioni di assalto, con massicci attacchi con droni kamikaze e bombardamenti nelle ultime 24 ore \". I russi riporta ancora Ukrinform, hanno schierato 4.033 droni kamikaze e condotto 655 attacchi di bombardamento contro aree popolate e posizioni militari ucraine, di cui nove utilizzando sistemi di lancio multiplo di razzi. Trump: \"Gli Usa invieranno missili Patriot all'Ucraina\" Sul fronte degli aiuti militari, gli Stati Uniti invieranno missili Patriot all'Ucraina. Lo ha annunciato il presidente Donald Trump in conferenza stampa a Mar-a-Lago , aggiungendo che \"ne hanno disperatamente bisogno\" . \"Li aiuteremo a ottenere alcuni missili Patriot. Gliene forniremo un po'. Li stiamo mandando in Europa. Li stiamo mandando alla Nato. La Nato li paga, ma faremo in modo che ricevano dei Patriot. Sì, ne hanno un bisogno disperato\" , ha concluso Trump.",
+     "url": "https://www.agi.it/estero/news/2026-12-25/ucraina-tregua-natale-accuse-kiev-mosca-40626573/",
+     "published": "2026-12-26T14:45:40+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/060737269-451efa8f-b9de-437e-ad49-db3e653fa7d1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Zelensky, 'oltre 3mila edifici a Kiev senza riscaldamento dopo i raid russi'",
+     "summary": "'Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html",
+     "published": "2026-12-26T13:12:51+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mosca, operazione speciale militare continua dopo la scadenza della tregua",
+     "summary": "Lo afferma il ministero della Difesa",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_94ede4e6-83eb-45a1-9871-c5c469d23bcc.html",
+     "published": "2026-12-26T09:58:32+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tusk, 'violato il nostro spazio aereo da un drone probabilmente russo'",
+     "summary": "'Nei pressi di Hrubieszów. Sul posto operano le autorità competenti'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_80b99bd7-1807-4bb7-90f6-8e0be0294845.html",
+     "published": "2026-12-26T20:21:29+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 6.8,
+   "headline": "Ucraina, Polonia: spazio aereo violato da Russia. Zelensky: Mosca prepara raid",
+   "teaser": "\"I russi hanno attaccato l'Ucraina prima della tregua di Natale e subito dopo\", ha denunciato Zelensky, accusando Mosca di \"vanificare la diplomazia” e avvertendo del rischio di nuovi attacchi su vasta scala prima di Capodanno. Intanto, il premier polacco Donald Tusk ha denunciato una violazione dello spazio aereo del Paese da parte di un drone, probabilmente russo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/4ca9b609592155e9a5fc91d9ffa93e0ed4c907e2/skytg24/it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261221232247976_6852fac8e735888421a87164006566fe.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "Adnkronos",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "6d8ea183b5",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Nave da guerra americana al largo coste cubane. Il video",
+     "summary": "Come mostra un video girato il 24 dicembre, una unità navale USA è stata segnalata a 12 chilometri da Playa Covarrubias, a circa 10 ore di viaggio da L'Avana. I passeggeri hanno notato anche la presenza di elicotteri a bordo dell'unità navale militare",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/nave-da-guerra-americana-al-largo-coste-cubane-il-video-1149719",
+     "published": "2026-12-27T05:36:22.584090+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f4174c2fccfb7b22a427e1b50b5249899d9ae426/skytg24/it/mondo/video/2026/12/26/1149719_1798267460072_thumb_494.0000001_1798269452771.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Come mostra un video girato il 24 dicembre, una unità navale USA è stata segnalata a 12 chilometri da Playa Covarrubias, a circa 10 ore di viaggio da L'Avana. I passeggeri hanno notato anche la presenza di elicotteri a bordo dell'unità navale militare"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, avvistata nave da guerra Usa al largo dell'isola",
+     "summary": "Come riporta l'agenzia, l'avvistamento è stato effettuato da alcuni passeggeri a bordo di una nave da crociera",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/cuba-avvistata-nave-da-guerra-usa-al-largo-dellisola-1149718",
+     "published": "2026-12-27T05:36:22.584069+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c9b25ec6f23d73e03ed3237109e8bc768e7b45e6/skytg24/it/mondo/video/2026/12/26/1149718_1798267459792_thumb_494.0000001_1798269452861.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Come riporta l'agenzia, l'avvistamento è stato effettuato da alcuni passeggeri a bordo di una nave da crociera"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba: cresce la tensione con Usa, avvistata nave da guerra",
+     "summary": "La nave da guerra della marina statunitense Hershel \"Woody\" Williams è stata avvistata durante le vacanze natalizie al largo della costa di Cuba, mentre crescono i timori di un possibile attacco militare statunitense. Il presidente degli Stati Uniti Donald Trump ha dichiarato che la sua amministrazione valuterà nelle prossime settimane se intraprendere un'azione militare contro Cuba. Il Pentagono ha recentemente intensificato i voli di sorveglianza vicino all'isola e sta inviando centinaia di Marines e forze di operazioni speciali alla base navale statunitense di Guantanamo Bay, nel sud-est di Cuba",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/cuba-cresce-la-tensione-con-usa-avvistata-nave-da-guerra-1149737",
+     "published": "2026-12-27T05:36:22.583484+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2ffca811b2965c437fa18b6df0217e68f2a8153f/skytg24/it/mondo/video/2026/12/26/1149737_1798283185340_thumb_494.0000001_1798283744474.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La nave da guerra della marina statunitense Hershel \"Woody\" Williams è stata avvistata durante le vacanze natalizie al largo della costa di Cuba, mentre crescono i timori di un possibile attacco militare statunitense. Il presidente degli Stati Uniti Donald Trump ha dichiarato che la sua amministrazione valuterà nelle prossime settimane se intraprendere un'azione militare contro Cuba. Il Pentagono…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, avvistata nave da guerra Usa. L'Avana: \"Se qualcuno fa passo falso trova l'inferno\"",
+     "summary": "Dopo l'avvistamento della nave da guerra della Marina statunitense Hershel \"Woody\" Williams al largo delle coste cubane, il presidente cubano Miguel Díaz-Canel ha avvertito che qualsiasi aggressione militare contro l'isola scatenerebbe \"un inferno\". Ha inoltre assicurato che il Paese si sta preparando a una possibile aggressione e che “non ci saranno né resa né sorprese”. Intanto la Federal Aviation Administration ha annunciato modifiche alle rotte dei voli diretti a Miami dall’estero durante le festività per “operazioni speciali”",
+     "url": "https://tg24.sky.it/mondo/2026/12/26/usa-cuba-nave-guerra",
+     "published": "2026-12-27T05:36:22.582288+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a9944324494452a7f492b1e441e18006c0854b94/skytg24/it/mondo/2026/12/26/usa-cuba-nave-guerra/Screenshot_2026-12-26_070949.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, avvistata nave militare Usa a largo dell'isola",
+     "summary": "Ore di tensione alta tra Stati Uniti. Da settimane l'attenzione dell'amministrazione a guida Trump nei confronti dell'isola è salita, ore fa una nave da guerra statunitense è stata avvistata al largo delle coste cubane. E l'autorità per l'aviazione Usa avvisa che i voli per la Florida dall'estero seguiranno rotte diverse a causa di \"operazioni speciali\"",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/26/cuba-avvistata-nave-militare-usa-1149862",
+     "published": "2026-12-27T05:36:22.582141+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8439e5603b507222a947f5c9a34f81f20e16235a/skytg24/it/mondo/video/2026/12/26/1149862_1798324374973_thumb_494.0000001_1798325064786.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
+     "summary": "Nave avvistata al largo dell'isola. Il no Maga e il monito di Pechino. Diaz-Canel: 'Sarà l'inferno'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+     "published": "2026-12-27T01:34:19+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Cuba: avvistata una nave militare Usa al largo dell'isola (VIDEO)",
+     "summary": "AGI - Una nave da guerra americana è stata avvistata al largo delle coste di Cuba . Lo riferisce la Reuters. Si tratterebbe della 'Woody' Williams e lo testimonia un video che mostra la nave e 12 miglia da Playa Covarrubias. Ci sarebbero anche elicotteri a bordo. Sulla base dei dati di tracciamento, l'imbarcazione da guerra sarebbe passata vicino ad una nave da crociera da cui sono state riprese le immagini. La conferma del Pentagono: esercitazione al largo di Cuba La nave da guerra Usa avvistata al largo delle coste dell'isola di Cuba sta \"conducendo una serie di attività di addestramento marittimo e anfibio nei Caraibi, anche nelle vicinanze della base navale statunitense di Guantanamo\". È quanto ha riferito un funzionario del Comando Sud (USSOUTHCOM) all'emittente americana ABC News, dopo che la USS Hershel 'Woody' Williams è stata filmata nell'area da passeggeri di una nave da crociera che navigava al largo della punta orientale di Cuba, il 24 dicembre. US Navy warship Hershel “Woody” Williams was spotted off the Cuban coast as tensions rise amid fears of a possible US strike. https://t.co/HNf1LP14hm — Al Jazeera English (@AJEnglish) December 26, 2026 > Possibile una azione militare contro l'isola L'amministrazione americana stabilirà nel giro di poche settimane se sia necessaria un'azione militare contro l'isola. Lo ha dichiarato il presidente degli Stati Uniti, Donald Trump. \"Lo capiremo\" nel giro di poche settimane, ha affermato il capo della Casa Bianca. \"Non lo sappiamo, ma nelle prossime settimane lo stabiliremo\", ha spiegato il presidente americano in merito a un eventuale intervento militare degli Stati Uniti contro Cuba. \"Non sappiamo se stiano fabbricando armi o altro, ma lo accerteremo\", ha aggiunto riferendosi ai cubani, senza fornire ulteriori spiegazioni. La replica della Cina: \"Cessino le minacce di ricorso alla forza\" Immediata la reazione della Cina, che ha dichiarato che Washington dovrebbe porre fine a qualsiasi minaccia di ricorso alla forza contro Cuba, in seguito alle parole del presidente statunitense Usa. \" Gli Stati Uniti dovrebbero ascoltare gli appelli della comunità internazionale e cessare immediatamente le minacce di ricorso alla forza contro Cuba, così come ogni forma di blocco e sanzione \", ha affermato il portavoce del ministero degli Esteri, Guo Jiakun, durante un briefing con la stampa. \" La Cina continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell'opposizione a qualsiasi interferenza esterna \", ha ammonito il portavoce.",
+     "url": "https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/",
+     "published": "2026-12-26T18:26:43+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/061907426-f404925a-b317-4828-97d2-4ef1851e53f0.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+     "summary": "'Consapevoli delle sfide che dobbiamo affrontare, nessuna sorpresa'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html",
+     "published": "2026-12-27T01:56:17+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "++ Díaz-Canel, 'se qualcuno fa un passo falso con Cuba troverà l'inferno' ++",
+     "summary": "Popolazione invitata a 'restare in allerta' anche durante le festività",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_80e26886-06b2-4902-9735-8a3b90dd4e9e.html",
+     "published": "2026-12-26T10:12:46+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Navi da guerra e esercitazioni, tra Usa e Cuba è alta tensione: “Se attaccano sarà l’inferno”",
+     "summary": "Trump annuncia una decisione a breve e prepara il pretesto: “L’Avana non può avere armi”. Maga e dem lo frenano. Si teme un’offensiva il 3 gennaio per oscurare l’insediamento del Congresso",
+     "url": "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/",
+     "published": "2026-12-27T00:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6983,
+   "headline": "Cuba, avvistata nave da guerra Usa al largo dell'isola",
+   "teaser": "Come riporta l'agenzia, l'avvistamento è stato effettuato da alcuni passeggeri a bordo di una nave da crociera",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f4174c2fccfb7b22a427e1b50b5249899d9ae426/skytg24/it/mondo/video/2026/12/26/1149719_1798267460072_thumb_494.0000001_1798269452771.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "47e36c0a7b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Media: 67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti",
+     "summary": "Nelle ultime ore due donne sono morte e 24 persone sono rimaste ferite dopo l’intercettazione di un missile nella regione di Riad. Sette civili sono stati uccisi e altri 60 feriti in un raid contro una scuola che ospitava sfollati a Taiz",
+     "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-iran-usa-trump-news-diretta",
+     "published": "2026-12-27T05:36:22.582108+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/25b8022ea26b32bcad238c571caad09f4b0974b2/skytg24/it/mondo/2026/12/27/guerra-iran-usa-trump-news-diretta/ansa-israele.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nA Tel Aviv sessantasette persone sono rimaste ferite durante le proteste nel corso della manifestazione antigovernativa. Lo ha riferito il servizio nazionale di emergenza israeliano, scrive Haaretz. Di queste, sedici sono agenti di polizia. Trentacinque persone sono state ricoverate in ospedale. Secondo quanto riferito dalla polizia israeliana, alcuni manifestanti hanno lanciato una…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+     "summary": "'Trentacinque sono state ricoverate in ospedale'. I dimostranti arrestati sono 14",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html",
+     "published": "2026-12-26T22:20:19+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/cbb05547c9ca019db28eed6036cc703d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Questa sera a Tel Aviv, sessantasette\npersone sono rimaste ferite durante le proteste nel corso della\nmanifestazione antigovernativa. Lo ha riferito il servizio\nnazionale di emergenza israeliano, scrive Haaretz. Di queste,\nsedici sono agenti di polizia. Trentacinque persone sono state\nricoverate in ospedale.\n                                    \nSecondo quanto riferito dalla polizia israeliana,…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Tel Aviv, migliaia contro Eisenkot, aspri scontri con la polizia: 123 i feriti",
+     "summary": "Al grido di 'Via gli arabi', la protesta antigovernativa si è trasformata in guerriglia urbana dopo che i manifestanti hanno sfondato i blocchi della polizia occupando l'autostrada di Ayalon",
+     "url": "https://www.rainews.it/video/2026/12/israele-migliaia-contro-eisenkot-scontri-con-polizia-feriti-video-7723a436-b9eb-4984-a3af-ac00af1ae3ec.html",
+     "published": "2026-12-27T05:01:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "manifestanti",
+      "Tel Aviv",
+      "Netanyahu",
+      "Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798347775591_vlcsnaphms.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tel Aviv, migliaia contro Eisenkot, aspri scontri con la polizia: 123 i feriti\nAl grido di 'Via gli arabi', la protesta antigovernativa si è trasformata in guerriglia urbana dopo che i manifestanti hanno sfondato i blocchi della polizia occupando l'autostrada di Ayalon"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Caos a Tel Aviv: scontri e tensione alle proteste, carica la polizia a cavallo",
+     "summary": "Il bilancio degli scontri antigovernativi nella notte: 45 manifestanti arrestati e 43 agenti feriti, di cui 13 ricoverati in ospedale",
+     "url": "https://www.rainews.it/video/2026/12/caos-a-tel-aviv-scontri-e-tensione-alle-proteste-carica-la-polizia-a-cavallo-7b9802e0-80c3-4b25-bca6-56ce9e49769c.html",
+     "published": "2026-12-27T02:05:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "proteste",
+      "Scontri",
+      "manifestazione",
+      "Feriti",
+      "Arresti",
+      "Tel Aviv",
+      "Benjamin Netanyahu",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798323114365_AFPEFGAvHighResIsraelPolitcsProtest.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "summary": "Durante la manifestazione antigovernativa organizzata a Tel Aviv",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
+     "published": "2026-12-26T23:21:31+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Tel Aviv, in migliaia manifestano contro il governo Eisenkot su appello di Netanyahu",
+     "summary": "Centinaia di manifestanti antigovernativi si sono riversati sull'autostrada Ayalon. 37 agenti feriti, 29 arresti. Offensiva Houthi: colpita scuola a Taiz, 7 morti. Israele: entro 15 aprile disarmo di Hamas",
+     "url": "https://www.rainews.it/maratona/2026/12/tel-aviv-in-migliaia-manifestano-contro-il-governo-eisenkot-su-appello-di-netanyahu-dd596bd4-1062-47cc-93b1-af2d766c998d.html",
+     "published": "2026-12-26T23:03:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "Negoziati",
+      "tregua",
+      "stragi",
+      "bombardamenti",
+      "bombe al fosforo",
+      "genocidio",
+      "Guerra Iran-Usa",
+      "Guerra Iran-Stati Uniti",
+      "Guerra Iran-Israele-Usa",
+      "Stati Uniti",
+      "Teheran",
+      "Siria",
+      "Libano",
+      "Palestina",
+      "Stretto di Hormuz",
+      "Gaza",
+      "Iran",
+      "Tel Aviv",
+      "Yemen",
+      "hormuz",
+      "USA",
+      "Israele",
+      "Bahrein",
+      "Qatar",
+      "Hamas",
+      "Iran",
+      "Donald Trump",
+      "Abbas Araghchi",
+      "Pierbattista Pizzaballa",
+      "Knesset",
+      "Benjamin Netanyahu",
+      "Israele",
+      "Yashar",
+      "Masoud Pezeshkian",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798336890962_israele_.jfif",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
+     "summary": "'Sette di loro sono stati ricoverati'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
+     "published": "2026-12-26T21:50:19+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Tel Aviv, I manifestanti anti-governativi invadono autostrada Ayalon",
+     "summary": "Scontri con la polizia che lancia granate stordenti mentre carica la folla",
+     "url": "https://www.rainews.it/video/2026/12/tel-aviv-i-manifestanti-anti-governativi-invadono-autostrada-ayalon-3b31e8c4-37d7-423b-8104-ff943fc35ead.html",
+     "published": "2026-12-26T21:06:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Autostrada",
+      "manifestazione",
+      "video",
+      "Tel Aviv"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798319320581_copertina_israele_autostrada.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Israele, migliaia in piazza contro il governo Eisenkot su appello di Netanyahu. Tensioni a Tel Aviv",
+     "summary": "La polizia ha annunciato il dispiegamento di oltre 2.000 agenti. L'ex primo ministro ha pubblicato un video messaggio rivolto ai manifestanti",
+     "url": "https://www.rainews.it/video/2026/12/israele-migliaia-in-piazza-contro-il-governo-eisenkot-su-appello-di-netanyahu-tensioni-a-tel-aviv-28f6061a-3349-4f1a-b9da-c61b64ce59c6.html",
+     "published": "2026-12-26T20:53:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "antigovernativa",
+      "manifestazione",
+      "Tel Aviv",
+      "Israele",
+      "Benyamin Netanyahu",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798318513886_copertina_israele.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
+     "summary": "'Vuole censurare i social media. Sono i più grandi nemici della democrazia'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html",
+     "published": "2026-12-26T19:21:21+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
+     "summary": "'Contro incitazioni pericolose che mirano a incendiare le strade e alimentare i conflitti'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/eisenkot-difendere-a-oltranza-il-diritto-di-manifestare-ma-respingere-le-menzogne_6ab73d88-7a4c-4e8a-8242-da18e4db6d5a.html",
+     "published": "2026-12-26T18:44:54+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.8189,
+   "headline": "Tel Aviv, in migliaia manifestano contro il governo Eisenkot su appello di Netanyahu",
+   "teaser": "Centinaia di manifestanti antigovernativi si sono riversati sull'autostrada Ayalon. 37 agenti feriti, 29 arresti. Offensiva Houthi: colpita scuola a Taiz, 7 morti. Israele: entro 15 aprile disarmo di Hamas",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/25b8022ea26b32bcad238c571caad09f4b0974b2/skytg24/it/mondo/2026/12/27/guerra-iran-usa-trump-news-diretta/ansa-israele.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "5263065a39",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Pistoia, trovato morto Jonatan Bartoletti: 5 volte vincitore del Palio di Siena",
+     "summary": "Soprannominato Scompiglio, il fantino pistoiese è stato trovato morto nella sua abitazione a Casalguidi. Cinque volte vincitore del Palio di Siena, Bartoletti aveva 45 anni e aveva corso il suo ultimo Palio lo scorso agosto. Attualmente, sono in corso accertamenti da parte delle forze dell'ordine per chiarire le circostanze e le cause del decesso",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto",
+     "published": "2026-12-27T05:36:22.583349+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/df9dadb944d64f256a8d7b736b9885a3b964deba/skytg24/it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto/bartoletti_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lutto nel mondo del Palio di Siena. Jonatan Bartoletti, detto Scompiglio, è stato trovato morto nella sua abitazione a Casalguidi, in provincia di Pistoia. Cinque volte vincitore del Palio di Siena, il fantino aveva 45 anni. Con alle spalle 34 carriere in piazza del Campo, Bartoletti aveva corso il suo ultimo Palio lo scorso agosto. Attualmente, sono in corso accertamenti da parte delle forze…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Addio a Jonatan Bartoletti, chi era Scompiglio: la carriera al Palio di Siena. FOTO",
+     "summary": "Lutto nel mondo del Palio di Siena per la morte di Jonatan Bartoletti, conosciuto in Piazza del Campo con il soprannome di Scompiglio. Il fantino ha disputato 34 carriere, aggiudicandosi cinque vittorie con quattro diverse Contrade. Dal debutto vincente nel 2007 al celebre cappotto del 2016 con la Lupa, ecco la sua carriera",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/morto-jonatan-bartoletti-scompiglio-carriera-palio-siena-foto",
+     "published": "2026-12-27T05:36:22.582623+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/75a5207d713121d0df6d1b55f7ed48b2a8b7aef5/skytg24/it/cronaca/2026/12/26/palio-siena-morto-jonatan-bartoletti-scompiglio-carriera-foto/fantino_composite_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lutto nel mondo del Palio di Siena per la morte di Jonatan Bartoletti, conosciuto in Piazza del Campo con il soprannome di Scompiglio. Il fantino ha disputato 34 carriere, aggiudicandosi cinque vittorie con quattro diverse Contrade. Dal debutto vincente nel 2007 al celebre cappotto del 2016 con la Lupa, ecco la sua carriera\n- Nato a Pistoia il 30 aprile 1981, Jonatan Bartoletti aveva costruito la…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Morto Scompiglio, il fantino 5 volte vincitore del Palio di Siena",
+     "summary": "Jonatan Bartoletti trovato senza vita nei pressi della sua casa, 34 le carriere corse",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-del-palio-di-siena_1e578a2e-a2c7-4c2c-aa9f-db5809b5b9c9.html",
+     "published": "2026-12-26T18:29:09+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/26/161e2f4e432b6b1c0b743131385945f6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Al suo debutto sul tufo di piazza del Campo a Siena, il 16 agosto 2007, vinse per la contrada del Leocorno il Palio cosiddetto di James Bond: tra gli ospiti della corsa dedicata all'Assunta c'era anche Daniel Craig, in città per le riprese di Quantum of Solace. Jonatan Bartoletti, fantino pistoiese soprannominato Scompiglio, su Brento dominò una corsa mozzafiato, con oltre la metà' dei cavalli…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "\"Scompiglio\" perde il palio più importante, Siena sgomenta e in lutto",
+     "summary": "Il fantino per 5 volte trionfatore sul tufo di piazza del Campo, trovato senza vita nella sua casa di Serravalle pistoiese. Aveva 45 vanni, lascia la compagna e un figlio piccolo. Tra le ipotesi al vaglio degli inquirenti quella del suicidio",
+     "url": "https://www.rainews.it/video/2026/12/serravalle-pistoiese-toscana-suicidio-fantino-palio-siena--284f92f7-3937-46b7-991b-dca4cdd73ee6.html",
+     "published": "2026-12-26T18:10:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Serravalle Pistoiese",
+      "Jonathan Bartoletti Scompiglio"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798309285505_Cattura.PNG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Palio di Siena, trovato morto Jonatan Bartoletti detto Scompiglio",
+     "summary": "AGI - Lutto nel mondo del Palio di Siena. Jonatan Bartoletti, detto Scompiglio , uno dei protagonisti delle carriere di Piazza del Campo degli ultimi vent'anni, è stato trovato senza vita questa mattina nella sua abitazione a Casalguidi, in provincia di Pistoia. Aveva 45 anni. Sono in corso accertamenti da parte delle forze dell'ordine per chiarire le circostanze e le cause del decesso. La carriera di Scompiglio: 34 Palii e cinque vittorie Nato a Pistoia il 30 aprile 1981, Bartoletti aveva disputato 34 Palii, indossando il giubbetto di undici contrade e conquistando cinque vittorie . Il suo esordio in Piazza del Campo, il 16 agosto 2007, coincise con il primo successo, ottenuto per il Leocorno in sella a Brento. Tornò a vincere il 16 agosto 2012 per il Valdimontone con Lo Specialista, mentre nel 2016 consegnò il proprio nome alla storia della festa senese, centrando il cappotto per la Lupa con Preziosa Penelope e interrompendo un digiuno di vittorie che per la contrada durava da 27 anni . L'ultimo trionfo con la Giraffa e la carriera nella Chiocciola L'ultimo successo risale al 2 luglio 2017, quando portò al trionfo la Giraffa con Sarbana. Aveva corso la sua ultima carriera lo scorso 18 agosto, difendendo i colori della Chiocciola in sella ad Arestetulesu. Bartoletti, che gestiva una scuderia nel territorio di Monteriggioni, lascia la compagna e un figlio. Il cordoglio delle istituzioni La sindaca di Siena \"Con commozione e sconcerto, Siena saluta per l'ultima volta Jonatan Bartoletti, detto Scompiglio\". Lo dice la sindaca di Siena, Nicoletta Fabio , ha espresso il proprio cordoglio per la scomparsa del fantino. \"La cita e le Contrade perdono un grande interprete della Piazza, un protagonista del Palio, cinque volte vittorioso nel Campo\". Di Bartoletti, ha aggiunto Fabio, \"ricorderemo la straordinaria determinazione, la forza di volontà e la dedizione al lavoro, ma anche la gentilezza e la generosità. Con queste qualità, professionali e umane, è entrato nella storia del Palio, delle Contrade e di Siena, nella quale resterà per sempre\". L'amministrazione comunale di Pistoia Cordoglio anche dall'amministrazione comunale di Pistoia, che ha ricordato gli esordi del fantino nella Giostra dell'Orso, dove nel 2000, appena diciannovenne, aveva conquistato lo Speron d'Oro con i colori del Rione del Drago. Nel 2016 il Comune gli aveva conferito un riconoscimento per meriti sportivi. Il governatore della Toscana \"Il talento di Jonatan Bartoletti, per tutti Scompiglio, ha scritto pagine indimenticabili della storia del Palio di Siena\", ha aggiunto il presidente della Regione Toscana, Eugenio Giani , ricordando lo \"straordinario cappotto del 2016 con la Contrada della Lupa, in sella a Preziosa Penelope\". \"La scomparsa a soli 45 anni di questo grande fantino pistoiese mi addolora profondamente. Mi stringo con affetto alla sua famiglia e a tutti coloro che gli hanno voluto bene\", conclude.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-26/palio-siena-morto-jonatan-bartoletti-40642993/",
+     "published": "2026-12-26T17:35:06+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/120430126-21eb2358-5643-4fb5-8894-e07c8df1979a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Jonatan Bartoletti detto Scompiglio: chi era il fantino del Palio Siena trovato morto a 45 anni",
+     "summary": "(Adnkronos) - Il corpo rinvenuto nella mattinata di Santo Stefano nell'abitazione di Casalguidi, in provincia di Pistoia. A dare l'allarme sarebbe stata la madre. Cinque le vittorie in Piazza del Campo, tra cui il cappotto del 2016 con la Lupa e Preziosa Penelope. Ancora da chiarire le cause del decesso",
+     "url": "https://www.adnkronos.com/cronaca/jonatan-bartoletti-detto-scompiglio-fantino-palio-chi-era_7exRHjjKrAxsYE4p1UT87Y",
+     "published": "2026-12-26T16:06:05+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22665f0b4fc3-91a3257bfa3d-1000/format/medium/jonatan_bartoletti_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Trovato morto Jonatan Bartoletti detto Scompiglio, fantino del Palio di Siena",
+     "summary": "L’uomo, 45 anni, era uno dei protagonisti più conosciuti del Palio di Siena: aveva conquistato cinque vittorie su 34 partecipazioni.",
+     "url": "https://www.ilsole24ore.com/art/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-palio-siena-AJEBJVxC",
+     "published": "2026-12-26T13:44:51+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/il-fantino-jonatan-bartoletti-U78554532203wcy-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Trovato morto Jonatan Bartoletti detto Scompiglio, il fantino del palio di Siena aveva 45 anni",
+     "summary": "(Adnkronos) - Ancora da chiarire cause e dinamiche",
+     "url": "https://www.adnkronos.com/cronaca/fantino-palio-siena-jonatan-bartoletti-scompiglio_5A69rNcoYrHNC9gT1pQo8m",
+     "published": "2026-12-26T11:23:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2265fe205ce4-2df82fe017dd-1000/format/medium/jonatan_bartoletti_fi.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 6.75,
+   "headline": "Jonatan Bartoletti detto Scompiglio: chi era il fantino del Palio Siena trovato morto a 45 anni",
+   "teaser": "(Adnkronos) - Il corpo rinvenuto nella mattinata di Santo Stefano nell'abitazione di Casalguidi, in provincia di Pistoia. A dare l'allarme sarebbe stata la madre. Cinque le vittorie in Piazza del Campo, tra cui il cappotto del 2016 con la Lupa e Preziosa Penelope. Ancora da chiarire le cause del decesso",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/df9dadb944d64f256a8d7b736b9885a3b964deba/skytg24/it/cronaca/2026/12/26/jonatan-bartoletti-scompiglio-morto/bartoletti_ansa.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Adnkronos",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "e8dee9233b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Roma, 19enne rapinato e accoltellato da banda di ragazzi a Termini: 2 fermati",
+     "summary": "Vittima uno studente straniero, ricoverato in codice rosso all'Umberto I in prognosi riservata ma non in pericolo di vita",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/roma-studente-accoltellato-termini",
+     "published": "2026-12-27T05:36:22.583524+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ac8edd06923483c72defe57ea0ea385a5e55c5d8/skytg24/it/cronaca/2026/12/26/roma-studente-accoltellato-termini/5873058651763838996.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "I Carabinieri del Nucleo Operativo della Compagnia Roma Centro e del Comando Piazza Venezia, al termine di mirate attività d’indagine, hanno fermato due cittadini egiziani, rispettivamente di 28 e 30 anni, per l'aggressione e il ferimento di uno studente 19enne in Piazza dei Cinquecento. Il ragazzo era stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata nei…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Roma, studente 19enne rapinato e accoltellato a Termini",
+     "summary": "Uno studente di 19 anni è stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata a piazza dei Cinquecento, nei pressi del capolinea dei bus della stazione Termini a Roma. Il motivo dell’aggressione era una rapina e al giovane sono stati sottratti orologio e cellulare. Il ragazzo è al momento ricoverato in codice rosso all'Umberto I in prognosi riservata ma non in pericolo di vita. L'aggressione è avvenuta in piena notte: sono in corso le indagini per risalire ai colpevoli",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/26/roma-studente-19enne-rapinato-e-accoltellato-a-termini-1149795",
+     "published": "2026-12-27T05:36:22.582742+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0d20fe7ecba4e53fb28bd5d59d6b597f020f93d4/skytg24/it/cronaca/video/2026/12/26/1149795_1798297574248_thumb_494.0000001_1798298127947.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Uno studente di 19 anni è stato accerchiato e accoltellato da circa una decina di giovani mentre era con la fidanzata a piazza dei Cinquecento, nei pressi del capolinea dei bus della stazione Termini a Roma. Il motivo dell’aggressione era una rapina e al giovane sono stati sottratti orologio e cellulare. Il ragazzo è al momento ricoverato in codice rosso all'Umberto I in prognosi riservata ma non…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Aggressione a Roma, 19enne coltellato e rapinato: 2 fermi",
+     "summary": "Due uomini di 28 e 30 anni sono stati fermati dai carabinieri per l'aggressione a coltellate e la rapina ai danni di un ragazzo di 19 anni che stava aspettando l'autobus alla stazione Termini di Roma la notte di Natale. Un altro ragazzo di 18 anni è stato accoltellato a Livorno",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/26/aggressione-roma-1149848",
+     "published": "2026-12-27T05:36:22.582217+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/01a31f1f86fdb83b21186eff83a90a2baf66b429/skytg24/it/cronaca/video/2026/12/26/1149848_1798314751465_thumb_494.0000001_1798319504825.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Due uomini di 28 e 30 anni sono stati fermati dai carabinieri per l'aggressione a coltellate e la rapina ai danni di un ragazzo di 19 anni che stava aspettando l'autobus alla stazione Termini di Roma la notte di Natale. Un altro ragazzo di 18 anni è stato accoltellato a Livorno"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Studente 19enne accoltellato dal branco alla stazione Termini, fermate due persone dai carabinieri",
+     "summary": "Il giovane rapinato dell'orologio e del cellulare",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-accoltellato-dal-branco-alla-stazione-termini-fermate-due_766687a2-cc42-4194-9115-2901e1d70590.html",
+     "published": "2026-12-26T20:24:07+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Roma Termini, studente 19enne accoltellato. Una felpa con il numero 83 incastra un sospettato",
+     "summary": "Lo studente palestinese era alla fermata dell'autobus con la fidanzata quando è stato accerchiato e picchiato. Due uomini fermati, si cercano almeno altre sei persone. Il giovane è ricoverato in prognosi riservata",
+     "url": "https://www.rainews.it/video/2026/12/roma-termini-19enne-accoltellato-una-felpa-con-il-numero-83-incastra-un-sospettato-db621d6f-b128-49be-a477-ac94f2fa3c71.html",
+     "published": "2026-12-26T19:23:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Aggressione",
+      "termini",
+      "Roma"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798312903701_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Studente 19enne rapinato e accoltellato da banda di ragazzi a Termini",
+     "summary": "Giovane straniero in codice rosso all'Umberto I, non è in pericolo di vita",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-banda-di-ragazzi-a-termini_f32ae210-2ffc-4ae4-9dc0-7369a9474ea6.html",
+     "published": "2026-12-26T15:39:41+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Accoltellato in strada a Livorno, 18enne in codice rosso",
+     "summary": "Il ferimento nella tarda serata di Natale, indagano i carabinieri",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/accoltellato-in-strada-a-livorno-18enne-in-codice-rosso_a091b0ac-6aae-462a-975d-269978e64049.html",
+     "published": "2026-12-26T12:11:55+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Roma, studente di 19 anni rapinato e accoltellato alla stazione Termini da un gruppo di ragazzini",
+     "summary": "AGI - Rapinato e accoltellato un ragazzo straniero di 19 anni a Roma. E' successo la notte scorsa, qualche minuto dopo la mezzanotte, in piazza dei Cinquecento, nei pressi del capolinea degli autobus, quando sono intervenuti i carabinieri della compagnia Roma Centro e quelli del Nucleo Scalo Termini. Studente di 19 anni accerchiato e accoltellato da un gruppo di giovani In particolare, tra le ore 00.20 e le ore 00.40, un gruppo, composto da una dozzina di giovani, probabilmente nordafricani, ha accerchiato uno studente straniero di 19 anni , mentre era in compagnia della fidanzata in attesa dell'autobus, colpendolo con diverse coltellate in varie parti del corpo , per poi derubarlo dell'orologio e del cellulare. Il 19enne è stato subito soccorso dal personale medico del 118 e trasportato in codice rosso al pronto soccorso del Policlinico Umberto I , dove è stato ricoverato cosciente, in prognosi riservata, ma non in pericolo di morte. I carabinieri della settima sezione rilievi del Nucleo Investigativo di via In Selci stanno conducendo gli accertamenti per individuare gli autori dell'aggressione.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-26/roma-termini-studente-accoltellato-rapina-40642814/",
+     "published": "2026-12-26T11:54:12+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2023/09/30/110055179-35768ea7-c47d-4744-af3a-df2650fa10d1.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Roma, studente 19enne rapinato e accoltellato da una gang a Termini: fermate due persone",
+     "summary": "(Adnkronos) - Il ragazzo, che era al capolinea degli autobus insieme alla fidanzata, è stato trasportato in codice rosso al pronto soccorso dell'ospedale Umberto I: è in prognosi riservata, ma non in pericolo di vita. La banda voleva portargli via cellulare e orologio",
+     "url": "https://www.adnkronos.com/cronaca/roma-19-accoltellato-banda_7EgTxDmGy7Jqzc2syN1v7f",
+     "published": "2026-12-26T11:05:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2265f3a66f49-c5d16f489449-1000/format/medium/carabinieri_piazza500_accoltellato_roma.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.6755,
+   "headline": "Roma, studente 19enne rapinato e accoltellato da una gang a Termini: fermate due persone",
+   "teaser": "(Adnkronos) - Il ragazzo, che era al capolinea degli autobus insieme alla fidanzata, è stato trasportato in codice rosso al pronto soccorso dell'ospedale Umberto I: è in prognosi riservata, ma non in pericolo di vita. La banda voleva portargli via cellulare e orologio",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ac8edd06923483c72defe57ea0ea385a5e55c5d8/skytg24/it/cronaca/2026/12/26/roma-studente-accoltellato-termini/5873058651763838996.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "60b86eb458",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Giudizi, stress e conflitti sul lavoro: il kit di Serenis per gestire le insicurezze",
+     "summary": "Tra i propositi del nuovo anno, spesso molti riguardano l'ambito del lavoro. Poche volte si parla di salute mentale all'interno degli uffici e ancora meno di una specifica situazione: quello delle insicurezze.",
+     "url": "https://tg24.sky.it/salute-e-benessere/2026/12/26/lavoro-stress-serenis",
+     "published": "2026-12-27T05:36:22.584290+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0ece2a162a297b66921f4329f5d1ef00b44e3b3e/skytg24/it/salute-e-benessere/2026/12/26/lavoro-stress-serenis/getty-ufficio-lavoratori.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nTra i propositi del nuovo anno, spesso molti riguardano l'ambito del lavoro. Poche volte si parla di salute mentale all'interno degli uffici e ancora meno di una specifica situazione: quello delle insicurezze.\nQuello che devi sapere\nEsperienze comuni di insicurezza\nQuante volte abbiamo rimuginato per giorni su un feedback negativo, evitato di esprimere un'opinione per paura del…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Torna il sereno sull'Italia, neve e sole fino a Capodanno",
+     "summary": "Condizioni di bel tempo su tutte le regioni. Impianti presi d'assalto sull'arco alpino, soffre l'Appennino",
+     "url": "https://www.rainews.it/articoli/2026/12/torna-il-sereno-sullitalia-neve-e-sole-fino-a-capodanno-725c26e6-429f-49b8-93cb-51709b8ccf6d.html",
+     "published": "2026-12-27T04:44:00+00:00",
+     "section": null,
+     "categories": [
+      "Meteo",
+      "Capodanno",
+      "Le previsioni del tempo",
+      "Meteo",
+      "Italia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798347850224_rainewsfcffcaffbfe.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Neve abbondante sull’arco alpino e paesaggi da cartolina, soprattutto in Alto Adige, dove gli impianti sciistici sono presi d’assalto dagli appassionati. Situazione meno favorevole, invece, sull’Appennino, che continua a soffrire per la carenza di precipitazioni nevose.\nIntanto, sull’Italia torna a prevalere il sole, con una fase di tempo stabile e condizioni meteorologiche favorevoli che,…"
+    }
+   ],
+   "section": "scienza",
+   "score": 2.25,
+   "headline": "Giudizi, stress e conflitti sul lavoro: il kit di Serenis per gestire le insicurezze",
+   "teaser": "Tra i propositi del nuovo anno, spesso molti riguardano l'ambito del lavoro. Poche volte si parla di salute mentale all'interno degli uffici e ancora meno di una specifica situazione: quello delle insicurezze.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/0ece2a162a297b66921f4329f5d1ef00b44e3b3e/skytg24/it/salute-e-benessere/2026/12/26/lavoro-stress-serenis/getty-ufficio-lavoratori.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "618a58965c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "GEEKOM IT13 Max, la prova del Mini PC potente e versatile",
+     "summary": "Processore Intel Core Ultra 9, grafica Arc, intelligenza artificiale integrata e collegamenti per quattro monitor: il nuovo Mini PC di GEEKOM promette prestazioni elevate in pochissimo spazio. Una soluzione interessante per produttività, creazione di contenuti e utilizzi professionali, con qualche compromesso sul fronte delle temperature e della rumorosità",
+     "url": "https://tg24.sky.it/tecnologia/now/2026/12/26/geekom-it13-max-mini-pc-recensione",
+     "published": "2026-12-27T05:36:22.582829+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/10b04e1fd742602e1485088d3e439d0756919c32/skytg24/it/tecnologia/now/2026/12/26/geekom-it13-max-mini-pc-recensione/geekom-it13-max-skytg24-00.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nProcessore Intel Core Ultra 9, grafica Arc, intelligenza artificiale integrata e collegamenti per quattro monitor: il nuovo Mini PC di GEEKOM promette prestazioni elevate in pochissimo spazio. Una soluzione interessante per produttività, creazione di contenuti e utilizzi professionali, con qualche compromesso sul fronte delle temperature e della rumorosità\nQuello che devi sapere\nUn…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "vivo X500 Pro Max, lo smartphone diventa una fotocamera professionale",
+     "summary": "Teleobiettivo ZEISS da 200 megapixel, ottiche aggiuntive fino a 400 mm, video in 4K a 240 fps e una batteria da 6.750 mAh. Abbiamo analizzato caratteristiche e potenzialità del nuovo top di gamma vivo, uno smartphone che punta soprattutto sulla fotografia e sulla creazione di contenuti",
+     "url": "https://tg24.sky.it/tecnologia/now/2026/12/26/vivo-x500-pro-max-recensione",
+     "published": "2026-12-27T05:36:22.582466+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1582a537760ac6783f87b8d683b40efd9ed6de69/skytg24/it/tecnologia/now/2026/12/26/vivo-x500-pro-max-recensione/vivo-x500-pro-max-skytg24-00.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nTeleobiettivo ZEISS da 200 megapixel, ottiche aggiuntive fino a 400 mm, video in 4K a 240 fps e una batteria da 6.750 mAh. Abbiamo analizzato caratteristiche e potenzialità del nuovo top di gamma vivo, uno smartphone che punta soprattutto sulla fotografia e sulla creazione di contenuti\nQuello che devi sapere\nIl nuovo top di gamma di vivo\nLa fotografia è diventata uno dei principali…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.15,
+   "headline": "GEEKOM IT13 Max, la prova del Mini PC potente e versatile",
+   "teaser": "Processore Intel Core Ultra 9, grafica Arc, intelligenza artificiale integrata e collegamenti per quattro monitor: il nuovo Mini PC di GEEKOM promette prestazioni elevate in pochissimo spazio. Una soluzione interessante per produttività, creazione di contenuti e utilizzi professionali, con qualche compromesso sul fronte delle temperature e della rumorosità",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/10b04e1fd742602e1485088d3e439d0756919c32/skytg24/it/tecnologia/now/2026/12/26/geekom-it13-max-mini-pc-recensione/geekom-it13-max-skytg24-00.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "c30071577c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Morto Sergio Bernetti, il trombonista aveva 60 anni",
+     "summary": "E' morto stroncato da un male improvviso, alla vigilia di Natale. Bernetti, diplomato in Trombone al Conservatorio di Musica di Trieste, dove è anche stato docente, avrebbe dovuto suonare alla Royal Academy of Music di Londra, il prossimo mese di giugno",
+     "url": "https://tg24.sky.it/spettacolo/musica/2026/12/26/sergio-bernetti-morto",
+     "published": "2026-12-27T05:36:22.583639+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2ebe93d773983f987caa2c573a1bcb237d601c50/skytg24/it/spettacolo/musica/2026/12/26/sergio-bernetti-morto/bernetti-ansa.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Alla Vigilia di Natale, stroncato da un male improvviso, è morto il trombonista Sergio Bernetti. Diplomato in Trombone al Conservatorio di Musica di Trieste, dove è anche stato docente, Bernetti è stato attivo nella musica contemporanea e non solo: ha collaborato con l'associazione \"Musica Ricercata\" di Firenze, esibendosi in concerti con il trombone rinascimentale in Giappone, Cipro, Francia e…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "E' morto il musicista Sergio Bernetti",
+     "summary": "Avrebbe dovuto suonare oggi a Villa Manin. Venier, 'inesauribile voglia di migliorarsi'",
+     "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/26/e-morto-il-musicista-sergio-bernetti_29100573-5d4b-4669-8907-30807a299421.html",
+     "published": "2026-12-26T09:40:26+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/26/9a09504984ffc3cdcc4ac8552a9f544a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' morto il trombonista Sergio\nBernetti, stroncato da un male improvviso, alla Vigilia di\nNatale.\n                                    \nDiplomato in Trombone al Conservatorio di Musica di Trieste,\ndove è anche stato docente, Bernetti è stato attivo nella musica\ncontemporanea e non solo: ha collaborato con l'associazione\n\"Musica Ricercata\" di Firenze, esibendosi in concerti con il\ntrombone…"
+    }
+   ],
+   "section": "cultura",
+   "score": 2.35,
+   "headline": "Morto Sergio Bernetti, il trombonista aveva 60 anni",
+   "teaser": "E' morto stroncato da un male improvviso, alla vigilia di Natale. Bernetti, diplomato in Trombone al Conservatorio di Musica di Trieste, dove è anche stato docente, avrebbe dovuto suonare alla Royal Academy of Music di Londra, il prossimo mese di giugno",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2ebe93d773983f987caa2c573a1bcb237d601c50/skytg24/it/spettacolo/musica/2026/12/26/sergio-bernetti-morto/bernetti-ansa.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "ce5b10c758",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lutto nel ciclismo, morto a 94 anni Ernesto Colnago",
+     "summary": "\"Il sarto delle biciclette dei campioni, il visionario, il mago di Cambiago, il re della bicicletta. Sono tante le definizioni che hanno accompagnato la sua lunga carriera di artigiano, imprenditore e innovatore\", lo definisce la Federciclismo",
+     "url": "https://tg24.sky.it/sport/2026/12/26/ciclismo-lutto-ernesto-colnago",
+     "published": "2026-12-27T05:36:22.582168+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/44afcbaebb60f431a1d08094efb4104e032edf15/skytg24/it/sport/2026/12/26/ciclismo-lutto-ernesto-colnago/IPA85111353.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È morto dopo una breve malattia, a 94 anni, Ernesto Colnago. \"Il sarto delle biciclette dei campioni, il visionario, il mago di Cambiago, il re della bicicletta. Sono tante le definizioni che hanno accompagnato la sua lunga carriera di artigiano, imprenditore e innovatore\", lo definisce la Federciclismo ricordando una figura di spicco del Made In Italy.\nIl profilo\nErnesto Colnago era nato il 9…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Addio a Ernesto Colnago, il geniale sarto delle biciclette",
+     "summary": "Innovatore instancabile, Colnago rivoluziona i telai con la piegatura a freddo, introduce la forcella Precisa e vince le classiche con la C40",
+     "url": "https://www.rainews.it/articoli/2026/12/addio-a-ernesto-colnago-il-geniale-sarto-delle-biciclette-d96b2c32-78ab-4a2a-85e8-117bbe5a1c5e.html",
+     "published": "2026-12-27T00:45:00+00:00",
+     "section": null,
+     "categories": [
+      "Ciclismo",
+      "ciclismo",
+      "Cambiago"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/26/1798325925893_large.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ernesto Colnago, dalle bici con Ferrari a quella in oro per Giovanni Paolo II\nÈ morto dopo una breve malattia, a 94 anni, Ernesto Colnago. \"Il sarto delle biciclette dei campioni, il visionario, il mago di Cambiago, il re della bicicletta. Sono tante le definizioni che hanno accompagnato la sua lunga carriera di artigiano, imprenditore e innovatore\", lo definisce la Federciclismo ricordando una…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ernesto Colnago, dalle bici con Ferrari a quella in oro per Giovanni Paolo II",
+     "summary": "Colnago ha saputo trasformare la bicicletta da semplice mezzo sportivo a vero e proprio oggetto di culto e d'avanguardia",
+     "url": "https://www.rainews.it/photogallery/2026/12/ernesto-colnago-dalle-bici-con-ferrari-a-quella-in-oro-per-giovanni-paolo-ii-c7823539-c373-47fc-b8bc-467d3858ecde.html",
+     "published": "2026-12-27T00:44:00+00:00",
+     "section": null,
+     "categories": [
+      "Ciclismo",
+      "biciclette",
+      "biciclette"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798330498579_filtersquality_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Non solo campioni del ciclismo mondiale come Eddy Merckx, Giuseppe Saronni e Tadej Pogačar. Nel corso della sua lunga carriera, Ernesto Colnago ha saputo trasformare la bicicletta da semplice mezzo sportivo a vero e proprio oggetto di culto e d'avanguardia, conquistando l'ingegneria automobilistica, il Vaticano, i palazzi della politica e il mondo dello spettacolo.\nUna delle pagine più…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Addio a Colnago, con le sue bici hanno vinto i più grandi",
+     "summary": "Scompare a 94 anni geniale artigiano e imprenditore brianzolo",
+     "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclismo-morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_946af898-edfc-47fb-a1f3-65a9be08d255.html",
+     "published": "2026-12-26T23:05:52+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Morto a 94 anni Ernesto Colnago, il geniale sarto delle biciclette",
+     "summary": "Fci ricorda 'l'artigiano, l'imprenditore e l'innovatore\"",
+     "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_bfe30255-18db-4377-a6b3-bdfe1bdb07f1.html",
+     "published": "2026-12-26T22:34:22+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Ernesto Colnago è morto: addio al genio del ciclismo, costruì le bici di Merckx e Pogacar",
+     "summary": "Fondatore dell’omonima casa produttrice, si è spento a 94 anni",
+     "url": "https://www.repubblica.it/sport/ciclismo/2026/12/26/news/ernesto_colnago_morto_ciclismo_biciclette_merckx_pogacar-425827753/",
+     "published": "2026-12-26T22:15:05+00:00",
+     "section": "sport",
+     "categories": [
+      "Ciclismo"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "sport",
+   "score": 3.2814,
+   "headline": "Ernesto Colnago è morto: addio al genio del ciclismo, costruì le bici di Merckx e Pogacar",
+   "teaser": "Fondatore dell’omonima casa produttrice, si è spento a 94 anni",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/44afcbaebb60f431a1d08094efb4104e032edf15/skytg24/it/sport/2026/12/26/ciclismo-lutto-ernesto-colnago/IPA85111353.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "54609e0f7e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Avv. Difesa El Haouzi: “Non ha risposto al gip”",
+     "summary": "Massimo Galasso, avvocato di Mohamed El Haouzi, ha risposto dopo l'udienza di convalida dell'arresto del suo assistito, a seguito del duplice femminicidio avvenuto nei giorni scorsi",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/26/avv-difesa-el-haouzi-non-ha-risposto-al-gip-1149733",
+     "published": "2026-12-27T05:36:22.583408+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1997cc991f8a63a7ca48544a9a453ba93a0e92cb/skytg24/it/cronaca/video/2026/12/26/1149733_1798279736763_thumb_494.0000001_1798285156751.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Massimo Galasso, avvocato di Mohamed El Haouzi, ha risposto dopo l'udienza di convalida dell'arresto del suo assistito, a seguito del duplice femminicidio avvenuto nei giorni scorsi"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Duplice omicidio, Gip convalida arresto Mohamed El Haouzi",
+     "summary": "Resta in carcere Mohammed El Husi, responsabile della morte dell'ex moglie Fatima e della figlia Fatia, uccise in due momenti e in due città diverse, con la stessa arma",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/26/duplice-omicidio-gip-convalida-arresto-mohamed-el-haouzi-1149757",
+     "published": "2026-12-27T05:36:22.583126+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a4d629b1df0c894e6a6f6b7509b1ce72d1e0bb5d/skytg24/it/cronaca/video/2026/12/26/1149757_1798289321445_thumb_494.0000001_1798291046928.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Resta in carcere Mohammed El Husi, responsabile della morte dell'ex moglie Fatima e della figlia Fatia, uccise in due momenti e in due città diverse, con la stessa arma"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Duplice femminicidio, convalidato arresto di El Haouzi. Gip: “Sussiste la premeditazione”",
+     "summary": "Il giudice delle indagini preliminari ha convalidato il fermo del 49enne, ritenuto responsabile dell'uccisione dell'ex moglie, Fatima Lmouden, e della figlia 22enne, Fatiha El Haouzi. Secondo il giudice, sussiste l’aggravante della premeditazione. Entrambe le donne lo avevano denunciato per maltrattamenti. L'autopsia sul corpo della ragazza intanto ha rivelato che la giovane è stata colpita \"con accanimento\"",
+     "url": "https://tg24.sky.it/cronaca/2026/12/26/femminicidio-moglie-figlia-fermo-el-haouz",
+     "published": "2026-12-27T05:36:22.582494+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3a6e8db3c3ea7611356c1205d9e0c9c546664303/skytg24/it/cronaca/2026/12/25/femminicidio-moglie-figlia-pescara-abruzzo-liguria-news/femminicidio_ansa_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Proseguono le indagini sul duplice femminicidio di Fatima Lmouden, 40 anni, e della figlia Fatiha El Haouzi, 22 anni. Il giudice per le indagini preliminari del Tribunale di Pescara ha disposto la custodia cautelare in carcere per Mohamed El Haouzi, il 49enne originario del Marocco ritenuto responsabile del duplice femminicidio dell'ex moglie e della figlia tra il 21 e il 23 dicembre. Secondo il…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Duplice femminicidio, il medico legale: 'Fatiha è stata colpita con accanimento', resta in carcere il femminicida",
+     "summary": "Il gip: 'Voleva assoggettare la figlia in quanto donna'. Il 30 autopsia sulla madre",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-i-medici-fatiha-e-stata-colpita-con-accanimento_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
+     "published": "2026-12-26T19:23:09+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Duplice femminicidio, Mohamed El Haouzi resta in carcere. Il gip: \"Voleva assoggettare la figlia\"",
+     "summary": "AGI - Convalida dell'arresto ed ordinanza di custodia cautelare in carcere per Mohamed El Haouzi , il 49enne di origini marocchine accusato del duplice femminicidio della figlia Fatiha , 22 anni, uccisa mercoledì 23 dicembre nel centro storico di Città Sant'Angelo (Pescara), e dell'ex moglie Fatima Lmouden, 40 anni, (assassinata lunedì 21 dicembre attorno allre 17) il cui corpo è stato trovato nello Spezzino. Lo ha deciso il gip del Tribunale di Pescara Giovanni de Rensis, accogliendo la richiesta avanzata dal sostituto procuratore Andrea Di Giovanni. De Rensis si era riservato di decidere sulla misura cautelare al termine dell'udienza di convalida dell'arresto, tenutasi questa mattina nel carcere di Pescara, dove l'omicida si trova da mercoledì scorso. Il 49enne, difeso dall'avvocato Massimo Galasso, si è avvalso della facoltà di non rispondere. Il gip: il padre voleva assoggettare la figlia Per il gip, El Haouzi avrebbe agito \"volendo limitare la libertà di autodeterminazione della giovane donna (plasticamente ravvisabile nella volontà della giovane di 'non alleggerire' la posizione processuale del padre) a un livello minimo ovvero assoggettarla 'in toto' in quanto donna \". Nel provvedimento restrittivo l'omicidio della 22enne Fatiha è definito \"un atto di controllo o di dominio\" motivato dal fatto che la ragazza \"non voleva rimettere la querela sporta contro il padre o comunque 'alleggerire' la posizione del medesimo nel processo a suo carico per maltrattamenti in famiglia\". Dall'ordinanza emerge anche che era stato proprio Mohamed El Haouzi, alla presenza di uno dei difensori di fiducia, a \"ribadire e confessare\" l'omicidio della figlia nel corso dell'interrogatorio davanti al pubblico ministero, per poi \"avvalersi della facoltà di non rispondere nel corso dell'interrogatorio svoltosi in sede di convalida dell'arresto\". Il gip ritiene infine che il delitto rientri nella nuova fattispecie di femminicidio, prevista dall'articolo 577-bis del codice penale, introdotto dalla legge del 2 dicembre 2025. Il giudice, citando la Cassazione, secondo cui la premeditazione consiste \"nel perdurare nell'animo del soggetto, senza soluzione di continuità fino alla commissione del reato, di una risoluzione criminosa ferma ed irrevocabile\", ritiene sussistente in questo caso l'aggravante, considerato anche il \"lungo lasso temporale intercorso tra l'omicidio della moglie\" e quello della figlia: \"Solare appare la sussistenza della circostanza aggravante dell'aver commesso il fatto contro la discendente\". Autopsia: la 22enne deceduta per shock emorragico Fatiha El Haouzi è morta rapidamente per shock emorragico. Lo ha stabilito l'autopsia eseguita oggi dal medico legale Ildo Polidoro, su incarico della Procura di Pescara. L'autopsia, durata circa cinque ore e mezza, ha confermato che la 22enne è stata colpita da numerose coltellate, più di sei, soprattutto nella zona dell'addome, alcune delle quali hanno interessato vasi sanguigni. Dall'esame macroscopico emerge l'accanimento del killer contro la vittima. Eseguiti anche i prelievi istologici di routine per i successivi esami di laboratorio. Il medico legale ha 90 giorni di tempo per depositare la relazione in Procura. La confessione di El Haouzi \"Mia moglie ha continuato a negare e io, non so neanche spiegare il motivo, perchè ho ricordi veramente confusi, ho afferrato un coltello che avevo preso prima dalla cucina e mentre eravamo sdraiati vicino al fiume l'ho colpita all'altezza dello stomaco, non so dire però quante volte\". Sono le dichiarazioni spontanee rilasciate ai carabinieri da Mohamed El Haouzi, ritenuto responsabile del duplice femminicidio dell'ex moglie Fatima Lmouden e della figlia Fatiha. Dichiarazioni riportate nell'ordinanza del gip del Tribunale di Pescara, Giovanni de Rensis \"Ho comunque pensato che fosse morta - ha detto l'uomo - e l'ho trascinata poco distante dove c'era un pozzetto coperto da uno sportello di ferro e l'ho adagiata all'interno e sono andato via in direzione di Città Sant'Angelo. A bordo della mia autovettura Toyota sono andato in una località che è situata poco dopo il paese di Brugnato dove noi spesso siamo andati anche per mangiare e nuotare al fiume. Lì io ho iniziato a bere birra, credo che di aver bevuto nel frattempo 4 birre\". In quei momenti, dopo la notifica di comparizione per un'udienza in tribunale, l'indagato ha chiesto alla moglie di andare ai carabinieri per fornire una diversa versione dei fatti all'origine della denuncia per maltrattamenti. Il 49enne ha poi riferito di sapere dove fosse la figlia (\"perchè sia lei che mia moglie mi avevano detto che lavorava in un ristorante Belvedere di Città Sant'Angelo\") e di aver raggiunto l'Abruzzo il 22 dicembre. \"Sono arrivato a Pescara la mattina seguente - ha aggiunto -. Ho girato un po' per la città. Poi nella serata sono andato a Città Sant'Angelo dove in un bar vicino al ristorante Belvedere ho preso 4-5 bottiglie di birra. Sono rimasto a dormire la notte all'interno della mia auto e questa mattina intorno alle 8, sono andato nei pressi del ristorante Belvedere. Ero ancora in confusione e arrabbiato per quanto mi era successo - ha precisato -. Appena mia figlia mi ha visto lungo il marciapiede vicino al ristorante Belvedere, ha iniziato a urlare verso di me e non mi ha lasciato modo di parlare con lei. Io non so bene cosa mi sia successo, ma ho preso nuovamente il coltello che avevo portato con me e che era lo stesso con cui avevo colpito due sere prima mia moglie e ho colpito anche mia figlia, non so bene quante volte\".",
+     "url": "https://www.agi.it/cronaca/news/2026-12-26/duplice-femminicidio-convalidato-arresto-40642414/",
+     "published": "2026-12-26T17:20:30+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/26/111807609-1038fd7a-96ac-42fe-802c-42fad7542b60.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
+     "summary": "Eseguita l'autopsia, la 22enne morta per shock emorragico, più di 6 coltellate",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_d3e1d2ae-328c-4e88-9147-e1e32b76cd92.html",
+     "published": "2026-12-26T16:13:40+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Duplice femminicidio, scena muta di El Haouzi davanti ai giudici: convalidato l'arresto",
+     "summary": "(Adnkronos) - \"L'ho trovato confuso, ha deciso di non rispondere\", ha dichiarato il difensore dell'uomo, accusato di aver ucciso moglie e figlia. L'autopsia rivela oltre dieci coltellate alla 22enne",
+     "url": "https://www.adnkronos.com/cronaca/duplice-femminicidiola-spezia_2WHv0GpS1vxJp4aRPBgzMP",
+     "published": "2026-12-26T14:07:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2266347d5e0e-377285c90341-1000/format/medium/laspezia_elhouzi_moglieipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.5211,
+   "headline": "Duplice femminicidio, convalidato arresto di El Haouzi. Gip: “Sussiste la premeditazione”",
+   "teaser": "Il giudice delle indagini preliminari ha convalidato il fermo del 49enne, ritenuto responsabile dell'uccisione dell'ex moglie, Fatima Lmouden, e della figlia 22enne, Fatiha El Haouzi. Secondo il giudice, sussiste l’aggravante della premeditazione. Entrambe le donne lo avevano denunciato per maltrattamenti. L'autopsia sul corpo della ragazza intanto ha rivelato che la giovane è stata colpita \"con accanimento\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1997cc991f8a63a7ca48544a9a453ba93a0e92cb/skytg24/it/cronaca/video/2026/12/26/1149733_1798279736763_thumb_494.0000001_1798285156751.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "Adnkronos"
+   ]
+  }
+ ],
+ "markets": [],
+ "stats": {
+  "articles": 639,
+  "facts": 180,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (23)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (5)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (19)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (34)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (9)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (66)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (30)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (3)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (31)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
