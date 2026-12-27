@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-27",
  "generated_at": "2026-12-27T17:36:11.290339+00:00",
  "local_time": "18:36",
@@ -31,8 +31,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Bilal Abu Issa, capo di Stato maggiore di Hezbollah, è stato ucciso in un raid aereo israeliano nella località di Dohat al Hoss, a sud di Beirut. A confermare la sua morte è stato lo stesso movimento sciita libanese, dopo l’annuncio delle Forze di difesa israeliane (Idf). La sua uccisione rappresenta un nuovo colpo alla struttura militare di Hezbollah, già indebolita dalle operazioni israeliane…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -45,8 +44,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b80315a90e9ce565bf22b4e55d941e3d704a8b41/skytg24/it/mondo/video/2026/12/27/1149897_1798359838031_thumb_494.0000001_1798360533594.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Hezbollah ha annunciato che l'esercito israeliano ha ucciso il suo comandante militare, Bilal Abu Issa (Mohammed Ali Sharf), in un raid avvenuto sabato nella regione del Monte Libano, a sud di Beirut. Si tratta dell'attacco più vicino alla capitale libanese dal cessate il fuoco mediato dagli Stati Uniti lo scorso giugno e del primo contro una figura di vertice del gruppo sotto la nuova leadership…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -164,12 +162,12 @@
    ],
    "section": "esteri",
    "score": 5.7755,
-   "headline": "Libano, chi era Bilal Abu Issa, capo di Stato maggiore di Hezbollah ucciso da Israele",
-   "teaser": "Il raid aereo israeliano è avvenuto nella località di Dohat al Hoss, a sud di Beirut. Entrato in Hezbollah a metà degli anni Ottanta, ha ricoperto diversi incarichi militari fino alla nomina ai vertici dell’organizzazione nel 2025, dopo l’uccisione del suo predecessore Haytham Ali Tabatabai",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Israele uccide a sud di Beirut il capo militare di Hezbollah",
+   "teaser": "Bilal Abu Issa, capo di Stato maggiore di Hezbollah, è morto in un raid israeliano a Dohat al Hoss. È il raid più vicino a Beirut dalla tregua di giugno.",
+   "body": "Un attacco aereo israeliano ha ucciso Bilal Abu Issa, noto anche come Mohammed Ali Sharaf, capo di Stato maggiore di Hezbollah. Il raid ha colpito la località di Dohat al Hoss, nell'area del Monte Libano a sud di Beirut. Dopo l'annuncio delle Forze di difesa israeliane, è arrivata la conferma dello stesso movimento sciita, che ha parlato del \"martirio\" del suo comandante.\n\nSecondo Sky TG24 è l'attacco più vicino alla capitale libanese dal cessate il fuoco mediato dagli Stati Uniti lo scorso giugno, e il primo contro una figura di vertice del gruppo sotto la nuova leadership israeliana. RaiNews e la Repubblica ricordano che è il terzo capo di Stato maggiore di Hezbollah eliminato da Israele dal 2023. Abu Issa, entrato nell'organizzazione a metà degli anni Ottanta, era stato nominato ai vertici nel 2025 dopo l'uccisione del predecessore Haytham Ali Tabatabai; per fonti militari israeliane guidava i tentativi di ricostruire l'arsenale del gruppo.\n\nLe reazioni divergono. In Israele, Eisenkot e Lieberman hanno applaudito l'operazione. Il presidente libanese Aoun ha condannato il raid parlando di pericolosa escalation e di violazione degli accordi, mentre Hezbollah promette \"gravi conseguenze\". Intanto è stata riaperta la strada per l'aeroporto di Beirut per consentire ai sostenitori di partecipare ai funerali.",
+   "why_it_matters": "Il raid mette sotto pressione la tregua in Libano e riaccende il rischio di escalation regionale, con effetti su energia, rotte commerciali e premi al rischio.",
+   "talking_point": "Quanto pesa oggi il rischio Medio Oriente nei vostri scenari su costi energetici e catene di fornitura per il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -195,8 +193,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/798144ce65ab434a03b313f3f9c1bde537a40312/skytg24/it/mondo/video/2026/12/26/1149803_1798302106536_thumb_494.0000001_1798302233858.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Guerra Ucraina, nuovi raid di Mosca: scaduta la tregua\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -209,8 +206,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/1b4f5e57b07732d6cc41c3a4dd554aadc91ddd14/skytg24/it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-2310786441.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\n\"I russi hanno attaccato l'Ucraina prima della tregua di Natale e subito dopo. Una tattica tutta russa per assicurarsi che le persone non provino alcun sollievo e che le perdite si facciano sentire anche quando i cieli sono sereni\", ha denunciato il presidente ucraino Volodymyr Zelensky, accusando Mosca di \"vanificare la diplomazia e cercare di svilire gli sforzi americani\".\nZelensky…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -223,8 +219,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/370725a62751a52bfa57ae5a6ef72fa87fc240b4/skytg24/it/mondo/video/2026/12/27/1149906_1798369148275_thumb_494.0000001_1798369702093.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Volodimir Zelensky sostiene che Mosca stia pianificando una massiccia aggressione prima della tregua di capodanno, nel frattempo almeno 4 persone sono morte in Ucraina nelle ultime ore per attacchi russi."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -307,12 +302,12 @@
    ],
    "section": "esteri",
    "score": 5.75,
-   "headline": "Guerra Russia Ucraina, morto al fronte l’atleta ostacolista Viktor Solianov",
-   "teaser": "Campione nazionale sui 110 metri ostacoli nel 2020 e sui 60 metri ostacoli indoor nel biennio 2020-2021, Solianov aveva 29 anni. A comunicare la sua morte è stata la Federazione ucraina di atletica leggera",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, finita la tregua natalizia riprendono i raid russi",
+   "teaser": "Scaduta la tregua di Natale, Mosca torna a colpire: almeno quattro morti. Zelensky teme un attacco massiccio prima di Capodanno, la Polonia denuncia un drone nel suo spazio aereo.",
+   "body": "Con la scadenza della tregua di Natale sono ripresi gli attacchi russi sull'Ucraina. Secondo Sky TG24, nelle ultime ore almeno quattro persone sono state uccise.\n\nIl presidente ucraino Volodymyr Zelensky accusa Mosca di aver colpito sia prima sia subito dopo la pausa natalizia, una scelta che a suo dire serve a non concedere sollievo alla popolazione e a \"vanificare la diplomazia\", svilendo gli sforzi americani. Zelensky avverte inoltre che la Russia starebbe preparando un'aggressione su vasta scala prima della tregua di Capodanno.\n\nSul fronte europeo, il premier polacco Donald Tusk ha denunciato la violazione dello spazio aereo della Polonia da parte di un drone, probabilmente russo. Le fonti non riportano ulteriori dettagli sull'episodio.\n\nTra le vittime del conflitto c'è anche l'ostacolista Viktor Solianov, 29 anni, tre volte campione nazionale, morto al fronte: lo ha comunicato la Federazione ucraina di atletica leggera.\n\nNei prossimi giorni l'attenzione resta sulla possibile offensiva di fine anno e sulla tenuta della tregua di Capodanno.",
+   "why_it_matters": "La ripresa dei raid e lo sconfinamento in Polonia allontanano la de-escalation e tengono alta l'incertezza su sicurezza europea, energia e ricostruzione.",
+   "talking_point": "Se la diplomazia sull'Ucraina si blocca ancora, come cambiano le vostre ipotesi su mercati dell'Est Europa e spesa per la difesa?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/798144ce65ab434a03b313f3f9c1bde537a40312/skytg24/it/mondo/video/2026/12/26/1149803_1798302106536_thumb_494.0000001_1798302233858.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -338,8 +333,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ff264b3a96e4a505c18f9de7abe4b603043abb62/skytg24/it/cronaca/2026/12/27/cremona-ragazzo-accoltellato/accoltellamento_cremona_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un ragazzo di 23 anni è stato accoltellato durante una lite a Martignana di Po, in provincia di Cremona. L’aggressione è avvenuta la sera del 26 dicembre: come raccontato da alcuni testimoni, tre giovani hanno dato inizio a una rissa in via Cavour, una delle vie principali del paese, quando mancavano pochi minuti alla mezzanotte. Il 23enne rimasto gravemente ferito è stato trasportato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -352,8 +346,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/a7590213451cb918e8bea88a3d84b1af.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È ricoverato in prognosi riservata nel reparto di Terapie Intensive dell'ospedale di Cremona, dopo essere stato sottoposto a intervento chirurgico, un 23enne accoltellato con un coccio di bottiglia nella serata di Santo Stefano a Martignana di Po, in provincia di Cremona. Per questo, è già stato arrestato uno dei due presunti responsabili: si tratta di un trentenne di origine straniera, residente…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -372,8 +365,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/27/1798375170298_ChiesaparrocchialediSantaLuciaMartignanadiPo.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È ricoverato in prognosi riservata nel reparto di Terapie Intensive dell'ospedale di Cremona, dopo essere stato sottoposto a intervento chirurgico, un 23enne accoltellato nella serata di Santo Stefano a Martignana di Po, in provincia di Cremona. Per questo, è già stato arrestato uno dei due presunti responsabili: si tratta di un trentenne di origine straniera, residente a Casalmaggiore ma…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -421,12 +413,12 @@
    ],
    "section": "cronaca",
    "score": 5.5877,
-   "headline": "Cremona, lite tra giovani in piazza a Martignana di Po: 23enne accoltellato è gravissimo",
-   "teaser": "La vittima è ricoverata in prognosi riservata nel reparto di Terapie Intensive dell’ospedale di Cremona. Il 23enne sarebbe stato colpito da un fendente all’addome durante una lite con altre due persone: uno di loro, un 30enne, è stato arrestato",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cremona, 23enne accoltellato in una lite a Martignana di Po",
+   "teaser": "La sera di Santo Stefano un ragazzo di 23 anni è stato ferito all'addome durante una rissa in piazza. È in terapia intensiva; arrestato un trentenne.",
+   "body": "Un giovane di 23 anni è ricoverato in prognosi riservata nella terapia intensiva dell'ospedale di Cremona, dopo essere stato operato. È stato ferito all'addome durante una lite scoppiata poco prima della mezzanotte di Santo Stefano in via Cavour, una delle strade principali di Martignana di Po.\n\nSecondo i testimoni citati da Sky TG24, la rissa avrebbe coinvolto tre ragazzi. Per l'ANSA l'arma sarebbe stata un coccio di bottiglia. Il ferito è stato trasportato in codice rosso all'ospedale Maggiore.\n\nUno dei due presunti aggressori è già stato arrestato: è un trentenne di origine straniera, residente a Casalmaggiore ma domiciliato a Martignana. Secondo la Repubblica, altre tre persone sono state denunciate.\n\nSul movente gli inquirenti valutano diverse ipotesi: tra queste, riferiscono ANSA e RaiNews, c'è lo spaccio di droga. Le indagini proseguono per chiarire la dinamica e il ruolo del secondo aggressore.",
+   "why_it_matters": "L'episodio riporta l'attenzione sulla sicurezza nei piccoli centri e sul legame tra violenza giovanile e spaccio.",
+   "talking_point": "Sicurezza nei territori e attrattività: quanto pesa la percezione di sicurezza nelle scelte di localizzazione e nel trattenere giovani talenti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ff264b3a96e4a505c18f9de7abe4b603043abb62/skytg24/it/cronaca/2026/12/27/cremona-ragazzo-accoltellato/accoltellamento_cremona_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -452,8 +444,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cf52a00e037a6563e86c65b8248d61d86f982199/skytg24/it/cronaca/video/2026/12/26/1149799_1798298794365_thumb_494.0000001_1798299256363.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "E' stato un Natale di dolore e angoscia per Pietracatella, il paese di Antonella Di ielsi e Sara Di Vita, madre e figlia uccise con la ricina secondo gli investigatori, che a distanza di un anno, però, non sono ancora riusciti ad individuare i presunti responsabili"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -466,8 +457,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e76ac67c2f893c7abf2a2be644d1c7ef8e6ad691/skytg24/it/cronaca/video/2026/09/29/giallo-ricina-pietracatella-1127961/ricina_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un anno di indagini, centinaia di testimonianze, perquisizioni, sequestri, accertamenti scientifici condotti in Italia e in Germania. Una certezza acquisita e una verità giudiziaria ancora da scrivere. Il 27 dicembre 2025 moriva Sara Di Vita, appena 15 anni. Il giorno successivo, nello stesso ospedale, si spegneva sua madre, Antonella Di Ielsi, 50 anni. Entrambe avvelenate dalla ricina (LO…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -480,8 +470,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9f0f0d1595f8cdb783c2389751032bb2d965cc33/skytg24/it/cronaca/video/2026/12/27/1149907_1798370192790_thumb_494.0000001_1798370302958.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il giallo della ricina. Esattamente un anno fa, a Campobasso, moriva Sara Di Vita; il giorno dopo sarebbe toccato purtroppo a sua madre Antonella Di Ielsi. Avvelenate con la ricina, avrebbero accertato poi le indagini, ancora lontane però dall'individuare il responsabile"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -565,12 +554,12 @@
    ],
    "section": "cronaca",
    "score": 4.65,
-   "headline": "Giallo Ricina, un anno dopo morte Sara e Antonella a Pietracatella manca ancora la verità",
-   "teaser": "Dopo un anno di indagini, centinaia di testimonianze, perquisizioni, sequestri e accertamenti scientifici condotti in Italia e in Germania, la Procura di Larino non ha ancora individuato il responsabile di quello che gli inquirenti ipotizzano essere un duplice omicidio volontario",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Giallo della ricina a Pietracatella: un anno senza colpevoli",
+   "teaser": "Un anno fa morivano avvelenate con la ricina Sara Di Vita e la madre Antonella Di Ielsi. La Procura di Larino non ha ancora individuato un responsabile.",
+   "body": "Il 27 dicembre 2025 moriva a Campobasso Sara Di Vita, 15 anni; il giorno successivo, nello stesso ospedale, moriva la madre Antonella Di Ielsi, 50 anni. Le indagini hanno poi accertato l'avvelenamento con ricina, confermato anche da analisi svolte a Berlino.\n\nA un anno di distanza la Procura di Larino, che ipotizza un duplice omicidio volontario, non ha ancora individuato il responsabile. Gli inquirenti hanno ascoltato oltre 300 persone, con perquisizioni, sequestri e accertamenti scientifici in Italia e in Germania. Secondo RaiNews non ci sono indagati per l'omicidio e resta ignoto come il veleno sia stato somministrato.\n\nSky TG24 riferisce che nei 368 campioni analizzati non è stata trovata traccia di ricina. Il tossicologo Carlo Locatelli, direttore del Centro antiveleni dell'Istituto Maugeri di Pavia, non esclude che la sostanza sia stata assunta fuori casa, anche per caso: un'ipotesi diversa da quella dell'avvelenamento volontario su cui lavora la Procura.\n\nA Pietracatella il Natale è trascorso nel ricordo delle due vittime, mentre il paese attende ancora una verità giudiziaria.",
+   "why_it_matters": "Il caso mostra i limiti delle indagini su veleni rari e alimenta la domanda di tempi certi per la giustizia.",
+   "talking_point": "Casi come questo mettono alla prova laboratori e cooperazione internazionale: quanto investiamo in Italia nelle capacità scientifiche a supporto delle istituzioni?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/cf52a00e037a6563e86c65b8248d61d86f982199/skytg24/it/cronaca/video/2026/12/26/1149799_1798298794365_thumb_494.0000001_1798299256363.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -595,8 +584,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura Radomir Saicic, sostenuto dal movimento studentesco Student List, che ha ottenuto una larga maggioranza alle elezioni…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -609,8 +597,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ccbc5315c698a66947aa596fd91328c6cf7643c6/skytg24/it/mondo/2026/12/27/risultati-elezioni-serbia-2026/elezioni_presidenziali_serbia_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Urne aperte per le elezioni presidenziali in Serbia, dove il voto vede protagonista il movimento degli studenti che punta a consolidare la storica vittoria ottenuta alle elezioni politiche a ottobre contro il partito nazionalista. I 6.448.000 elettori possono votare fino alle 20 in 8.307 seggi, dei quali 81 all'estero in 39 Paesi - dove si è votato già sabato con un'elevata affluenza, secondo gli…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -623,8 +610,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/5cd4a0ad2a64a8867b17a719a82ad182.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Urne aperte per le elezioni\npresidenziali in Serbia, all'ombra della tragica esplosione\nnella fabbrica di armamenti di Baric. Il voto vede protagonista\nil movimento degli studenti, che punta a consolidare la storica\nvittoria ottenuta alle elezioni politiche a ottobre contro il\npartito nazionalista, al potere da lungo tempo.\n                                    \nL'appuntamento elettorale giunge a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -661,12 +647,12 @@
    ],
    "section": "esteri",
    "score": 4.6483,
-   "headline": "Serbia al voto, elezioni per il nuovo presidente",
-   "teaser": "La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura Radomir Saicic, sostenuto dal movimento studentesco Student List, che ha ottenuto una larga maggioranza alle elezioni parlamentari di ottobre. Il presidente serbo dispone di poteri limitati, mentre la guida dell’esecutivo spetta al governo e al primo ministro.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Serbia al voto per il presidente dopo le dimissioni di Vucic",
+   "teaser": "Prime presidenziali dal 2017: favorito Radomir Saicic della Lista degli studenti. Affluenza a mezzogiorno in netto calo rispetto alle politiche di ottobre.",
+   "body": "La Serbia ha votato per eleggere il nuovo capo dello Stato dopo le dimissioni di Aleksandar Vucic a settembre. Sono le prime presidenziali dal 2017. Gli elettori sono 6.448.000, chiamati alle urne fino alle 20 in 8.307 seggi, di cui 81 all'estero in 39 Paesi, dove si è votato già il giorno prima.\n\nIn corsa tre candidati. Il favorito è Radomir Saicic, professore di Chimica e deputato della Lista degli studenti, il movimento che a ottobre ha ottenuto la maggioranza assoluta alle parlamentari contro il partito nazionalista al potere da lungo tempo. L'ultimo sondaggio citato da AGI gli attribuiva fino al 75% dei consensi; se confermato, non servirebbe il ballottaggio tra due settimane. Lo sfidano il leader socialista Ivica Dacic e un imprenditore.\n\nSul piano della partecipazione le fonti divergono: RaiNews racconta code ai seggi fin dal mattino, ma secondo Sky TG24 alle 12 aveva votato il 12,32%, contro il 34,55% registrato alla stessa ora alle politiche del 25 ottobre. Il voto si svolge all'ombra dell'esplosione nella fabbrica di armamenti di Baric.\n\nNon sono previsti exit poll: le proiezioni sullo spoglio reale arriveranno in tarda serata. Il presidente ha poteri limitati, ma il risultato dirà se la svolta di ottobre si consolida.",
+   "why_it_matters": "Un consolidamento del movimento studentesco cambierebbe gli equilibri politici di un Paese chiave per i Balcani e per il percorso di avvicinamento all'Ue.",
+   "talking_point": "Con la svolta politica in Serbia, i Balcani occidentali diventano più interessanti come area per investimenti e nearshoring?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -709,5 +695,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-27T17:37:31.928601+00:00"
 }
