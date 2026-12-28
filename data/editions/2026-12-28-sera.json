@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-28",
  "generated_at": "2026-12-28T17:36:04.685623+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/341b001e778049443a9b19073b5cd49ba71751df/skytg24/it/politica/2026/12/28/attacco-usa-cuba-reazioni-politica-italiana/collage_cuba_reax_ansa.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nDopo l'attacco Usa contro Cuba (GLI AGGIORNAMENTI IN DIRETTA), immediate le reazioni internazionali ma anche quelle del mondo della politica nazionale, in primis del ministro degli Esteri Tajani che a Sky TG24 non ha nascosto la speranza che non vi siano escalation e ha detto aver convocato una riunione per “una valutazione più approfondita della situazione”. Per Fratoianni, di Avs,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -47,8 +46,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/8d3e8410ac706f5e8b29dd97c65b6856.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il Governo, pur avendo presenti le preoccupazioni degli Stati Uniti per la sicurezza della regione, auspica che queste vengano affrontate nel rispetto del diritto internazionale e che si evitino ulteriori azioni militari e una pericolosa escalation che rischierebbe di aumentare l'instabilità globale\". E' quanto si legge in una nota di Palazzo Chigi sulla situazione di Cuba.\n\"Il governo segue con…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -301,12 +299,12 @@
    ],
    "section": "politica",
    "score": 7.0483,
-   "headline": "Tajani, l'Italia chiede agli Usa di fermare attacchi su Cuba",
-   "teaser": "'Ho parlato con Meloni, non abbiamo bisogno di un'altra guerra'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuba, il governo italiano chiede di evitare l'escalation e rispettare il diritto",
+   "teaser": "Palazzo Chigi auspica che le preoccupazioni Usa vengano affrontate nel rispetto del diritto internazionale. Tajani chiede di fermare gli attacchi; circa 600 italiani vivono sull'isola, nessuna notizia preoccupante.",
+   "body": "Dopo l'attacco statunitense contro Cuba, Palazzo Chigi ha diffuso una nota in cui il governo, pur riconoscendo le preoccupazioni degli Stati Uniti per la sicurezza della regione, chiede che vengano affrontate nel rispetto del diritto internazionale, evitando altre azioni militari e una \"pericolosa escalation\" che aumenterebbe l'instabilità globale. L'Italia, si legge, lavorerà con i partner europei e del G7 perché prevalgano dialogo e responsabilità.\n\nLa presidente del Consiglio Giorgia Meloni è in contatto con il ministro degli Esteri Antonio Tajani: la sicurezza degli italiani sull'isola è definita priorità assoluta, in costante raccordo con l'ambasciata all'Avana. Secondo Tajani sono circa 600 i connazionali che vivono a Cuba e al momento non ci sono notizie preoccupanti.\n\nAl Tg2 Tajani ha detto che l'Italia chiederà agli Stati Uniti di cessare gli attacchi, precisando che nei raid notturni sono stati colpiti quattro magazzini usati per assemblare, stoccare e collaudare droni, anche subacquei, e mezzi di superficie senza equipaggio. A Sky TG24 il ministro ha espresso la speranza che non vi sia escalation e ha convocato una riunione per una valutazione più approfondita.\n\nDall'opposizione, Nicola Fratoianni di Avs ha accusato Trump di fare \"carta straccia del diritto internazionale\", posizione condivisa da Angelo Bonelli.",
+   "why_it_matters": "La linea di Roma, tra alleanza con Washington e richiamo al diritto internazionale, incide sul posizionamento dell'Italia nell'Ue e nel G7 e sulla tutela dei connazionali all'estero.",
+   "talking_point": "Come si bilancia la vicinanza agli Stati Uniti con la difesa del diritto internazionale, e che spazio resta all'Europa per mediare?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4c80be0ba3ce89b62ee1a2d71a6999ec17ad4f5b/skytg24/it/mondo/video/2026/12/28/1150073_1798445603428_thumb_494.0000001_1798445668142.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -333,8 +331,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ebcc05390602bf8b9b56807ecf34948c73f0680e/skytg24/it/mondo/2026/12/27/cuba-oggi-trump/578B2B0A7D3C7DC290B4A21D6523903E.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nDonald Trump ha annunciato sul social Truth che \"le forze armate degli Stati Uniti e il Comando Sud hanno sferrato un attacco di precisione contro Cuba per eliminare il suo programma di droni e missili offensivi\". Poi, in conferenza stampa, alcune ore dopo, ha dichiarato: \"Cuba veniva usata come base di spionaggio, ha dato rifugio ai nostri nemici\". Ira dei dem: attacco \"è…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -347,8 +344,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2ca2392ff985be5cf8f19215bd1c1b41cf2b7803/skytg24/it/mondo/video/2026/12/28/1150076_1798447071975_thumb_494.0000001_1798447188806.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente degli Stati Uniti Donald Trump ha annunciato su Truth che le forze armate americane hanno sferrato un attacco di precisione contro Cuba, distruggendo una struttura militare e un cantiere navale a L'Avana. Secondo Trump, il raid ha eliminato un programma di droni anfibi e aerei e di missili offensivi in grado di minacciare gli Usa. \"Se Cuba dovesse intraprendere qualsiasi azione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -361,8 +357,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fbd59d4e83a3bb2e6afc00fd9a57d10052b739af/skytg24/it/mondo/2026/10/02/macron-g7-leader-videoconferenza-energia-carburanti/macron_g7_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLe reazioni internazionali all'attacco degli Stati Uniti contro Cuba si moltiplicano dopo l'annuncio del presidente Donald Trump, che ha rivendicato l'operazione militare condotta contro l'isola caraibica. Il capo della Casa Bianca ha parlato di un \"successo totale\", spiegando che le forze armate americane hanno Gli Stati Uniti hanno sganciato 32 bombe di precisione su Cuba da aerei…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -556,12 +551,12 @@
    ],
    "section": "esteri",
    "score": 5.7131,
-   "headline": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\". LIVE",
-   "teaser": "\"Condanniamo l'aggressione militare degli Stati Uniti contro Cuba\", ha affermato il portavoce del ministero degli Esteri dell'Iran Esmaeil Baghaei. Intanto, tre petroliere hanno preso fuoco nello Stretto di Hormuz dopo aver urtato alcune mine: cercavano di passare su una rotta non autorizzata, come ha reso noto l'esercito iraniano in una nota. Secondo l'agenzia britannica per la sicurezza marittima Ukmto, a dicembre si sono registrati finora 37 incidenti nel Golfo Persico, nello Stretto di Hormuz e nel Golfo di Oman",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Trump annuncia un attacco di precisione degli Stati Uniti contro Cuba",
+   "teaser": "Raid americano sull'Avana: colpiti una struttura militare e un cantiere navale nel porto. Trump parla di successo e minaccia un'azione più dura; Macron denuncia la violazione del diritto internazionale.",
+   "body": "Il presidente degli Stati Uniti Donald Trump ha annunciato sul suo social Truth che le forze armate americane, insieme al Comando Sud, hanno condotto un attacco di precisione contro Cuba. Obiettivo dichiarato: smantellare il programma cubano di droni anfibi e aerei e di missili offensivi, ritenuti una minaccia per gli Stati Uniti.\n\nSecondo quanto riportato da Sky TG24, aerei da combattimento hanno sganciato 32 bombe di precisione, distruggendo una struttura militare e un cantiere navale nel porto dell'Avana. Trump ha definito l'operazione un \"successo completo\" che avrebbe eliminato tutti gli armamenti offensivi, avvertendo che a qualsiasi azione ostile cubana seguirebbe un attacco \"molto più potente e severo\". In una conferenza stampa successiva ha accusato l'isola di essere stata usata come base di spionaggio e di aver dato rifugio ai nemici degli Usa.\n\nLe reazioni internazionali si sono moltiplicate. Il presidente francese Emmanuel Macron ha affermato che l'azione militare viola il diritto internazionale e che l'ingerenza armata non porta cambiamenti ai popoli. Negli Stati Uniti i democratici hanno criticato duramente il raid.\n\nResta da vedere se Washington si fermerà a questa azione o se seguiranno nuove operazioni, e come risponderà L'Avana, che nega di rappresentare una minaccia per gli Stati Uniti.",
+   "why_it_matters": "Un'azione militare diretta degli Usa nei Caraibi apre un nuovo fronte di tensione geopolitica, con possibili ricadute su rapporti transatlantici, mercati energetici e rischio percepito dagli investitori.",
+   "talking_point": "Con un nuovo fronte aperto dagli Usa nei Caraibi, quanto pesa oggi il rischio geopolitico nelle vostre scelte su fornitori, logistica e mercati esteri?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ebcc05390602bf8b9b56807ecf34948c73f0680e/skytg24/it/mondo/2026/12/27/cuba-oggi-trump/578B2B0A7D3C7DC290B4A21D6523903E.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -587,8 +582,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cee1f12871557480bd329cb16178b8356e9cbeb7/skytg24/it/cronaca/2026/12/28/omicidio-milano-arresto/femminicidio_milano.jfif",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una donna srilankese di 42 anni, Deepthika Nishani Perera Bodhiya Baduge, è stata trovata morta ieri mattina a Milano. Lo ha reso noto il Comando provinciale dei Carabinieri, che in serata ha effettuato un fermo per omicidio.\nFermato per omicidio\nI militari sono intervenuti in una struttura ricettiva denominata \"Apart Hotel Lupetta 5\" in via Lupetta, dove è stato trovato il corpo, che presentava…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -601,8 +595,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7a621ce68f5155b71cb3c577e58f2329e168a31a/skytg24/it/cronaca/video/2026/12/28/1150175_1798473195849_thumb_494.0000001_1798473253051.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una donna srilankese di 42 anni è stata trovata morta in una struttura ricettiva di via Lupetta, nel centro di Milano. Sul corpo erano presenti evidenti segni di tumefazione. I carabinieri hanno fermato per omicidio un connazionale della vittima di 31 anni, che si trovava ancora nella stanza all'arrivo dei militari e avrebbe fornito dichiarazioni ritenute contraddittorie."
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -615,8 +608,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/2cdc0cd52f2edf31700d556c328621cc.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una donna srilankese di 42 anni, Deepthika Nishani Perera Bodhiya Baduge, è stata trovata morta ieri mattina a Milano. Lo ha reso noto il Comando provinciale dei Carabinieri, che in serata ha effettuato un fermo per omicidio. I militari sono intervenuti in una struttura ricettiva denominata 'Apart Hotel Lupetta 5', in via Lupetta, dove è stato trovato il corpo, che presentava evidenti segni di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -676,12 +668,12 @@
    ],
    "section": "cronaca",
    "score": 4.6877,
-   "headline": "Donna trovata morta in un b&b a Milano, un fermo per omicidio",
-   "teaser": "I carabinieri: 'Sul corpo segni di tumefazione, dall'uomo dichiarazioni contraddittorie'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Milano, donna trovata morta in un b&b vicino al Duomo: un fermo",
+   "teaser": "La vittima, srilankese di 42 anni, presentava segni di tumefazione. I carabinieri hanno fermato per omicidio un connazionale di 31 anni trovato nella stanza.",
+   "body": "Una donna srilankese di 42 anni è stata trovata morta a Milano all'interno dell'Apart Hotel Lupetta 5, una struttura ricettiva in via Lupetta, a pochi passi dal Duomo. Lo ha comunicato il Comando provinciale dei Carabinieri.\n\nSul corpo i militari hanno riscontrato \"evidenti e diffusi segni di tumefazione\". Nella stanza, al momento del ritrovamento, si trovava un uomo di 31 anni, connazionale della vittima, che secondo i carabinieri ha reso dichiarazioni contraddittorie. In serata nei suoi confronti è scattato un fermo per omicidio.\n\nLe indagini dei carabinieri sono in corso.",
+   "why_it_matters": "Un caso di violenza contro una donna nel pieno centro di Milano riporta l'attenzione su sicurezza urbana e prevenzione.",
+   "talking_point": "Quali strumenti concreti, anche nel mondo del lavoro, possono aiutare a intercettare prima situazioni di violenza?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/cee1f12871557480bd329cb16178b8356e9cbeb7/skytg24/it/cronaca/2026/12/28/omicidio-milano-arresto/femminicidio_milano.jfif",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -706,8 +698,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/15986994a02c41088ae0388d575c900ea5a8fa2b/skytg24/it/cronaca/2026/10/05/sigfrido-ranucci-sospeso-per-dieci-giorni-dalla-rai/ranucci_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Giudizio immediato per i quattro componenti della banda che ha compiuto l'attentato nei confronti del giornalista Sigfrido Ranucci nell'ottobre del 2025. Il gip ha accolto la richiesta della Procura di Roma e ha fissato l'udienza davanti al tribunale di Velletri al prossimo 16 febbraio.\nQuindici giorni di tempo per chiedere rito abbreviato\nA Saverio Mutone, Pellegrino D'Avino, Antonio Passariello…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -725,8 +716,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/28/1798465964765__.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "“La verità emerge da sola, la menzogna ha bisogno di complici. E presto li conosceremo: quelli in alto, quelli sotto, quelli a fianco, quelli consapevoli e quelli inconsapevoli. Ma c'è anche chi ha avuto il coraggio di non prestarsi”, scrive Ranucci sui social.\nIl giudice per le indagini preliminari ha disposto il giudizio immediato per i quattro presunti esecutori materiali dell'attacco…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -739,8 +729,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/62d5c05d5fea85879b604723fcddb935.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Giudizio immediato per i quattro componenti della banda che compiuto l'attentato al giornalista Sigfrido Ranucci nell'ottobre del 2025. Il gip ha accolto la richiesta della Procura di Roma e ha fissato udienza davanti al tribunale di Velletri al prossimo 16 febbraio.\nA Saverio Mutone, Pellegrino D'Avino, Antonio Passariello e Marika De Felippis - detenuti dal 30 giugno scorso - i pm della Dda di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -785,12 +774,12 @@
    ],
    "section": "cronaca",
    "score": 4.6483,
-   "headline": "Attentato a Ranucci, giudizio immediato per la banda: processo a Velletri il 16 febbraio",
-   "teaser": "Il gip di Roma dispone il giudizio immediato per i quattro accusati di aver preparato ed eseguito l’attentato di Torvaianica. Resta aperto il filone su Valter Lavitola, che ha ammesso di essere il mandante",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attentato a Ranucci, processo immediato per quattro imputati il 16 febbraio",
+   "teaser": "Il gip ha accolto la richiesta della Procura di Roma: udienza a Velletri. Ancora aperta la posizione di Valter Lavitola, che ha ammesso di essere il mandante.",
+   "body": "Il giudice per le indagini preliminari ha disposto il giudizio immediato per i quattro accusati dell'attentato contro il giornalista Sigfrido Ranucci, accogliendo la richiesta della Procura di Roma. L'udienza è fissata al 16 febbraio davanti al tribunale di Velletri.\n\nI fatti risalgono alla notte tra il 16 e il 17 ottobre 2025, quando un ordigno rudimentale distrusse l'auto di Ranucci e quella della figlia, parcheggiate davanti alla loro casa. Gli imputati, Pellegrino D'Avino, Antonio Passariello, Saverio Mutone e una donna, sono detenuti dal 30 giugno e sono accusati, con ruoli diversi, di aver preparato ed eseguito l'azione. Avranno quindici giorni per chiedere il rito abbreviato. Ranucci si costituirà parte civile.\n\nResta separato il filone su Valter Lavitola, ex direttore de \"L'Avanti!\", che ha ammesso di essere il mandante sostenendo di aver agito per proteggere il giornalista: una versione ancora al vaglio degli inquirenti. Per lui i magistrati hanno un altro mese per decidere su un eventuale giudizio immediato.\n\nSui social Ranucci ha scritto che \"la verità emerge da sola\" e che presto si conosceranno i complici, \"quelli in alto, quelli sotto, quelli a fianco\".",
+   "why_it_matters": "Il caso tocca la sicurezza dei giornalisti d'inchiesta e la libertà di stampa in Italia, temi seguiti con attenzione da istituzioni e opinione pubblica.",
+   "talking_point": "Che strumenti servono per proteggere chi fa giornalismo d'inchiesta, e che effetto hanno questi casi sulla fiducia nell'informazione?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/15986994a02c41088ae0388d575c900ea5a8fa2b/skytg24/it/cronaca/2026/10/05/sigfrido-ranucci-sospeso-per-dieci-giorni-dalla-rai/ranucci_ansa.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -815,8 +804,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c182925c78bf384a5ac182965dfd5d864fa9f0dd/skytg24/it/mondo/video/2026/12/28/1150106_1798457987255_thumb_494.0000001_1798458953214.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Decine di persone e auto sono scese in strada lunedì 28 dicembre nel quartiere di Little Havana a Miami, dove vive una vasta comunità cubana, per festeggiare dopo gli attacchi statunitensi contro Cuba. Tra colpi di clacson e grida di esultanza, i manifestanti hanno sventolato bandiere americane e cubane a sostegno dell'operazione. L'amministrazione Trump ha più volte definito il governo cubano…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -829,8 +817,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/847e78a45c7a9e47764ecc98b327b17746510082/skytg24/it/mondo/2026/12/28/attacco-usa-cuba-festa-miami-foto/00_hero_miami_festa_attacco_cuba_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Numerose persone sono scese in strada nel quartiere della città della Florida per festeggiare i raid americani. Le immagini mostrano bandiere che sventolano e brindisi tra la folla, tra coloro che sperano in un cambio al potere nell’isola\n- Dopo l'attacco americano a Cuba, numerose persone sono scese in strada a Little Havana, a Miami, per festeggiare.\nTrump: “Attacco di precisione contro Cuba”.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -843,8 +830,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cfe6983b36cbf7834ddf77009b4ada3fd6636d1b/skytg24/it/mondo/video/2026/12/28/1150170_1798471639857_thumb_494.0000001_1798476520988.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dopo l'annuncio degli attacchi americani a Cuba, centinaia di esuli si sono riversati nelle strade di Little Havana, a Miami, per festeggiare. Le loro voci"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -938,12 +924,12 @@
    ],
    "section": "esteri",
    "score": 4.45,
-   "headline": "Miami, festa a Little Havana dopo gli attacchi Usa a Cuba",
-   "teaser": "Decine di persone e auto sono scese in strada lunedì 28 dicembre nel quartiere di Little Havana a Miami, dove vive una vasta comunità cubana, per festeggiare dopo gli attacchi statunitensi contro Cuba. Tra colpi di clacson e grida di esultanza, i manifestanti hanno sventolato bandiere americane e cubane a sostegno dell'operazione. L'amministrazione Trump ha più volte definito il governo cubano corrotto e tirannico chiedendone la caduta, mentre L'Avana nega di rappresentare una minaccia per gli Stati Uniti.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Miami, la diaspora cubana festeggia a Little Havana dopo i raid",
+   "teaser": "Centinaia di esuli e immigrati cubani in strada a Miami con bandiere americane e cubane al grido di \"Cuba libera\", nella speranza di un cambio di governo sull'isola.",
+   "body": "Dopo l'annuncio degli attacchi americani contro Cuba, centinaia di persone si sono riversate nelle strade di Little Havana, il quartiere di Miami cuore della comunità cubana in Florida. Le immagini trasmesse dalle tv statunitensi mostrano auto che suonano il clacson, cori, balli, brindisi con champagne e bandiere americane e cubane sventolate al grido di \"Cuba libera\". Non sono mancati striscioni a sostegno del presidente Donald Trump.\n\nSecondo RaiNews, solo a Miami vivono circa 1.200.000 cubani fuggiti dal regime castrista, molti dei quali ora sperano in un cambio di governo e nella possibilità di tornare sull'isola: \"Torneremo a Cuba\", è la frase che RaiNews raccoglie tra la folla.\n\nL'amministrazione Trump ha più volte definito il governo cubano corrotto e tirannico, chiedendone la caduta, mentre L'Avana respinge l'accusa di rappresentare una minaccia per gli Stati Uniti.",
+   "why_it_matters": "Il sostegno visibile della diaspora cubana in Florida dà sponda politica interna alla linea dura della Casa Bianca verso L'Avana.",
+   "talking_point": "Quanto contano le comunità della diaspora nell'orientare la politica estera di un Paese, e cosa insegna il caso cubano?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c182925c78bf384a5ac182965dfd5d864fa9f0dd/skytg24/it/mondo/video/2026/12/28/1150106_1798457987255_thumb_494.0000001_1798458953214.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1023,5 +1009,6 @@
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)"
- }
+ },
+ "written_at": "2026-12-28T17:37:33.837780+00:00"
 }
