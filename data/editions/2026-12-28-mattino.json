@@ -1,0 +1,1563 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T05:36:11.018664+00:00",
+ "local_time": "06:36",
+ "top": [
+  "62ac39bfa2",
+  "6c3be5cb00",
+  "11650e7e27",
+  "1e84a78175",
+  "f71819308e"
+ ],
+ "sections": {
+  "economia": [
+   "4ab537f465",
+   "e4c0b3d58b",
+   "228f63aba9"
+  ],
+  "politica": [
+   "d3ede55e82"
+  ],
+  "esteri": [
+   "e51ece635f"
+  ],
+  "cronaca": [
+   "04cda60ddd"
+  ],
+  "scienza": [
+   "490dc2077c"
+  ],
+  "tecnologia": [
+   "e45ba53ca8"
+  ],
+  "cultura": [
+   "104b1b2ed9"
+  ],
+  "sport": [
+   "2001047f17"
+  ]
+ },
+ "stories": [
+  {
+   "id": "4ab537f465",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Stipendi, da gennaio 2027 anticipo sugli aumenti per i contratti scaduti: come funziona",
+     "summary": "Dal 1° gennaio 2027 alcuni lavoratori con il contratto collettivo scaduto potranno ricevere un anticipo sugli aumenti salariali previsto dal decreto Primo Maggio. La somma corrisponde al 50% dell'inflazione Ipca-Nei e si calcola sul trattamento economico minimo .",
+     "url": "https://tg24.sky.it/economia/2026/12/27/anticipo-aumenti-busta-paga-gennaio-2027",
+     "published": "2026-12-28T05:36:12.600804+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d3024212adbf909fafcc36d77248b5a6e96ee092/social-cards/skytg24/2025/12/10/original-c11e628c-f745-484a-8b6d-3fa7f47c6a22.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nDal 1° gennaio 2027 alcuni lavoratori con il contratto collettivo scaduto potranno ricevere un anticipo sugli aumenti salariali previsto dal decreto Primo Maggio. La somma corrisponde al 50% dell'inflazione Ipca-Nei e si calcola sul trattamento economico minimo.\nQuello che devi sapere\nUn aumento anticipato\nA partire da gennaio 2027, alcuni lavoratori dipendenti potrebbero beneficiare…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Contratti scaduti, mini aumento. Beffati i lavoratori della sanità per fare un favore a Angelucci",
+     "summary": "Ai settori senza rinnovo restituita metà inflazione, non ai sociosanitari. E le Regioni chiedono al governo di eliminare gli accrediti",
+     "url": "https://www.repubblica.it/economia/2026/12/28/news/contratti_scaduti_mini_scatto_inflazione_esclusa_sanita_privata-425829148/",
+     "published": "2026-12-28T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 2.15,
+   "headline": "Stipendi, da gennaio 2027 anticipo sugli aumenti per i contratti scaduti: come funziona",
+   "teaser": "Dal 1° gennaio 2027 alcuni lavoratori con il contratto collettivo scaduto potranno ricevere un anticipo sugli aumenti salariali previsto dal decreto Primo Maggio. La somma corrisponde al 50% dell'inflazione Ipca-Nei e si calcola sul trattamento economico minimo .",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/d3024212adbf909fafcc36d77248b5a6e96ee092/social-cards/skytg24/2025/12/10/original-c11e628c-f745-484a-8b6d-3fa7f47c6a22.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "e4c0b3d58b",
+   "articles": [
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra, conto da 26 miliardi. Giovani, famiglie, casa: tutte le misure 2027",
+     "summary": "L’ultima legge di Bilancio del governo Meloni tra nuove imposte e risparmi fiscali. Il carico dell’inflazione su redditi e pensioni",
+     "url": "https://www.repubblica.it/economia/2026/12/28/news/manovra_legge_bilancio_misure-425829235/",
+     "published": "2026-12-28T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+     "summary": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+     "published": "2026-12-27T15:41:54+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/ed80c689b3ce9765e1591a402b253009.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un sostegno alle famiglie tra stop del bollo auto e misure per i nuovi nati. Benefici in busta paga per i giovani e il ceto medio, ma anche nuovi criteri per anticipare l'uscita dal lavoro. Agevolazioni per l'industria, dall'iperammortamento alle aggregazioni. Più risorse e stabilizzazioni per il sistema sanitario. La manovra 2027, tra novità e rifinanziamenti, tocca grandi capitoli della vita…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.0986,
+   "headline": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+   "teaser": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/ed80c689b3ce9765e1591a402b253009.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "228f63aba9",
+   "articles": [
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ex Ilva: Eni nuovo fornitore di gas, stipulato un contratto mensile",
+     "summary": "AGI - Eni conferma \"di avere stipulato con Acciaierie d'Italia un contratto mensile per la fornitura di gas, in scadenza a fine gennaio, a condizioni mensilmente negoziabili e rinnovabili\". Lo fa sapere un portavoce della società in riferimento alle notizie riportate dal 'Il Sole 24 ore'. L'accordo evita il blocco dei forni del Treno Nastri 2 , l'unica linea produttiva attualmente attiva nell'impianto siderurgico. La decisione del Consiglio di Stato e il ruolo di Snam La scelta di un nuovo fornitore si è resa necessaria dopo che il Consiglio di Stato ha respinto il ricorso presentato da Acciaierie d'Italia contro Arera , aprendo la strada alla possibile sospensione del servizio di default emergenziale garantito fino a quel momento da Snam.",
+     "url": "https://www.agi.it/economia/news/2026-12-27/ilva-eni-gas-40673994/",
+     "published": "2026-12-27T17:49:44+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agiselection/2023/10/21/172037775-a303a4ef-0e3a-4445-b1d2-94d6463ea6f9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Ex Ilva salva la fornitura di gas e stipula un nuovo contratto con Eni",
+     "summary": "Dopo che il Consiglio di Stato ha respinto il ricorso dell’azienda e accolto le tesi di Arera, il siderurgico era a un passo dall’interruzione del flusso da parte di Snam Rete Gas. Scongiurato il blocco del treno nastri 2, unico impianto in funzione a Taranto",
+     "url": "https://www.ilsole24ore.com/art/ex-ilva-salva-fornitura-gas-e-stipula-nuovo-contratto-eni-AJtLbAyC",
+     "published": "2026-12-27T12:35:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/AdobeStock_732637434-U03133707163Eho-1440x752@IlSole24Ore-Web-U75143056056DId-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 1.8179,
+   "headline": "Ex Ilva: Eni nuovo fornitore di gas, stipulato un contratto mensile",
+   "teaser": "AGI - Eni conferma \"di avere stipulato con Acciaierie d'Italia un contratto mensile per la fornitura di gas, in scadenza a fine gennaio, a condizioni mensilmente negoziabili e rinnovabili\". Lo fa sapere un portavoce della società in riferimento alle notizie riportate dal 'Il Sole 24 ore'. L'accordo evita il blocco dei forni del Treno Nastri 2 , l'unica linea produttiva attualmente attiva nell'impianto siderurgico. La decisione del Consiglio di Stato e il ruolo di Snam La scelta di un nuovo fornitore si è resa necessaria dopo che il Consiglio di Stato ha respinto il ricorso presentato da Acciaierie d'Italia contro Arera , aprendo la strada alla possibile sospensione del servizio di default emergenziale garantito fino a quel momento da Snam.",
+   "body": "AGI: AGI - Eni conferma \"di avere stipulato con Acciaierie d'Italia un contratto mensile per la fornitura di gas, in scadenza a fine gennaio, a condizioni mensilmente negoziabili e rinnovabili\". Lo fa sapere un portavoce della società in riferimento alle notizie riportate dal 'Il Sole 24 ore'. L'accordo evita il blocco dei forni del Treno Nastri 2 , l'unica linea produttiva attualmente attiva nell'impianto siderurgico. La decisione del Consiglio di Stato e il ruolo di Snam La scelta di un nuovo fornitore si è resa necessaria dopo che il Consiglio di Stato ha respinto il ricorso presentato da Acciaierie d'Italia contro Arera , aprendo la strada alla possibile sospensione del servizio di default emergenziale garantito fino a quel momento da Snam.\n\nIl Sole 24 Ore: Dopo che il Consiglio di Stato ha respinto il ricorso dell’azienda e accolto le tesi di Arera, il siderurgico era a un passo dall’interruzione del flusso da parte di Snam Rete Gas. Scongiurato il blocco del treno nastri 2, unico impianto in funzione a Taranto",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://images.agi.it/pictures/agi/agiselection/2023/10/21/172037775-a303a4ef-0e3a-4445-b1d2-94d6463ea6f9.jpg",
+   "image_credit": "AGI",
+   "reader_outlet": null,
+   "outlets": [
+    "AGI",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "f71819308e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, atteso il testo al Senato. Martedì la fiducia e il voto finale",
+     "summary": "Dopo il primo ok della Camera del 22 dicembre, la Legge di bilancio approda a Palazzo Madama per una seconda lettura dai tempi blindati, a due giorni dalla scadenza del 31 dicembre, così da scongiurare l'esercizio provvisorio. Intanto la maggioranza sta per presentare un odg in commissione Affari costituzionali, collegato al parere sulla Manovra, per correggere la nuova legge elettorale e introdurre una finestra più a ridosso di un eventuale election day per revocare l'iscrizione dalle liste dei fuorisede",
+     "url": "https://tg24.sky.it/politica/2026/12/27/manovra-2027-senato-fiducia-voto-finale",
+     "published": "2026-12-28T05:36:12.599117+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0c02dda68f40423785dfd6c961ff9fd3633f28b5/skytg24/it/economia/2021/12/21/manovra-2022-senato/palazzo-madama-senato-ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ultimi giorni per la Manovra 2027, che lunedì 28 dicembre approda alle 15 nell'Aula del Senato, dove martedì dovrebbe arrivare il via libera definitivo al testo. Intanto la maggioranza sta per presentare un ordine del giorno in commissione Affari costituzionali, collegato al parere sulla Legge di Bilancio, per correggere un \"baco\" della nuova legge elettorale e introdurre una finestra più a…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Legge di bilancio, il testo approda in Senato per l'ok definitivo. Martedì la fiducia",
+     "summary": "AGI - Fari puntati su martedì 29 dicembre, quando arriverà il via libera definitivo alla legge di bilancio e il semaforo verde al dl Ucraina che permetterà al governo di continuare a sostenere Kiev pure nel 2027. Legge di bilancio, 1252 emendamenti presentati al Senato Ieri sera la commissione Bilancio di palazzo Madama ha licenziato il testo della manovra che arriva oggi in Aula alle 15 per la discussione generale senza mandato al relatore. Sono 1252 gli emendamenti presentati : quelli del Pd sono 213, 287 del M5s, 388 da Avs e dal misto, 325 da Italia viva, 38 da Azione, uno da parte delle Autonomie. Da parte dell'opposizione sono stati riproposti gli stessi 18 emendamenti unitari depositati alla Camera, nessuna richiesta di modifiche da parte della maggioranza. Il governo porrà la questione di fiducia che sarà votata il 29 . Nello stesso giorno è previsto il via libera al provvedimento di 'cornice' riguardante gli aiuti agli ucraini. Dl Ucraina, l'accordo nella maggioranza sull'invio di armi L'accordo nella maggioranza prevede che l'invio di armi possa avvenire solo dopo il prossimo voto delle Politiche che molti nel centrodestra prevedono avvenga a maggio insieme alle amministrative. Voto dei fuori sede, la proposta di Fratelli d'Italia Tra l'altro Fratelli d'Italia ha presentato in Commissione Affari costituzionali un ordine del giorno collegato alla manovra che impegna il governo ad inserire in un provvedimento ad hoc una finestra per far sì che i fuori sede possano iscriversi alle apposite liste non entro il 31 dicembre ma sette giorni dall'indizione dei comizi elettorali . Collegati alla legge di bilancio ci sono altri otto odg della Lega e 15 di Forza Italia . Tra gli ordini del giorno della maggioranza la richiesta all'Europa di far sì che i fondi per la natalità siano considerati tra i finanziamenti sugli investimenti. Condono in Campania, possibile emendamento al Milleproroghe Possibili ordini del giorno anche sul tema del condono. Per quanto riguarda il condono in Campania il dossier potrebbe essere ripresentato come emendamento nel dl Milleproroghe. Consiglio dei ministri, possibile decreto omnibus sulla sanità Martedì in Consiglio dei ministri potrebbe arrivare anche un dl omnibus sulla sanità ed è previsto anche un Consiglio federale della Lega.",
+     "url": "https://www.agi.it/politica/news/2026-12-28/legge-bilancio-fiducia-marted--40678225/",
+     "published": "2026-12-28T03:30:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/11/09/114242502-bb28a895-c2d0-41d5-882c-6bfe967082a9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La manovra approda al Senato, voto finale entro martedì In commissione",
+     "summary": "1.200 emendamenti delle opposizioni. Pd: 'È la legge della resa'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+     "published": "2026-12-27T20:15:40+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/cb9c4ba8f35f5113e998f4d6570ca558.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'esame della legge di bilancio al Senato è appena iniziato e, al tempo stesso, quasi finito. La manovra va approvata di volata e senza modifiche per evitare l'esercizio provvisorio, il regime speciale temporaneo per le spese correnti che scatta se non viene varata entro fine anno. Il testo è atteso in aula alle 15 per essere votato il giorno dopo, il 29. La commissione Programmazione economica…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Manovra arriva in Senato per ok finale, opposizioni ripropongono i 18 emendamenti unitari",
+     "summary": "(Adnkronos) - 'Ultimo miglio' a Palazzo Madama per la legge che deve essere approvata entro il 31 dicembre",
+     "url": "https://www.adnkronos.com/politica/manovra-arriva-in-senato-per-ok-finale_6DUd1jEzPpYGm18iQsPAhL",
+     "published": "2026-12-27T18:36:00+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-22689a9ebb9d-c35ffe87652c-1000/format/medium/senato_aula8_fg_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra, chi risparmierà sull'Irpef nel 2027",
+     "summary": "Meno tasse per lavoratori dipendenti, pensionati e partite Iva nel 2027. E' il risultato della manovra, che taglierà l'Irpef e allargherà la platea dei lavoratori autonomi forfettari. A risparmiare sarà chi rientrerà nel ceto medio-alto, cioè chi guadagna oltre 50mila euro lordi all'anno",
+     "url": "https://tg24.sky.it/economia/video/2026/12/28/manovra-chi-risparmiera-sullirpef-nel-2027-1149401",
+     "published": "2026-12-28T05:36:12.598747+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/14712001864f5ed4c4432b663099428a21a2d98c/skytg24/it/economia/video/2026/12/28/1149401_1798044411849_thumb_494.0000001_1798420844900.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra, il Senato va di corsa: inutili 1200 emendamenti",
+     "summary": "Un giorno in commissione: impossibile esaminare le proposte di modifica. Borghi (Lega) critica la procedura accelerata: “Bisogna tornare alla terza lettura”",
+     "url": "https://www.repubblica.it/economia/2026/12/28/news/manovra_senato_emendamenti_fiducia-425829266/",
+     "published": "2026-12-28T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 5.4877,
+   "headline": "Manovra 2027, atteso il testo al Senato. Martedì la fiducia e il voto finale",
+   "teaser": "Dopo il primo ok della Camera del 22 dicembre, la Legge di bilancio approda a Palazzo Madama per una seconda lettura dai tempi blindati, a due giorni dalla scadenza del 31 dicembre, così da scongiurare l'esercizio provvisorio. Intanto la maggioranza sta per presentare un odg in commissione Affari costituzionali, collegato al parere sulla Manovra, per correggere la nuova legge elettorale e introdurre una finestra più a ridosso di un eventuale election day per revocare l'iscrizione dalle liste dei fuorisede",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/0c02dda68f40423785dfd6c961ff9fd3633f28b5/skytg24/it/economia/2021/12/21/manovra-2022-senato/palazzo-madama-senato-ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "d3ede55e82",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Election day off limits per i fuorisede, correzione in arrivo",
+     "summary": "Data del voto incerta, ci sarà in tutti i casi una finestra per la revoca",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
+     "published": "2026-12-27T19:36:00+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/28ca24f87c46497d07a95207a50a1da2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Election day, forse. O urne a ottobre. Mentre rimane un rebus la data delle prossime elezioni politiche, la maggioranza corre ai ripari per sanare un \"baco\" della riforma della legge elettorale e non vanificare la possibilità di andare al seggio nel posto in cui si vive per chi lavora o studia lontano da casa. A pochi giorni dalla scadenza, fissata il 31 dicembre, per iscriversi alle apposite…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Election day off-limits per i fuorisede, correzione in arrivo",
+     "summary": "A pochi giorni dalla scadenza per iscriversi alle apposite liste, un ordine del giorno di Fdi collegato alla manovra impegna il governo a introdurre nel primo provvedimento utile una finestra per la “revoca”",
+     "url": "https://www.ilsole24ore.com/art/election-day-off-limits-i-fuorisede-correzione-arrivo-AJtVLNyC",
+     "published": "2026-12-27T19:08:26+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/Imagoeconomica_1802187-U08744003770RpI-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 2.0322,
+   "headline": "Election day off limits per i fuorisede, correzione in arrivo",
+   "teaser": "Data del voto incerta, ci sarà in tutti i casi una finestra per la revoca",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/28ca24f87c46497d07a95207a50a1da2.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "62ac39bfa2",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Serbia al voto, elezioni per il nuovo presidente",
+     "summary": "La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura Radomir Saicic, sostenuto dal movimento studentesco Student List, che ha ottenuto una larga maggioranza alle elezioni parlamentari di ottobre. Il presidente serbo dispone di poteri limitati, mentre la guida dell’esecutivo spetta al governo e al primo ministro.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921",
+     "published": "2026-12-28T05:36:12.599871+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura Radomir Saicic, sostenuto dal movimento studentesco Student List, che ha ottenuto una larga maggioranza alle elezioni…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Elezioni in Serbia, Saičić della Lista Studentesca è il nuovo presidente con 83,7% voti",
+     "summary": "Tonfo della partecipazione rispetto alla tornata dello scorso 25 ottobre, quando l'affluenza era arrivata al 68,9%: alle 19, un'ora prima della chiusura dei seggi, l'affluenza era al 31,8%. Il movimento degli studenti consolida la storica vittoria ottenuta alle politiche con Radomir Saičić. I suoi concorrenti Ivica Dacic e Karic hanno preso rispettivamente il 9,2% e il 4,1, secondo le prime proiezioni lette in Tv dal direttore della Crta, la missione di osservatori indipendente serba",
+     "url": "https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026",
+     "published": "2026-12-28T05:36:12.599145+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bc98cc3d454e32c41219856522d2383462a5ae1b/skytg24/it/mondo/2026/12/27/risultati-elezioni-serbia-2026/saicic_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l'83,7% dei voti, stando alle prime proiezioni lette in tv dal direttore della Crta, la missione di osservatori indipendente serba. Il ministro dell'Interno uscente Ivica Dačić e il nazionalista populista Bogoljub Karićma, entrambi ex alleati di Aleksandar Vučić, presidente per nove anni consecutivi…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Vince Radomir Saicic, il candidato della Lista studentesca",
+     "summary": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con oltre l'80% dei voti",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/vince-radomir-saicic-il-candidato-della-lista-studentesca-1150036",
+     "published": "2026-12-28T05:36:12.598910+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1ce4f99530bccadffe2c448983cf2e917a4704a5/skytg24/it/mondo/video/2026/12/27/1150036_1798409468225_thumb_494.0000001_1798409662857.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con oltre l'80% dei voti"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Serbia, trionfa il candidato degli studenti: Saicic nuovo presidente",
+     "summary": "Secondo i risultati preliminari, il docente di chimica ottiene l'86,6% delle preferenze. La vittoria consolida la svolta politica dopo la sconfitta dei nazionalisti guidati da Aleksandar Vucic",
+     "url": "https://www.rainews.it/articoli/2026/12/serbia-trionfa-il-candidato-degli-studenti-saicic-nuovo-presidente-f34df2e0-179a-40e7-b0b5-aebb98952116.html",
+     "published": "2026-12-27T22:05:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "elezioni serbia",
+      "Elezioni presidenziali",
+      "Serbia",
+      "Aleksandar Vucic",
+      "Saicic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798409317206_rainewsdafbaeccbfadf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Elezioni in Serbia: Radomir Saicic è il nuovo presidente",
+     "summary": "AGI - Il sessantacinquenne professore di chimica Radomir Saicic il nuovo presidente della Serbia . Lo rende noto la Lista Studentesca, che lo aveva candidato. Secondo le prime proiezioni non ufficiali dell'Ong serba Crta, Saicic è stato eletto con l'83,7% dei voti . \"Grazie a tutti per aver reso possibile questa vittoria\", ha dichiarato Saicic durante una conferenza stampa presso la sede della Lista Studentesca, \"sono sicuro che chiunque abbia votato oggi, per me o un altro candidato, voglia un Paese migliore e più bello\". Dacic e Karic distaccati, escluso il ballottaggio Molto distaccati gli altri due candidati: Ivica Dacic , ministro dell'Interno uscente e leader del Partito Socialista, ha ottenuto circa il 9,2% dei voti, mentre il populista Bogoljub Karic , imprenditore settantaduenne colpito da sanzioni dell'Unione Europea per i suoi legami con la Bielorussia, ha raccolto il 4%. La Lista degli Studenti e la fine dell'era Vucic Molto stimato negli ambienti accademici, Saicic è privo di esperienza politica ed è tra i 140 deputati su un totale di 250 seggi in Parlamento conquistati dalla Lista degli Studenti, partito nato dal movimento contro la corruzione che ha animato le piazze serbe dal 1 novembre 2024, quando il crollo di una pensilina alla stazione di Novi Sad, da poco restaurata, causò la morte di 16 persone. La tragedia diventò il simbolo del clientelismo e degli illeciti diffusi tra la classe politica del Paese balcanico. La vittoria di questa coalizione anticorruzione ha posto fine ai 14 anni di governo del Partito Progressista Serbo dell'ex primo ministro ed ex presidente Aleksandar Vucic. Saicic promette il ritorno ai limiti della Costituzione Prima delle elezioni, Saicic aveva promesso che, se eletto capo dello Stato, avrebbe riportato la carica alle sue funzioni per lo più rappresentative e cerimoniali, in forte discontinuità con l'autoritarismo di cui gli studenti accusavano Vucic. \"È giunto il momento di ricondurre la carica di presidente nell'alveo della Costituzione e di porre rimedio agli abusi commessi dal mio predecessore a proprio vantaggio e a scapito degli interessi del popolo\", ha affermato l'accademico. Saicic ha sostenuto la necessità di ripristinare istituzioni che, a suo dire, sono state \"distrutte da un regime di stampo mafioso\", aggiungendo di voler contribuire a \"cambiare il sistema dei valori\" . \"Abbiamo riposto la nostra fiducia in Radomir Saicic affinché svolga le funzioni di Presidente della Repubblica con responsabilità, pienamente consapevole degli obblighi che tale carica comporta e dei limiti imposti dalla Costituzione\", ha dichiarato in una nota il movimento studentesco che lo ha scelto come proprio candidato. Politica estera, dall'adesione all'Ue ai rapporti con Russia e Kosovo Il presidente eletto ha affermato che avrà come priorità i problemi interni e, per quanto riguarda la politica estera, si è limitato ad annunciare che in futuro il Paese prenderà una decisione sull'adesione all'Ue , di cui la \"Lista degli Studenti\" ha affermato di condividere i valori. Non saranno quindi affrontate nell'immediato le questioni più spinose, come le relazioni con la Russia e le tensioni con il Kosovo . Chi è Radomir Saicic, il professore di chimica eletto presidente Saicic si è laureato presso la Facoltà di Matematica e Scienze Naturali dell'Università di Belgrado, dove ha anche conseguito un dottorato in Chimica. In seguito, ha proseguito la sua formazione accademica in Francia. Attualmente è docente presso la Facoltà di Chimica e dal 2018 è membro dell'Accademia Serba delle Scienze e delle Arti. Ha pubblicato oltre 80 articoli scientifici su riviste internazionali e ha ricevuto numerosi riconoscimenti per il suo lavoro scientifico.",
+     "url": "https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/",
+     "published": "2026-12-27T21:03:44+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/27/210204792-c8c60b3a-84cd-45f6-8fff-c7b242e1ced6.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+     "summary": "Ottiene l'83,7%. Ma il boicottaggio di Vucic fa crollare l'affluenza",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+     "published": "2026-12-27T20:39:45+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
+     "summary": "L’ombra di Mosca sull’esplosione di Baric ha dominato il dibattito. A casa due elettori su tre",
+     "url": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/",
+     "published": "2026-12-27T20:39:38+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
+     "summary": "Lo afferma la missione di osservatori Crta",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html",
+     "published": "2026-12-27T20:10:23+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
+     "summary": "Facorito dai sondaggi Saičić della Lista Studentesca",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
+     "published": "2026-12-27T19:16:53+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Urne aperte per le elezioni presidenziali in Serbia",
+     "summary": "Il voto vede protagonista il movimento degli studenti",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html",
+     "published": "2026-12-27T09:54:21+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.7983,
+   "headline": "Elezioni in Serbia, Saičić della Lista Studentesca è il nuovo presidente con 83,7% voti",
+   "teaser": "Tonfo della partecipazione rispetto alla tornata dello scorso 25 ottobre, quando l'affluenza era arrivata al 68,9%: alle 19, un'ora prima della chiusura dei seggi, l'affluenza era al 31,8%. Il movimento degli studenti consolida la storica vittoria ottenuta alle politiche con Radomir Saičić. I suoi concorrenti Ivica Dacic e Karic hanno preso rispettivamente il 9,2% e il 4,1, secondo le prime proiezioni lette in Tv dal direttore della Crta, la missione di osservatori indipendente serba",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "AGI",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "6c3be5cb00",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Trump: \"Non firmo stretta a export chip, danneggia rapporti con Cina\"",
+     "summary": "Trump ha denunciato ai parlamentari repubblicani che il provvedimento con restrizioni alle esportazioni di chip Usa (l'Export Control Modernization Act che il Presidente non ha ancora firmato) rende un attacco di Pechino a Taiwan \"inevitabile\", con la Cina ora ostile agli Usa",
+     "url": "https://tg24.sky.it/mondo/2026/12/27/taiwan-cina-attacco-chip",
+     "published": "2026-12-28T05:36:12.598931+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/29aee751cd97a559541b7610399b13dc87c8f1a0/skytg24/it/mondo/2026/12/27/taiwan-cina-attacco-chip/cina_usa_taiwan.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Non firmerò l'Export Controls Modernization Act del 2026\", la norma sui controlli all'export di chip, \"perché non è necessario e arreca gravi danni alle nostre relazioni con la Cina, un Paese nei confronti del quale nessuno è stato più intransigente del presidente Donald Trump\". Lo afferma Donald Trump sul suo social Truth, sottolineando che gli Stati Uniti hanno già norme al riguardo. Il…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Trump: “Limitare le esportazioni di chip può portare alla terza guerra mondiale”",
+     "summary": "Il presidente Usa annuncia che non firmerà l’Export controls modernization act. “Rapporti con la Cina rovinati”",
+     "url": "https://www.repubblica.it/economia/2026/12/28/news/trump_chip_cina_terza_guerra_mondiale-425829565/",
+     "published": "2026-12-28T04:18:25+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Trump non firma la stretta sui chip avanzati: 'Danneggia i rapporti con la Cina'",
+     "summary": "Il presidente lascia procedere la norma bipartisan sui controlli all'export di semiconduttori, definendola sconsiderata e pericolosa per gli Usa",
+     "url": "https://www.rainews.it/articoli/2026/12/trump-non-firma-la-stretta-sui-chip-avanzati-danneggia-i-rapporti-con-la-cina-eaf0e32e-31a8-453c-8522-5c19a38475a0.html",
+     "published": "2026-12-27T22:09:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Stati Uniti",
+      "Donald Trump"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/14/1797264317075_bcccefdbfcfdae.jfif",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente americano Donald Trump ha annunciato che non firmerà l’Export Controls Modernization Act del 2026, la legge che introduce una stretta sui controlli all’export di chip avanzati e delle attrezzature per produrli, con particolare attenzione alla Cina. In un post sul social Truth, Trump ha definito la norma “non necessaria” e ha accusato il provvedimento di arrecare “gravi danni” alle…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+     "summary": "'Consento però a questa sconsiderata legge di procedere'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html",
+     "published": "2026-12-27T21:48:28+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/f72e8e1834872b064cc70cef3977fd18.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Non firmerò l'Export Controls\nModernization Act del 2026\", la norma sui controlli all'export\ndi chip, \"perché non è necessario e arreca gravi danni alle\nnostre relazioni con la Cina, un Paese nei confronti del quale\nnessuno è stato più intransigente del presidente Donald Trump\".\n                                    \nLo afferma Donald Trump sul suo social Truth, sottolineando che\ngli Stati Uniti…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Cina, Trump: \"Non firmerò legge su restrizioni export di chip\"",
+     "summary": "(Adnkronos) - \"Non firmerò l'Export Controls Modernization Act del 2026 perché non è necessario e danneggia seriamente le nostre relazioni con Pechino\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/usa-legge-export-chip-ultimi-sviluppi-e-news-oggi-27-dicembre_5SGhKW9YnfPpKQGqY2j0H4",
+     "published": "2026-12-27T19:56:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ab-221e2507a5e7-eae04b649170-1000/format/medium/trump_casabianca_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
+     "summary": "Axios: 'Trump sollecita una riunione d'emergenza con i membri di Camera e Senato'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html",
+     "published": "2026-12-27T18:48:42+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.5877,
+   "headline": "Trump: \"Non firmo stretta a export chip, danneggia rapporti con Cina\"",
+   "teaser": "Trump ha denunciato ai parlamentari repubblicani che il provvedimento con restrizioni alle esportazioni di chip Usa (l'Export Control Modernization Act che il Presidente non ha ancora firmato) rende un attacco di Pechino a Taiwan \"inevitabile\", con la Cina ora ostile agli Usa",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/29aee751cd97a559541b7610399b13dc87c8f1a0/skytg24/it/mondo/2026/12/27/taiwan-cina-attacco-chip/cina_usa_taiwan.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "1e84a78175",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Polonia: spazio aereo violato da Russia. Zelensky: Mosca prepara raid",
+     "summary": "\"I russi hanno attaccato l'Ucraina prima della tregua di Natale e subito dopo\", ha denunciato Zelensky, accusando Mosca di \"vanificare la diplomazia” e avvertendo del rischio di nuovi attacchi su vasta scala prima di Capodanno. Intanto, il premier polacco Donald Tusk ha denunciato una violazione dello spazio aereo del Paese da parte di un drone, probabilmente russo",
+     "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-28T05:36:12.600939+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1b4f5e57b07732d6cc41c3a4dd554aadc91ddd14/skytg24/it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-2310786441.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\n\"I russi hanno attaccato l'Ucraina prima della tregua di Natale e subito dopo. Una tattica tutta russa per assicurarsi che le persone non provino alcun sollievo e che le perdite si facciano sentire anche quando i cieli sono sereni\", ha denunciato il presidente ucraino Volodymyr Zelensky, accusando Mosca di \"vanificare la diplomazia e cercare di svilire gli sforzi americani\".\nZelensky…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Zelensky: Russia prepara massiccia aggressione",
+     "summary": "Volodimir Zelensky sostiene che Mosca stia pianificando una massiccia aggressione prima della tregua di capodanno, nel frattempo almeno 4 persone sono morte in Ucraina nelle ultime ore per attacchi russi.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-russia-prepara-massiccia-aggressione-1149906",
+     "published": "2026-12-28T05:36:12.600092+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/370725a62751a52bfa57ae5a6ef72fa87fc240b4/skytg24/it/mondo/video/2026/12/27/1149906_1798369148275_thumb_494.0000001_1798369702093.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Volodimir Zelensky sostiene che Mosca stia pianificando una massiccia aggressione prima della tregua di capodanno, nel frattempo almeno 4 persone sono morte in Ucraina nelle ultime ore per attacchi russi."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Zelensky almeno 13 i morti negli attacchi russi",
+     "summary": "I raid russi non si fermano. Sale a 13 morti il bilancio complessivo dei civili morti in ucraina sotto l’attacco di droni e missili russi a ridosso della tregua di Natale. Intanto il presidente russo Vladimir Putin alla tv di stato evoca la pace, e apre alla normalizzazione delle relazioni con l'Europa e si dichiara fiducioso nel presidente americano Donald Trump",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000",
+     "published": "2026-12-28T05:36:12.599256+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e33c4a51a40672be6fcb0f3b0e8ac7f96ed8df75/skytg24/it/mondo/video/2026/12/27/1150000_1798399239408_thumb_494.0000001_1798399651224.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "I raid russi non si fermano. Sale a 13 morti il bilancio complessivo dei civili morti in ucraina sotto l’attacco di droni e missili russi a ridosso della tregua di Natale. Intanto il presidente russo Vladimir Putin alla tv di stato evoca la pace, e apre alla normalizzazione delle relazioni con l'Europa e si dichiara fiducioso nel presidente americano Donald Trump"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Zelensky: \"Colpito un sito russo per la prima volta solo con le nostre forze\". Putin: \"Pri...",
+     "summary": "AGI - La Russia sta preparando nuovi attacchi contro l'Ucraina prima della tregua concordata per Capodanno. Lo ha denunciato il presidente ucraino Volodymyr Zelensky , riferendo che l'intelligence militare di Kiev ha ottenuto informazioni precise sui preparativi di Mosca, dopo che una nuova ondata di missili e droni ha lasciato ieri gran parte della capitale senza acqua ed elettricità. Intanto il ministero della Difesa russo ha riferito di aver abbattuto nella notte 153 droni ucraini e di aver colpito una nave cargo con forniture militari destinate a Kiev nel porto di Odessa , oltre a diverse centrali elettriche nell'ovest del Paese. Il bilancio su X: «1.750 droni in una settimana, colpita la Croce Rossa» \"Solo nell'ultima settimana, nonostante le 48 ore di tregua, i russi hanno lanciato contro l'Ucraina oltre 1.750 droni d'attacco, quasi mille bombe aeree guidate e 87 missili di vario tipo, circa la metà dei quali balistici\" . Lo scrive su X il presidente ucraino Volodymyr Zelensky , riferendo di quattro morti e 12 feriti negli ultimi attacchi. \"Ci sono stati numerosi bombardamenti anche la scorsa notte e questa mattina. Sono state danneggiate infrastrutture energetiche a Zaporizhzhia e Rivne, nonché nelle regioni di Mykolaiv, Khmelnytskyi, Dnipro, Cherkasy, Vinnytsia e Volyn. Anche edifici residenziali sono stati danneggiati. Nella regione di Odessa, i russi hanno parzialmente distrutto un magazzino della Croce Rossa con un drone Shahed\" , denuncia. \"Le operazioni per far fronte alle conseguenze degli attacchi e le riparazioni proseguono praticamente 24 ore su 24. Ringrazio tutti coloro che lavorano per ripristinare l'elettricità, il riscaldamento e l'acqua per la nostra popolazione\" , aggiunge Zelensky. \"Teniamo informati i nostri partner di questi cinici attacchi russi contro la vita. Contiamo su una risposta. Se la Russia sta preparando nuovi attacchi su vasta scala, sono necessarie fin da ora ulteriori misure per rafforzare la nostra difesa\" , ha sollecitato il leader ucraino. \"Grazie a tutti coloro che sostengono l'Ucraina nella difesa aerea, soprattutto con capacità di intercettazione dei missili balistici\" , conclude. Putin: \"Prima arriva la pace meglio è, mi fido di Trump\" \" Spero che si raggiunga la pace in Ucraina e prima sarà, meglio sarà \". Lo ha dichiarato il presidente russo Vladimir Putin in un'intervista alla televisione pubblica russa. Il capo del Cremlino ha espresso fiducia nella possibilità che la collaborazione con il presidente americano Donald Trump e con l'amministrazione statunitense dia risultati positivi, nonostante molte questioni non si stiano risolvendo con la rapidità auspicata. \" Molte delle questioni che sia lui sia io vorremmo risolvere non si stanno risolvendo con la rapidità che desidereremmo. Ma spero che la collaborazione con il presidente in persona, con il dipartimento di Stato americano e con l'amministrazione in diversi ambiti ci porti alla fine ai risultati positivi che auspichiamo \", ha affermato. Putin ha inoltre assicurato di fidarsi di Trump e di sperare che il sentimento sia reciproco. \"C'è una certa chimica nel nostro rapporto. Mi fido del presidente Trump e spero che anche lui si fidi di me \", ha dichiarato.Russia e Ucraina hanno concordato, con la mediazione degli Stati Uniti, tre tregue natalizie, la prima delle quali si è svolta il 24 e 25 dicembre. Sebbene sia Mosca sia Kiev abbiano denunciato diverse violazioni del cessate il fuoco, l'accordo è stato complessivamente rispettato, secondo quanto sottolineato dalle autorità russe, ucraine e statunitensi. Zelensky: \"Colpito un sito russo con le nostre sole forze\" Le forze ucraine hanno centrato per la prima volta un obbiettivo militare in Russia con solo le proprie capacita' missilistiche balistiche. Lo ha annunciato Zelensky. È stata effettuata \" un'importante nostra operazione a lungo raggio. L'obiettivo è militare. Si tratta di una struttura nella regione di Bryansk, lo stabilimento Elektrodetal, dove venivano prodotti componenti critici per gli Iskander e i Kinzhal, con i quali la Russia terrorizza le nostre città e i nostri villaggi \", ha scritto su Telegram. \"Per la prima volta, i militari ucraini hanno colpito un obiettivo sul territorio russo grazie esclusivamente alle capacità missilistiche balistiche ucraine\", ha assicurato. \"Questo era un obiettivo fissato per il 2026: arrivare all'impiego pratico della tecnologia balistica ucraina, e questo risultato è stato raggiunto\", ha spiegato. \"Nell'operazione di oggi sono stati utilizzati in combinazione i missili FP-5, Neptune, Sapsan e FP-7, che hanno garantito il risultato\", ha riferito ancora. Bilancio delle vittime e missili nordcoreani su Kiev La ripresa degli attacchi russi dopo la scadenza della tregua di Natale ha provocato almeno quattro morti e 22 feriti . Una persona è rimasta uccisa a Kiev e altre vittime sono state segnalate a Kharkiv , Sloviansk e Zaporizhzhia . Secondo Zelensky, la Russia ha utilizzato anche missili balistici di fabbricazione nordcoreana contro le infrastrutture energetiche ucraine, nell'ambito di un attacco condotto con 11 missili balistici e decine di droni a propulsione a getto. \"Sono state colpite centrali elettriche, la rete di trasmissione dell'elettricità e una delle stazioni di pompaggio che riforniscono Kiev di acqua\" , ha scritto ieri su X. \"La Russia continua a distruggere le infrastrutture della capitale. Prende di mira gli impianti che stiamo ripristinando nel tentativo di paralizzarne il funzionamento\" . Ad appena un'ora dalla scadenza della tregua, nella serata di Natale, il sindaco di Kiev, Vitali Klitschko , aveva annunciato la ripresa degli attacchi con missili e droni contro la capitale. Secondo l'Aeronautica militare ucraina, dalle 23 di venerdì alle 8.30 di ieri mattina Mosca ha lanciato missili balistici e 73 droni d'attacco a lungo raggio. Blackout, acqua tagliata e migliaia di edifici senza riscaldamento Le interruzioni della fornitura idrica hanno interessato l'intera sponda sinistra del fiume Dnipro e parte di quella destra. Secondo Zelensky, tre distretti della capitale sono rimasti completamente senza acqua e un quarto parzialmente. Gli attacchi hanno provocato blackout anche nelle regioni di Volyn , Zhytomyr e Zaporizhzhia , ha riferito il ministero dell'Energia ucraino, precisando che i tecnici sono al lavoro per riparare i danni laddove le condizioni di sicurezza lo consentono. La società energetica Dtek ha annunciato di aver ripristinato la fornitura di elettricità a 265mila abitazioni di Kiev, mentre alcune zone orientali della città restano senza corrente e sono in vigore interruzioni di emergenza. Gli ultimi bombardamenti hanno inoltre lasciato senza riscaldamento altri mille edifici della capitale , che si aggiungono ai quasi 2mila già rimasti al freddo in seguito al massiccio attacco russo alla vigilia della tregua di Natale. \"La prima cosa che la Russia ha fatto dopo il cessate il fuoco di Natale è stata lanciare attacchi con missili balistici e droni contro le forniture di riscaldamento, elettricità e acqua\" , ha denunciato il premier ucraino Sergii Koretskyi . \"L'obiettivo principale è stato ancora una volta il settore energetico: centrali termoelettriche e sottostazioni ad alta tensione a Kiev e nelle regioni di Kiev, Zhytomyr e Volyn. È stato attaccato anche un impianto di approvvigionamento idrico della capitale\" , ha aggiunto. Il ministero della Difesa russo ha confermato ieri di aver preso di mira una centrale termoelettrica di Kiev e ha annunciato oggi nuovi attacchi contro centrali elettriche che, secondo Mosca, alimentavano aziende dell'industria militare ucraina nell'ovest del Paese. Lo scontro sulla tregua e le accuse reciproche di violazioni Il Cremlino ha respinto le richieste di Kiev e dei suoi alleati di prolungare senza interruzioni la prima delle tre tregue di 48 ore mediate dagli Stati Uniti all'inizio del mese. Zelensky, sostenuto da una dichiarazione congiunta dei leader europei, aveva chiesto un cessate il fuoco continuativo fino al Natale ortodosso del 7 gennaio. \"Sono stati concordati tre cessate il fuoco\" e \"non sono state prese altre decisioni\" , ha precisato Mosca. Alla vigilia di Natale il presidente americano Donald Trump aveva definito la prima tregua \"una grande cosa\" , aggiungendo che \"sarebbe fantastico se riuscissimo a mantenerla\" . Secondo le forze armate statunitensi, entrambi i Paesi hanno sospeso i principali attacchi a lungo raggio durante la tregua, entrata in vigore nella notte tra mercoledì e giovedì. Le due parti si sono tuttavia accusate reciprocamente di violazioni lungo la linea del fronte. L'esercito ucraino ne ha imputate almeno 7.400 a Mosca , tra attacchi con droni e bombardamenti delle proprie posizioni. Le autorità ucraine hanno inoltre riferito venerdì di due morti e 14 feriti in attacchi russi con droni nelle precedenti 24 ore. Il ministero della Difesa russo, citato dalla Tass, ha sostenuto di aver rispettato rigorosamente il cessate il fuoco, accusando invece Kiev di oltre 3.500 violazioni , tra colpi di artiglieria e attacchi con droni. La seconda tregua è prevista per il 31 dicembre e il primo gennaio , mentre la terza per il 6 e 7 gennaio , in occasione del Natale ortodosso.",
+     "url": "https://www.agi.it/estero/news/2026-12-27/guerra-ucraina-russia-zelensky-attacco-capodanno-40662963/",
+     "published": "2026-12-27T15:04:52+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/27/121145716-6d3ce043-fb6c-4b29-8cd7-7320845caca1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Putin: \"Mi fido di Trump per la pace\"",
+     "summary": "Vladimir Putin rilancia il rapporto con Donald Trump dicendo di sperare nella pace in Ucraina, ed esclude quindi da possibili negoziati Zelensky. Il presidente ucraino sostiene che la Russia stia preparando un attacco massiccio. Sul campo si contano morti e feriti",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-putin-mi-fido-di-trump-per-la-pace-1149977",
+     "published": "2026-12-28T05:36:12.599307+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d65ae997715bd9fa376978d56e9b48cd68c23fd6/skytg24/it/mondo/video/2026/12/27/1149977_1798388291635_thumb_494.0000001_1798394454223.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina Russia, nuovi raid e morti. Putin evoca la pace: \"Mi fido di Trump\"",
+     "summary": "Finita la prima delle tre mini tregue previste durante le feste, sono ripresi i raid russi in Ucraina. \"Oggi i russi hanno utilizzato 161 droni d'attacco contro l'Ucraina, la difesa aerea ne ha neutralizzati 127\", ha reso noto il comando dell'aeronautica militare di Kiev. I sistemi di difesa aerea russi hanno invece distrutto 16 droni ucraini sopra le regioni di confine di Belgorod e Kursk “Spero che si raggiunga la pace in Ucraina e prima sarà, meglio sarà. Mi fido di Trump”, ha dichiarato Putin",
+     "url": "https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-28T05:36:12.598813+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ea9c329db1e8da84f67293f5d83961510dc02a74/skytg24/it/mondo/2026/11/16/guerra-iran-usa-trump-news-diretta/ipa-ucraina_attacco.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Putin: \"Prima arriva la pace meglio è, mi fido di Trump\". Zelensky: \"2800 raid russi in 7 giorni\"",
+     "summary": "Mosca lancia un nuovo reclutamento, Kiev: \"Aspettiamo un attacco prima di Capodanno\". Rientra l'allarme aereo in Polonia. Ucciso al fronte l'ostacolista ucraino Solianov",
+     "url": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-putin-parla-di-pace-mi-fido-di-ytrump-zelensky-2800-raid-russi-in-7-giorni-76e3b10e-763e-4dfa-99b5-1e3d8fa2a494.html",
+     "published": "2026-12-28T01:34:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "tregua",
+      "aiuti",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Mosca",
+      "Stati Uniti",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Europa",
+      "Kiev",
+      "Donald Trump",
+      "Unione Europea",
+      "Ucraina",
+      "NATO",
+      "Vladimir Putin",
+      "onu",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798419262534_AFPEGPGvHighResUkraineRussiaConflictWar.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Putin: \"Pronti a ripristinare le relazioni con l'Europa\"",
+     "summary": "Il presidente russo parla di pace possibile ma continua a bombardare le città ucraine, in attesa della seconda breve tregua per Capodanno",
+     "url": "https://www.rainews.it/video/2026/12/putin-pronti-a-ripristinare-le-relazioni-con-europa-lalovic-da-mosca-e17dcf5c-735c-4622-8764-a36892a7f51a.html",
+     "published": "2026-12-28T00:18:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "tregua",
+      "bombardamenti",
+      "Relazioni diplomatiche",
+      "Guerra Russia-Ucraina",
+      "Mosca",
+      "Russia",
+      "Ucraina",
+      "Europa",
+      "Sergei Lavrov",
+      "Russia",
+      "Ucraina",
+      "NATO",
+      "Vladimir Putin",
+      "Volodymyr Zelensky",
+      "marina lalovic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798416250052_son_lalovic_putin_finalerender.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina, nuovi raid russi e vittime. Putin: \"Prima arriva la pace meglio è. Mi fido di Trump\"",
+     "summary": "(Adnkronos) - Il presidente russo: \"Pronti a ripristinare relazioni complete con l'Europa nel modo e nei tempi in cui i diversi Paesi sono pronti a farlo\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-putin-trump-zelensky-ultime-news_5nheDpQMMIYYQhlH3Z0owC",
+     "published": "2026-12-27T23:05:06+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2268f7e6814a-12f7b4aa5a8d-1000/format/medium/kiev61_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il nuovo bluff di Putin: “Pronti a parlare con L’Europa, pace subito”. E adula Trump: “C’è sintonia”",
+     "summary": "Nell’intervista con il giornalista amico Pavel Zarubin, lo zar afferma di voler chiudere il conflitto: “Prima è, meglio è”. Parla ai russi che secondo gli ultimi sondaggi vogliono la fine della guerra. Ma non non c’è nessuna apertura negoziale e continua a bombardare l’Ucraina",
+     "url": "https://www.repubblica.it/esteri/2026/12/27/news/putin_a_europa_pronti_a_ripristinare_rapporti_sintonia_con_trump-425828853/",
+     "published": "2026-12-27T17:41:53+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "esteri",
+   "score": 5.4983,
+   "headline": "Ucraina, nuovi raid russi e vittime. Putin: \"Prima arriva la pace meglio è. Mi fido di Trump\"",
+   "teaser": "(Adnkronos) - Il presidente russo: \"Pronti a ripristinare relazioni complete con l'Europa nel modo e nei tempi in cui i diversi Paesi sono pronti a farlo\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1b4f5e57b07732d6cc41c3a4dd554aadc91ddd14/skytg24/it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-2310786441.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "11650e7e27",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Roma, l'ex presidente Mps Alessandro Falciai si è tolto la vita nella sua abitazione",
+     "summary": "L'uomo, 65 anni, si sarebbe sparato con un fucile all'interno dell'auto, parcheggiata nel box della sua abitazione nel quartiere Parioli. Sul posto sono intervenuti gli agenti del commissariato Villa Glori e la polizia scientifica della Questura di Roma",
+     "url": "https://tg24.sky.it/cronaca/2026/12/27/alessandro-falciai-morto-mps-roma",
+     "published": "2026-12-28T05:36:12.598871+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/93ba1d67f443df6a159a5e360f8fb2a5fe499380/skytg24/it/cronaca/2026/12/27/alessandro-falciai-morto-mps-roma/falciai_2_mps.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Alessandro Falciai, ex presidente di Banca Monte dei Paschi di Siena, si è tolto la vita a Roma. Secondo quanto si apprende, l'imprenditore 65enne si sarebbe sparato nel primo pomeriggio con un fucile all'interno dell'auto dentro al box della sua abitazione di Via Archimede, nel quartiere Parioli. Sul posto sono intervenuti gli agenti del commissariato Villa Glori e la polizia scientifica della…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita in casa",
+     "summary": "Aveva 65 anni. È stato trovato senza vita nel garage del suo appartamento ai Parioli. Fu alla guida dell'istituto senese dal 2016 al 2017",
+     "url": "https://www.rainews.it/articoli/2026/12/morto-alessandro-falciai-lex-presidente-mps-si-e-tolto-la-vita-nella-sua-casa-7b64abdc-2642-477d-93ce-7aa81f2a9034.html",
+     "published": "2026-12-27T23:24:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "morte",
+      "Roma"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798412820265_rainewsdbfdcfdeac.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' morto Alessandro Falciai, ex presidente di Banca Monte dei Paschi di Siena. L'imprenditore, 65enne, si è tolto la vita sparandosi con il fucile all'interno dell'auto dentro al box della sua abitazione di Via Archimede, nel quartiere Parioli di Roma. E' accaduto intorno alle 13,20, secondo quanto si apprende. Sul posto sono intervenuti gli agenti del commissariato Villa Glori e la polizia…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+     "summary": "Manager 65enne aveva guidato la banca dal novembre 2016 a fine 2017",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+     "published": "2026-12-27T23:16:56+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2016/11/24/c730768d78c54f164b1c6b4fdecb7639.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È morto Alessandro Falciai, presidente di Monte dei Paschi di Siena dal novembre 2016 alla fine del 2017. Il manager 65enne si è tolto la vita sparandosi nella sua abitazione romana. Anche se non ci sono dubbi che si tratti di suicidio, la Procura di Roma ha nominato un consulente per accertamenti tecnici, che saranno svolti nella giornata di domani, per stabilire l'esatta dinamica di quanto…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Addio ad Alessandro Falciai, ex presidente del Monte Paschi di Siena",
+     "summary": "Il manager trovato senza vita nel box della sua casa romana. Tra le ipotesi, c’è quella del suicidio. La Procura nomina un consulente per ricostruire l’accaduto. La sua carriera tra Mediaset e le banche",
+     "url": "https://www.repubblica.it/economia/2026/12/27/news/morto_alessandro_falciai_mps_mediaset-425829451/",
+     "published": "2026-12-27T22:57:38+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita nella sua casa a Roma",
+     "summary": "(Adnkronos) - L'imprenditore, 65enne, si è sparato con il fucile all'interno dell'auto dentro al box della sua abitazione di via Archimede, nel quartiere Parioli",
+     "url": "https://www.adnkronos.com/cronaca/morto-alessandro-falciai_2lousNhGMltnqT3D8AHbM2",
+     "published": "2026-12-27T22:04:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2268e4d4d4f2-1f2d4f3e3446-1000/format/medium/falciai44_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.5483,
+   "headline": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita nella sua casa a Roma",
+   "teaser": "(Adnkronos) - L'imprenditore, 65enne, si è sparato con il fucile all'interno dell'auto dentro al box della sua abitazione di via Archimede, nel quartiere Parioli",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/93ba1d67f443df6a159a5e360f8fb2a5fe499380/skytg24/it/cronaca/2026/12/27/alessandro-falciai-morto-mps-roma/falciai_2_mps.jpeg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "04cda60ddd",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Donna uccisa in casa a Torino, fermato il marito: si è consegnato alla polizia",
+     "summary": "Il corpo della vittima è stato trovato in una abitazione del quartiere Santa Rita. Le forze dell'ordine intervenute sul posto avrebbero da subito seguito la pista del femminicidio. Il marito della donna, suo coetaneo, si sarebbe consegnato spontaneamente agli agenti di polizia",
+     "url": "https://tg24.sky.it/cronaca/2026/12/27/torino-donna-morta-sospetto-femminicidio",
+     "published": "2026-12-28T05:36:12.598777+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/db70c681b050114c2d208be5513f22cc27dcc29d/skytg24/it/cronaca/2026/12/27/torino-donna-morta-sospetto-femminicidio/femminicidio_torino_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' stato il marito ad uccidere la donna di cinquantotto anni trovata senza vita in un appartamento in Corso Sebastopoli a Torino, nel quartiere Santa Rita. Questo l'esito delle indagini delle autorità. L'uomo, suo coetaneo, si sarebbe consegnato spontaneamente agli agenti di polizia intervenuti sul posto. È stato portato in questura per essere ascoltato da un pubblico ministero."
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Donna uccisa in casa a Torino Santa Rita, marito arrestato per femminicidio",
+     "summary": "Il corpo della sessantenne ritrovato in un appartamento di corso Sebastopoli: la Squadra mobile indaga con la Procura",
+     "url": "https://www.rainews.it/articoli/2026/12/donna-uccisa-in-casa-a-torino-santa-rita-marito-arrestato-per-femminicidio-3accbfc7-8939-4fc2-9744-3cd35e7ebe7d.html",
+     "published": "2026-12-28T01:12:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "marito",
+      "femminicidio",
+      "Torino",
+      "santa rita"
+     ],
+     "image": "https://www.rainews.it/dl/img/2022/02/10/1644475503270_rainewsaceebdcdcadb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Donna di 58 anni uccisa in casa a Torino: il marito si consegna alla polizia\nUna donna di circa 60 anni è stata trovata senza vita questo pomeriggio in un appartamento al secondo piano di corso Sebastopoli, nel quartiere Santa Rita a Torino. Secondo le prime ricostruzioni, si tratta di Graziella C., uccisa dal marito, coetaneo, che è stato arrestato e portato in questura. Sul posto è intervenuta…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Donna di 58 anni uccisa in casa a Torino: il marito si consegna alla polizia",
+     "summary": "Gli inquirenti stanno ascoltando i vicini e verificando eventuali denunce o segnalazioni passate per ricostruire l'esatto movente",
+     "url": "https://www.rainews.it/video/2026/12/donna-di-58-anni-uccisa-in-casa-a-torino-il-marito-si-consegna-alla-polizia-e6d119ad-65fe-4dd1-9b51-57cdc1037bd8.html",
+     "published": "2026-12-28T01:11:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "femminicidio",
+      "Torino"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798416503399_SON_Pianezzi_Torino.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' stato il marito ad uccidere la donna di cinquantotto anni, trovata senza vita oggi in un appartamento in Corso Sebastopoli a Torino, nel quartiere Santa\nRita. Questo l'esito delle indagini. L'uomo, suo coetaneo, si sarebbe consegnato spontaneamente agli agenti di polizia intervenuti sul posto. È stato portato in questura per essere ascoltato da un pubblico ministero."
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Femminicidio a Torino, il marito si consegna alla polizia",
+     "summary": "La donna di 58 anni è stata trovata morta In un appartamento nel quartiere Santa Rita",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_c9ca5743-69f0-4832-85fc-2fbcfa2349d5.html",
+     "published": "2026-12-27T23:23:45+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Torino, 60enne trovata morta in casa: si sospetta femminicidio",
+     "summary": "(Adnkronos) - In corso indagini della Squadra Mobile della Questura, coordinate dalla Procura di Torino",
+     "url": "https://www.adnkronos.com/cronaca/torino-60enne-trovata-morta-in-casa_33hru9p7VAjm88N5hLgv9Y",
+     "published": "2026-12-27T21:11:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2268cf2f87f2-252b2a4fdb90-1000/format/medium/polizia_notte6_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Torino: Abate ritrova i suoi, al Filadelfia riprendono i lavori",
+     "summary": "Dopo una settimana di pausa, i granata iniziano a pensare al Venezia",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/torino-abate-ritrova-i-suoi-al-filadelfia-riprendono-i-lavori_f4af360e-4feb-4ebe-b387-ffb06e2993a8.html",
+     "published": "2026-12-27T11:00:27+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.5877,
+   "headline": "Donna uccisa in casa a Torino, fermato il marito: si è consegnato alla polizia",
+   "teaser": "Il corpo della vittima è stato trovato in una abitazione del quartiere Santa Rita. Le forze dell'ordine intervenute sul posto avrebbero da subito seguito la pista del femminicidio. Il marito della donna, suo coetaneo, si sarebbe consegnato spontaneamente agli agenti di polizia",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/db70c681b050114c2d208be5513f22cc27dcc29d/skytg24/it/cronaca/2026/12/27/torino-donna-morta-sospetto-femminicidio/femminicidio_torino_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "490dc2077c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Health, dopo Crans-Montana: la chirurgia plastica che salva la vita",
+     "summary": "Dall'inferno di Crans-Montana al lungo percorso di cura dei ragazzi sopravvissuti. A Health il racconto del lavoro dei medici dell'Ospedale Niguarda di Milano, l'importanza della chirurgia plastica ricostruttiva e il ruolo fondamentale della Banca della Cute. Un viaggio nella medicina che salva le vite e restituisce autonomia e qualità della vita, con un approfondimento sulla donazione dei tessuti, una possibilità ancora poco conosciuta che può fare la differenza per migliaia di pazienti",
+     "url": "https://tg24.sky.it/salute-e-benessere/2026/12/27/health-crans-montana-chirurgia-plastica",
+     "published": "2026-12-28T05:36:12.600318+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b5faab77719dc8824750342b0e66e1b830495e95/skytg24/it/salute-e-benessere/2026/12/27/health-crans-montana-chirurgia-plastica/helath_27_dic.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Ci sono tragedie che non potranno mai essere dimenticate. Crans-Montana è una di queste. La notte di Capodanno del 2026, quello che doveva essere un momento di festa si è trasformato in un inferno. Un incendio devastante, decine di giovanissimi coinvolti, vite spezzate e famiglie precipitate in un dolore difficile persino da immaginare. Ma accanto alla storia di chi non ce l'ha fatta, ce n'è…"
+    }
+   ],
+   "section": "scienza",
+   "score": 1.0,
+   "headline": "Health, dopo Crans-Montana: la chirurgia plastica che salva la vita",
+   "teaser": "Dall'inferno di Crans-Montana al lungo percorso di cura dei ragazzi sopravvissuti. A Health il racconto del lavoro dei medici dell'Ospedale Niguarda di Milano, l'importanza della chirurgia plastica ricostruttiva e il ruolo fondamentale della Banca della Cute. Un viaggio nella medicina che salva le vite e restituisce autonomia e qualità della vita, con un approfondimento sulla donazione dei tessuti, una possibilità ancora poco conosciuta che può fare la differenza per migliaia di pazienti",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b5faab77719dc8824750342b0e66e1b830495e95/skytg24/it/salute-e-benessere/2026/12/27/health-crans-montana-chirurgia-plastica/helath_27_dic.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "e45ba53ca8",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lotus Eletre X H1000, gioiello di tecnologia e prestazioni. Il test drive",
+     "summary": "Potenza da supercar, comfort da ammiraglia e un'autonomia fino a 1.200 km. La Lotus Eletre X H1000 rivoluziona il concetto di SUV sportivo con un sofisticato sistema ibrido plug-in da 952 cavalli. Un concentrato di tecnologia che permette di effettuare accelerazioni fulminanti, lunghi viaggi senza l'ansia della ricarica e un'esperienza di guida sicura e piacevole. L'abbiamo provata per 10 giorni, ed ecco le nostre impressioni.",
+     "url": "https://tg24.sky.it/motori/drive-club/2026/12/27/lotus-eletre-x-h1000",
+     "published": "2026-12-28T05:36:12.600659+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2e12a4aaf28b77371e46929cc3a1b677b71b2dbe/skytg24/it/motori/drive-club/2026/12/27/lotus-eletre-x-h1000/WhatsApp_Image_2026-12-27_at_07.50.58.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nPotenza da supercar, comfort da ammiraglia e un'autonomia fino a 1.200 km. La Lotus Eletre X H1000 rivoluziona il concetto di SUV sportivo con un sofisticato sistema ibrido plug-in da 952 cavalli. Un concentrato di tecnologia che permette di effettuare accelerazioni fulminanti, lunghi viaggi senza l'ansia della ricarica e un'esperienza di guida sicura e piacevole. L'abbiamo provata…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 1.0,
+   "headline": "Lotus Eletre X H1000, gioiello di tecnologia e prestazioni. Il test drive",
+   "teaser": "Potenza da supercar, comfort da ammiraglia e un'autonomia fino a 1.200 km. La Lotus Eletre X H1000 rivoluziona il concetto di SUV sportivo con un sofisticato sistema ibrido plug-in da 952 cavalli. Un concentrato di tecnologia che permette di effettuare accelerazioni fulminanti, lunghi viaggi senza l'ansia della ricarica e un'esperienza di guida sicura e piacevole. L'abbiamo provata per 10 giorni, ed ecco le nostre impressioni.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/2e12a4aaf28b77371e46929cc3a1b677b71b2dbe/skytg24/it/motori/drive-club/2026/12/27/lotus-eletre-x-h1000/WhatsApp_Image_2026-12-27_at_07.50.58.jpeg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "104b1b2ed9",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Capri, Hollywood premia il cast di The Odyssey e de L'estranea",
+     "summary": "Ensemble Cast Award all'epopea di Nolan e al film-rivelazione di Strippoli",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html",
+     "published": "2026-12-27T19:03:59+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/f8d9650afa8ca1da3818004f37a2199b.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Doppio riconoscimento ai grandi cast\ndella stagione alla 31ª edizione di Capri, Hollywood - The\nInternational Film Festival. In vista degli Oscar 2027, il\n«Capri Best Ensemble Cast Award 2026» va agli interpreti di «The\nOdyssey» di Christopher Nolan. Tra i film italiani, in vista dei\nDavid di Donatello, il «Capri Italian Ensemble Cast Award 2026»\nva al cast de «L'estranea» di Paolo Strippoli,…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Prosatore filmmaker italiano dell'anno a Capri, Hollywood",
+     "summary": "Ad Antonia Truppo 'Nuovo Imaie Award', coppia premiata per 'Je so' pazzo' su Pino Daniele",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/prosatore-regista-italiano-dellanno-a-capri-hollywood_66306d1b-a5e2-455b-a16e-3b8cd1ba86d6.html",
+     "published": "2026-12-27T17:45:29+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/93dbdd5f87f77899eac53849eb35f84f.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il regista Nicola Prosatore è il\nvincitore del 'Capri Italian Filmmaker of the Year Award 2026' ,\nall'attrice Antonia Truppo è stato assegnato il 'Nuovo Imaie\nAward' nella giornata inaugurale della 31ª edizione di Capri,\nHollywood - The International Film Festival.\n                                    \nIl film 'Je so' pazzo', con oltre quattro milioni di euro\nd'incasso e più di mezzo milione di…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "'Capri, Hollywood', premio doppiaggio a Simona Izzo nel nome di Rossella",
+     "summary": "Un altro riconoscimento in tandem con Ricky Tognazzi per film su Morvillo e Falcone",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premio-doppiaggio-a-simona-izzo-nel-nome-di-rossella_8f3fc357-e348-4855-8648-964fcbb53ea4.html",
+     "published": "2026-12-27T16:26:15+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/dcb0a8954814c7330ae81eb55990fe00.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "'Capri, Hollywood' rende omaggio\nalle gemelle Rossella e Simona Izzo, due protagoniste della\nstoria del doppiaggio italiano. Nell'ambito della 31ª edizione\ndel festival, Simona ritirerà il premio speciale per il\ndoppiaggio e il 'Capri In Memoriam Award 2026' dedicato alla\nsorella Rossella, scomparsa lo scorso 9 dicembre.\n                                    \nFiglie del maestro del doppiaggio…"
+    }
+   ],
+   "section": "cultura",
+   "score": 1.1829,
+   "headline": "Capri, Hollywood premia il cast di The Odyssey e de L'estranea",
+   "teaser": "Ensemble Cast Award all'epopea di Nolan e al film-rivelazione di Strippoli",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/f8d9650afa8ca1da3818004f37a2199b.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA"
+   ]
+  },
+  {
+   "id": "2001047f17",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Tennis, al \"Six Kings Slam\" Musetti batte Medvedev. In semifinale affronterà Alcaraz",
+     "summary": "L'italiano si impone 7-5 6-3. In semifinale sfiderà lo spagnolo Carlos Alcaraz, numero tre del mondo, che al primo turno ha usufruito di un \"bye\". Dall'altra parte del tabellone, invece, il serbo Novak Djokovic se la vedrà con il tedesco Alexander Zverev, che ha battuto il norvegese Casper Ruud",
+     "url": "https://tg24.sky.it/sport/2026/12/27/six-kings-slam-musetti-batte-medvedev",
+     "published": "2026-12-28T05:36:12.599210+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/fcaebb4a9d5f5dd120440d1cfd0b6158f7e9b8c0/skytg24/it/sport/2026/12/27/six-kings-slam-musetti-batte-medvedev/musetti_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Buona la prima per Lorenzo Musetti nel \"Six Kings Slam\", il mega-evento di esibizione in scena sul cemento indoor del \"The Venue\" di Riad, in Arabia Saudita. L'azzurro, numero 27 del mondo, ha sconfitto nei quarti di finale il russo Daniil Medvedev, numero cinque del ranking internazionale, col punteggio di 7-5 6-3. Sul 5-4 al primo, in favore del russo, il toscano ha annullato un set-point…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+     "summary": "Il norvegese sconfitto in due set dal numero 1 Atp",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
+     "published": "2026-12-27T21:57:31+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/a10959cc1785ae1a12cfc2441f7bd482.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In un incontro dei quarti del Six\nKings Slam in corso a Riad il tedesco Alexander Zverev, numero 1\ndella classifica Atp, ha battuto il norvegese Casper Ruud (7-6,\n6-3). In semifinale Zverev affronterà Novak Djokovic. \n                                    \nRiproduzione riservata © Copyright ANSA"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Zverev batte Ruud e va in semifinale con Djokovic al Six Kings Slam",
+     "summary": "(Adnkronos) - Vittoria in due set, con il punteggio di 7-6, 6-3, nei quarti di finale",
+     "url": "https://www.adnkronos.com/internazionale/esteri/six-kings-slam-zverev-batte-ruud_1Gx4GToviE9SMSx6761T6K",
+     "published": "2026-12-27T21:43:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2268dad012bc-63d3e7c79844-1000/format/medium/zverev44_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Vittoria in due set, con il punteggio di 7-6, 6-3, nei quarti di finale\nAlexander Zverev ha superato Casper Ruud in due set, con il punteggio di 7-6, 6-3, nei quarti di finale del Six Kings Slam, torneo esibizione sul cemento che si tiene in Arabia Saudita. Il tedesco conquista così l'accesso alle semifinali, dove troverà Novak Djokovic."
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Six Kings Slam, a Riad Musetti asfalta Medvedev (7-5, 6-3) e vola in semifinale",
+     "summary": "L'azzurro sfiderà lo spagnolo Carlos Alcaraz, numero 3 del mondo, che al primo turno ha usufruito di un \"bye\". Nell'altro quarto Zverev piega Ruud e va in semifinale contro Novak Djokovic. In palio 13,5 milioni di dollari",
+     "url": "https://www.rainews.it/articoli/2026/12/esibizione-arabia-saudita-six-kings-slam-a-riad-in-scena-il-tennis-dei-milioni-senza-sinner-partecipa-musetti-8e228da2-72cf-4b80-be8b-3b80c4b02414.html",
+     "published": "2026-12-27T21:38:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Tennis",
+      "Tennis",
+      "Six Kings Slam",
+      "Riad",
+      "Daniil Medvedev",
+      "Casper Ruud",
+      "Alexander Zverev",
+      "Lorenzo Musetti",
+      "Carlos Alcaraz",
+      "Novak Djokovic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/27/1798394827275_AFPEGELYvHighResTennisKsakings.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis: Musetti é tornato, batte Medvedev a Riad e ora c'é Alcaraz",
+     "summary": "Azzurro ok al Six Kings Slam: 'Ho odiato il tennis quando ero fermo, ora rientro in top 10'",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
+     "published": "2026-12-27T19:33:06+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Musetti batte Medvedev e vola in semifinale al Six Kings Slam",
+     "summary": "(Adnkronos) - Affronterà Carlos Alcaraz",
+     "url": "https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk",
+     "published": "2026-12-27T19:07:00+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2268a2d88a84-5bd240b37697-1000/format/medium/musetti88_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis, Musetti: 'Per il 2027 obiettivo Finals e rientrare nella top 10'",
+     "summary": "Azzurro: 'Vincere la Davis da protagonista la soddisfazione più bella'",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-musetti-per-il-2027-obiettivo-finals-e-rientrare-nella-top-10_c242be01-ae7d-4dfc-860f-38380df14660.html",
+     "published": "2026-12-27T15:56:40+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis: Andreeva batte Sabalenka, è suo il torneo esibizione 'The Six'",
+     "summary": "In Corea del Sud finale senza storia tra la russa e la bielorussa",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-andreeva-batte-sabalenka-e-suo-il-torneo-esibizione-the-six_5f1f193b-ec8b-42ef-8af3-72b8647dae15.html",
+     "published": "2026-12-27T12:51:33+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 3.255,
+   "headline": "Tennis, al \"Six Kings Slam\" Musetti batte Medvedev. In semifinale affronterà Alcaraz",
+   "teaser": "L'italiano si impone 7-5 6-3. In semifinale sfiderà lo spagnolo Carlos Alcaraz, numero tre del mondo, che al primo turno ha usufruito di un \"bye\". Dall'altra parte del tabellone, invece, il serbo Novak Djokovic se la vedrà con il tedesco Alexander Zverev, che ha battuto il norvegese Casper Ruud",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/fcaebb4a9d5f5dd120440d1cfd0b6158f7e9b8c0/skytg24/it/sport/2026/12/27/six-kings-slam-musetti-batte-medvedev/musetti_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Adnkronos",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "e51ece635f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Libano, chi era Bilal Abu Issa, capo di Stato maggiore di Hezbollah ucciso da Israele",
+     "summary": "Il raid aereo israeliano è avvenuto nella località di Dohat al Hoss, a sud di Beirut. Entrato in Hezbollah a metà degli anni Ottanta, ha ricoperto diversi incarichi militari fino alla nomina ai vertici dell’organizzazione nel 2025, dopo l’uccisione del suo predecessore Haytham Ali Tabatabai",
+     "url": "https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele",
+     "published": "2026-12-28T05:36:12.600529+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Bilal Abu Issa, capo di Stato maggiore di Hezbollah, è stato ucciso in un raid aereo israeliano nella località di Dohat al Hoss, a sud di Beirut. A confermare la sua morte è stato lo stesso movimento sciita libanese, dopo l’annuncio delle Forze di difesa israeliane (Idf). La sua uccisione rappresenta un nuovo colpo alla struttura militare di Hezbollah, già indebolita dalle operazioni israeliane…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Raid israeliano a sud di Beirut: ucciso capo di Hezbollah",
+     "summary": "Hezbollah ha annunciato che l'esercito israeliano ha ucciso il suo comandante militare, Bilal Abu Issa (Mohammed Ali Sharf), in un raid avvenuto sabato nella regione del Monte Libano, a sud di Beirut. Si tratta dell'attacco più vicino alla capitale libanese dal cessate il fuoco mediato dagli Stati Uniti lo scorso giugno e del primo contro una figura di vertice del gruppo sotto la nuova leadership israeliana. Secondo fonti militari di Israele, Abu Issa guidava i tentativi di ricostruire l'arsenale di Hezbollah.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/raid-israeliano-a-sud-di-beirut-ucciso-capo-di-hezbollah-1149897",
+     "published": "2026-12-28T05:36:12.600368+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b80315a90e9ce565bf22b4e55d941e3d704a8b41/skytg24/it/mondo/video/2026/12/27/1149897_1798359838031_thumb_494.0000001_1798360533594.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Hezbollah ha annunciato che l'esercito israeliano ha ucciso il suo comandante militare, Bilal Abu Issa (Mohammed Ali Sharf), in un raid avvenuto sabato nella regione del Monte Libano, a sud di Beirut. Si tratta dell'attacco più vicino alla capitale libanese dal cessate il fuoco mediato dagli Stati Uniti lo scorso giugno e del primo contro una figura di vertice del gruppo sotto la nuova leadership…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Crisi Medioriente, ucciso capo miliatare Hezbollah in Libano",
+     "summary": "In Libano sale la tensione dopo l'annuncio dell'esercito israeliano dell'uccisione del capo di stato maggiore di Hezbollah, nel sud del Paese. Ripetute esplosioni sono state udite anche nell'est, con il presidente Aoun che denuncia la \"pericolosa escalation\" da parte di Israele. Colpita anche Beirut, dove sono ripresi i voli di linea all'aeroporto dopo le proteste animate dalla milizia sciita Hezbollah",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/27/crisi-medioriente-ucciso-capo-miliatare-hezbollah-in-libano-1149999",
+     "published": "2026-12-28T05:36:12.599232+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/598d86e3f106014dcc77f1e006d698e09488f4c2/skytg24/it/mondo/video/2026/12/27/1149999_1798397400620_thumb_494.0000001_1798399653410.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In Libano sale la tensione dopo l'annuncio dell'esercito israeliano dell'uccisione del capo di stato maggiore di Hezbollah, nel sud del Paese. Ripetute esplosioni sono state udite anche nell'est, con il presidente Aoun che denuncia la \"pericolosa escalation\" da parte di Israele. Colpita anche Beirut, dove sono ripresi i voli di linea all'aeroporto dopo le proteste animate dalla milizia sciita…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Israele bombarda il Libano, tra i morti anche un comandante Hezbollah. Yemen, 18 morti a Taiz",
+     "summary": "Esplosioni stanotte a Beirut, Hezbollah: \"Incidente in una fabbrica\". Il NYT: \"Le forze aeree USA impreparate alla guerra con l'Iran\". Gaza, Israele uccide 4 persone inclusa una bambina di 11 anni",
+     "url": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-bombarda-libano-ucciso-coman-dante-hezbollah-raid-gaza-morti-inclusi-bambini-cdb86797-e0b9-484c-9d9a-5894dd01573f.html",
+     "published": "2026-12-28T02:24:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "Negoziati",
+      "tregua",
+      "stragi",
+      "bombardamenti",
+      "bombe al fosforo",
+      "genocidio",
+      "Guerra Iran-Usa",
+      "Guerra Iran-Stati Uniti",
+      "Guerra Iran-Israele-Usa",
+      "Stati Uniti",
+      "Teheran",
+      "Siria",
+      "Libano",
+      "Palestina",
+      "Stretto di Hormuz",
+      "Gaza",
+      "Iran",
+      "Tel Aviv",
+      "Yemen",
+      "hormuz",
+      "USA",
+      "Israele",
+      "Bahrein",
+      "Qatar",
+      "Hamas",
+      "Iran",
+      "Donald Trump",
+      "Abbas Araghchi",
+      "Pierbattista Pizzaballa",
+      "Knesset",
+      "Benjamin Netanyahu",
+      "Israele",
+      "Yashar",
+      "Masoud Pezeshkian",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798419005190_AFPEGNKvHighResLebanonPolitics.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Israele bombarda il Libano, nuovo governo e stessa linea dura",
+     "summary": "Nuovi attacchi israeliani, ucciso anche un comandante militare di Hezbollah: il Libano diviso si unisce nella condanna. Bombe su Gaza, 4 morti incluso un bambino",
+     "url": "https://www.rainews.it/video/2026/12/israele-bombarda-libano-nuovo-governo-stessa-linea-dura-gianniti-gerusalemme-22d586d7-3135-404d-b9fa-e37812dba471.html",
+     "published": "2026-12-28T00:19:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "attacco israeliano",
+      "bombardamenti",
+      "Morti",
+      "attacchi",
+      "raid",
+      "Libano",
+      "Beirut",
+      "Israele",
+      "Maria Gianniti",
+      "Libano",
+      "Mohammad Ali Sharaf",
+      "Israele",
+      "Benyamin Netanyahu",
+      "Gadi Eisenkot",
+      "Hezbollah"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798416372884_son_gianniti_libano_serarenderframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+     "summary": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+     "published": "2026-12-27T19:41:39+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
+     "summary": "Ucciso ieri in un attacco aereo israeliano a sud della capitale libanese",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_812e7df2-2b99-4e1b-b997-9c0e2134c3b9.html",
+     "published": "2026-12-27T18:12:36+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Libano, ucciso il capo militare di Hezbollah Abu Issa. Riapre l'aeroporto di Beirut per i funerali",
+     "summary": "AGI - Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d'informazione israeliano Ynet . \"Hezbollah annuncia al popolo della resistenza e al nostro popolo libanese il martirio dell'alto comandante jihadista Mohammad Ali Sharaf, noto come 'Hajj Abu Issa'\" , ha dichiarato il gruppo, aggiungendo che la sua morte è avvenuta \"a seguito di un vile attacco israeliano nella zona di Doha al-Hoss, sul Monte Libano\" . Abu Issa è il terzo capo di stato maggiore di Hezbollah eliminato da Israele dall'inizio della guerra , dopo Fuad Shukr e Haytham Ali al Tabatabai. Aveva assunto la guida dello Stato maggiore del movimento nel novembre 2025, succedendo proprio a Tabatabai, anch'egli ucciso da Israele. L'uccisione del capo di stato maggiore di Hezbollah, Bilal Abu Issa, avRà \"conseguenze pericolose\" per il Libano e l'intera regione, si legge in una nota del 'partito di Dio'. I dubbi sul luogo del raid e sul bilancio delle vittime Sulle circostanze esatte dell'operazione emergono versioni diverse tra le fonti israeliane e quelle libanesi. Secondo quanto riferito dalle Idf , l'attacco sarebbe stato sferrato nella valle della Bekaa , nel nord del Libano, e non a sud di Beirut come indicato da Hezbollah. In una dichiarazione rilanciata da Haaretz , l'esercito israeliano ha precisato che Abu Issa si trovava al riparo in un nascondiglio nella valle della Bekaa, spiegando che il raid è stato condotto in risposta a un' \"opportunità operativa\" e che Israele si sta preparando a possibili ritorsioni da parte di Hezbollah o dell'Iran. Sempre i media israeliani hanno confermato che Washington era stata preventivamente informata dell'operazione. Al momento non vi è alcuna conferma ufficiale sul numero preciso delle vittime né sul luogo esatto dell'attacco. Secondo rapporti non ufficiali citati da Ynet , nel raid sarebbero decedute anche altre tre o quattro persone : si tratterebbe di due giovani, una donna e un neonato. La televisione libanese Bnb menziona invece tre vittime : un uomo, una donna e un bambino. Rimosso dopo 18 ore il blocco stradale: riapre l'aeroporto di Beirut Intanto, le autorità libanesi hanno annunciato la ripresa dei voli all'aeroporto internazionale di Beirut , il principale scalo commerciale del Paese. In una nota congiunta, le autorità dell'aviazione civile e quelle aeroportuali hanno comunicato \"la ripresa del traffico aereo da e per\" lo scalo, dopo che i sostenitori di Hezbollah — scesi in piazza da diverse settimane contro il governo libanese — hanno rimosso i blocchi stradali che per 18 ore avevano interessato le vie di accesso all'aeroporto. La decisione è arrivata dallo stesso movimento sciita per consentire alla popolazione di partecipare ai funerali di Abu Issa , previsti a partire dalle 14.30 locali (le 13.30 italiane) a Haret Hreik , quartiere popolare della periferia sud di Beirut. \"Il comitato sospenderà il sit-in sulla strada dell'aeroporto a partire da domenica mattina\" , aveva riferito Hezbollah in una nota. Nuovo raid israeliano su Nabi Shith dopo l'avviso di evacuazione Nelle stesse ore, un caccia israeliano ha effettuato un raid sulla località di Nabi Shith , nella valle della Bekaa, nel Libano orientale. Lo riferiscono i corrispondenti di Al Jazeera e Sky News Arabia . Poco prima, l'esercito israeliano aveva diramato un avviso urgente di evacuazione in lingua araba per gli abitanti della zona: \"A causa del protrarsi delle attività terroristiche di Hezbollah, le Forze di difesa israeliane sono costrette a intervenire e a colpire infrastrutture militari dell'organizzazione terroristica\" , si legge nel messaggio. \"A tutti coloro che si trovano nell'edificio indicato in rosso sulla mappa allegata e negli edifici adiacenti, vi trovate nei pressi di strutture di Hezbollah contro le quali l'esercito agirà a breve. Per la vostra sicurezza e quella dei vostri familiari, vi invitiamo a evacuare immediatamente l'edificio e quelli adiacenti e ad allontanarvi di almeno 300 metri\" . Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso ieri in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d'informazione israeliano Ynet . \"Hezbollah annuncia al popolo della resistenza e al nostro popolo libanese il martirio dell'alto comandante jihadista Mohammad Ali Sharaf, noto come 'Hajj Abu Issa'\" , ha dichiarato il gruppo, aggiungendo che la sua morte è avvenuta \"a seguito di un vile attacco israeliano nella zona di Doha al-Hoss, sul Monte Libano\" . Abu Issa è il terzo capo di stato maggiore di Hezbollah eliminato da Israele dall'inizio della guerra , dopo Fuad Shukr e Haytham Ali al Tabatabai. Aveva assunto la guida dello Stato maggiore del movimento nel novembre 2025, succedendo proprio a Tabatabai, anch'egli ucciso da Israele. I dubbi sul luogo del raid e sul bilancio delle vittime Sulle circostanze esatte dell'operazione emergono versioni diverse tra le fonti israeliane e quelle libanesi. Secondo quanto riferito dalle Idf , l'attacco sarebbe stato sferrato nella valle della Bekaa , nel nord del Libano, e non a sud di Beirut come indicato da Hezbollah. In una dichiarazione rilanciata da Haaretz , l'esercito israeliano ha precisato che Abu Issa si trovava al riparo in un nascondiglio nella valle della Bekaa, spiegando che il raid è stato condotto in risposta a un' \"opportunità operativa\" e che Israele si sta preparando a possibili ritorsioni da parte di Hezbollah o dell'Iran. Sempre i media israeliani hanno confermato che Washington era stata preventivamente informata dell'operazione. Al momento non vi è alcuna conferma ufficiale sul numero preciso delle vittime né sul luogo esatto dell'attacco. Secondo rapporti non ufficiali citati da Ynet , nel raid sarebbero decedute anche altre tre o quattro persone : si tratterebbe di due giovani, una donna e un neonato. La televisione libanese Bnb menziona invece tre vittime : un uomo, una donna e un bambino. Rimosso dopo 18 ore il blocco stradale: riapre l'aeroporto di Beirut Intanto, le autorità libanesi hanno annunciato la ripresa dei voli all'aeroporto internazionale di Beirut , il principale scalo commerciale del Paese. In una nota congiunta, le autorità dell'aviazione civile e quelle aeroportuali hanno comunicato \"la ripresa del traffico aereo da e per\" lo scalo, dopo che i sostenitori di Hezbollah — scesi in piazza da diverse settimane contro il governo libanese — hanno rimosso i blocchi stradali che per 18 ore avevano interessato le vie di accesso all'aeroporto. La decisione è arrivata dallo stesso movimento sciita per consentire alla popolazione di partecipare ai funerali di Abu Issa , previsti a partire dalle 14.30 locali (le 13.30 italiane) a Haret Hreik , quartiere popolare della periferia sud di Beirut. \"Il comitato sospenderà il sit-in sulla strada dell'aeroporto a partire da domenica mattina\" , aveva riferito Hezbollah in una nota. Nuovo raid israeliano su Nabi Shith dopo l'avviso di evacuazione Nelle stesse ore, un caccia israeliano ha effettuato un raid sulla località di Nabi Shith , nella valle della Bekaa, nel Libano orientale. Lo riferiscono i corrispondenti di Al Jazeera e Sky News Arabia . Poco prima, l'esercito israeliano aveva diramato un avviso urgente di evacuazione in lingua araba per gli abitanti della zona: \"A causa del protrarsi delle attività terroristiche di Hezbollah, le Forze di difesa israeliane sono costrette a intervenire e a colpire infrastrutture militari dell'organizzazione terroristica\" , si legge nel messaggio. \"A tutti coloro che si trovano nell'edificio indicato in rosso sulla mappa allegata e negli edifici adiacenti, vi trovate nei pressi di strutture di Hezbollah contro le quali l'esercito agirà a breve. Per la vostra sicurezza e quella dei vostri familiari, vi invitiamo a evacuare immediatamente l'edificio e quelli adiacenti e ad allontanarvi di almeno 300 metri\" .",
+     "url": "https://www.agi.it/estero/news/2026-12-27/libano-ucciso-capo-hezbollah-aeroporto-beirut-40662720/",
+     "published": "2026-12-27T14:08:14+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/27/082012864-5a1775dd-84bc-4beb-9eed-55d6abc3455a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa",
+     "summary": "'Due i feriti, un bambino e sua madre'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html",
+     "published": "2026-12-27T09:51:31+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Eisenkot e Lieberman plaudono all'uccisione del capo militare di Hezbollah",
+     "summary": "La morte di Bilal Abu Issa è stata confermata dall'Idf",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html",
+     "published": "2026-12-27T09:46:04+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.7983,
+   "headline": "Libano, ucciso il capo militare di Hezbollah Abu Issa. Riapre l'aeroporto di Beirut per i funerali",
+   "teaser": "AGI - Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d'informazione israeliano Ynet . \"Hezbollah annuncia al popolo della resistenza e al nostro popolo libanese il martirio dell'alto comandante jihadista Mohammad Ali Sharaf, noto come 'Hajj Abu Issa'\" , ha dichiarato il gruppo, aggiungendo che la sua morte è avvenuta \"a seguito di un vile attacco israeliano nella zona di Doha al-Hoss, sul Monte Libano\" . Abu Issa è il terzo capo di stato maggiore di Hezbollah eliminato da Israele dall'inizio della guerra , dopo Fuad Shukr e Haytham Ali al Tabatabai. Aveva assunto la guida dello Stato maggiore del movimento nel novembre 2025, succedendo proprio a Tabatabai, anch'egli ucciso da Israele. L'uccisione del capo di stato maggiore di Hezbollah, Bilal Abu Issa, avRà \"conseguenze pericolose\" per il Libano e l'intera regione, si legge in una nota del 'partito di Dio'. I dubbi sul luogo del raid e sul bilancio delle vittime Sulle circostanze esatte dell'operazione emergono versioni diverse tra le fonti israeliane e quelle libanesi. Secondo quanto riferito dalle Idf , l'attacco sarebbe stato sferrato nella valle della Bekaa , nel nord del Libano, e non a sud di Beirut come indicato da Hezbollah. In una dichiarazione rilanciata da Haaretz , l'esercito israeliano ha precisato che Abu Issa si trovava al riparo in un nascondiglio nella valle della Bekaa, spiegando che il raid è stato condotto in risposta a un' \"opportunità operativa\" e che Israele si sta preparando a possibili ritorsioni da parte di Hezbollah o dell'Iran. Sempre i media israeliani hanno confermato che Washington era stata preventivamente informata dell'operazione. Al momento non vi è alcuna conferma ufficiale sul numero preciso delle vittime né sul luogo esatto dell'attacco. Secondo rapporti non ufficiali citati da Ynet , nel raid sarebbero decedute anche altre tre o quattro persone : si tratterebbe di due giovani, una donna e un neonato. La televisione libanese Bnb menziona invece tre vittime : un uomo, una donna e un bambino. Rimosso dopo 18 ore il blocco stradale: riapre l'aeroporto di Beirut Intanto, le autorità libanesi hanno annunciato la ripresa dei voli all'aeroporto internazionale di Beirut , il principale scalo commerciale del Paese. In una nota congiunta, le autorità dell'aviazione civile e quelle aeroportuali hanno comunicato \"la ripresa del traffico aereo da e per\" lo scalo, dopo che i sostenitori di Hezbollah — scesi in piazza da diverse settimane contro il governo libanese — hanno rimosso i blocchi stradali che per 18 ore avevano interessato le vie di accesso all'aeroporto. La decisione è arrivata dallo stesso movimento sciita per consentire alla popolazione di partecipare ai funerali di Abu Issa , previsti a partire dalle 14.30 locali (le 13.30 italiane) a Haret Hreik , quartiere popolare della periferia sud di Beirut. \"Il comitato sospenderà il sit-in sulla strada dell'aeroporto a partire da domenica mattina\" , aveva riferito Hezbollah in una nota. Nuovo raid israeliano su Nabi Shith dopo l'avviso di evacuazione Nelle stesse ore, un caccia israeliano ha effettuato un raid sulla località di Nabi Shith , nella valle della Bekaa, nel Libano orientale. Lo riferiscono i corrispondenti di Al Jazeera e Sky News Arabia . Poco prima, l'esercito israeliano aveva diramato un avviso urgente di evacuazione in lingua araba per gli abitanti della zona: \"A causa del protrarsi delle attività terroristiche di Hezbollah, le Forze di difesa israeliane sono costrette a intervenire e a colpire infrastrutture militari dell'organizzazione terroristica\" , si legge nel messaggio. \"A tutti coloro che si trovano nell'edificio indicato in rosso sulla mappa allegata e negli edifici adiacenti, vi trovate nei pressi di strutture di Hezbollah contro le quali l'esercito agirà a breve. Per la vostra sicurezza e quella dei vostri familiari, vi invitiamo a evacuare immediatamente l'edificio e quelli adiacenti e ad allontanarvi di almeno 300 metri\" . Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso ieri in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d'informazione israeliano Ynet . \"Hezbollah annuncia al popolo della resistenza e al nostro popolo libanese il martirio dell'alto comandante jihadista Mohammad Ali Sharaf, noto come 'Hajj Abu Issa'\" , ha dichiarato il gruppo, aggiungendo che la sua morte è avvenuta \"a seguito di un vile attacco israeliano nella zona di Doha al-Hoss, sul Monte Libano\" . Abu Issa è il terzo capo di stato maggiore di Hezbollah eliminato da Israele dall'inizio della guerra , dopo Fuad Shukr e Haytham Ali al Tabatabai. Aveva assunto la guida dello Stato maggiore del movimento nel novembre 2025, succedendo proprio a Tabatabai, anch'egli ucciso da Israele. I dubbi sul luogo del raid e sul bilancio delle vittime Sulle circostanze esatte dell'operazione emergono versioni diverse tra le fonti israeliane e quelle libanesi. Secondo quanto riferito dalle Idf , l'attacco sarebbe stato sferrato nella valle della Bekaa , nel nord del Libano, e non a sud di Beirut come indicato da Hezbollah. In una dichiarazione rilanciata da Haaretz , l'esercito israeliano ha precisato che Abu Issa si trovava al riparo in un nascondiglio nella valle della Bekaa, spiegando che il raid è stato condotto in risposta a un' \"opportunità operativa\" e che Israele si sta preparando a possibili ritorsioni da parte di Hezbollah o dell'Iran. Sempre i media israeliani hanno confermato che Washington era stata preventivamente informata dell'operazione. Al momento non vi è alcuna conferma ufficiale sul numero preciso delle vittime né sul luogo esatto dell'attacco. Secondo rapporti non ufficiali citati da Ynet , nel raid sarebbero decedute anche altre tre o quattro persone : si tratterebbe di due giovani, una donna e un neonato. La televisione libanese Bnb menziona invece tre vittime : un uomo, una donna e un bambino. Rimosso dopo 18 ore il blocco stradale: riapre l'aeroporto di Beirut Intanto, le autorità libanesi hanno annunciato la ripresa dei voli all'aeroporto internazionale di Beirut , il principale scalo commerciale del Paese. In una nota congiunta, le autorità dell'aviazione civile e quelle aeroportuali hanno comunicato \"la ripresa del traffico aereo da e per\" lo scalo, dopo che i sostenitori di Hezbollah — scesi in piazza da diverse settimane contro il governo libanese — hanno rimosso i blocchi stradali che per 18 ore avevano interessato le vie di accesso all'aeroporto. La decisione è arrivata dallo stesso movimento sciita per consentire alla popolazione di partecipare ai funerali di Abu Issa , previsti a partire dalle 14.30 locali (le 13.30 italiane) a Haret Hreik , quartiere popolare della periferia sud di Beirut. \"Il comitato sospenderà il sit-in sulla strada dell'aeroporto a partire da domenica mattina\" , aveva riferito Hezbollah in una nota. Nuovo raid israeliano su Nabi Shith dopo l'avviso di evacuazione Nelle stesse ore, un caccia israeliano ha effettuato un raid sulla località di Nabi Shith , nella valle della Bekaa, nel Libano orientale. Lo riferiscono i corrispondenti di Al Jazeera e Sky News Arabia . Poco prima, l'esercito israeliano aveva diramato un avviso urgente di evacuazione in lingua araba per gli abitanti della zona: \"A causa del protrarsi delle attività terroristiche di Hezbollah, le Forze di difesa israeliane sono costrette a intervenire e a colpire infrastrutture militari dell'organizzazione terroristica\" , si legge nel messaggio. \"A tutti coloro che si trovano nell'edificio indicato in rosso sulla mappa allegata e negli edifici adiacenti, vi trovate nei pressi di strutture di Hezbollah contro le quali l'esercito agirà a breve. Per la vostra sicurezza e quella dei vostri familiari, vi invitiamo a evacuare immediatamente l'edificio e quelli adiacenti e ad allontanarvi di almeno 300 metri\" .",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "AGI"
+   ]
+  }
+ ],
+ "markets": [],
+ "stats": {
+  "articles": 632,
+  "facts": 182,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (8)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (2)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (14)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (65)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (33)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (5)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (26)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (24)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
+ }
+}

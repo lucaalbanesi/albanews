@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Lunedì 28 dicembre 2026 · mattino</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Lunedì 28 dicembre 2026 · <b>edizione del mattino</b> · ore 06:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="a2d6f084a8">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Israele uccide a sud di Beirut il capo militare di Hezbollah</h3>
+            <p class="teaser">Bilal Abu Issa, capo di Stato maggiore di Hezbollah, è morto in un raid israeliano a Dohat al Hoss. È il raid più vicino a Beirut dalla tregua di giugno.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Un attacco aereo israeliano ha ucciso Bilal Abu Issa, noto anche come Mohammed Ali Sharaf, capo di Stato maggiore di Hezbollah. Il raid ha colpito la località di Dohat al Hoss, nell&#39;area del Monte Libano a sud di Beirut. Dopo l&#39;annuncio delle Forze di difesa israeliane, è arrivata la conferma dello stesso movimento sciita, che ha parlato del &#34;martirio&#34; del suo comandante.</p><p>Secondo Sky TG24 è l&#39;attacco più vicino alla capitale libanese dal cessate il fuoco mediato dagli Stati Uniti lo scorso giugno, e il primo contro una figura di vertice del gruppo sotto la nuova leadership israeliana. RaiNews e la Repubblica ricordano che è il terzo capo di Stato maggiore di Hezbollah eliminato da Israele dal 2023. Abu Issa, entrato nell&#39;organizzazione a metà degli anni Ottanta, era stato nominato ai vertici nel 2025 dopo l&#39;uccisione del predecessore Haytham Ali Tabatabai; per fonti militari israeliane guidava i tentativi di ricostruire l&#39;arsenale del gruppo.</p><p>Le reazioni divergono. In Israele, Eisenkot e Lieberman hanno applaudito l&#39;operazione. Il presidente libanese Aoun ha condannato il raid parlando di pericolosa escalation e di violazione degli accordi, mentre Hezbollah promette &#34;gravi conseguenze&#34;. Intanto è stata riaperta la strada per l&#39;aeroporto di Beirut per consentire ai sostenitori di partecipare ai funerali.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il raid mette sotto pressione la tregua in Libano e riaccende il rischio di escalation regionale, con effetti su energia, rotte commerciali e premi al rischio.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto pesa oggi il rischio Medio Oriente nei vostri scenari su costi energetici e catene di fornitura per il 2027?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/raid-israeliano-a-sud-di-beirut-ucciso-capo-di-hezbollah-1149897" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-27/libano-ucciso-capo-hezbollah-aeroporto-beirut-40662720/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/lidf-uccide-il-comandante-di-hezbollah-chi-era-abu-issa-e-cosa-rischia-ora-il-paese-dei-cedri-libano-8f34f911-6aaf-4cf9-80e3-691b862dd577.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/escalation-in-libano-ucciso-abu-issa-comandante-di-hezbollah-aoun-israele-ha-violato-accordo-f92a9e49-f431-416b-af3d-40dec45c4921.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/imminente-attacco-in-libano-lidf-ordina-levacuazione-di-un-villaggio_eee85136-eaa4-452f-8b9a-86ae8942b7b8.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6fbbf23182">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/798144ce65ab434a03b313f3f9c1bde537a40312/skytg24/it/mondo/video/2026/12/26/1149803_1798302106536_thumb_494.0000001_1798302233858.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, finita la tregua natalizia riprendono i raid russi</h3>
+            <p class="teaser">Scaduta la tregua di Natale, Mosca torna a colpire: almeno quattro morti. Zelensky teme un attacco massiccio prima di Capodanno, la Polonia denuncia un drone nel suo spazio aereo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Con la scadenza della tregua di Natale sono ripresi gli attacchi russi sull&#39;Ucraina. Secondo Sky TG24, nelle ultime ore almeno quattro persone sono state uccise.</p><p>Il presidente ucraino Volodymyr Zelensky accusa Mosca di aver colpito sia prima sia subito dopo la pausa natalizia, una scelta che a suo dire serve a non concedere sollievo alla popolazione e a &#34;vanificare la diplomazia&#34;, svilendo gli sforzi americani. Zelensky avverte inoltre che la Russia starebbe preparando un&#39;aggressione su vasta scala prima della tregua di Capodanno.</p><p>Sul fronte europeo, il premier polacco Donald Tusk ha denunciato la violazione dello spazio aereo della Polonia da parte di un drone, probabilmente russo. Le fonti non riportano ulteriori dettagli sull&#39;episodio.</p><p>Tra le vittime del conflitto c&#39;è anche l&#39;ostacolista Viktor Solianov, 29 anni, tre volte campione nazionale, morto al fronte: lo ha comunicato la Federazione ucraina di atletica leggera.</p><p>Nei prossimi giorni l&#39;attenzione resta sulla possibile offensiva di fine anno e sulla tenuta della tregua di Capodanno.</p>
+      
+      <div class="box why"><b>Perché conta</b>La ripresa dei raid e lo sconfinamento in Polonia allontanano la de-escalation e tengono alta l&#39;incertezza su sicurezza europea, energia e ricostruzione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se la diplomazia sull&#39;Ucraina si blocca ancora, come cambiano le vostre ipotesi su mercati dell&#39;Est Europa e spesa per la difesa?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-russia-prepara-massiccia-aggressione-1149906" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/27/guerra-russia-ucraina-morto-atleta-ostacolista-viktor-solianov" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/atletica-viktor-solianov-muore-fronte-ucraino-guerra-sport-ucraina-russia--ecbf76c7-d958-476d-8ca0-152b965c7092.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-27/guerra-ucraina-russia-zelensky-attacco-capodanno-40662963/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/27/atletica-muore-al-fronte-campione-ostacoli-ucraino-viktor-solianov_0d9f493a-c294-4cc2-9815-392732f6ba1d.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="98cc12daf3">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ff264b3a96e4a505c18f9de7abe4b603043abb62/skytg24/it/cronaca/2026/12/27/cremona-ragazzo-accoltellato/accoltellamento_cremona_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cremona, 23enne accoltellato in una lite a Martignana di Po</h3>
+            <p class="teaser">La sera di Santo Stefano un ragazzo di 23 anni è stato ferito all&#39;addome durante una rissa in piazza. È in terapia intensiva; arrestato un trentenne.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Un giovane di 23 anni è ricoverato in prognosi riservata nella terapia intensiva dell&#39;ospedale di Cremona, dopo essere stato operato. È stato ferito all&#39;addome durante una lite scoppiata poco prima della mezzanotte di Santo Stefano in via Cavour, una delle strade principali di Martignana di Po.</p><p>Secondo i testimoni citati da Sky TG24, la rissa avrebbe coinvolto tre ragazzi. Per l&#39;ANSA l&#39;arma sarebbe stata un coccio di bottiglia. Il ferito è stato trasportato in codice rosso all&#39;ospedale Maggiore.</p><p>Uno dei due presunti aggressori è già stato arrestato: è un trentenne di origine straniera, residente a Casalmaggiore ma domiciliato a Martignana. Secondo la Repubblica, altre tre persone sono state denunciate.</p><p>Sul movente gli inquirenti valutano diverse ipotesi: tra queste, riferiscono ANSA e RaiNews, c&#39;è lo spaccio di droga. Le indagini proseguono per chiarire la dinamica e il ruolo del secondo aggressore.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;episodio riporta l&#39;attenzione sulla sicurezza nei piccoli centri e sul legame tra violenza giovanile e spaccio.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Sicurezza nei territori e attrattività: quanto pesa la percezione di sicurezza nelle scelte di localizzazione e nel trattenere giovani talenti?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/27/cremona-ragazzo-accoltellato" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/lite-tra-giovani-in-piazza-a-martignana-di-po-23enne-accoltellato-d64e66d8-1125-4400-b3ae-d3f85db5646f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/cremona-rissa-ragazzo-accoltellato_3BooSWI1dqL02eJEnXUVzn" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/27/news/cremona_lite_giovani_accoltellato_ragazzo_gravissimo-425828415/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="404c893bb7">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cf52a00e037a6563e86c65b8248d61d86f982199/skytg24/it/cronaca/video/2026/12/26/1149799_1798298794365_thumb_494.0000001_1798299256363.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Giallo della ricina a Pietracatella: un anno senza colpevoli</h3>
+            <p class="teaser">Un anno fa morivano avvelenate con la ricina Sara Di Vita e la madre Antonella Di Ielsi. La Procura di Larino non ha ancora individuato un responsabile.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il 27 dicembre 2025 moriva a Campobasso Sara Di Vita, 15 anni; il giorno successivo, nello stesso ospedale, moriva la madre Antonella Di Ielsi, 50 anni. Le indagini hanno poi accertato l&#39;avvelenamento con ricina, confermato anche da analisi svolte a Berlino.</p><p>A un anno di distanza la Procura di Larino, che ipotizza un duplice omicidio volontario, non ha ancora individuato il responsabile. Gli inquirenti hanno ascoltato oltre 300 persone, con perquisizioni, sequestri e accertamenti scientifici in Italia e in Germania. Secondo RaiNews non ci sono indagati per l&#39;omicidio e resta ignoto come il veleno sia stato somministrato.</p><p>Sky TG24 riferisce che nei 368 campioni analizzati non è stata trovata traccia di ricina. Il tossicologo Carlo Locatelli, direttore del Centro antiveleni dell&#39;Istituto Maugeri di Pavia, non esclude che la sostanza sia stata assunta fuori casa, anche per caso: un&#39;ipotesi diversa da quella dell&#39;avvelenamento volontario su cui lavora la Procura.</p><p>A Pietracatella il Natale è trascorso nel ricordo delle due vittime, mentre il paese attende ancora una verità giudiziaria.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso mostra i limiti delle indagini su veleni rari e alimenta la domanda di tempi certi per la giustizia.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Casi come questo mettono alla prova laboratori e cooperazione internazionale: quanto investiamo in Italia nelle capacità scientifiche a supporto delle istituzioni?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/video/2026/12/26/il-natale-di-pietracatella-nel-ricordo-di-antonella-e-sara-1149799" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/26/il-natale-di-pietracatella-nel-ricordo-di-antonella-e-sara-1149799" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2026/12/27/giallo-ricina-pietracatella-un-anno-dopo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/27/giallo-ricina-dopo-un-anno-la-verita-sembra-ancora-lontana-1149907" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/27/giallo-ricina-locatelli-veleno-forse-assunto-fuori-casa-e-per-caso-1149915" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/pietracatella-un-anno-di-indagini-e-il-delitto-della-ricina-non-ha-ancora-un-colpevole-3f0b8710-1004-4262-bd2b-a205266bc73d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/ricina-a-pietracatella-dopo-un-anno-il-veleno-ha-un-nome-ma-lassassino-no-2d5c56da-34f0-4441-b00c-b064042a3de7.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/pietracatella-giallo-avvelenamento-ricina-un-anno-dopo_3BobQhCKSTen89FTycfAdh" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4f7448f292">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Serbia al voto per il presidente dopo le dimissioni di Vucic</h3>
+            <p class="teaser">Prime presidenziali dal 2017: favorito Radomir Saicic della Lista degli studenti. Affluenza a mezzogiorno in netto calo rispetto alle politiche di ottobre.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione sera del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La Serbia ha votato per eleggere il nuovo capo dello Stato dopo le dimissioni di Aleksandar Vucic a settembre. Sono le prime presidenziali dal 2017. Gli elettori sono 6.448.000, chiamati alle urne fino alle 20 in 8.307 seggi, di cui 81 all&#39;estero in 39 Paesi, dove si è votato già il giorno prima.</p><p>In corsa tre candidati. Il favorito è Radomir Saicic, professore di Chimica e deputato della Lista degli studenti, il movimento che a ottobre ha ottenuto la maggioranza assoluta alle parlamentari contro il partito nazionalista al potere da lungo tempo. L&#39;ultimo sondaggio citato da AGI gli attribuiva fino al 75% dei consensi; se confermato, non servirebbe il ballottaggio tra due settimane. Lo sfidano il leader socialista Ivica Dacic e un imprenditore.</p><p>Sul piano della partecipazione le fonti divergono: RaiNews racconta code ai seggi fin dal mattino, ma secondo Sky TG24 alle 12 aveva votato il 12,32%, contro il 34,55% registrato alla stessa ora alle politiche del 25 ottobre. Il voto si svolge all&#39;ombra dell&#39;esplosione nella fabbrica di armamenti di Baric.</p><p>Non sono previsti exit poll: le proiezioni sullo spoglio reale arriveranno in tarda serata. Il presidente ha poteri limitati, ma il risultato dirà se la svolta di ottobre si consolida.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un consolidamento del movimento studentesco cambierebbe gli equilibri politici di un Paese chiave per i Balcani e per il percorso di avvicinamento all&#39;Ue.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con la svolta politica in Serbia, i Balcani occidentali diventano più interessanti come area per investimenti e nearshoring?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/serbia-al-voto-per-il-presidente-code-ai-seggi-fin-dal-mattino-f5c523c9-4e82-44cd-b8ef-0510e7f1aa7c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-27/serbia-voto-presidente-lista-studenti-saicic-40662166/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="bf2bc5803c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/22/3ffd9b99fc2e10e0f73ab8c7d038f85e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:00 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Primarie del centrosinistra: si discute di date, filtri e regole</h3>
+            <p class="teaser">Il campo largo prepara le primarie: la data oscilla tra fine febbraio e inizio marzo, mentre nel Pd prende piede l&#39;idea di un filtro per le candidature.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Il centrosinistra comincia a definire come si svolgeranno le primarie della coalizione. L&#39;organizzazione vera e propria partirà subito dopo le festività, ma le ipotesi sulle regole circolano già da tempo in modo informale.</p><p>Sul calendario, secondo Il Sole 24 Ore, si guarda più al 28 che al 14 febbraio, anche se cresce l&#39;ipotesi di spostare il voto all&#39;inizio di marzo. Nessun partito si è ancora esposto ufficialmente, ma da Pd e Movimento 5 Stelle arrivano le prime indicazioni.</p><p>Secondo l&#39;ANSA, negli ambienti parlamentari dem si ragiona su un filtro &#34;serietà&#34; per le candidature, come già avvenuto in passato. Alleanza Verdi e Sinistra pensa invece a un giro sul territorio dedicato al programma.</p><p>Il prossimo passaggio è una direzione del Pd attesa a gennaio, che dovrebbe avviare formalmente la macchina organizzativa.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le regole delle primarie decideranno chi guiderà lo schieramento di opposizione alle prossime elezioni politiche.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Filtri d&#39;accesso e partecipazione aperta: nelle selezioni interne di un&#39;organizzazione, quanto conta la legittimazione del processo rispetto alla rapidità della scelta?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/26/campo-largo-alla-prova-delle-primarie-il-nodo-di-filtri-e-regole_ec7c7d3f-b155-4cdb-abee-6fbb16597380.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ilsole24ore.com/art/campo-largo-prova-primarie-nodo-filtri-e-regole-partecipazione-AJVrZkxC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/26/campo-largo-alla-prova-delle-primarie-il-nodo-di-filtri-e-regole_ec7c7d3f-b155-4cdb-abee-6fbb16597380.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/sport/2026/12/27/news/antonelli_doualla_protagonisti_sport_2027-425824869/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6799e9c84d">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/15/11f296e25e4855500f464c0f2947bbca.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">01:00 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Decreto aiuti all&#39;Ucraina: Lega frena sulle armi prima del voto</h3>
+            <p class="teaser">Martedì 29 dicembre il Consiglio dei ministri rinnova il decreto sugli aiuti a Kiev. La Lega lo voterà ma chiede di rinviare nuovi invii di armi al prossimo governo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>Martedì 29 dicembre è in programma l&#39;ultimo Consiglio dei ministri dell&#39;anno, chiamato a rinnovare il decreto che fa da cornice agli aiuti all&#39;Ucraina, compresi quelli militari. Per il centrodestra, che si avvia alla campagna elettorale, è un passaggio delicato.</p><p>Secondo ANSA e la Repubblica, Matteo Salvini darà il via libera al decreto ma ribadirà in Consiglio la contrarietà a nuovi invii di armi prima del voto, sostenendo che debba decidere il nuovo governo. Forza Italia e Antonio Tajani non condividono questa linea, e tra i due alleati si è aperto uno scontro.</p><p>Giorgia Meloni, riferisce l&#39;ANSA, si dice convinta che la coalizione troverà anche stavolta &#34;una sintesi&#34;. Il Sole 24 Ore riassume la situazione così: decreto sì, armi incerte, e segnala anche un certo imbarazzo del Pd sul voto.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il rinnovo del decreto definisce la continuità del sostegno italiano a Kiev e misura la tenuta della maggioranza prima delle elezioni.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Come si gestisce un impegno pluriennale verso un partner quando il proprio vertice sta per cambiare e c&#39;è chi vuole rimandare ogni decisione?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/politica/2026/12/27/news/armi_kiev_scontro_lite_salvini_fi-425827655/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ilsole24ore.com/art/kiev-decreto-si-armi-forse-imbarazzo-pd-voto-AJbhmkxC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="3970a14d18">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4ca9b609592155e9a5fc91d9ffa93e0ed4c907e2/skytg24/it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta/SKYPAOLINI_20261221232247976_6852fac8e735888421a87164006566fe.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, scaduta la tregua di Natale: raid russi su Kiev</h3>
+            <p class="teaser">Finito il cessate il fuoco mediato dagli Stati Uniti, la Russia ha colpito Kiev e Zaporizhzhia. Tensioni anche con Finlandia e Polonia per presunte violazioni dello spazio aereo.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 27/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il cessate il fuoco tra Russia e Ucraina negoziato dagli Stati Uniti è scaduto alle 22 del 25 dicembre. Già durante la tregua le due parti si erano accusate di violazioni: il ministero della Difesa russo sostiene che Kiev l&#39;abbia infranta in oltre 3.556 occasioni.</p><p>Subito dopo la scadenza sono state udite esplosioni a Kiev. Secondo Sky TG24 l&#39;attacco ha causato un morto e almeno tredici feriti e ha lasciato senz&#39;acqua gran parte della capitale. Mosca afferma di aver colpito con armi di precisione una centrale termoelettrica della città e una nave da carico diretta al porto di Odessa con rifornimenti militari. Un raid di droni nell&#39;area di Zaporizhzhia ha ucciso una donna.</p><p>Volodymyr Zelensky accusa Mosca di aver attaccato prima e dopo la tregua e di &#34;vanificare la diplomazia&#34;, e avverte del rischio di nuovi attacchi su vasta scala prima di Capodanno.</p><p>Cresce intanto la tensione sul fianco orientale della Nato. La Finlandia, dopo aver abbattuto un missile mercoledì, denuncia un nuovo sospetto sconfinamento di un aereo militare russo. Il premier polacco Donald Tusk segnala la violazione dello spazio aereo da parte di un drone, probabilmente russo.</p>
+      
+      <div class="box why"><b>Perché conta</b>La fine rapida della tregua riduce le attese su un accordo e mantiene alta l&#39;incertezza su energia e sicurezza in Europa.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con gli sconfinamenti in Finlandia e Polonia, quanto pesa oggi il rischio geopolitico nei piani di investimento verso l&#39;Europa orientale?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/25/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/ucraina-esplosioni-a-kiev-poco-dopo-fine-della-tregua-1149708" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-attacco-russo-subito-dopo-tregua-1149736" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-in-ucraina-attacco-russo-ad-una-centrale-di-kiev-1149756" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/26/guerra-ucraina-nuovi-raid-di-mosca-scaduta-la-tregua-1149803" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/la-guerra-russo-ucraina-tregua-finita-kiev-torna-sotto-attacco-mosca-guerra-va-avanti-zelensky-putin-prepara-massici-raid-prima-di-capodanno-in-migliaia-senza-acqua-e-luce-45b6ebbc-19ce-4055-9fb6-b337c0710cd9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/maratona/2026/12/tregua-finita-lucraina-torna-sotto-le-bombe-missile-russo-in-finlandia-europa-in-allarme-e61d6159-4e75-454b-a0f2-168654963568.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/allarme-raid-in-ucraina-prima-di-capodanno-sconfina-un-drone-russo-in-polonia-ef373a4b-c094-4867-ad33-1c11bf320a86.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/diretta/guerra_ucraina_russia_news_oggi-425827760/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/internazionale/esteri/ucraina-russia-attacco-droni-polonia_4nfHRKNSYs1Btp2em8McJL" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/internazionale/esteri/ucraina-russia-newsoggi-26-dicembre_1wcRxKR2DbLYHBA7lQlDUx" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-25/ucraina-tregua-natale-accuse-kiev-mosca-40626573/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_94ede4e6-83eb-45a1-9871-c5c469d23bcc.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_80b99bd7-1807-4bb7-90f6-8e0be0294845.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+  <h2 class="sec">In primo piano</h2>
+  
+  <details class="story" data-id="62ac39bfa2">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/0467e1ce08032470b94c5ddfa91f8db2bb637271/skytg24/it/mondo/video/2026/12/27/1149921_1798373955209_thumb_494.0000001_1798374594024.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Elezioni in Serbia, Saičić della Lista Studentesca è il nuovo presidente con 83,7% voti</h3>
+          <p class="teaser">Tonfo della partecipazione rispetto alla tornata dello scorso 25 ottobre, quando l&#39;affluenza era arrivata al 68,9%: alle 19, un&#39;ora prima della chiusura dei seggi, l&#39;affluenza era al 31,8%. Il movimento degli studenti consolida la storica vittoria ottenuta alle politiche con Radomir Saičić. I suoi concorrenti Ivica Dacic e Karic hanno preso rispettivamente il 9,2% e il 4,1, secondo le prime proiezioni lette in Tv dal direttore della Crta, la missione di osservatori indipendente serba</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La Serbia è al voto per eleggere il nuovo presidente, dopo le dimissioni di Aleksandar Vucic lo scorso settembre. Si tratta delle prime elezioni presidenziali dal 2017. Tra gli elettori emerge la richiesta di cambiamento e di istituzioni più trasparenti. Tra i candidati figura…</p><p>Sky TG24: Tonfo della partecipazione rispetto alla tornata dello scorso 25 ottobre, quando l&#39;affluenza era arrivata al 68,9%: alle 19, un&#39;ora prima della chiusura dei seggi, l&#39;affluenza era al 31,8%. Il movimento degli studenti consolida la storica vittoria ottenuta alle politiche con…</p><p>Sky TG24: Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con oltre l&#39;80% dei voti</p><p>RaiNews: Secondo i risultati preliminari, il docente di chimica ottiene l&#39;86,6% delle preferenze. La vittoria consolida la svolta politica dopo la sconfitta dei nazionalisti guidati da Aleksandar Vucic</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/27/serbia-voto-elezioni-presidente-1149921" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/vince-radomir-saicic-il-candidato-della-lista-studentesca-1150036" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/serbia-trionfa-il-candidato-degli-studenti-saicic-nuovo-presidente-f34df2e0-179a-40e7-b0b5-aebb98952116.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6c3be5cb00">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/29aee751cd97a559541b7610399b13dc87c8f1a0/skytg24/it/mondo/2026/12/27/taiwan-cina-attacco-chip/cina_usa_taiwan.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Trump: &#34;Non firmo stretta a export chip, danneggia rapporti con Cina&#34;</h3>
+          <p class="teaser">Trump ha denunciato ai parlamentari repubblicani che il provvedimento con restrizioni alle esportazioni di chip Usa (l&#39;Export Control Modernization Act che il Presidente non ha ancora firmato) rende un attacco di Pechino a Taiwan &#34;inevitabile&#34;, con la Cina ora ostile agli Usa</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Trump ha denunciato ai parlamentari repubblicani che il provvedimento con restrizioni alle esportazioni di chip Usa (l&#39;Export Control Modernization Act che il Presidente non ha ancora firmato) rende un attacco di Pechino a Taiwan &#34;inevitabile&#34;, con la Cina ora ostile agli Usa</p><p>la Repubblica: Il presidente Usa annuncia che non firmerà l’Export controls modernization act. “Rapporti con la Cina rovinati”</p><p>RaiNews: Il presidente lascia procedere la norma bipartisan sui controlli all&#39;export di semiconduttori, definendola sconsiderata e pericolosa per gli Usa</p><p>ANSA: &#39;Consento però a questa sconsiderata legge di procedere&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/trump-non-firma-la-stretta-sui-chip-avanzati-danneggia-i-rapporti-con-la-cina-eaf0e32e-31a8-453c-8522-5c19a38475a0.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/27/taiwan-cina-attacco-chip" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/economia/2026/12/28/news/trump_chip_cina_terza_guerra_mondiale-425829565/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/trump-non-firma-la-stretta-sui-chip-avanzati-danneggia-i-rapporti-con-la-cina-eaf0e32e-31a8-453c-8522-5c19a38475a0.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/usa-legge-export-chip-ultimi-sviluppi-e-news-oggi-27-dicembre_5SGhKW9YnfPpKQGqY2j0H4" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="11650e7e27">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/93ba1d67f443df6a159a5e360f8fb2a5fe499380/skytg24/it/cronaca/2026/12/27/alessandro-falciai-morto-mps-roma/falciai_2_mps.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Cronaca · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Morto Alessandro Falciai, l&#39;ex presidente Mps si è tolto la vita nella sua casa a Roma</h3>
+          <p class="teaser">(Adnkronos) - L&#39;imprenditore, 65enne, si è sparato con il fucile all&#39;interno dell&#39;auto dentro al box della sua abitazione di via Archimede, nel quartiere Parioli</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;uomo, 65 anni, si sarebbe sparato con un fucile all&#39;interno dell&#39;auto, parcheggiata nel box della sua abitazione nel quartiere Parioli. Sul posto sono intervenuti gli agenti del commissariato Villa Glori e la polizia scientifica della Questura di Roma</p><p>RaiNews: Aveva 65 anni. È stato trovato senza vita nel garage del suo appartamento ai Parioli. Fu alla guida dell&#39;istituto senese dal 2016 al 2017</p><p>ANSA: Manager 65enne aveva guidato la banca dal novembre 2016 a fine 2017</p><p>la Repubblica: Il manager trovato senza vita nel box della sua casa romana. Tra le ipotesi, c’è quella del suicidio. La Procura nomina un consulente per ricostruire l’accaduto. La sua carriera tra Mediaset e le banche</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/27/alessandro-falciai-morto-mps-roma" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/27/alessandro-falciai-morto-mps-roma" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/morto-alessandro-falciai-lex-presidente-mps-si-e-tolto-la-vita-nella-sua-casa-7b64abdc-2642-477d-93ce-7aa81f2a9034.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/economia/2026/12/27/news/morto_alessandro_falciai_mps_mediaset-425829451/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/cronaca/morto-alessandro-falciai_2lousNhGMltnqT3D8AHbM2" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="1e84a78175">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/1b4f5e57b07732d6cc41c3a4dd554aadc91ddd14/skytg24/it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-2310786441.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Esteri · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Ucraina, nuovi raid russi e vittime. Putin: &#34;Prima arriva la pace meglio è. Mi fido di Trump&#34;</h3>
+          <p class="teaser">(Adnkronos) - Il presidente russo: &#34;Pronti a ripristinare relazioni complete con l&#39;Europa nel modo e nei tempi in cui i diversi Paesi sono pronti a farlo&#34;</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;I russi hanno attaccato l&#39;Ucraina prima della tregua di Natale e subito dopo&#34;, ha denunciato Zelensky, accusando Mosca di &#34;vanificare la diplomazia” e avvertendo del rischio di nuovi attacchi su vasta scala prima di Capodanno. Intanto, il premier polacco Donald Tusk ha…</p><p>Sky TG24: Volodimir Zelensky sostiene che Mosca stia pianificando una massiccia aggressione prima della tregua di capodanno, nel frattempo almeno 4 persone sono morte in Ucraina nelle ultime ore per attacchi russi.</p><p>Sky TG24: I raid russi non si fermano. Sale a 13 morti il bilancio complessivo dei civili morti in ucraina sotto l’attacco di droni e missili russi a ridosso della tregua di Natale. Intanto il presidente russo Vladimir Putin alla tv di stato evoca la pace, e apre alla normalizzazione…</p><p>AGI: AGI - La Russia sta preparando nuovi attacchi contro l&#39;Ucraina prima della tregua concordata per Capodanno. Lo ha denunciato il presidente ucraino Volodymyr Zelensky , riferendo che l&#39;intelligence militare di Kiev ha ottenuto informazioni precise sui preparativi di Mosca, dopo…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-russia-prepara-massiccia-aggressione-1149906" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2026-12-27/guerra-ucraina-russia-zelensky-attacco-capodanno-40662963/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/ucraina-putin-mi-fido-di-trump-per-la-pace-1149977" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-putin-parla-di-pace-mi-fido-di-ytrump-zelensky-2800-raid-russi-in-7-giorni-76e3b10e-763e-4dfa-99b5-1e3d8fa2a494.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/putin-pronti-a-ripristinare-le-relazioni-con-europa-lalovic-da-mosca-e17dcf5c-735c-4622-8764-a36892a7f51a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-putin-trump-zelensky-ultime-news_5nheDpQMMIYYQhlH3Z0owC" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/esteri/2026/12/27/news/putin_a_europa_pronti_a_ripristinare_rapporti_sintonia_con_trump-425828853/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="f71819308e">
+    <summary>
+      
+        <div class="hero"><img src="https://tg24.sky.it/assets/images/0c02dda68f40423785dfd6c961ff9fd3633f28b5/skytg24/it/economia/2021/12/21/manovra-2022-senato/palazzo-madama-senato-ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()"></div>
+        <div class="head">
+          <div class="meta">Politica · 06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+          <h3>Manovra 2027, atteso il testo al Senato. Martedì la fiducia e il voto finale</h3>
+          <p class="teaser">Dopo il primo ok della Camera del 22 dicembre, la Legge di bilancio approda a Palazzo Madama per una seconda lettura dai tempi blindati, a due giorni dalla scadenza del 31 dicembre, così da scongiurare l&#39;esercizio provvisorio. Intanto la maggioranza sta per presentare un odg in commissione Affari costituzionali, collegato al parere sulla Manovra, per correggere la nuova legge elettorale e introdurre una finestra più a ridosso di un eventuale election day per revocare l&#39;iscrizione dalle liste dei fuorisede</p>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Dopo il primo ok della Camera del 22 dicembre, la Legge di bilancio approda a Palazzo Madama per una seconda lettura dai tempi blindati, a due giorni dalla scadenza del 31 dicembre, così da scongiurare l&#39;esercizio provvisorio. Intanto la maggioranza sta per presentare un odg in…</p><p>AGI: AGI - Fari puntati su martedì 29 dicembre, quando arriverà il via libera definitivo alla legge di bilancio e il semaforo verde al dl Ucraina che permetterà al governo di continuare a sostenere Kiev pure nel 2027. Legge di bilancio, 1252 emendamenti presentati al Senato Ieri sera…</p><p>ANSA: 1.200 emendamenti delle opposizioni. Pd: &#39;È la legge della resa&#39;</p><p>Adnkronos: (Adnkronos) - &#39;Ultimo miglio&#39; a Palazzo Madama per la legge che deve essere approvata entro il 31 dicembre</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/27/manovra-2027-senato-fiducia-voto-finale" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/27/manovra-2027-senato-fiducia-voto-finale" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-28/legge-bilancio-fiducia-marted--40678225/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/politica/manovra-arriva-in-senato-per-ok-finale_6DUd1jEzPpYGm18iQsPAhL" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://tg24.sky.it/economia/video/2026/12/28/manovra-chi-risparmiera-sullirpef-nel-2027-1149401" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/economia/2026/12/28/news/manovra_senato_emendamenti_fiducia-425829266/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="4ab537f465">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/d3024212adbf909fafcc36d77248b5a6e96ee092/social-cards/skytg24/2025/12/10/original-c11e628c-f745-484a-8b6d-3fa7f47c6a22.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Stipendi, da gennaio 2027 anticipo sugli aumenti per i contratti scaduti: come funziona</h3>
+            <p class="teaser">Dal 1° gennaio 2027 alcuni lavoratori con il contratto collettivo scaduto potranno ricevere un anticipo sugli aumenti salariali previsto dal decreto Primo Maggio. La somma corrisponde al 50% dell&#39;inflazione Ipca-Nei e si calcola sul trattamento economico minimo .</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Dal 1° gennaio 2027 alcuni lavoratori con il contratto collettivo scaduto potranno ricevere un anticipo sugli aumenti salariali previsto dal decreto Primo Maggio. La somma corrisponde al 50% dell&#39;inflazione Ipca-Nei e si calcola sul trattamento economico minimo .</p><p>la Repubblica: Ai settori senza rinnovo restituita metà inflazione, non ai sociosanitari. E le Regioni chiedono al governo di eliminare gli accrediti</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/economia/2026/12/27/anticipo-aumenti-busta-paga-gennaio-2027" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2026/12/27/anticipo-aumenti-busta-paga-gennaio-2027" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/economia/2026/12/28/news/contratti_scaduti_mini_scatto_inflazione_esclusa_sanita_privata-425829148/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="e4c0b3d58b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/22/ed80c689b3ce9765e1591a402b253009.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">01:00 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Famiglie, imprese, lavoro e sanità: ecco la manovra</h3>
+            <p class="teaser">Dal bollo auto al credito d&#39;imposta per l&#39;Ia, dal bonus Maroni ai fondi per l&#39;Alzheimer</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>la Repubblica: L’ultima legge di Bilancio del governo Meloni tra nuove imposte e risparmi fiscali. Il carico dell’inflazione su redditi e pensioni</p><p>ANSA: Dal bollo auto al credito d&#39;imposta per l&#39;Ia, dal bonus Maroni ai fondi per l&#39;Alzheimer</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.repubblica.it/economia/2026/12/28/news/manovra_legge_bilancio_misure-425829235/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="228f63aba9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://images.agi.it/pictures/agi/agiselection/2023/10/21/172037775-a303a4ef-0e3a-4445-b1d2-94d6463ea6f9.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:49 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ex Ilva: Eni nuovo fornitore di gas, stipulato un contratto mensile</h3>
+            <p class="teaser">AGI - Eni conferma &#34;di avere stipulato con Acciaierie d&#39;Italia un contratto mensile per la fornitura di gas, in scadenza a fine gennaio, a condizioni mensilmente negoziabili e rinnovabili&#34;. Lo fa sapere un portavoce della società in riferimento alle notizie riportate dal &#39;Il Sole 24 ore&#39;. L&#39;accordo evita il blocco dei forni del Treno Nastri 2 , l&#39;unica linea produttiva attualmente attiva nell&#39;impianto siderurgico. La decisione del Consiglio di Stato e il ruolo di Snam La scelta di un nuovo fornitore si è resa necessaria dopo che il Consiglio di Stato ha respinto il ricorso presentato da Acciaierie d&#39;Italia contro Arera , aprendo la strada alla possibile sospensione del servizio di default emergenziale garantito fino a quel momento da Snam.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: AGI</div>
+    <div class="body">
+      
+        <p>AGI: AGI - Eni conferma &#34;di avere stipulato con Acciaierie d&#39;Italia un contratto mensile per la fornitura di gas, in scadenza a fine gennaio, a condizioni mensilmente negoziabili e rinnovabili&#34;. Lo fa sapere un portavoce della società in riferimento alle notizie riportate dal &#39;Il…</p><p>Il Sole 24 Ore: Dopo che il Consiglio di Stato ha respinto il ricorso dell’azienda e accolto le tesi di Arera, il siderurgico era a un passo dall’interruzione del flusso da parte di Snam Rete Gas. Scongiurato il blocco del treno nastri 2, unico impianto in funzione a Taranto</p>
+      
+      
+      
+      <a class="readmore" href="https://www.agi.it/economia/news/2026-12-27/ilva-eni-gas-40673994/" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su AGI →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.agi.it/economia/news/2026-12-27/ilva-eni-gas-40673994/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/ex-ilva-salva-fornitura-gas-e-stipula-nuovo-contratto-eni-AJtLbAyC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="d3ede55e82">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/27/28ca24f87c46497d07a95207a50a1da2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">20:36 · <span class="cov">2 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Election day off limits per i fuorisede, correzione in arrivo</h3>
+            <p class="teaser">Data del voto incerta, ci sarà in tutti i casi una finestra per la revoca</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>ANSA: Data del voto incerta, ci sarà in tutti i casi una finestra per la revoca</p><p>Il Sole 24 Ore: A pochi giorni dalla scadenza per iscriversi alle apposite liste, un ordine del giorno di Fdi collegato alla manovra impegna il governo a introdurre nel primo provvedimento utile una finestra per la “revoca”</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/election-day-off-limits-i-fuorisede-correzione-arrivo-AJtVLNyC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="e51ece635f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f1f8ba2ea520f5424c44b6399810808f9762ed10/skytg24/it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele/abu_issa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Libano, ucciso il capo militare di Hezbollah Abu Issa. Riapre l&#39;aeroporto di Beirut per i funerali</h3>
+            <p class="teaser">AGI - Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d&#39;informazione israeliano Ynet . &#34;Hezbollah annuncia al popolo della resistenza e al nostro popolo libanese il martirio dell&#39;alto comandante jihadista Mohammad Ali Sharaf, noto come &#39;Hajj Abu Issa&#39;&#34; , ha dichiarato il gruppo, aggiungendo che la sua morte è avvenuta &#34;a seguito di un vile attacco israeliano nella zona di Doha al-Hoss, sul Monte Libano&#34; . Abu Issa è il terzo capo di stato maggiore di Hezbollah eliminato da Israele dall&#39;inizio della guerra , dopo Fuad Shukr e Haytham Ali al Tabatabai. Aveva assunto la guida dello Stato maggiore del movimento nel novembre 2025, succedendo proprio a Tabatabai, anch&#39;egli ucciso da Israele. L&#39;uccisione del capo di stato maggiore di Hezbollah, Bilal Abu Issa, avRà &#34;conseguenze pericolose&#34; per il Libano e l&#39;intera regione, si legge in una nota del &#39;partito di Dio&#39;. I dubbi sul luogo del raid e sul bilancio delle vittime Sulle circostanze esatte dell&#39;operazione emergono versioni diverse tra le fonti israeliane e quelle libanesi. Secondo quanto riferito dalle Idf , l&#39;attacco sarebbe stato sferrato nella valle della Bekaa , nel nord del Libano, e non a sud di Beirut come indicato da Hezbollah. In una dichiarazione rilanciata da Haaretz , l&#39;esercito israeliano ha precisato che Abu Issa si trovava al riparo in un nascondiglio nella valle della Bekaa, spiegando che il raid è stato condotto in risposta a un&#39; &#34;opportunità operativa&#34; e che Israele si sta preparando a possibili ritorsioni da parte di Hezbollah o dell&#39;Iran. Sempre i media israeliani hanno confermato che Washington era stata preventivamente informata dell&#39;operazione. Al momento non vi è alcuna conferma ufficiale sul numero preciso delle vittime né sul luogo esatto dell&#39;attacco. Secondo rapporti non ufficiali citati da Ynet , nel raid sarebbero decedute anche altre tre o quattro persone : si tratterebbe di due giovani, una donna e un neonato. La televisione libanese Bnb menziona invece tre vittime : un uomo, una donna e un bambino. Rimosso dopo 18 ore il blocco stradale: riapre l&#39;aeroporto di Beirut Intanto, le autorità libanesi hanno annunciato la ripresa dei voli all&#39;aeroporto internazionale di Beirut , il principale scalo commerciale del Paese. In una nota congiunta, le autorità dell&#39;aviazione civile e quelle aeroportuali hanno comunicato &#34;la ripresa del traffico aereo da e per&#34; lo scalo, dopo che i sostenitori di Hezbollah — scesi in piazza da diverse settimane contro il governo libanese — hanno rimosso i blocchi stradali che per 18 ore avevano interessato le vie di accesso all&#39;aeroporto. La decisione è arrivata dallo stesso movimento sciita per consentire alla popolazione di partecipare ai funerali di Abu Issa , previsti a partire dalle 14.30 locali (le 13.30 italiane) a Haret Hreik , quartiere popolare della periferia sud di Beirut. &#34;Il comitato sospenderà il sit-in sulla strada dell&#39;aeroporto a partire da domenica mattina&#34; , aveva riferito Hezbollah in una nota. Nuovo raid israeliano su Nabi Shith dopo l&#39;avviso di evacuazione Nelle stesse ore, un caccia israeliano ha effettuato un raid sulla località di Nabi Shith , nella valle della Bekaa, nel Libano orientale. Lo riferiscono i corrispondenti di Al Jazeera e Sky News Arabia . Poco prima, l&#39;esercito israeliano aveva diramato un avviso urgente di evacuazione in lingua araba per gli abitanti della zona: &#34;A causa del protrarsi delle attività terroristiche di Hezbollah, le Forze di difesa israeliane sono costrette a intervenire e a colpire infrastrutture militari dell&#39;organizzazione terroristica&#34; , si legge nel messaggio. &#34;A tutti coloro che si trovano nell&#39;edificio indicato in rosso sulla mappa allegata e negli edifici adiacenti, vi trovate nei pressi di strutture di Hezbollah contro le quali l&#39;esercito agirà a breve. Per la vostra sicurezza e quella dei vostri familiari, vi invitiamo a evacuare immediatamente l&#39;edificio e quelli adiacenti e ad allontanarvi di almeno 300 metri&#34; . Hezbollah ha confermato la morte del suo capo di stato maggiore, Bilal Abu Issa, ucciso ieri in un attacco israeliano. Lo ha annunciato lo stesso movimento sciita filoiraniano, come riportato dal sito d&#39;informazione israeliano Ynet . &#34;Hezbollah annuncia al popolo della resistenza e al nostro popolo libanese il martirio dell&#39;alto comandante jihadista Mohammad Ali Sharaf, noto come &#39;Hajj Abu Issa&#39;&#34; , ha dichiarato il gruppo, aggiungendo che la sua morte è avvenuta &#34;a seguito di un vile attacco israeliano nella zona di Doha al-Hoss, sul Monte Libano&#34; . Abu Issa è il terzo capo di stato maggiore di Hezbollah eliminato da Israele dall&#39;inizio della guerra , dopo Fuad Shukr e Haytham Ali al Tabatabai. Aveva assunto la guida dello Stato maggiore del movimento nel novembre 2025, succedendo proprio a Tabatabai, anch&#39;egli ucciso da Israele. I dubbi sul luogo del raid e sul bilancio delle vittime Sulle circostanze esatte dell&#39;operazione emergono versioni diverse tra le fonti israeliane e quelle libanesi. Secondo quanto riferito dalle Idf , l&#39;attacco sarebbe stato sferrato nella valle della Bekaa , nel nord del Libano, e non a sud di Beirut come indicato da Hezbollah. In una dichiarazione rilanciata da Haaretz , l&#39;esercito israeliano ha precisato che Abu Issa si trovava al riparo in un nascondiglio nella valle della Bekaa, spiegando che il raid è stato condotto in risposta a un&#39; &#34;opportunità operativa&#34; e che Israele si sta preparando a possibili ritorsioni da parte di Hezbollah o dell&#39;Iran. Sempre i media israeliani hanno confermato che Washington era stata preventivamente informata dell&#39;operazione. Al momento non vi è alcuna conferma ufficiale sul numero preciso delle vittime né sul luogo esatto dell&#39;attacco. Secondo rapporti non ufficiali citati da Ynet , nel raid sarebbero decedute anche altre tre o quattro persone : si tratterebbe di due giovani, una donna e un neonato. La televisione libanese Bnb menziona invece tre vittime : un uomo, una donna e un bambino. Rimosso dopo 18 ore il blocco stradale: riapre l&#39;aeroporto di Beirut Intanto, le autorità libanesi hanno annunciato la ripresa dei voli all&#39;aeroporto internazionale di Beirut , il principale scalo commerciale del Paese. In una nota congiunta, le autorità dell&#39;aviazione civile e quelle aeroportuali hanno comunicato &#34;la ripresa del traffico aereo da e per&#34; lo scalo, dopo che i sostenitori di Hezbollah — scesi in piazza da diverse settimane contro il governo libanese — hanno rimosso i blocchi stradali che per 18 ore avevano interessato le vie di accesso all&#39;aeroporto. La decisione è arrivata dallo stesso movimento sciita per consentire alla popolazione di partecipare ai funerali di Abu Issa , previsti a partire dalle 14.30 locali (le 13.30 italiane) a Haret Hreik , quartiere popolare della periferia sud di Beirut. &#34;Il comitato sospenderà il sit-in sulla strada dell&#39;aeroporto a partire da domenica mattina&#34; , aveva riferito Hezbollah in una nota. Nuovo raid israeliano su Nabi Shith dopo l&#39;avviso di evacuazione Nelle stesse ore, un caccia israeliano ha effettuato un raid sulla località di Nabi Shith , nella valle della Bekaa, nel Libano orientale. Lo riferiscono i corrispondenti di Al Jazeera e Sky News Arabia . Poco prima, l&#39;esercito israeliano aveva diramato un avviso urgente di evacuazione in lingua araba per gli abitanti della zona: &#34;A causa del protrarsi delle attività terroristiche di Hezbollah, le Forze di difesa israeliane sono costrette a intervenire e a colpire infrastrutture militari dell&#39;organizzazione terroristica&#34; , si legge nel messaggio. &#34;A tutti coloro che si trovano nell&#39;edificio indicato in rosso sulla mappa allegata e negli edifici adiacenti, vi trovate nei pressi di strutture di Hezbollah contro le quali l&#39;esercito agirà a breve. Per la vostra sicurezza e quella dei vostri familiari, vi invitiamo a evacuare immediatamente l&#39;edificio e quelli adiacenti e ad allontanarvi di almeno 300 metri&#34; .</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il raid aereo israeliano è avvenuto nella località di Dohat al Hoss, a sud di Beirut. Entrato in Hezbollah a metà degli anni Ottanta, ha ricoperto diversi incarichi militari fino alla nomina ai vertici dell’organizzazione nel 2025, dopo l’uccisione del suo predecessore Haytham…</p><p>Sky TG24: Hezbollah ha annunciato che l&#39;esercito israeliano ha ucciso il suo comandante militare, Bilal Abu Issa (Mohammed Ali Sharf), in un raid avvenuto sabato nella regione del Monte Libano, a sud di Beirut. Si tratta dell&#39;attacco più vicino alla capitale libanese dal cessate il fuoco…</p><p>Sky TG24: In Libano sale la tensione dopo l&#39;annuncio dell&#39;esercito israeliano dell&#39;uccisione del capo di stato maggiore di Hezbollah, nel sud del Paese. Ripetute esplosioni sono state udite anche nell&#39;est, con il presidente Aoun che denuncia la &#34;pericolosa escalation&#34; da parte di Israele.…</p><p>RaiNews: Esplosioni stanotte a Beirut, Hezbollah: &#34;Incidente in una fabbrica&#34;. Il NYT: &#34;Le forze aeree USA impreparate alla guerra con l&#39;Iran&#34;. Gaza, Israele uccide 4 persone inclusa una bambina di 11 anni</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/27/libano-bilal-abu-issa-chi-era-capo-hezbollah-ucciso-israele" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/raid-israeliano-a-sud-di-beirut-ucciso-capo-di-hezbollah-1149897" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/27/crisi-medioriente-ucciso-capo-miliatare-hezbollah-in-libano-1149999" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-bombarda-libano-ucciso-coman-dante-hezbollah-raid-gaza-morti-inclusi-bambini-cdb86797-e0b9-484c-9d9a-5894dd01573f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/israele-bombarda-libano-nuovo-governo-stessa-linea-dura-gianniti-gerusalemme-22d586d7-3135-404d-b9fa-e37812dba471.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_812e7df2-2b99-4e1b-b997-9c0e2134c3b9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-27/libano-ucciso-capo-hezbollah-aeroporto-beirut-40662720/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="04cda60ddd">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/db70c681b050114c2d208be5513f22cc27dcc29d/skytg24/it/cronaca/2026/12/27/torino-donna-morta-sospetto-femminicidio/femminicidio_torino_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Donna uccisa in casa a Torino, fermato il marito: si è consegnato alla polizia</h3>
+            <p class="teaser">Il corpo della vittima è stato trovato in una abitazione del quartiere Santa Rita. Le forze dell&#39;ordine intervenute sul posto avrebbero da subito seguito la pista del femminicidio. Il marito della donna, suo coetaneo, si sarebbe consegnato spontaneamente agli agenti di polizia</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il corpo della vittima è stato trovato in una abitazione del quartiere Santa Rita. Le forze dell&#39;ordine intervenute sul posto avrebbero da subito seguito la pista del femminicidio. Il marito della donna, suo coetaneo, si sarebbe consegnato spontaneamente agli agenti di polizia</p><p>RaiNews: Il corpo della sessantenne ritrovato in un appartamento di corso Sebastopoli: la Squadra mobile indaga con la Procura</p><p>RaiNews: Gli inquirenti stanno ascoltando i vicini e verificando eventuali denunce o segnalazioni passate per ricostruire l&#39;esatto movente</p><p>ANSA: La donna di 58 anni è stata trovata morta In un appartamento nel quartiere Santa Rita</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/donna-uccisa-in-casa-a-torino-santa-rita-marito-arrestato-per-femminicidio-3accbfc7-8939-4fc2-9744-3cd35e7ebe7d.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/27/torino-donna-morta-sospetto-femminicidio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/donna-uccisa-in-casa-a-torino-santa-rita-marito-arrestato-per-femminicidio-3accbfc7-8939-4fc2-9744-3cd35e7ebe7d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/donna-di-58-anni-uccisa-in-casa-a-torino-il-marito-si-consegna-alla-polizia-e6d119ad-65fe-4dd1-9b51-57cdc1037bd8.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_c9ca5743-69f0-4832-85fc-2fbcfa2349d5.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/cronaca/torino-60enne-trovata-morta-in-casa_33hru9p7VAjm88N5hLgv9Y" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/torino-abate-ritrova-i-suoi-al-filadelfia-riprendono-i-lavori_f4af360e-4feb-4ebe-b387-ffb06e2993a8.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Scienza e salute</h2>
+  
+  <details class="story" data-id="490dc2077c">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b5faab77719dc8824750342b0e66e1b830495e95/skytg24/it/salute-e-benessere/2026/12/27/health-crans-montana-chirurgia-plastica/helath_27_dic.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Health, dopo Crans-Montana: la chirurgia plastica che salva la vita</h3>
+            <p class="teaser">Dall&#39;inferno di Crans-Montana al lungo percorso di cura dei ragazzi sopravvissuti. A Health il racconto del lavoro dei medici dell&#39;Ospedale Niguarda di Milano, l&#39;importanza della chirurgia plastica ricostruttiva e il ruolo fondamentale della Banca della Cute. Un viaggio nella medicina che salva le vite e restituisce autonomia e qualità della vita, con un approfondimento sulla donazione dei tessuti, una possibilità ancora poco conosciuta che può fare la differenza per migliaia di pazienti</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Dall&#39;inferno di Crans-Montana al lungo percorso di cura dei ragazzi sopravvissuti. A Health il racconto del lavoro dei medici dell&#39;Ospedale Niguarda di Milano, l&#39;importanza della chirurgia plastica ricostruttiva e il ruolo fondamentale della Banca della Cute. Un viaggio nella…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/salute-e-benessere/2026/12/27/health-crans-montana-chirurgia-plastica" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/salute-e-benessere/2026/12/27/health-crans-montana-chirurgia-plastica" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Tecnologia</h2>
+  
+  <details class="story" data-id="e45ba53ca8">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2e12a4aaf28b77371e46929cc3a1b677b71b2dbe/skytg24/it/motori/drive-club/2026/12/27/lotus-eletre-x-h1000/WhatsApp_Image_2026-12-27_at_07.50.58.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Lotus Eletre X H1000, gioiello di tecnologia e prestazioni. Il test drive</h3>
+            <p class="teaser">Potenza da supercar, comfort da ammiraglia e un&#39;autonomia fino a 1.200 km. La Lotus Eletre X H1000 rivoluziona il concetto di SUV sportivo con un sofisticato sistema ibrido plug-in da 952 cavalli. Un concentrato di tecnologia che permette di effettuare accelerazioni fulminanti, lunghi viaggi senza l&#39;ansia della ricarica e un&#39;esperienza di guida sicura e piacevole. L&#39;abbiamo provata per 10 giorni, ed ecco le nostre impressioni.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Potenza da supercar, comfort da ammiraglia e un&#39;autonomia fino a 1.200 km. La Lotus Eletre X H1000 rivoluziona il concetto di SUV sportivo con un sofisticato sistema ibrido plug-in da 952 cavalli. Un concentrato di tecnologia che permette di effettuare accelerazioni fulminanti,…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/motori/drive-club/2026/12/27/lotus-eletre-x-h1000" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/motori/drive-club/2026/12/27/lotus-eletre-x-h1000" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cultura</h2>
+  
+  <details class="story" data-id="104b1b2ed9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/12/27/f8d9650afa8ca1da3818004f37a2199b.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">20:03 · <span class="cov">1 testata</span><span class="badge">✓ letta</span></div>
+            <h3>Capri, Hollywood premia il cast di The Odyssey e de L&#39;estranea</h3>
+            <p class="teaser">Ensemble Cast Award all&#39;epopea di Nolan e al film-rivelazione di Strippoli</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>ANSA: Ensemble Cast Award all&#39;epopea di Nolan e al film-rivelazione di Strippoli</p><p>ANSA: Ad Antonia Truppo &#39;Nuovo Imaie Award&#39;, coppia premiata per &#39;Je so&#39; pazzo&#39; su Pino Daniele</p><p>ANSA: Un altro riconoscimento in tandem con Ricky Tognazzi per film su Morvillo e Falcone</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/prosatore-regista-italiano-dellanno-a-capri-hollywood_66306d1b-a5e2-455b-a16e-3b8cd1ba86d6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premio-doppiaggio-a-simona-izzo-nel-nome-di-rossella_8f3fc357-e348-4855-8648-964fcbb53ea4.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Sport</h2>
+  
+  <details class="story" data-id="2001047f17">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/fcaebb4a9d5f5dd120440d1cfd0b6158f7e9b8c0/skytg24/it/sport/2026/12/27/six-kings-slam-musetti-batte-medvedev/musetti_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Tennis, al &#34;Six Kings Slam&#34; Musetti batte Medvedev. In semifinale affronterà Alcaraz</h3>
+            <p class="teaser">L&#39;italiano si impone 7-5 6-3. In semifinale sfiderà lo spagnolo Carlos Alcaraz, numero tre del mondo, che al primo turno ha usufruito di un &#34;bye&#34;. Dall&#39;altra parte del tabellone, invece, il serbo Novak Djokovic se la vedrà con il tedesco Alexander Zverev, che ha battuto il norvegese Casper Ruud</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;italiano si impone 7-5 6-3. In semifinale sfiderà lo spagnolo Carlos Alcaraz, numero tre del mondo, che al primo turno ha usufruito di un &#34;bye&#34;. Dall&#39;altra parte del tabellone, invece, il serbo Novak Djokovic se la vedrà con il tedesco Alexander Zverev, che ha battuto il…</p><p>ANSA: Il norvegese sconfitto in due set dal numero 1 Atp</p><p>Adnkronos: (Adnkronos) - Vittoria in due set, con il punteggio di 7-6, 6-3, nei quarti di finale</p><p>RaiNews: L&#39;azzurro sfiderà lo spagnolo Carlos Alcaraz, numero 3 del mondo, che al primo turno ha usufruito di un &#34;bye&#34;. Nell&#39;altro quarto Zverev piega Ruud e va in semifinale contro Novak Djokovic. In palio 13,5 milioni di dollari</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/sport/2026/12/27/six-kings-slam-musetti-batte-medvedev" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/sport/2026/12/27/six-kings-slam-musetti-batte-medvedev" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/six-kings-slam-zverev-batte-ruud_1Gx4GToviE9SMSx6761T6K" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/esibizione-arabia-saudita-six-kings-slam-a-riad-in-scena-il-tennis-dei-milioni-senza-sinner-partecipa-musetti-8e228da2-72cf-4b80-be8b-3b80c4b02414.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-musetti-per-il-2027-obiettivo-finals-e-rientrare-nella-top-10_c242be01-ae7d-4dfc-860f-38380df14660.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-andreeva-batte-sabalenka-e-suo-il-torneo-esibizione-the-six_5f1f193b-ec8b-42ef-8af3-72b8647dae15.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>15 fatti scelti tra 182 · 632 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-28-mattino.html">28/12 mattino</a><a href="../edizioni/2026-12-27-sera.html">27/12 sera</a><a href="../edizioni/2026-12-27-mattino.html">27/12 mattino</a><a href="../edizioni/2026-12-26-sera.html">26/12 sera</a><a href="../edizioni/2026-12-26-mattino.html">26/12 mattino</a><a href="../edizioni/2026-12-25-sera.html">25/12 sera</a><a href="../edizioni/2026-12-25-mattino.html">25/12 mattino</a><a href="../edizioni/2026-12-24-sera.html">24/12 sera</a><a href="../edizioni/2026-12-24-mattino.html">24/12 mattino</a><a href="../edizioni/2026-12-23-sera.html">23/12 sera</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
