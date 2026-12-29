@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-29",
  "generated_at": "2026-12-29T17:35:59.717329+00:00",
  "local_time": "18:35",
@@ -35,8 +35,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLa Legge di Bilancio per il 2027 - approvata in via definitiva al Senato il 29 dicembre - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -49,8 +48,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nSono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno, approvata in via definitiva al Senato il 29 dicembre. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento.\nQuello che devi sapere\nProroga di un anno del bonus da 1.500 euro per le scuole paritarie\nLa Manovra proroga di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -63,8 +61,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/68d00862afc929c54882f48b44fa9a8c5c81abe8/skytg24/it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita/manovra_imprese_lavoro_ansa_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLa quinta legge di bilancio del governo Meloni - approvata in via definitiva al Senato il 29 dicembre - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco cosa c’è e quali sono le novità.\nQuello che devi sapere\nIl taglio Irpef\nIl secondo scaglione al 33% si estende…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -216,12 +213,12 @@
    ],
    "section": "economia",
    "score": 5.8551,
-   "headline": "Manovra 2027, la Legge di Bilancio è stata approvata in via definitiva. Le misure",
-   "teaser": "La quinta Manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi. I provvedimenti vanno dall' estensione del taglio Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell'esame parlamentare il testo perde misure rilevanti come l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola, mentre arrivano la sperimentazione di Quota 64, il condono e nuove risorse per la sanità . Ecco le principali misure della Manovra 2027, approvata in via definitiva al Senato il 29 dicembre .",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra 2027 approvata definitivamente: Irpef, pensioni, bonus e bollo auto",
+   "teaser": "Il Senato ha dato il via libera finale alla legge di Bilancio 2027. Dentro taglio Irpef esteso, Quota 64 sperimentale e stretta sulla rivalutazione delle pensioni.",
+   "body": "La legge di Bilancio per il 2027 è legge: il Senato l'ha approvata in via definitiva il 29 dicembre. È la quinta manovra del governo Meloni, arrivata in Parlamento a inizio novembre con una dotazione di 26 miliardi.\n\nTra le misure principali c'è l'estensione del taglio dell'Irpef, con l'allargamento del secondo scaglione al 33%, l'abolizione del bollo auto e una stretta sulla rivalutazione delle pensioni all'inflazione, uno dei punti più divisivi. Sul fronte previdenziale non arriva una riforma complessiva, ma debutta in via sperimentale Quota 64 per l'uscita anticipata.\n\nPer famiglie e figli sono previsti sostegni di natura diversa: alcuni utilizzabili subito, altri pensati per accantonare risorse per le nuove generazioni o per conciliare lavoro e cura nei primi anni di vita. Viene prorogato di un anno il bonus da 1.500 euro per le scuole paritarie. Per imprese e lavoratori ci sono incentivi come un premio per gli under 30 e la proroga della Zes.\n\nDurante l'esame parlamentare il testo ha perso alcune misure rilevanti: l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola. Sono invece entrati un condono e nuove risorse per la sanità.\n\nOra si attende l'entrata in vigore con il nuovo anno e l'attuazione delle singole misure.",
+   "why_it_matters": "Cambia il prelievo in busta paga, l'accesso alla pensione e i costi per famiglie e imprese dal 2027; salta invece l'aumento dell'Ires per le banche.",
+   "talking_point": "Con l'Ires sulle banche saltata e il secondo scaglione Irpef allargato, come cambiano i vostri piani su retribuzioni e welfare aziendale per il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -247,8 +244,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7ec378d09aae9b9be018f9055c97bd123a12725d/skytg24/it/politica/video/2026/12/29/1150241_1798534275608_thumb_494.0000001_1798534859326.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Attacco a Cuba, Tajani: Opzione militare non può essere soluzione\nPolitica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -261,8 +257,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a4562a433b21b6c6cb887071bf10152572612c29/skytg24/it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa/tajani_cuba_senato_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il mondo non ha bisogno di un nuovo conflitto\", e l'azione del governo è improntata al dialogo. A dirlo è il ministro degli Esteri, Antonio Tajani, nell'informativa al Senato sull'attacco degli Stati Uniti a Cuba (TUTTI GLI AGGIORNAMENTI). Il titolare della Farnesina ha poi sottolineato che \"l'opzione militare non può essere la soluzione\" e che \"il governo chiede il rispetto del diritto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -275,8 +270,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5ebbe0f12a4fd7cf94e100b77a4e7d0b51aea3fe/skytg24/it/politica/video/2026/12/29/1150328_1798558984187_thumb_494.0000001_1798560381778.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L’attacco americano a Cuba e le reazioni della politica italiana. \"L'Italia chiede il rispetto del diritto internazionale e l'opzione militare non è la soluzione\", ha detto nell'informativa in Aula al Senato il ministro degli Esteri Tajani. Ma le Opposizioni insistono nel chiedere una condanna esplicita del raid Usa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -411,12 +405,12 @@
    ],
    "section": "politica",
    "score": 5.8377,
-   "headline": "Attacco a Cuba, Tajani: Opzione militare non può essere soluzione",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attacco Usa a Cuba, Tajani al Senato: no all'opzione militare",
+   "teaser": "Nell'informativa a Palazzo Madama il ministro degli Esteri ha chiesto il rispetto del diritto internazionale. Le opposizioni vogliono una condanna esplicita del raid americano.",
+   "body": "Il ministro degli Esteri Antonio Tajani ha riferito al Senato sull'attacco degli Stati Uniti a Cuba. La linea del governo, ha spiegato, è di comprendere le preoccupazioni americane sulla sicurezza della regione, ritenendo però che la soluzione non possa essere militare. \"Il mondo non ha bisogno di un nuovo conflitto\", ha detto.\n\nTajani ha riferito che l'Italia ha chiesto subito a Washington di fermare gli attacchi per evitare un'ulteriore escalation e chiede con fermezza l'osservanza del diritto internazionale. Il governo sostiene la via diplomatica e il dialogo, con l'obiettivo dichiarato di favorire una transizione pacifica di Cuba verso la democrazia.\n\nSul piano consolare, il ministro ha indicato che sull'isola si trovano circa 1.500 italiani e che al momento non si registrano criticità per la loro sicurezza.\n\nLe opposizioni hanno giudicato insufficiente la posizione dell'esecutivo e continuano a chiedere una condanna esplicita del raid statunitense. Il confronto politico sul tema resta quindi aperto, mentre la crisi internazionale è ancora in evoluzione.",
+   "why_it_matters": "Misura la distanza che Roma è disposta a prendere da Washington su un'azione militare e apre un fronte di tensione geopolitica nei Caraibi.",
+   "talking_point": "Se la crisi su Cuba si allarga, quali rischi vedete per catene di fornitura, energia o rapporti commerciali con gli Stati Uniti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/f97a6c29d613818429d30596aff40ec2e8b4948c/skytg24/it/mondo/video/2026/12/29/1150242_1798534458308_thumb_494.0000001_1798534658433.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -442,8 +436,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Consiglio dei ministri, secondo quanto si apprende, ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico succede ad Andrea De Gennaro.\nChi è\nUmberto Sirico, classe 62, è nato a Napoli. Ha tre lauree : Giurisprudenza, Scienze della sicurezza economico-finanziaria e Scienze internazionali e diplomatiche. È…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -460,8 +453,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798560779554_rainewsdeadeedaffcadaddac.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico succede ad Andrea De Gennaro.\nSirico, 64 anni, è di origini napoletane e fu ammesso all'accademia della Guardia finanza nel 1982. Da allora ha rivestito diverse cariche prestigiose e nel 2018 è stato nominato capo di Stato Maggiore…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -474,8 +466,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/bac5529efb19473b0e8c0bed3907eeb4.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico, che succede ad Andrea De Gennaro, ha 64 anni, è di origini napoletane e fu ammesso all'accademia della Guardia finanza nel 1982. Da allora ha rivestito diverse cariche prestigiose e nel 2018 è stato nominato capo di Stato Maggiore…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -510,12 +501,12 @@
    ],
    "section": "cronaca",
    "score": 5.7483,
-   "headline": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
-   "teaser": "Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. \"Sentito ringraziamento a De Gennaro per l'impegno e la dedizione\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Umberto Sirico nominato comandante generale della Guardia di Finanza",
+   "teaser": "Il Consiglio dei ministri ha scelto l'attuale comandante in seconda delle Fiamme gialle, che succede ad Andrea De Gennaro alla guida del Corpo.",
+   "body": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico comandante generale della Guardia di Finanza. Sirico, finora comandante in seconda, prende il posto di Andrea De Gennaro.\n\nSecondo le ricostruzioni, sul suo nome si è registrata la convergenza dei ministri dell'Economia e della Difesa, che lo hanno portato in Consiglio dei ministri.\n\nNapoletano, 64 anni, Sirico è entrato all'accademia della Guardia di Finanza nel 1982 e ha ricoperto diversi incarichi di rilievo; nel 2018 è stato nominato capo di Stato Maggiore. Ha tre lauree: Giurisprudenza, Scienze della sicurezza economico-finanziaria e Scienze internazionali e diplomatiche.\n\nIl viceministro Leo si è congratulato con il nuovo comandante e ha ringraziato De Gennaro per l'impegno e la dedizione.",
+   "why_it_matters": "La Guardia di Finanza è il braccio operativo contro evasione e frodi: il cambio al vertice incide su controlli fiscali e contrasto ai reati economici.",
+   "talking_point": "Con un nuovo comandante alla Guardia di Finanza, vi aspettate cambi di priorità nei controlli fiscali alle imprese?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -541,8 +532,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il re di Spagna Felipe VI ha ricevuto al palazzo della Zarzuela, a Madrid, i rappresentanti di PP, PSOE e Vox in vista del voto di investitura del nuovo premier. Il Partito popolare e Vox dispongono insieme della maggioranza assoluta, con 186 seggi su 350. Il leader di Vox Santiago Abascal ha garantito il sostegno all'investitura di Alberto Núñez Feijóo, ma non è ancora stato raggiunto un accordo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -555,8 +545,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3468aae90b7b7221f272ba2a651cbab941b217ab/skytg24/it/mondo/2026/12/29/governo-spagna-re-felipe-incarico-feijoo/feijoo-spagna.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il re di Spagna Felipe VI ha incaricato il leader del Partito Popolare Alberto Nunez Feijoo di formare il nuovo governo. Lo ha annunciato la presidente del Congresso Cayetana Alvarez de Toledo, dopo una riunione con il capo dello Stato al Palazzo della Zarzuela, al termine del giro di consultazioni delle forze politiche fatto dal monarca dopo le elezioni di un mese fa. Feijoo si metterà ora al…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -569,8 +558,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/0c233e9fd3921cd011cc07b1958b54ad.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Sua maestà il re ha proposto\nAlberto Nunez Feijoo alla presidenza del governo\". Lo ha\nannunciato la presidente del Congresso spagnolo, Cayetana\nAlvarez de Toledo, in dichiarazioni ai media dopo una riunione\ncon il capo dello Stato al Palazzo della Zarzuela, al termine\ndel giro di consultazioni delle forze politiche fatto dal\nmonarca per il futuro governo della Spagna, confermando la\ndesignazione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -620,12 +608,12 @@
    ],
    "section": "esteri",
    "score": 4.6877,
-   "headline": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'",
-   "teaser": "Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Spagna, re Felipe VI incarica Feijóo di formare il governo",
+   "teaser": "Il leader del Partito popolare ha accettato l'incarico dopo le consultazioni seguite al voto del 29 novembre. Con Vox ha la maggioranza assoluta, ma senza accordo di coalizione.",
+   "body": "Il re di Spagna Felipe VI ha affidato ad Alberto Núñez Feijóo, leader del Partito popolare, l'incarico di formare il nuovo governo. L'annuncio è arrivato dalla presidente del Congresso, Cayetana Álvarez de Toledo, dopo un incontro con il sovrano al palazzo della Zarzuela che ha chiuso il giro di consultazioni seguito alle elezioni del 29 novembre.\n\nFeijóo ha accettato, definendo l'incarico \"un onore e una responsabilità\".\n\nNei colloqui il re ha ricevuto i rappresentanti di PP, PSOE e Vox. Popolari e Vox insieme contano 186 seggi su 350, cioè la maggioranza assoluta. Il leader di Vox, Santiago Abascal, ha garantito il sostegno all'investitura di Feijóo, ma un accordo di coalizione tra i due partiti non è ancora stato raggiunto.\n\nIl prossimo passaggio è il dibattito parlamentare con il voto di investitura del nuovo premier.",
+   "why_it_matters": "Segna un probabile cambio di maggioranza in Spagna, con un ruolo per Vox ancora da definire.",
+   "talking_point": "Un governo spagnolo PP con l'appoggio di Vox cambierebbe il clima per chi investe o esporta in Spagna?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -650,8 +638,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b9d7076f52a6d8ea8c877e319a915dad1e7dd214/skytg24/it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato/collage_senatori_ansa.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Addio al Senato per Massimo Garavaglia e Giusy Versace. I due senatori hanno parlato oggi per l’ultima volta davanti all’Aula che ha approvato le loro dimissioni. Saranno Monica Colombo e Marzia Casolati a subentrare rispettivamente a Versace e Garavaglia a Palazzo Madama. Lo ha comunicato la vice presidente di turno Mariolina Castellone riferendo quanto stabilito dalla giunta delle elezioni e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -664,8 +651,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/77265585d67fc0609d412b6241658245.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Aula del Senato ha approvato le dimissioni da senatore di Massimo Garavaglia. \"Questa è la seconda volta che mi dimetto\", ha detto in Aula il leghista. \"Allora come oggi è una scelta - ha sottolineato - non dobbiamo avere paura di perdere la poltrona. L'esperienza che ho fatto in Regione mi ha consentito di fare tante cose e imparare tantissimo. C'è una opportunità che dobbiamo cogliere tutti.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -684,8 +670,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798543729329_BeFunkycollage_.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Doppio cambio a Palazzo Madama. Sono arrivate le dimissioni del leghista Massimo Garavaglia e quelle di Giusy Versace eletta con il Terzo Polo e poi iscritta al gruppo di Noi Moderati. A darne notizia la vice presidente del Senato Mariolina Castellone riferendo le comunicazioni della Giunta delle elezioni e delle immunità parlamentari. Le dimissioni sono state accolte dall’Aula del Senato. Ai due…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -718,12 +703,12 @@
    ],
    "section": "politica",
    "score": 4.6483,
-   "headline": "Senato, Massimo Garavaglia e Giusy Versace si dimettono: subentrano Colombo e Casolati",
-   "teaser": "L’Aula ha approvato le due dimissioni e annunciato i nomi di Monica Colombo e Marzia Casolati che siederanno a Palazzo Madama rispettivamente al posto di Giusy Versace e Massimo Garavaglia. “Continuerò col massimo dell'impegno”, ha detto Garavaglia ricordando che queste sono le sue seconde dimissioni. “Oggi termina il mio mandato, non la mia missione. Continuerò a difendere l'inclusione e il rispetto”, ha dichiarato invece Versace",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Senato, si dimettono Garavaglia e Versace: entrano Colombo e Casolati",
+   "teaser": "L'Aula ha accolto le dimissioni del leghista e dell'ex atleta paralimpica. Secondo RaiNews entrambi sarebbero candidati al nuovo Organismo per le parità che sostituisce l'Unar.",
+   "body": "Il Senato ha approvato le dimissioni di Massimo Garavaglia, della Lega, e di Giusy Versace, eletta con il Terzo Polo e poi passata a Noi Moderati. Al loro posto entrano rispettivamente Marzia Casolati e Monica Colombo, come comunicato in Aula dalla vicepresidente di turno Mariolina Castellone sulla base di quanto stabilito dalla Giunta delle elezioni.\n\nSecondo RaiNews, i due dimissionari sarebbero in corsa per una nomina nel nuovo Organismo per le parità, destinato a sostituire l'Unar, l'Ufficio nazionale antidiscriminazioni: un incarico incompatibile con il seggio parlamentare.\n\nNel suo intervento di commiato Garavaglia ha ricordato che è la seconda volta che lascia il mandato, sottolineando che non bisogna avere paura di perdere la poltrona e che il rispetto reciproco è fondamentale. Versace, ex atleta paralimpica, ha detto che con le dimissioni finisce il mandato ma non la sua missione, promettendo di continuare a difendere inclusione e rispetto.",
+   "why_it_matters": "Anticipa la composizione del nuovo organismo nazionale contro le discriminazioni, rilevante anche per le politiche di inclusione nelle aziende.",
+   "talking_point": "Il nuovo Organismo per le parità che sostituisce l'Unar potrebbe incidere sulle politiche di diversità e inclusione delle aziende?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b9d7076f52a6d8ea8c877e319a915dad1e7dd214/skytg24/it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato/collage_senatori_ansa.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -803,5 +788,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
- }
+ },
+ "written_at": "2026-12-29T17:37:24.044894+00:00"
 }
