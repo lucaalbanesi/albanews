@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Martedì 29 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Martedì 29 dicembre 2026 · <b>edizione della sera</b> · ore 18:35</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Spread · 18:09</b>Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base</div><div class="tick"><b>Borse europee · 17:45</b>Borsa: l&#39;Europa conclude cauta, Francoforte +0,2%</div><div class="tick"><b>Borsa Milano · 17:45</b>Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%</div><div class="tick"><b>Wall Street · 15:59</b>Borsa: Milano piatta con l&#39;Europa dopo l&#39;avvio di Wall street</div><div class="tick"><b>Gas · 13:32</b>Il gas inverte la rotta e scende sotto i 65 euro sul Ttf di Amsterdam</div><div class="tick"><b>Euro/dollaro · 08:36</b>Euro poco mosso, scambiato a 1,0665 dollari</div>
+  </nav>
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="f19f053236">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/1c435d38607a3369f519329244c3a6424cd407f3/skytg24/it/politica/video/2026/12/28/1150078_1798448369386_thumb_494.0000001_1798449222802.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Attacco Usa a Cuba, il governo chiede di evitare l&#39;escalation</h3>
+            <p class="teaser">Palazzo Chigi invoca il rispetto del diritto internazionale; Tajani chiederà agli Stati Uniti di fermare gli attacchi. Sull&#39;isola circa seicento italiani.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il governo italiano è intervenuto con una nota di Palazzo Chigi dopo l&#39;attacco statunitense contro Cuba. Pur riconoscendo le preoccupazioni di Washington per la sicurezza della regione, l&#39;esecutivo auspica che vengano affrontate nel rispetto del diritto internazionale, evitando ulteriori azioni militari e una “pericolosa escalation”. L&#39;Italia, si legge, lavorerà con i partner europei e del G7 perché prevalgano dialogo e responsabilità.</p><p>Il ministro degli Esteri Antonio Tajani ha detto al Tg2 che l&#39;Italia chiederà agli Stati Uniti di cessare gli attacchi, posizione concordata con la presidente del Consiglio Giorgia Meloni. Secondo Tajani, nei raid notturni sono stati colpiti quattro magazzini usati per assemblaggio, stoccaggio e collaudo di droni, anche subacquei, e di unità di superficie senza equipaggio. Il ministro ha convocato una riunione per valutare la situazione.</p><p>Sull&#39;isola si trovano circa seicento italiani: la loro sicurezza è definita “priorità assoluta”, in raccordo con l&#39;ambasciata all&#39;Avana. Un&#39;agenzia Ue ha indicato uno stop ai voli fino al 4 gennaio.</p><p>Dall&#39;opposizione, Nicola Fratoianni di Avs accusa Trump di fare “carta straccia del diritto internazionale”, critica ripresa da Angelo Bonelli.</p>
+      
+      <div class="box why"><b>Perché conta</b>La crisi tocca la sicurezza di cittadini italiani, il traffico aereo verso i Caraibi e la posizione dell&#39;Italia tra alleato americano e partner europei.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con i voli sospesi fino al 4 gennaio, avete persone, fornitori o clienti esposti sull&#39;area caraibica e un piano di contingenza pronto?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/28/attacco-usa-cuba-reazioni-politica-italiana" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/28/attacco-usa-cuba-reazioni-politica-italiana" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-28/cuba-chigi-diritto-internazionale-40698764/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_fc136838-97e1-41fc-b984-8dc78e6e9d58.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2026-12-28/cuba-tajani-ue-escalation-40688084/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://tg24.sky.it/politica/video/2026/12/28/cuba-tajani-attacco-mirato-speriamo-non-ci-sia-escalation-1150078" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/28/usa-cuba-antonio-tajani" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/tajani-litalia-chiede-agli-usa-di-fermare-attacchi-su-cuba_91b1ef52-4038-42eb-9718-2e5ca508c539.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-a-cuba-teheran-condanniamo-fermamente-1150095" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/28/cuba-pirondini-ennessima-violazione-diritto-internazionale-meloni-condanni-1150118" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/28/attacco-a-cuba-malan-non-condividiamo-questa-azione-1150178" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/28/attacco-cuba-reazioni-politica-italiana-1150216" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/attacco-a-cuba-la-politica-italiana-si-divide-massi-reazioni-32f83937-1e16-450d-b086-31d1b523c570.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2026/12/cuba-europa-e-onu-chiedono-moderazione-dopo-lintervento-usa-e782e422-385e-4e6e-893f-10d7fc6b959a.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="609f1e35c9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra 2027, oggi al Senato fiducia e voto finale</h3>
+            <p class="teaser">Il governo ha posto la fiducia sulla legge di Bilancio da 26 miliardi, già approvata dalla Camera. Opposizioni all&#39;attacco, malumori della Lega sull&#39;idroelettrico.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Ultimo passaggio per la legge di Bilancio 2027, l&#39;ultima della legislatura. Il ministro per i Rapporti con il Parlamento, Luca Ciriani, ha posto a nome del governo la questione di fiducia sull&#39;articolo 1, nel testo identico a quello approvato dalla Camera il 22 dicembre.</p><p>Il calendario di oggi prevede dalle 11 le dichiarazioni di voto in diretta televisiva e, dalle 12.30 circa, la chiama per appello nominale dei senatori, seguita dal voto finale sul provvedimento.</p><p>Secondo RaiNews la manovra vale 26 miliardi e interviene su fisco, lavoro, famiglie, imprese e sanità. Molte misure sono però finanziate per un solo anno e restano nodi aperti, dall&#39;idroelettrico al condono sui conti cointestati. Sky TG24 segnala diversi bonus prorogati o modificati e alcune novità.</p><p>Il passaggio non è stato privo di tensioni: AGI riferisce di proteste delle opposizioni e di malumori della Lega sul tema dell&#39;idroelettrico, mentre l&#39;ANSA parla di un&#39;ultima battaglia in Aula.</p>
+      
+      <div class="box why"><b>Perché conta</b>Con il via libera definitivo diventano operative le misure fiscali, sul lavoro e i bonus che toccano famiglie e imprese.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Molte misure della manovra valgono solo un anno: come pianificate investimenti e assunzioni sapendo che gli incentivi potrebbero non essere rinnovati?</div>
+      <a class="readmore" href="https://tg24.sky.it/economia/approfondimenti/bonus-2027-legge-di-bilancio" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/approfondimenti/bonus-2027-legge-di-bilancio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-29/manovra-governo-fiducia-senato--40707793/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/legge-bilancio-manovra-rush-finale-tutti-i-contenuti-cappuccio-52a955ab-e4e1-4c2d-aaea-447dac8018a2.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/politica/manovra-fiducia-senato-oggi-voto-finale_26yDGZ4ba66SEo3uk2FbSG" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="d3bff35820">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/7691bb4d9a71259a0713e3bb3c43e593db8de3ca/skytg24/it/mondo/2026/12/28/attacco-a-cuba-diaz-canel-grazie-per-la-solidarieta/GettyImages-2310855018.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, Díaz-Canel: “Non siamo una minaccia”, migliaia davanti all&#39;ambasciata Usa</h3>
+            <p class="teaser">Il presidente cubano parla di soli feriti lievi, nega dialoghi con Washington e chiede di evitare l&#39;escalation. Trump rivendica la distruzione di droni e missili.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Dopo gli attacchi statunitensi contro installazioni militari all&#39;Avana, il presidente cubano Miguel Díaz-Canel ha riferito che ci sono stati solo feriti lievi e ha chiesto di evitare un&#39;escalation. Sui social ha ringraziato per la solidarietà arrivata “da ogni parte del mondo, compresi gli Stati Uniti”.</p><p>Díaz-Canel ha poi radunato migliaia di manifestanti davanti all&#39;ambasciata americana nella capitale, assicurando che il popolo cubano non si arrenderà. Ha contestato le motivazioni di Washington, sostenendo che Cuba non sviluppa armamenti offensivi e non è mai stata una minaccia, e ha smentito l&#39;esistenza di un dialogo con gli Usa dopo il raid. Secondo Adnkronos ha anche affermato: “Vogliono sterminarci”.</p><p>Sul fronte opposto, Trump ha dichiarato che sono stati eliminati droni e missili e che l&#39;isola veniva usata come base per attività di spionaggio e altre attività minacciose da parte di potenze straniere.</p><p>Adnkronos segnala una riunione del Consiglio di sicurezza dell&#39;Onu sulla crisi.</p>
+      
+      <div class="box why"><b>Perché conta</b>Uno scontro militare diretto tra Stati Uniti e Cuba riapre un fronte di tensione internazionale con possibili ricadute diplomatiche e sui mercati.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Dopo Cuba, quanto pesa il rischio geopolitico nelle vostre scelte di catena di fornitura e di presenza nei mercati dell&#39;America Latina?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2026/12/28/diaz-canel-attacco-usa-cuba" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/28/diaz-canel-attacco-usa-cuba" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-cuba-diaz-canel-1150212" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/29/news/cuba_diaz_canel_burocrate_non_vuole_arrendersi_usa_vogliono_sterminarci-425831564/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/internazionale/esteri/usa-attacco-cuba-il-punto-ultime-news_4qoSACm4FtNwqddOvD9Yr0" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-attacco-usa-pretestuoso-falso-che-abbiamo-armi-per_73dade86-3ed5-4ba8-a725-b22d2450d0c3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/cuba-il-partito-comunista-convoca-una-protesta-davanti-allambasciata-usa_06945345-56e7-4b73-91aa-858dd02dbf9b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-attacco-lieve-solo-un-ferito_0dce0613-956f-4cd1-8f96-c228cb6fa587.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-28/trump-cuba-ragioni-attacco-40699223/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/internazionale/esteri/cuba-dai-droni-iraniani-e-russi-ai-missili-sovietici-cosa-si-sa-sulle-armi-nel-mirino-di-trump_7g9CBLNEvFqhhbGD3LNEx2" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="279aa491fc">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/3e658501428408bd5d1dd6dbf512403bc996d460/skytg24/it/mondo/video/2026/12/28/1150081_1798449616763_thumb_494.0000001_1798450332749.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, raid russi notturni e Putin ammette il missile in Finlandia</h3>
+            <p class="teaser">Vittime a Zaporizhzhia, Zhytomyr e Kharkiv, incendi a Kiev. Putin riconosce con Stubb lo sconfinamento del 23 dicembre; Zelensky teme un attacco con circa 70 missili.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Almeno quattro persone sono morte negli attacchi russi della notte su diverse regioni dell&#39;Ucraina: tre a Zaporizhzhia, dove un raid ha distrutto un&#39;abitazione, e un uomo nella regione di Zhytomyr, colpito durante un attacco a un&#39;infrastruttura di trasporto. Droni hanno raggiunto anche Kiev, provocando incendi nei distretti di Dniprovskyi e Darnytskyi. Secondo la Repubblica, a Kharkiv droni russi hanno colpito due auto causando quattro morti.</p><p>Sul piano diplomatico, il presidente finlandese Stubb ha avuto un colloquio telefonico con Putin sulla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki, Putin ha riconosciuto che il missile era di fabbricazione russa, parlando di un malfunzionamento, e ha promesso indagini; ha invece negato gli incidenti in Polonia e Moldavia.</p><p>Zelensky avverte che Mosca starebbe preparando un nuovo attacco massiccio con circa 70 missili contro impianti energetici, infrastrutture critiche e reti idriche, a ridosso della tregua di Capodanno. Intanto il premier slovacco Fico è volato a sorpresa a Mosca per incontrare Putin.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;ammissione sul missile in Finlandia e la visita di Fico mostrano tensioni e divisioni che toccano direttamente la sicurezza dell&#39;Unione europea.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con la visita di Fico a Mosca, quanto è solida la linea comune europea su Russia ed energia e cosa cambia per le imprese esposte all&#39;Est?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/28/ucraina-raid-russi-nella-notte-morti-incendi-a-kiev-1150081" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/28/ucraina-raid-russi-nella-notte-morti-incendi-a-kiev-1150081" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/28/ucraina-intelligence-attacchi-russia-1150193" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/28/putin-stubb-russia-finlandia-1150220" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.repubblica.it/esteri/2026/12/29/diretta/guerra_ucraina_russia_news_oggi-425831925/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.agi.it/estero/news/2026-12-28/missile-russo-finlandia-putin-40701205/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/internazionale/esteri/finlandia-putin-stubb-missile-confine_6pnThdMX6LmexbrbAY4axY" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="ab83652723">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/24a09aedf20c4790db1196e1a32c449e0f967621/skytg24/it/mondo/video/2026/12/28/1150117_1798459495542_thumb_494.0000001_1798460446196.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Sanzioni e blocco petrolifero: come gli Usa hanno stretto Cuba</h3>
+            <p class="teaser">Prima dell&#39;attacco militare, anni di pressione economica. Nel mirino anche Gaesa, il conglomerato delle forze armate che secondo Washington controlla il 40% dell&#39;economia.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>L&#39;operazione militare statunitense contro Cuba arriva dopo una lunga pressione economica, sottolinea RaiNews: sanzioni e blocco petrolifero hanno progressivamente soffocato l&#39;economia dell&#39;isola.</p><p>Uno dei bersagli principali delle misure americane è Gaesa, il Grupo de Administración Empresarial, conglomerato di imprese statali controllato dalle forze armate cubane, attivo in settori che vanno dal turismo alla finanza. Secondo il Dipartimento di Stato Usa gestirebbe almeno il 40% dell&#39;economia dell&#39;isola, una stima che AGI precisa non essere confermata da dati contabili pubblici indipendenti.</p><p>Il regista italiano Tommaso Santambrogio, che ha raccontato Cuba nei suoi film, ha detto all&#39;ANSA che lo “strangolamento lento” dell&#39;isola dura da sessant&#39;anni, ma che con l&#39;amministrazione Trump negli ultimi mesi c&#39;è stata un&#39;escalation, e che già dalle notizie di inizio dicembre si intuiva che qualcosa di simile potesse accadere. Santambrogio definisce nocive le ingerenze Usa e chiede alla comunità internazionale di reagire.</p>
+      
+      <div class="box why"><b>Perché conta</b>Le sanzioni su Gaesa toccano turismo e finanza cubani e possono coinvolgere anche imprese straniere che operano sull&#39;isola.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con Gaesa nel mirino delle sanzioni Usa, avete verificato l&#39;esposizione di partner e fornitori?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/regista-santambrogio-cuba-in-ginocchio-le-ingerenze-usa-sono-nocive_9cd42084-9ae1-4326-9425-348962fc26ed.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/28/come-la-morsa-usa-ha-messo-in-ginocchio-leconomia-di-cuba-1150117" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/regista-santambrogio-cuba-in-ginocchio-le-ingerenze-usa-sono-nocive_9cd42084-9ae1-4326-9425-348962fc26ed.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/guerrizzotg1-f4826de1-0d71-4568-8eaf-431e30731fc6.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="c4980aa27a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b10cadacf26b7112e70ff6d447b2168abcdc4be1/skytg24/it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato/argint_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Milano, centinaia ai funerali di Riccardo Argint, ucciso a 16 anni</h3>
+            <p class="teaser">Chiesa gremita per l&#39;addio al ragazzo accoltellato l&#39;8 dicembre nel parco di via Dezza. Il padre: “Perdonami”. In carcere due giovani di 21 e 22 anni.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Centinaia di persone, soprattutto ragazzi, hanno partecipato nella chiesa di Santa Maria del Rosario a Milano ai funerali di Riccardo Argint, il sedicenne ucciso con una coltellata la sera dell&#39;8 dicembre nel parco di via Dezza. Secondo le fonti l&#39;omicidio è maturato nell&#39;ambito di una lite legata allo spaccio, per un debito di 500 euro.</p><p>Il feretro bianco è stato portato in spalla dai compagni di classe, con una corona di rose e la scritta “Ti vogliamo bene tutti noi”; all&#39;uscita sono stati liberati palloncini bianchi. La funzione è stata celebrata da don Marco Artoni.</p><p>Parole toccanti dal padre, che ha chiesto perdono al figlio dicendo che avrebbe dovuto dirgli dei no e che nell&#39;ultimo anno non era stato una guida per lui.</p><p>L&#39;autopsia ha rilevato un&#39;unica ferita al torace e l&#39;assenza di segni di difesa. Per l&#39;omicidio sono in carcere David Gatti, 21 anni, e Gennaro Tufano, 22 anni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso riaccende l&#39;attenzione su violenza giovanile e spaccio nelle aree urbane, temi al centro del dibattito su sicurezza e prevenzione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Casi come questo interrogano scuola, famiglie e imprese: che ruolo possono avere le aziende nei progetti di prevenzione per i giovani nei quartieri?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/28/milano-chiesa-gremita-per-i-funerali-di-riccardo-argint-1150205" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/28/funerali-riccardo-argint-milano-1150199" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/i-funerali-di-riccardo-argint-il-padre-perdonami-nellultimo-anno-non-sono-stato_0388090b-ef6b-468d-b27c-585d1b6999d3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/lultimo-saluto-a-riccardo-argint-folla-e-commozione-al-funerale-del-16enne-ucciso-c382814d-7997-4ba1-bf10-149c838ecbf0.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/il-padre-del-sedicenne-accoltellato-a-milano-perdonami_7b03e9e2-7a49-437d-8b59-23c5c0daa86c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/28/news/funerali_riccardo_argint_accoltellato_dezza_milano_ragazzi_cerimonia-425830738/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="8219b1aa5f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/29e92674c8099c1f2916384833b079ed213d92e4/skytg24/it/cronaca/2026/12/15/centro-commerciale-savona-malore/ambulanza_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Castiglione del Lago, anziana e badante trovate morte in casa</h3>
+            <p class="teaser">Nel Perugino due donne senza vita nella stessa abitazione: l&#39;anziana a letto con un cuscino sul volto. Tra le ipotesi l&#39;omicidio-suicidio, ma nessuna pista è esclusa.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Due donne sono state trovate morte in un&#39;abitazione di Castiglione del Lago, in provincia di Perugia, sulla sponda occidentale del Trasimeno. Si tratta di un&#39;anziana del posto, 98 anni secondo RaiNews, e della badante che la assisteva, una donna polacca di 62 anni.</p><p>A dare l&#39;allarme ai carabinieri è stato il figlio dell&#39;anziana, che non aveva sue notizie dal giorno di Natale. Il corpo dell&#39;anziana è stato trovato sul letto con un cuscino sul volto; quello della badante a terra vicino all&#39;ingresso, coperto in parte da una coperta.</p><p>Secondo le prime informazioni non ci sarebbero segni evidenti di violenza sui corpi né elementi nell&#39;appartamento che consentano di fissare un punto fermo. Le indagini dei carabinieri, coordinate dalla Procura di Perugia, considerano anche l&#39;ipotesi dell&#39;omicidio-suicidio, ma restano aperte tutte le piste.</p><p>Le fonti divergono sull&#39;età dell&#39;anziana: l&#39;ANSA la indica come ultranovantenne, RaiNews come 98enne.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso richiama l&#39;attenzione sulla fragilità degli anziani soli e dell&#39;assistenza domiciliare affidata alle badanti.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>L&#39;assistenza domiciliare agli anziani coinvolge molte famiglie: le politiche di welfare aziendale potrebbero sostenere meglio i dipendenti caregiver?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/unanziana-e-la-badante-trovate-morte-in-casa-tra-le-ipotesi-lomicidio-suicidio_d95ae3cb-c193-4dce-ab3e-6490cfa4a5b3.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/28/anziana-badante-morte-castiglione-del-lago-perugia" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/castiglione-del-lago-due-donne-trovate-morte-in-casa-forse-un-omicidio-suicidio-f9ab5bc2-5543-48ff-b6b4-a9d991871897.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/unanziana-e-la-badante-trovate-morte-in-casa-tra-le-ipotesi-lomicidio-suicidio_d95ae3cb-c193-4dce-ab3e-6490cfa4a5b3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_53fe0f75-9467-43b4-9244-8a8ec7910e68.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/anziana-e-badante-trovate-morte-in-casa-tra-le-ipotesi-quella-di-omicidio-suicidio-60b03539-97b4-49d9-b7dc-2acd6f1de22c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/perugia-anziana-e-badante-trovate-morte-castiglione-del-lago_12sE93zl81OJ3qaxl6dIuS" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-e-badante-trovate-morte-in-casa-tra-ipotesi-omicidio-suicidio_4cd82da0-bcfb-4ba4-bce3-6ab53aed9ddb.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="e35176fbb9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ec2bbc551079a14e3a5d93f8f03f337d11073414/skytg24/it/sport/2026/12/28/musetti-alcaraz-six-kings-slam/lorenzo-musetti-GettyImages-2311045568.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Musetti batte Alcaraz e sfida Djokovic nella finale di Riad</h3>
+            <p class="teaser">Al Six Kings Slam l&#39;azzurro supera lo spagnolo 6-4, 7-5. Mercoledì 30 dicembre la finale contro Djokovic, che ha battuto il numero uno Zverev.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 29/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Lorenzo Musetti è in finale al Six Kings Slam, il torneo esibizione in corso a Riad, in Arabia Saudita, trasmesso in esclusiva su Netflix. L&#39;azzurro ha battuto in semifinale Carlos Alcaraz, finalista delle ultime due edizioni, con il punteggio di 6-4, 7-5, un break per set, in circa un&#39;ora e mezza. Al primo turno aveva superato Daniil Medvedev.</p><p>Musetti, protagonista della vittoria italiana in Coppa Davis, ha detto che quel successo gli ha dato “tanta fiducia”.</p><p>In finale, mercoledì 30 dicembre, affronterà Novak Djokovic. Il serbo, numero 12 del ranking Atp, ha sconfitto nell&#39;altra semifinale il tedesco Alexander Zverev, numero uno del mondo, per 6-3, 6-4 in un&#39;ora e 31 minuti. Musetti proverà a succedere a Sinner, vincitore delle due precedenti edizioni.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il torneo saudita, in esclusiva su Netflix, mostra quanto lo sport d&#39;élite sia ormai anche un prodotto per piattaforme e investimenti del Golfo.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Esibizioni come il Six Kings Slam spostano lo sport verso streaming e capitali del Golfo: che opportunità vedete per sponsor e brand italiani?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/tennis-six-kings-slam-esibizione-arabia-saudita-riad-seconda-giornata-semifinali-musetti-alcaraz-djokovic-zverev-da82e6dc-3aea-4554-b4b4-466f5e921a6b.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/sport/2026/12/28/musetti-alcaraz-six-kings-slam" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/tennis-six-kings-slam-esibizione-arabia-saudita-riad-seconda-giornata-semifinali-musetti-alcaraz-djokovic-zverev-da82e6dc-3aea-4554-b4b4-466f5e921a6b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/sport/musetti-alcaraz-risultato-six-kings-slam_5s9LJleWeJPNuo5E1uVFhK" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/sport/si-x-kings-slam-musetti-alcaraz_78kJPa4erQD6jYldBzI9yo" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-musetti-batte-alcaraz-ed-e-in-finale_dc489a91-51a9-407d-ac96-38c1ed0dc62a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/sport/six-kings-slam-oggi-semifinale-zverev-djokovic-orario-dove-vederla-tv_1i8oaSwgqdbQuK8dthGAXK" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Economia e mercati</h2>
+  
+  <details class="story" data-id="19ad1304d9">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra 2027, la Legge di Bilancio è stata approvata in via definitiva. Le misure</h3>
+            <p class="teaser">La quinta Manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi. I provvedimenti vanno dall&#39; estensione del taglio Irpef all&#39;abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell&#39;esame parlamentare il testo perde misure rilevanti come l&#39;aumento dell&#39;Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola, mentre arrivano la sperimentazione di Quota 64, il condono e nuove risorse per la sanità . Ecco le principali misure della Manovra 2027, approvata in via definitiva al Senato il 29 dicembre .</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La Legge di Bilancio per il 2027 - approvata in via definitiva al Senato il 29 dicembre - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte…</p><p>Sky TG24: Sono diversi i bonus già esistenti che vengono prorogati o modificati all&#39;interno della Legge di Bilancio per il prossimo anno, approvata in via definitiva al Senato il 29 dicembre . E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento.</p><p>Sky TG24: La quinta legge di bilancio del governo Meloni - approvata in via definitiva al Senato il 29 dicembre - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco…</p><p>Sky TG24: Come ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni . La Manovra per il 2027 - approvata in via definitiva al Senato il 29 dicembre - è intervenuta soltanto in parte sul sistema previdenziale : anche questa volta non viene introdotta una…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/bonus-2027-legge-di-bilancio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/pensioni-manovra-2027" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/video/2026/12/29/sky-cube-la-manovra-2027-e-legge-quali-misure-prevede-1150320" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-e-legge-_418c238c-3917-4226-b0f5-fa4326e0ffeb.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-2027-dalla-pensione-a-64-anni-al-taglio-irpef-103bd647-abe3-4767-9852-7957557dc1c1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/novita-manovra-2027-approvata-definitiva-senato-legge-bilancio-38010534-0277-4237-bcfd-a4a4736fce53.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/29/news/stipendi_pensioni_affitti_manovra_cosa_cambia_2027-425833104/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="c000db9d34">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/f97a6c29d613818429d30596aff40ec2e8b4948c/skytg24/it/mondo/video/2026/12/29/1150242_1798534458308_thumb_494.0000001_1798534658433.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Attacco a Cuba, Tajani: Opzione militare non può essere soluzione</h3>
+            <p class="teaser"></p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il ministro degli Esteri a Palazzo Madama: &#34;Abbiamo subito chiesto agli Usa di cessare gli attacchi per evitare ogni ulteriore escalation. La posizione del governo è chiara: comprendiamo la preoccupazione degli Usa sulla sicurezza della regione, ma riteniamo che l&#39;opzione…</p><p>Sky TG24: L’attacco americano a Cuba e le reazioni della politica italiana. &#34;L&#39;Italia chiede il rispetto del diritto internazionale e l&#39;opzione militare non è la soluzione&#34;, ha detto nell&#39;informativa in Aula al Senato il ministro degli Esteri Tajani. Ma le Opposizioni insistono nel…</p><p>ANSA: &#39;Le preoccupazioni Usa trovino risposta nel rispetto del diritto, l&#39;opzione militare non è una soluzione. L&#39;obiettivo è favorire la transizione pacifica di Cuba verso la democrazia&#39;</p><p>ANSA: &#39;L&#39;opzione militare non è la soluzione. Sosteniamo via diplomatica e auspichiamo dialogo&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/29/attacco-a-cuba-tajani-opzione-militare-non-puo-essere-soluzione-1150241" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/29/attacco-a-cuba-tajani-opzione-militare-non-puo-essere-soluzione-1150241" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/29/cuba-tajani-italia-chiede-rispetto-diritto-internazionale-1150328" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c69e40d9-50cc-4d09-b94e-9f791b223ab3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-29/tajani-cuba-usa-informativa-40711358/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/intervento-on-tajani-al-senato-per-crisi-cuba-usa-1e4ec1ff-8353-46e1-914b-d96fa2d88c56.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/29/mondo-in-piazza-contro-attacco-usa-a-cuba-1150242" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2026/12/29/news/cuba_protesta_piazza_contro_attacco_usa_famiglia_castro_diaz_canel-425832503/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_b198079c-3a83-487d-9cf0-207860c05ac0.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/29/cuba-struttura-militare-danneggiata-dai-raid-usa-1150256" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/29/cuba-testimonianza-1150281" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="8b31d04e39">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b9d7076f52a6d8ea8c877e319a915dad1e7dd214/skytg24/it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato/collage_senatori_ansa.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Senato, Massimo Garavaglia e Giusy Versace si dimettono: subentrano Colombo e Casolati</h3>
+            <p class="teaser">L’Aula ha approvato le due dimissioni e annunciato i nomi di Monica Colombo e Marzia Casolati che siederanno a Palazzo Madama rispettivamente al posto di Giusy Versace e Massimo Garavaglia. “Continuerò col massimo dell&#39;impegno”, ha detto Garavaglia ricordando che queste sono le sue seconde dimissioni. “Oggi termina il mio mandato, non la mia missione. Continuerò a difendere l&#39;inclusione e il rispetto”, ha dichiarato invece Versace</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L’Aula ha approvato le due dimissioni e annunciato i nomi di Monica Colombo e Marzia Casolati che siederanno a Palazzo Madama rispettivamente al posto di Giusy Versace e Massimo Garavaglia. “Continuerò col massimo dell&#39;impegno”, ha detto Garavaglia ricordando che queste sono le…</p><p>ANSA: L&#39;esponente leghista: &#39;Il rispetto reciproco è la cosa fondamentale&#39;. L&#39;ex atleta paralimpica: &#39;Continuerò a difendere l&#39;inclusione&#39;. Al loro posto Colombo e Casolati</p><p>RaiNews: I due dimissionari sarebbero in lizza per una nomina nel nuovo Organismo per le parità che andrà a rimpiazzare l&#39;Unar (Ufficio nazionale antidiscriminazioni), incarico incompatibile con il mandato parlamentare</p><p>ANSA: Ringrazio i colleghi: &#39;il rispetto reciproco è una cosa fondamentale&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/senato-si-dimettono-garavaglia-e-versace-subentrano-le-nuove-senatrici-casolati-e-colombo-67e6bd08-42aa-483f-8034-1d7f4ff65a72.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/29/garavaglia-si-dimette-da-senatore-lok-dellaula-di-palazzo-madama_e10d0871-a0fb-44ad-803a-0abc3e1fe60b.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2026/12/29/news/massimo_garavaglia_si_dimette_da_senatore_organismo_per_la_parita-425832585/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="01e54eaea3">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Spagna, &#39;Re Felipe VI incarica Feijoo di formare il nuovo governo&#39;</h3>
+            <p class="teaser">Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Il re di Spagna Felipe VI ha ricevuto al palazzo della Zarzuela, a Madrid, i rappresentanti di PP, PSOE e Vox in vista del voto di investitura del nuovo premier. Il Partito popolare e Vox dispongono insieme della maggioranza assoluta, con 186 seggi su 350. Il leader di Vox…</p><p>Sky TG24: Lo ha annunciato la presidente del Congresso Cayetana Alvarez de Toledo, dopo una riunione con il capo dello Stato al Palazzo della Zarzuela, al termine del giro di consultazioni delle forze politiche fatto da Felipe VI dopo le elezioni di un mese fa</p><p>ANSA: Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela</p><p>la Repubblica: Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela. Il dibattito in Parlamento sull&#39;investitura di del leader del Partito Popolare fissato per il 12 e 13 gennaio</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/29/spagna-re-felipe-vi-incontra-i-leader-dei-partiti-1150275" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/29/spagna-re-felipe-vi-incontra-i-leader-dei-partiti-1150275" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/29/governo-spagna-re-felipe-incarico-feijoo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/spagna-re-felipe-indica-feijo-come-premier-1378d691-3a24-436c-9ef6-6f77024d73f8.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_5a2a0768-e521-4508-a7fb-62d42edfeaba.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="d82c5ddb76">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Il Cdm nomina Sirico comandante generale della Guardia di Finanza</h3>
+            <p class="teaser">Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. &#34;Sentito ringraziamento a De Gennaro per l&#39;impegno e la dedizione&#34;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Via libera del Cdm alla nomina. Ai vertici delle Fiamme gialle Sirico prenderà il posto di Andrea De Gennaro</p><p>RaiNews: Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. &#34;Sentito ringraziamento a De Gennaro per l&#39;impegno e la dedizione&#34;</p><p>ANSA: Succede a Andrea De Gennaro</p><p>Il Sole 24 Ore: Sul nome dell’attuale comandante in seconda delle Fiamme gialle la convergenza tra il ministro dell’Economia e quello della Difesa. Prende il posto di Andrea De Gennaro</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2026/12/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza-6d581f16-cfb7-4a28-8346-e48d38e0a3e9.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/29/umberto-sirico-comandante-generale-guardia-di-finanza" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2026/12/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza-6d581f16-cfb7-4a28-8346-e48d38e0a3e9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/guardia-finanza-umberto-sirico-pole-position-il-de-gennaro-AJj3InzC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.repubblica.it/politica/2026/12/29/news/gdf_sirico_nuovo_comandante_de_gennaro-425832838/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 215 · 783 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-29-sera.html">29/12 sera</a><a href="../edizioni/2026-12-29-mattino.html">29/12 mattino</a><a href="../edizioni/2026-12-28-sera.html">28/12 sera</a><a href="../edizioni/2026-12-28-mattino.html">28/12 mattino</a><a href="../edizioni/2026-12-27-sera.html">27/12 sera</a><a href="../edizioni/2026-12-27-mattino.html">27/12 mattino</a><a href="../edizioni/2026-12-26-sera.html">26/12 sera</a><a href="../edizioni/2026-12-26-mattino.html">26/12 mattino</a><a href="../edizioni/2026-12-25-sera.html">25/12 sera</a><a href="../edizioni/2026-12-25-mattino.html">25/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>

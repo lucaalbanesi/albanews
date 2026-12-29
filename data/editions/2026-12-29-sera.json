@@ -1,0 +1,807 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T17:35:59.717329+00:00",
+ "local_time": "18:35",
+ "top": [],
+ "sections": {
+  "economia": [
+   "19ad1304d9"
+  ],
+  "politica": [
+   "c000db9d34",
+   "8b31d04e39"
+  ],
+  "esteri": [
+   "01e54eaea3"
+  ],
+  "cronaca": [
+   "d82c5ddb76"
+  ]
+ },
+ "stories": [
+  {
+   "id": "19ad1304d9",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, tutte le misure, i bonus e le novità rivolte alle famiglie",
+     "summary": "La Legge di Bilancio per il 2027 - approvata in via definitiva al Senato il 29 dicembre - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese necessarie per continuare a lavorare. Alcuni contributi potranno essere utilizzati nell’immediato , altri accompagneranno la crescita dei bambini per molti anni.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita",
+     "published": "2026-12-29T17:36:01.682916+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nLa Legge di Bilancio per il 2027 - approvata in via definitiva al Senato il 29 dicembre - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, tutti i Bonus previsti dalla Legge di Bilancio: ecco quali sono",
+     "summary": "Sono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno, approvata in via definitiva al Senato il 29 dicembre . E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/bonus-2027-legge-di-bilancio",
+     "published": "2026-12-29T17:36:01.682838+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno, approvata in via definitiva al Senato il 29 dicembre. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento.\nQuello che devi sapere\nProroga di un anno del bonus da 1.500 euro per le scuole paritarie\nLa Manovra proroga di…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, quali sono i bonus e le misure per imprese, lavoratori e Partite IVA",
+     "summary": "La quinta legge di bilancio del governo Meloni - approvata in via definitiva al Senato il 29 dicembre - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco cosa c’è e quali sono le novità.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita",
+     "published": "2026-12-29T17:36:01.682809+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/68d00862afc929c54882f48b44fa9a8c5c81abe8/skytg24/it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita/manovra_imprese_lavoro_ansa_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nLa quinta legge di bilancio del governo Meloni - approvata in via definitiva al Senato il 29 dicembre - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco cosa c’è e quali sono le novità.\nQuello che devi sapere\nIl taglio Irpef\nIl secondo scaglione al 33% si estende…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, cosa cambia per le pensioni: da Quota 64 alla rivalutazione. Tutte le novità",
+     "summary": "Come ogni anno, uno dei temi più spinosi per la Legge di Bilancio è quello delle pensioni . La Manovra per il 2027 - approvata in via definitiva al Senato il 29 dicembre - è intervenuta soltanto in parte sul sistema previdenziale : anche questa volta non viene introdotta una riforma generale delle pensioni. Ci sono però alcune novità, alcune molto divisive, che riguardano ad esempio la rivalutazione degli assegni pensionistici all’inflazione, la nuova Quota 64 per uscire in anticipo dal mondo de lavoro e l’Ape sociale.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/pensioni-manovra-2027",
+     "published": "2026-12-29T17:36:01.682732+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7b0b2c6c353ce240740e0c29a846af61f3870015/skytg24/it/economia/approfondimenti/manovra-2027-pensioni-misure/pensionati_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, la Legge di Bilancio è stata approvata in via definitiva. Le misure",
+     "summary": "La quinta Manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi. I provvedimenti vanno dall' estensione del taglio Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell'esame parlamentare il testo perde misure rilevanti come l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola, mentre arrivano la sperimentazione di Quota 64, il condono e nuove risorse per la sanità . Ecco le principali misure della Manovra 2027, approvata in via definitiva al Senato il 29 dicembre .",
+     "url": "https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure",
+     "published": "2026-12-29T17:36:01.682689+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6c90d66918d68f8f086530b47f513d9e00fbaa89/skytg24/it/politica/2026/12/21/manovra-camera-fiducia-ultime-notizie/manovra_camera_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Sky Cube - La Manovra 2027 è legge: quali misure prevede?",
+     "summary": "Via libera definitivo del Senato alla legge di Bilancio. Famiglie, busta paga, irpef, bollo auto, pensioni: le novità che intervengono direttamente sulle nostre vite. Ne parliamo allo Sky Cube con Tonia Cartolano e Alessandro Marenzi.",
+     "url": "https://tg24.sky.it/economia/video/2026/12/29/sky-cube-la-manovra-2027-e-legge-quali-misure-prevede-1150320",
+     "published": "2026-12-29T17:36:01.681710+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f6e72b8e72bf06cab01bb0cc45744254ec3805c8/skytg24/it/economia/video/2026/12/29/1150320_1798558969434_thumb_494.0000001_1798560233510.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il Senato approva la manovra, è legge. Le opposizioni: 'Per fortuna è l'ultima'",
+     "summary": "Il governo incassa la Fiducia a Palazzo Madama con 112 sì",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-e-legge-_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
+     "published": "2026-12-29T17:13:51+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Manovra, famiglie, imprese, sanità, scuola: tutte le misure",
+     "summary": "Dal taglio Irpef allo stop al bollo auto e al condono, ma qualche nodo resta",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html",
+     "published": "2026-12-29T17:12:42+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Tutte le misure della Manovra 2027. Dalla pensione a 64 anni al taglio Irpef",
+     "summary": "Via libera definitivo alla finanziaria che vale 26 miliardi. Confermato il condono, previsti incentivi sulle assunzioni degli under 30 e bonus bebè. Poche le risorse assegnate alla Sanità",
+     "url": "https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-2027-dalla-pensione-a-64-anni-al-taglio-irpef-103bd647-abe3-4767-9852-7957557dc1c1.html",
+     "published": "2026-12-29T16:19:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Manovra",
+      "legge di bilancio",
+      "Senato"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798549049701_large.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Approvata la Manovra: dall'Irpef alle pensioni, le principali misure",
+     "summary": "AGI - E' arrivato l'ok definitivo alla Manovra . Il Senato ha rinnovato la fiducia al governo sull'articolo 1 del ddl sulla legge di bilancio con 112 voti favorevoli, 66 contrari e nessun astenuto. L'Aula ha poi approvato il complesso della manovra economica con 107 si' e 60 no. Il taglio dell' Irpef per il ceto medio, l'abolizione del bollo per le auto meno potenti, l'estensione della flat tax a 100mila euro e la detassazione del 30% dello stipendio per i giovani neoassunti. E ancora, il rafforzamento del bonus mamme e dei congedi parentali , il debutto di Quota 64 e un contributo di 300 euro per le spese sanitarie dei pensionati. Sul fronte delle coperture, la stretta sulla rivalutazione degli assegni pensionistici e il contributo di banche e assicurazioni. Ecco le principali misure della Manovra per il 2027 approvata in via definitiva al Senato. Taglio Irpef fino a 55mila euro e flat tax a 100mila Si allarga nel 2027 il secondo scaglione dell' Irpef . L'aliquota del 33% si applicherà ai redditi compresi tra 28mila e 55mila euro, rispetto agli attuali 50mila, con un risparmio massimo di 500 euro all'anno. Per le partite Iva sale da 85mila a 100mila euro la soglia per accedere al regime forfettario ai fini delle imposte sui redditi. L'uscita immediata dal regime scatterà al superamento dei 115mila euro. Confermato a 35mila euro il limite dei redditi da lavoro dipendente per accedere alla flat tax . Detassato il 30% dello stipendio dei neoassunti under 30 Per i giovani under 30 assunti per la prima volta a tempo indeterminato nel settore privato nel 2026 o nel 2027, il 30% dello stipendio sarà esente dall' Irpef . L'agevolazione riguarda i redditi percepiti nel 2027, entro il limite di 40mila euro annui, con una quota esentasse fino a 12mila euro. Per le imprese che assumono a tempo indeterminato lavoratrici madri e giovani under 36 , incrementando l'occupazione, la deduzione del costo del lavoro sale complessivamente al 140%. Debutta Quota 64, stretta sulla rivalutazione delle pensioni Pensionamento anticipato sperimentale per chi abbia maturato entro il 31 dicembre 2026 almeno 64 anni di età e 39 anni di contributi per gli uomini o 38 per le donne. Domande entro il 30 aprile 2027 e decorrenza non prima del primo maggio. L'assegno sarà calcolato con il sistema contributivo e avrà un tetto di quattro volte il minimo Inps fino all'età della pensione di vecchiaia. Stretta sull'adeguamento degli assegni all'inflazione, attenuata durante l'esame parlamentare. Nel 2027 la rivalutazione sarà piena fino a quattro volte il minimo, del 90% tra quattro e cinque volte, del 60% tra cinque e sei volte, del 47% tra sei e otto volte, del 37% tra otto e dieci volte e del 32% oltre dieci volte il minimo. Silenzio-assenso sui vecchi condoni edilizi Procedura straordinaria per chiudere le pratiche ancora pendenti dei condoni edilizi del 1985, del 1994 e del 2003. Gli interessati dovranno manifestare entro il 31 dicembre 2027 la volontà di proseguire il procedimento. I Comuni avranno dodici o ventiquattro mesi per pronunciarsi, dopodiché scatterà il silenzio-assenso , fatte salve le esclusioni previste dalla legge. È rimasta fuori la riapertura dei termini del condono del 2003 in Campania. Banche, stretta sulle deduzioni Cambiano le regole fiscali per gli intermediari finanziari. Il 23% delle spese amministrative e degli ammortamenti eccedenti la franchigia di 730mila euro ai fini delle imposte sui redditi dovrà essere dedotto in sette quote annuali costanti a partire dall'esercizio successivo. Un meccanismo analogo è previsto ai fini Irap , con una franchigia di 1,6 milioni di euro. Interventi anche sulla deducibilità degli interessi passivi. Bonus sanitario da 300 euro per gli over 75 Stanziati 1,645 miliardi di euro per un contributo una tantum di 300 euro destinato all'acquisto di beni e prestazioni sanitarie. Il beneficio spetta ai pensionati che abbiano compiuto 75 anni entro il 31 dicembre 2026 e che nel 2025 abbiano percepito trattamenti pensionistici complessivamente non superiori a 28mila euro. La domanda dovrà essere presentata all' Inps entro il 31 maggio 2027. Il contributo è esentasse e non concorre al calcolo dell' Isee . Addio al bollo auto, sconto sul superbollo Vale quasi 7 miliardi nel triennio, di cui 2,3 miliardi nel 2027, la cancellazione del bollo auto per le vetture fino a 80 kW, circa 109 cavalli, alimentate a benzina o gasolio, anche ibride. L'esenzione riguarda un solo veicolo regolarmente assicurato per persona fisica ed è estesa, a determinate condizioni, anche a motocicli e ciclomotori. Per le famiglie con almeno quattro figli arriva un rimborso fino a 385,71 euro per le auto da sei a nove posti fino a 133 kW. Nel 2027 sale inoltre da 185 a 200 kW la soglia del superbollo , con un risparmio massimo di 300 euro e un costo per lo Stato di 64,3 milioni. Sanità, oltre 7 miliardi in più in tre anni Il finanziamento del Servizio sanitario nazionale viene incrementato di 2,355 miliardi nel 2027, 2,342 miliardi nel 2028 e 2,399 miliardi annui dal 2029. Per abbattere le liste d'attesa le Regioni potranno aumentare la spesa per le prestazioni aggiuntive del personale sanitario fino a 300 milioni nel 2027, di cui 213 milioni per i medici e 87 milioni per il personale del comparto sanità. Tasse ridotte su aumenti contrattuali, turni e festivi Imposta sostitutiva del 5% sugli aumenti retributivi derivanti dai rinnovi contrattuali per i dipendenti del settore privato con redditi fino a 33mila euro. Prorogata al 2027 la tassazione al 15% delle maggiorazioni per il lavoro notturno, festivo e a turni , entro il limite di 1.500 euro annui, per i lavoratori con redditi fino a 40mila euro. Bonus mamme da 1.200 euro e congedi fino a sei mesi Sale a 100 euro mensili il contributo esentasse per le lavoratrici madri dipendenti e autonome con almeno due figli. Per quelle con due figli il beneficio spetta fino al decimo compleanno del secondo figlio e con un reddito da lavoro non superiore a 40mila euro. Eliminato il tetto di reddito per le madri con almeno tre figli, che riceveranno il contributo fino alla maggiore età del più piccolo. Si allungano anche i congedi parentali retribuiti all'80%, dagli attuali tre mesi a quattro per il primo figlio, cinque per il secondo e sei dal terzo in poi. Cento euro all'anno per ogni nuovo nato fino a 18 anni Nasce presso l' Inps il Fondo \" Valore nuovi nati \". Per ogni bambino nato dal primo gennaio 2027 lo Stato aprirà una posizione individuale sulla quale verserà 100 euro all'anno fino alla maggiore età, per un totale di 1.800 euro, ai quali potranno aggiungersi i rendimenti e i versamenti volontari dei familiari. Il beneficio è esteso anche ai minori adottati o in affidamento. Oltre 6 miliardi contro il caro energia per le imprese Arrivano due regimi temporanei di sostegno per compensare parte dei costi dell'elettricità. Per le imprese energivore sono previsti 2,5 miliardi tra il 2028 e il 2030, mentre per le micro, piccole e medie imprese non energivore il limite di spesa complessivo è di 3,53 miliardi tra il 2027 e il 2030, di cui un miliardo già il prossimo anno. Gli aiuti sono legati a investimenti per l' efficienza energetica e la decarbonizzazione . Altri 1,2 miliardi sono destinati al fotovoltaico e 1,6 miliardi alla riqualificazione energetica tra il 2028 e il 2030. Riforma dell'idroelettrico, 800 milioni per gli impianti Dopo il confronto con le autonomie territoriali arriva la riscrittura della disciplina delle grandi derivazioni idroelettriche . Per le concessioni in essere dovrà essere contrattualizzata con il Gse una quota della produzione elettrica compresa tra il 15% e il 25%. Per quelle scadute la percentuale sale tra il 50% e l'80%. L'obiettivo è trasferire i benefici ai consumatori finali. Stanziati 200 milioni nel 2028 e 300 milioni all'anno nel 2029 e nel 2030 per la sicurezza e l'efficientamento degli impianti e degli invasi. Il governo, dopo le proteste degli enti locali, si è impegnato ad aprire un tavolo di confronto con le Regioni sull'idroelettrico. Più risorse per la Zes unica Rafforzato il credito d'imposta per gli investimenti nella Zona economica speciale unica del Mezzogiorno. Il limite di spesa sale da un miliardo a 2,4 miliardi nel 2027 e da 750 milioni a 1,25 miliardi nel 2028, con un incremento complessivo di 1,9 miliardi nel biennio. Quasi 4 miliardi per le ferrovie, conto dedicato per il ponte Per gli investimenti sulla rete ferroviaria nazionale vengono stanziati 2,19 miliardi nel 2027 e 1,67 miliardi nel 2028. Nel biennio 1,6 miliardi sono destinati al Terzo Valico dei Giovi e al nodo di Genova, 1,45 miliardi alla sicurezza e allo sviluppo tecnologico della rete e 500 milioni all'accesso alla galleria di base del Brennero e alla circonvallazione di Trento. Per il Ponte sullo Stretto di Messina , oltre alla rimodulazione degli stanziamenti, viene istituito un conto dedicato presso la Tesoreria dello Stato. Prorogati bonus casa, mobili ed elettrodomestici Confermate nel 2027 le detrazioni per ristrutturazioni , efficientamento energetico e interventi antisismici al 50% per l'abitazione principale e al 36% negli altri casi. Per le ristrutturazioni resta il tetto di spesa di 96mila euro per immobile. Prorogato il bonus mobili con un limite di spesa di 5mila euro e rifinanziato con 50 milioni quello per gli elettrodomestici . Altri 400 milioni nel biennio 2028-2029 per il Fondo di garanzia sui mutui prima casa . Arriva anche la cedolare secca al 21% sugli affitti dei negozi fino a 200 metri quadrati, ridotta al 10% nei capoluoghi di città metropolitana. Pace fiscale ed exit tax per chi si trasferisce nei paradisi fiscali Arriva la definizione agevolata delle controversie tributarie pendenti, con la possibilità di chiudere le liti pagando dal 5% al 90% del loro valore a seconda del grado di giudizio e dell'esito delle precedenti pronunce. Escluse le controversie sull'Iva. Domande entro il 16 settembre 2027. Scatta inoltre la tassazione in uscita per le persone fisiche che trasferiscono la residenza fiscale in Paesi a fiscalità privilegiata. Nel passaggio in commissione la soglia dei redditi finanziari interessati dalla misura è stata innalzata da 800mila a due milioni di euro. Difesa e sicurezza, più militari nelle strade Oltre 1,17 miliardi di euro aggiuntivi nel biennio 2027-2028 per la partecipazione italiana alle missioni internazionali. Rafforzata l'operazione Strade sicure con un incremento di 2.700 militari fino alla fine del 2027 e prorogato l'impiego di ulteriori 500 unità, anche per il controllo del territorio a Milano. Bonus paritarie fino al 2029, salta il taglio alla scuola Prorogato fino al 2029 il contributo fino a 1.500 euro per ciascun figlio che frequenta una scuola paritaria secondaria di primo grado o il primo biennio delle superiori, per le famiglie con Isee fino a 30mila euro. In commissione è stata cancellata la disposizione che prevedeva una riduzione degli organici del personale scolastico dal 2027-2028. Slot machine, raddoppiano puntate e vincite Sale da uno a due euro il costo massimo della singola partita alle slot machine e da 100 a 200 euro la vincita massima. Rimodulato anche il prelievo erariale unico sugli apparecchi da gioco. Oltre 182 milioni per il fondo dei parlamentari Istituito presso il ministero dell'Economia un fondo da 91,5 milioni nel 2027, 91,1 milioni nel 2028 e 500mila euro annui dal 2029 per finanziare interventi sul territorio in materia economica, sociale, sociosanitaria, infrastrutturale, sportiva e culturale. Tra le richieste dei parlamentari figurano anche 200mila euro per promuovere la cipolla rossa di Tropea, 100mila per il tartufo di Pizzo e 25mila per un circolo bocciofilo di Milano.",
+     "url": "https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/",
+     "published": "2026-12-29T15:29:43+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2024/06/18/164444193-67c1728d-124c-4228-87ee-ab72c4f6d97c.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Le novità della Manovra 2027 approvata in via definitiva dal Senato",
+     "summary": "Aiuti ai giovani under 30 con il taglio Irpef per i neo assunti a tempo indeterminato. Sale da 60 a 100 euro al mese il bonus per le mamme lavoratrici con almeno due figli. Si potrà andare in pensione a 64 anni",
+     "url": "https://www.rainews.it/video/2026/12/novita-manovra-2027-approvata-definitiva-senato-legge-bilancio-38010534-0277-4237-bcfd-a4a4736fce53.html",
+     "published": "2026-12-29T14:01:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia e finanza",
+      "Manovra",
+      "Senato",
+      "mamme",
+      "giovani"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798552120194_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Manovra 2027, dagli stipendi alle pensioni: cosa cambierà",
+     "summary": "Sconti Irpef, tasse più basse sugli affitti, via il bollo sulle auto più piccole. Tutte le novità in arrivo",
+     "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/29/news/stipendi_pensioni_affitti_manovra_cosa_cambia_2027-425833104/",
+     "published": "2026-12-29T12:45:51+00:00",
+     "section": "economia",
+     "categories": [
+      "manovra finanziaria legge di bilancio",
+      "da non perdere"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Via libera definitivo del Senato alla manovra con 107 sì, è legge",
+     "summary": "Il governo incassa anche la fiducia con 112 sì",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html",
+     "published": "2026-12-29T12:13:33+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "economia",
+   "score": 5.8551,
+   "headline": "Manovra 2027, la Legge di Bilancio è stata approvata in via definitiva. Le misure",
+   "teaser": "La quinta Manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi. I provvedimenti vanno dall' estensione del taglio Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell'esame parlamentare il testo perde misure rilevanti come l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola, mentre arrivano la sperimentazione di Quota 64, il condono e nuove risorse per la sanità . Ecco le principali misure della Manovra 2027, approvata in via definitiva al Senato il 29 dicembre .",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "c000db9d34",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, Tajani: Opzione militare non può essere soluzione",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/29/attacco-a-cuba-tajani-opzione-militare-non-puo-essere-soluzione-1150241",
+     "published": "2026-12-29T17:36:01.683837+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7ec378d09aae9b9be018f9055c97bd123a12725d/skytg24/it/politica/video/2026/12/29/1150241_1798534275608_thumb_494.0000001_1798534859326.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Attacco a Cuba, Tajani: Opzione militare non può essere soluzione\nPolitica"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco Usa a Cuba, Tajani al Senato: \"Il mondo non ha bisogno di un nuovo conflitto\"",
+     "summary": "Il ministro degli Esteri a Palazzo Madama: \"Abbiamo subito chiesto agli Usa di cessare gli attacchi per evitare ogni ulteriore escalation. La posizione del governo è chiara: comprendiamo la preoccupazione degli Usa sulla sicurezza della regione, ma riteniamo che l'opzione militare non possa essere la soluzione del problema\"",
+     "url": "https://tg24.sky.it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa",
+     "published": "2026-12-29T17:36:01.683467+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a4562a433b21b6c6cb887071bf10152572612c29/skytg24/it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa/tajani_cuba_senato_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il mondo non ha bisogno di un nuovo conflitto\", e l'azione del governo è improntata al dialogo. A dirlo è il ministro degli Esteri, Antonio Tajani, nell'informativa al Senato sull'attacco degli Stati Uniti a Cuba (TUTTI GLI AGGIORNAMENTI). Il titolare della Farnesina ha poi sottolineato che \"l'opzione militare non può essere la soluzione\" e che \"il governo chiede il rispetto del diritto…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, Tajani: Italia chiede rispetto diritto internazionale",
+     "summary": "L’attacco americano a Cuba e le reazioni della politica italiana. \"L'Italia chiede il rispetto del diritto internazionale e l'opzione militare non è la soluzione\", ha detto nell'informativa in Aula al Senato il ministro degli Esteri Tajani. Ma le Opposizioni insistono nel chiedere una condanna esplicita del raid Usa",
+     "url": "https://tg24.sky.it/politica/video/2026/12/29/cuba-tajani-italia-chiede-rispetto-diritto-internazionale-1150328",
+     "published": "2026-12-29T17:36:01.681633+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5ebbe0f12a4fd7cf94e100b77a4e7d0b51aea3fe/skytg24/it/politica/video/2026/12/29/1150328_1798558984187_thumb_494.0000001_1798560381778.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L’attacco americano a Cuba e le reazioni della politica italiana. \"L'Italia chiede il rispetto del diritto internazionale e l'opzione militare non è la soluzione\", ha detto nell'informativa in Aula al Senato il ministro degli Esteri Tajani. Ma le Opposizioni insistono nel chiedere una condanna esplicita del raid Usa"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tajani: 'A Cuba 1.500 italiani, non si registrano criticità per la loro sicurezza'",
+     "summary": "'Le preoccupazioni Usa trovino risposta nel rispetto del diritto, l'opzione militare non è una soluzione. L'obiettivo è favorire la transizione pacifica di Cuba verso la democrazia'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html",
+     "published": "2026-12-29T17:17:22+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tajani, preoccupazioni Usa su Cuba trovino risposta nel rispetto del diritto",
+     "summary": "'L'opzione militare non è la soluzione. Sosteniamo via diplomatica e auspichiamo dialogo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c69e40d9-50cc-4d09-b94e-9f791b223ab3.html",
+     "published": "2026-12-29T09:37:09+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Tajani su Cuba: \"L'opzione militare non può essere la soluzione del problema. Si osservi i...",
+     "summary": "AGI - \"La posizione del governo è chiara: comprendiamo la preoccupazione degli Usa sulla sicurezza della regione, ma riteniamo che l'opzione militare non possa essere la soluzione del problema. Chiediamo con fermezza l'osservanza del diritto internazionale\". Parole del ministro degli Esteri, Antonio Tajani, durante l'informativa al Senato sulla situazione a Cuba. \" Abbiamo subito chiesto agli Usa di cessare gli attacchi per evitare ogni ulteriore escalation. Il mondo non ha bisogno di un nuovo conflitto \". Le critiche al regime cubano \"Mi hanno colpito le parole di chi, nell'esprimere solidarietà a quel popolo, ha sorvolato sulle colpe del regime che da oltre sessant'anni ne soffoca la libertà e la crescita sociale ed economica. E non si può essere solidali con i cubani senza esserlo con il loro anelito alla libertà - ha aggiunto il vicepremier -. Non possiamo accettare che venga messa sullo stesso piano un'operazione contro un obiettivo militare, definita dallo stesso presidente cubano 'lieve' e con un solo ferito, e una guerra d'aggressione di quasi cinque anni con centinaia e centinaia di migliaia di morti per invadere un Paese sovrano nel cuore dell'Europa, appropriarsi delle risorse, devastandone città e massacrandone i civili\". \"L'Italia è amica e alleata degli Usa, ha ricordato Tajani, \"ma non per questo ci asteniamo dall'esprimere il nostro dissenso, quando necessario. La nostra politica estera risponde a princìpi, non a simpatie ideologiche. Siamo al fianco del popolo cubano, ma non chiudiamo gli occhi davanti alla dittatura comunista e la chiamiamo con il suo nome\", ha aggiunto e \"non cambiamo i nostri valori a seconda dello stare al Governo o all'opposizione\". La situazione dei cittadini italiani a Cuba \"In base ai dati della nostra ambasciata a L'Avana e a quelli dell'unità di crisi della Farnesina a Cuba vivono circa 1500 cittadini italiani, di cui 700 a L'Avana. Non risultano nostri connazionali coinvolti nell'attacco e allo stato non risultano particolari criticità per la loro sicurezza \", ha precisato ancora il ministro degli Esteri. \"Il nostro obiettivo - ha concluso Tajani - è favorire una transizione pacifica di Cuba verso la democrazia. Il primo passo concreto che chiediamo alle autorità cubane è la liberazione immediata senza condizioni degli oltre mille prigionieri politici. Una richiesta che proviene con forza anche dalla chiesa cubana. Anche per questo incoraggiamo la ripresa del dialogo tra Washington e L'Avana\".",
+     "url": "https://www.agi.it/estero/news/2026-12-29/tajani-cuba-usa-informativa-40711358/",
+     "published": "2026-12-29T08:47:37+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/29/083914557-632cf60f-cdd8-4063-9d5c-208d39af7cd1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Tajani al Senato: \"Il popolo cubano vuole la libertà, ma l'opzione militare non è la soluzione\"",
+     "summary": "\"Cercare soluzioni nel rispetto del diritto internazionale\". L'intervento del Ministro degli Esteri Antonio Tajani sulla crisi a Cuba dopo l'attacco americano in Aula al Senato",
+     "url": "https://www.rainews.it/video/2026/12/intervento-on-tajani-al-senato-per-crisi-cuba-usa-1e4ec1ff-8353-46e1-914b-d96fa2d88c56.html",
+     "published": "2026-12-29T08:47:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "attacco a cuba",
+      "Senato",
+      "USA",
+      "Roma",
+      "Cuba",
+      "Antonio Tajani"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798532904939_Tajani_al_Senatoframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Il mondo in piazza contro l'attacco degli Usa a Cuba",
+     "summary": "Dall'Avana a New York, dall'America Latina all'Europa fino alla Corea del Sud, manifestazioni di protesta contro i raid statunitensi su Cuba. Migliaia di persone sono scese in piazza nella capitale cubana insieme al presidente Miguel Diaz-Canel. Cortei e presidi di solidarietà con l'isola si sono svolti anche a Roma, Madrid, Parigi, Berlino, Londra, Atene e in numerose città latinoamericane.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/29/mondo-in-piazza-contro-attacco-usa-a-cuba-1150242",
+     "published": "2026-12-29T17:36:01.683932+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f97a6c29d613818429d30596aff40ec2e8b4948c/skytg24/it/mondo/video/2026/12/29/1150242_1798534458308_thumb_494.0000001_1798534658433.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+     "summary": "Il presidente Díaz-Canel ha chiamato la gente a manifestare dopo l’attacco di Trump sull’isola. Proteste per le strade di L’Avana, si sono poi concentrate davanti all’ambasciata statunitense. Hanno partecipato anche diversi membri della famiglia Castro",
+     "url": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_protesta_piazza_contro_attacco_usa_famiglia_castro_diaz_canel-425832503/",
+     "published": "2026-12-29T09:11:32+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Miliband, Gb non può sostenere l'attacco degli Usa a Cuba",
+     "summary": "Ministro degli Esteri alza i toni dopo la mancata condanna esplicita di ieri",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_b198079c-3a83-487d-9cf0-207860c05ac0.html",
+     "published": "2026-12-29T09:36:41+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, struttura militare danneggiata dai raid Usa",
+     "summary": "Edifici crollati, tetti danneggiati e macerie all'interno di un complesso industriale militare all'Avana, colpito dai raid statunitensi del 28 dicembre. Secondo il presidente americano Donald Trump, l'operazione mirava a neutralizzare il programma offensivo di droni e missili dell'isola. Dopo l'attacco, Cuba ha annunciato la rottura delle relazioni diplomatiche con gli Stati Uniti e lo stato di massima allerta delle forze armate.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/29/cuba-struttura-militare-danneggiata-dai-raid-usa-1150256",
+     "published": "2026-12-29T17:36:01.683264+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/273e82073d84656b68122b089f4e5f97ddef3cd3/skytg24/it/mondo/video/2026/12/29/1150256_1798540872145_thumb_494.0000001_1798541787763.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, testimonianza da l'Avana: attacco Usa shock per tutti",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/29/cuba-testimonianza-1150281",
+     "published": "2026-12-29T17:36:01.682352+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0d9fb25af67104ab4a58a7d8564bc1a982f1c35c/skytg24/it/mondo/video/2026/12/29/1150281_1798549847664_thumb_494.0000001_1798553369247.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 5.8377,
+   "headline": "Attacco a Cuba, Tajani: Opzione militare non può essere soluzione",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f97a6c29d613818429d30596aff40ec2e8b4948c/skytg24/it/mondo/video/2026/12/29/1150242_1798534458308_thumb_494.0000001_1798534658433.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "d82c5ddb76",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Umberto Sirico nuovo comandante generale della Guardia di Finanza: chi è",
+     "summary": "Via libera del Cdm alla nomina. Ai vertici delle Fiamme gialle Sirico prenderà il posto di Andrea De Gennaro",
+     "url": "https://tg24.sky.it/cronaca/2026/12/29/umberto-sirico-comandante-generale-guardia-di-finanza",
+     "published": "2026-12-29T17:36:01.682494+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Consiglio dei ministri, secondo quanto si apprende, ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico succede ad Andrea De Gennaro.\nChi è\nUmberto Sirico, classe 62, è nato a Napoli. Ha tre lauree : Giurisprudenza, Scienze della sicurezza economico-finanziaria e Scienze internazionali e diplomatiche. È…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
+     "summary": "Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. \"Sentito ringraziamento a De Gennaro per l'impegno e la dedizione\"",
+     "url": "https://www.rainews.it/articoli/2026/12/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza-6d581f16-cfb7-4a28-8346-e48d38e0a3e9.html",
+     "published": "2026-12-29T16:09:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Guardia di Finanza",
+      "Roma"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798560779554_rainewsdeadeedaffcadaddac.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico succede ad Andrea De Gennaro.\nSirico, 64 anni, è di origini napoletane e fu ammesso all'accademia della Guardia finanza nel 1982. Da allora ha rivestito diverse cariche prestigiose e nel 2018 è stato nominato capo di Stato Maggiore…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
+     "summary": "Succede a Andrea De Gennaro",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
+     "published": "2026-12-29T15:14:23+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/bac5529efb19473b0e8c0bed3907eeb4.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico, che succede ad Andrea De Gennaro, ha 64 anni, è di origini napoletane e fu ammesso all'accademia della Guardia finanza nel 1982. Da allora ha rivestito diverse cariche prestigiose e nel 2018 è stato nominato capo di Stato Maggiore…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Guardia di Finanza, Umberto Sirico nuovo comandante generale",
+     "summary": "Sul nome dell’attuale comandante in seconda delle Fiamme gialle la convergenza tra il ministro dell’Economia e quello della Difesa. Prende il posto di Andrea De Gennaro",
+     "url": "https://www.ilsole24ore.com/art/guardia-finanza-umberto-sirico-pole-position-il-de-gennaro-AJj3InzC",
+     "published": "2026-12-29T12:38:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/Imagoeconomica_2813521-U82080078431Vnd-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Guardia di Finanza, nominato Sirico nuovo comandante al posto di Andrea De Gennaro",
+     "summary": "Chiusa la partita per la successione al comando delle Fiamme Gialle: i ministri Giorgetti e Crosetto portano il suo nome in Cdm",
+     "url": "https://www.repubblica.it/politica/2026/12/29/news/gdf_sirico_nuovo_comandante_de_gennaro-425832838/",
+     "published": "2026-12-29T10:53:57+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.7483,
+   "headline": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
+   "teaser": "Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. \"Sentito ringraziamento a De Gennaro per l'impegno e la dedizione\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Il Sole 24 Ore",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "01e54eaea3",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Spagna, re Felipe VI incontra i leader dei partiti",
+     "summary": "Il re di Spagna Felipe VI ha ricevuto al palazzo della Zarzuela, a Madrid, i rappresentanti di PP, PSOE e Vox in vista del voto di investitura del nuovo premier. Il Partito popolare e Vox dispongono insieme della maggioranza assoluta, con 186 seggi su 350. Il leader di Vox Santiago Abascal ha garantito il sostegno all'investitura di Alberto Núñez Feijóo, ma non è ancora stato raggiunto un accordo di coalizione.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/29/spagna-re-felipe-vi-incontra-i-leader-dei-partiti-1150275",
+     "published": "2026-12-29T17:36:01.682602+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il re di Spagna Felipe VI ha ricevuto al palazzo della Zarzuela, a Madrid, i rappresentanti di PP, PSOE e Vox in vista del voto di investitura del nuovo premier. Il Partito popolare e Vox dispongono insieme della maggioranza assoluta, con 186 seggi su 350. Il leader di Vox Santiago Abascal ha garantito il sostegno all'investitura di Alberto Núñez Feijóo, ma non è ancora stato raggiunto un accordo…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Spagna, il re conferisce a Feijoo l'incarico di formare il nuovo governo: \"È un onore\"",
+     "summary": "Lo ha annunciato la presidente del Congresso Cayetana Alvarez de Toledo, dopo una riunione con il capo dello Stato al Palazzo della Zarzuela, al termine del giro di consultazioni delle forze politiche fatto da Felipe VI dopo le elezioni di un mese fa",
+     "url": "https://tg24.sky.it/mondo/2026/12/29/governo-spagna-re-felipe-incarico-feijoo",
+     "published": "2026-12-29T17:36:01.682261+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3468aae90b7b7221f272ba2a651cbab941b217ab/skytg24/it/mondo/2026/12/29/governo-spagna-re-felipe-incarico-feijoo/feijoo-spagna.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il re di Spagna Felipe VI ha incaricato il leader del Partito Popolare Alberto Nunez Feijoo di formare il nuovo governo. Lo ha annunciato la presidente del Congresso Cayetana Alvarez de Toledo, dopo una riunione con il capo dello Stato al Palazzo della Zarzuela, al termine del giro di consultazioni delle forze politiche fatto dal monarca dopo le elezioni di un mese fa. Feijoo si metterà ora al…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'",
+     "summary": "Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html",
+     "published": "2026-12-29T15:26:41+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/0c233e9fd3921cd011cc07b1958b54ad.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Sua maestà il re ha proposto\nAlberto Nunez Feijoo alla presidenza del governo\". Lo ha\nannunciato la presidente del Congresso spagnolo, Cayetana\nAlvarez de Toledo, in dichiarazioni ai media dopo una riunione\ncon il capo dello Stato al Palazzo della Zarzuela, al termine\ndel giro di consultazioni delle forze politiche fatto dal\nmonarca per il futuro governo della Spagna, confermando la\ndesignazione…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Spagna, Re Felipe incarica Feijóo di formare il nuovo governo",
+     "summary": "Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela. Il dibattito in Parlamento sull'investitura di del leader del Partito Popolare fissato per il 12 e 13 gennaio",
+     "url": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/",
+     "published": "2026-12-29T15:01:43+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Spagna, Re Felipe indica come premier Feijóo, che accetta l'incarico: \"Un onore\"",
+     "summary": "Così il leader del Partito popolare, dopo che re Felipe VI di Spagna lo ha indicato per formare il nuovo governo dopo il voto del 29 novembre",
+     "url": "https://www.rainews.it/articoli/2026/12/spagna-re-felipe-indica-feijo-come-premier-1378d691-3a24-436c-9ef6-6f77024d73f8.html",
+     "published": "2026-12-29T14:43:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Spagna",
+      "Alberto Núñez Feijóo"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798552696939_rainewsebfecaedaf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Feijoo, 'ho accettato dal re l'incarico di formare il nuovo governo",
+     "summary": "Il leader del Partito popolare: \"E' un onore e una responsabilità\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_5a2a0768-e521-4508-a7fb-62d42edfeaba.html",
+     "published": "2026-12-29T14:28:56+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6877,
+   "headline": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'",
+   "teaser": "Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "la Repubblica",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "8b31d04e39",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Senato, Massimo Garavaglia e Giusy Versace si dimettono: subentrano Colombo e Casolati",
+     "summary": "L’Aula ha approvato le due dimissioni e annunciato i nomi di Monica Colombo e Marzia Casolati che siederanno a Palazzo Madama rispettivamente al posto di Giusy Versace e Massimo Garavaglia. “Continuerò col massimo dell'impegno”, ha detto Garavaglia ricordando che queste sono le sue seconde dimissioni. “Oggi termina il mio mandato, non la mia missione. Continuerò a difendere l'inclusione e il rispetto”, ha dichiarato invece Versace",
+     "url": "https://tg24.sky.it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato",
+     "published": "2026-12-29T17:36:01.682447+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b9d7076f52a6d8ea8c877e319a915dad1e7dd214/skytg24/it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato/collage_senatori_ansa.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Addio al Senato per Massimo Garavaglia e Giusy Versace. I due senatori hanno parlato oggi per l’ultima volta davanti all’Aula che ha approvato le loro dimissioni. Saranno Monica Colombo e Marzia Casolati a subentrare rispettivamente a Versace e Garavaglia a Palazzo Madama. Lo ha comunicato la vice presidente di turno Mariolina Castellone riferendo quanto stabilito dalla giunta delle elezioni e…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'Aula del Senato approva le dimissioni di Garavaglia e Giusy Versace",
+     "summary": "L'esponente leghista: 'Il rispetto reciproco è la cosa fondamentale'. L'ex atleta paralimpica: 'Continuerò a difendere l'inclusione'. Al loro posto Colombo e Casolati",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html",
+     "published": "2026-12-29T15:39:05+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/77265585d67fc0609d412b6241658245.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'Aula del Senato ha approvato le dimissioni da senatore di Massimo Garavaglia. \"Questa è la seconda volta che mi dimetto\", ha detto in Aula il leghista. \"Allora come oggi è una scelta - ha sottolineato - non dobbiamo avere paura di perdere la poltrona. L'esperienza che ho fatto in Regione mi ha consentito di fare tante cose e imparare tantissimo. C'è una opportunità che dobbiamo cogliere tutti.…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Senato, si dimettono Garavaglia e Versace. Subentrano le nuove senatrici Casolati e Colombo",
+     "summary": "I due dimissionari sarebbero in lizza per una nomina nel nuovo Organismo per le parità che andrà a rimpiazzare l'Unar (Ufficio nazionale antidiscriminazioni), incarico incompatibile con il mandato parlamentare",
+     "url": "https://www.rainews.it/articoli/2026/12/senato-si-dimettono-garavaglia-e-versace-subentrano-le-nuove-senatrici-casolati-e-colombo-67e6bd08-42aa-483f-8034-1d7f4ff65a72.html",
+     "published": "2026-12-29T15:08:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Dimissioni",
+      "Palazzo Madama",
+      "Massimo Garavaglia",
+      "Giusy Versace"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798543729329_BeFunkycollage_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Doppio cambio a Palazzo Madama. Sono arrivate le dimissioni del leghista Massimo Garavaglia e quelle di Giusy Versace eletta con il Terzo Polo e poi iscritta al gruppo di Noi Moderati. A darne notizia la vice presidente del Senato Mariolina Castellone riferendo le comunicazioni della Giunta delle elezioni e delle immunità parlamentari. Le dimissioni sono state accolte dall’Aula del Senato. Ai due…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Garavaglia si dimette da senatore, l'ok dell'Aula di Palazzo Madama",
+     "summary": "Ringrazio i colleghi: 'il rispetto reciproco è una cosa fondamentale'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/garavaglia-si-dimette-da-senatore-lok-dellaula-di-palazzo-madama_e10d0871-a0fb-44ad-803a-0abc3e1fe60b.html",
+     "published": "2026-12-29T10:03:16+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Si dimette da senatore il leghista Massimo Garavaglia, avversario di Salvini",
+     "summary": "Lascia il Parlamento per passare all’organismo per la parità, l’ente nuovo che subentra all’Unar (l’Ufficio nazionale antidiscriminazioni razziali). Esce di scena anche Giusy Versace",
+     "url": "https://www.repubblica.it/politica/2026/12/29/news/massimo_garavaglia_si_dimette_da_senatore_organismo_per_la_parita-425832585/",
+     "published": "2026-12-29T09:34:52+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 4.6483,
+   "headline": "Senato, Massimo Garavaglia e Giusy Versace si dimettono: subentrano Colombo e Casolati",
+   "teaser": "L’Aula ha approvato le due dimissioni e annunciato i nomi di Monica Colombo e Marzia Casolati che siederanno a Palazzo Madama rispettivamente al posto di Giusy Versace e Massimo Garavaglia. “Continuerò col massimo dell'impegno”, ha detto Garavaglia ricordando che queste sono le sue seconde dimissioni. “Oggi termina il mio mandato, non la mia missione. Continuerò a difendere l'inclusione e il rispetto”, ha dichiarato invece Versace",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b9d7076f52a6d8ea8c877e319a915dad1e7dd214/skytg24/it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato/collage_senatori_ansa.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
+   "source": "ANSA",
+   "published": "2026-12-29T17:09:42+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa conclude cauta, Francoforte +0,2%",
+   "source": "ANSA",
+   "published": "2026-12-29T16:45:58+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+   "source": "ANSA",
+   "published": "2026-12-29T16:45:37+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: Milano piatta con l'Europa dopo l'avvio di Wall street",
+   "source": "ANSA",
+   "published": "2026-12-29T14:59:13+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il gas inverte la rotta e scende sotto i 65 euro sul Ttf di Amsterdam",
+   "source": "ANSA",
+   "published": "2026-12-29T12:32:16+00:00"
+  },
+  {
+   "label": "Euro/dollaro",
+   "title": "Euro poco mosso, scambiato a 1,0665 dollari",
+   "source": "ANSA",
+   "published": "2026-12-29T07:36:29+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 783,
+  "facts": 215,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (15)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (40)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (20)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (35)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (95)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (89)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (20)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (23)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (27)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
