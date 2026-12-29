@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-29",
  "generated_at": "2026-12-29T05:36:04.927930+00:00",
  "local_time": "06:36",
@@ -52,8 +52,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6d80ff88af9326effed9e3ccf8c58feac0ac38a0/skytg24/it/mondo/video/2026/12/28/1150079_1798448746209_thumb_494.0000001_1798449258690.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Cuba, Parsi: Trump ha attaccato per successo a poco prezzo\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -66,8 +65,7 @@
      "categories": [],
      "image": "https://www.ansa.it",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Prezzo del petrolio poco mosso questa\nmattina sui mercati delle materie prime: il Wti con consegna a\nfebbraio passa di mano a 81,13 dollari al barile con una\ncrescita dello 0,25% mentre il Brent sempre con consegna a\nfebbraio è scambiato a 90,77 dollari al barile con una flessione\ndello 0,03%. \n                                    \nRiproduzione riservata © Copyright ANSA"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -80,18 +78,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/3/30/738f329973995cc1c0304066c7fa5dc3.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Prezzo dell'oro in calo questa\nmattina sui mercati delle materie prime: il metallo prezioso con\nconsegna immediata passa di mano a 3.697,9800 dollari l'oncia\ncon una flessione dello 0,86% mentre l'oro con consegna a\nfebbraio (Comex) è scambiato a 3.623,10 dollari l'oncia con una\nriduzione dello 0,65%. \n                                    \nRiproduzione riservata © Copyright ANSA"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.4377,
-   "headline": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
-   "teaser": "Brent passa di mano a 90,77 dollari",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Petrolio stabile, oro in calo sui mercati delle materie prime",
+   "teaser": "Wti a 81,13 dollari e Brent a 90,77 dollari al barile con variazioni minime; l'oro perde quasi un punto percentuale.",
+   "body": "Seduta senza grandi scosse per il greggio nella mattinata di ieri sui mercati delle materie prime, secondo le rilevazioni dell'ANSA. Il Wti con consegna a febbraio è stato scambiato a 81,13 dollari al barile, in crescita dello 0,25%, mentre il Brent, sempre con consegna a febbraio, si è attestato a 90,77 dollari, in calo dello 0,03%.\n\nPiù marcata la discesa dell'oro. Il metallo con consegna immediata è passato di mano a circa 3.698 dollari l'oncia, con una flessione dello 0,86%; il contratto con consegna a febbraio sul Comex è sceso a 3.623,10 dollari, in calo dello 0,65%. Da notare che il titolo dell'agenzia indica per lo spot un valore di 3.607 dollari, diverso da quello riportato nel testo.\n\nLe rilevazioni si riferiscono alla mattinata di lunedì e non includono eventuali movimenti successivi legati agli sviluppi internazionali delle ultime ore.",
+   "why_it_matters": "Il prezzo del greggio sopra gli 80 dollari incide direttamente su carburanti, bollette e inflazione, già indicata dal Mef come rischio principale.",
+   "talking_point": "Con il Brent vicino ai 91 dollari, quanto pesa il costo dell'energia sui vostri margini e avete coperture per il primo trimestre 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/6d80ff88af9326effed9e3ccf8c58feac0ac38a0/skytg24/it/mondo/video/2026/12/28/1150079_1798448746209_thumb_494.0000001_1798449258690.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -129,18 +126,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/92cfe03f214f61a42c7406e254a1da48.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'inflazione rimane \"il principale\nfattore di rischio per le prospettive economiche a breve\ntermine\". L'elevato livello dei prezzi dell'energia \"potrebbe\nfrenare il potere d'acquisto delle famiglie e i consumi\". E'\nquanto sottolinea il Dipartimento del Tesoro del Mef nel\nProgramma trimestrale di emissione relativo al primo trimestre\ndel 2027.\n                                    \nGli indicatori…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.0986,
-   "headline": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
-   "teaser": "Trascinamento del 2026 migliora le prospettive 2027 ma resta incertezza",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mef: l'inflazione resta il principale rischio per l'economia",
+   "teaser": "Nel programma di emissioni per il primo trimestre 2027 il Tesoro avverte che il caro energia può frenare potere d'acquisto e consumi delle famiglie.",
+   "body": "Il Dipartimento del Tesoro del ministero dell'Economia indica l'inflazione come “il principale fattore di rischio” per le prospettive economiche a breve termine. L'avvertimento è contenuto nel Programma trimestrale di emissione dei titoli di Stato relativo al primo trimestre del 2027.\n\nSecondo il documento, l'elevato livello dei prezzi dell'energia potrebbe ridurre il potere d'acquisto delle famiglie e, di conseguenza, i consumi. Il Tesoro osserva anche che l'effetto di trascinamento del 2026 migliora le prospettive per il 2027, ma il quadro resta segnato da incertezza.\n\nL'analisi arriva nel giorno in cui la legge di Bilancio affronta il voto finale al Senato, dopo che il governo ha posto la questione di fiducia, come sottolinea anche la Repubblica nel collegare i due temi.",
+   "why_it_matters": "Se l'energia continua a spingere i prezzi, consumi e domanda interna rischiano di rallentare, con effetti su imprese e conti pubblici.",
+   "talking_point": "Il Tesoro vede nell'inflazione da energia il rischio numero uno: state già prevedendo un rallentamento dei consumi nei vostri piani 2027?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/92cfe03f214f61a42c7406e254a1da48.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -163,8 +159,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/5488e807e99a3b420f9c2dcd45f85bfd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'Italia incassa l'intera dotazione del Pnrr, dopo aver centrato tutti gli obiettivi del più grande piano nazionale di ripresa e resilienza d'Europa: la Commissione europea ha versato a Roma i 28,4 miliardi della decima e ultima rata del Piano, portando a 194,4 miliardi il totale dei fondi del Recovery erogati al Paese. L'Ue conclude poi tutti i versamenti programmati a livello europeo, pari a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -184,12 +179,12 @@
    ],
    "section": "economia",
    "score": 1.9966,
-   "headline": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
-   "teaser": "Incassati tutti i 194 miliardi Ue. Fitto: 'Percorso importante'. Foti: 'Risultato storico'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Pnrr, l'Italia incassa l'ultima rata da 28,4 miliardi",
+   "teaser": "La Commissione europea ha versato la decima e ultima rata: l'Italia ha ricevuto tutti i 194,4 miliardi assegnati dal Recovery.",
+   "body": "La Commissione europea ha erogato all'Italia 28,4 miliardi di euro, corrispondenti alla decima e ultima richiesta di pagamento del Piano nazionale di ripresa e resilienza. Con questo versamento il totale dei fondi del Recovery ricevuti dal Paese sale a 194,4 miliardi, cioè il 100% delle risorse assegnate.\n\nSecondo l'ANSA, l'Italia ha centrato tutti gli obiettivi di quello che viene definito il più grande piano nazionale di ripresa d'Europa. Con questa tranche l'Unione conclude anche tutti i versamenti programmati a livello europeo.\n\nFitto ha parlato di un “percorso importante” per il Paese, mentre Foti ha definito l'esito un “risultato storico”. La notizia è confermata anche dal Sole 24 Ore.",
+   "why_it_matters": "Chiuso il capitolo dei finanziamenti, l'attenzione si sposta sulla capacità di completare e mettere a frutto gli investimenti già avviati.",
+   "talking_point": "Finiti i fondi Pnrr, quali progetti finanziati dal Piano rischiano di restare senza copertura e cosa significa per la domanda pubblica nel vostro settore?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/5488e807e99a3b420f9c2dcd45f85bfd.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -212,8 +207,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/341b001e778049443a9b19073b5cd49ba71751df/skytg24/it/politica/2026/12/28/attacco-usa-cuba-reazioni-politica-italiana/collage_cuba_reax_ansa.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nDopo l'attacco Usa contro Cuba (GLI AGGIORNAMENTI IN DIRETTA), immediate le reazioni internazionali ma anche quelle del mondo della politica nazionale, in primis del ministro degli Esteri Tajani che a Sky TG24 non ha nascosto la speranza che non vi siano escalation e ha detto aver convocato una riunione per “una valutazione più approfondita della situazione”. Per Fratoianni, di Avs,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -226,8 +220,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/2/d08a18be5aa741ef92941ef8698cade9.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il Governo, pur avendo presenti le preoccupazioni degli Stati Uniti per la sicurezza della regione, auspica che queste vengano affrontate nel rispetto del diritto internazionale e che si evitino ulteriori azioni militari e una pericolosa escalation che rischierebbe di aumentare l'instabilità globale\". Così una nota di Palazzo Chigi è intervenuta sulla situazione di Cuba, in cui si auspica anche…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -459,12 +452,12 @@
    ],
    "section": "politica",
    "score": 6.0131,
-   "headline": "Attacco Usa contro Cuba, da Palazzo Chigi a Schlein: le reazioni della politica italiana",
-   "teaser": "Dopo l'attacco Usa contro Cuba ( GLI AGGIORNAMENTI IN DIRETTA ), immediate le reazioni internazionali ma anche quelle del mondo della politica nazionale, in primis del ministro degli Esteri Tajani che a Sky TG24 non ha nascosto la speranza che non vi siano escalation e ha detto aver convocato una riunione per “una valutazione più approfondita della situazione”. Per Fratoianni, di Avs, “ancora una volta Trump fa carta straccia del diritto internazionale”. Gli fa eco Angelo Bonelli, deputato di Alleanza Verdi e Sinistra, per il quale “Trump è un criminale di guerra”.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attacco Usa a Cuba, il governo chiede di evitare l'escalation",
+   "teaser": "Palazzo Chigi invoca il rispetto del diritto internazionale; Tajani chiederà agli Stati Uniti di fermare gli attacchi. Sull'isola circa seicento italiani.",
+   "body": "Il governo italiano è intervenuto con una nota di Palazzo Chigi dopo l'attacco statunitense contro Cuba. Pur riconoscendo le preoccupazioni di Washington per la sicurezza della regione, l'esecutivo auspica che vengano affrontate nel rispetto del diritto internazionale, evitando ulteriori azioni militari e una “pericolosa escalation”. L'Italia, si legge, lavorerà con i partner europei e del G7 perché prevalgano dialogo e responsabilità.\n\nIl ministro degli Esteri Antonio Tajani ha detto al Tg2 che l'Italia chiederà agli Stati Uniti di cessare gli attacchi, posizione concordata con la presidente del Consiglio Giorgia Meloni. Secondo Tajani, nei raid notturni sono stati colpiti quattro magazzini usati per assemblaggio, stoccaggio e collaudo di droni, anche subacquei, e di unità di superficie senza equipaggio. Il ministro ha convocato una riunione per valutare la situazione.\n\nSull'isola si trovano circa seicento italiani: la loro sicurezza è definita “priorità assoluta”, in raccordo con l'ambasciata all'Avana. Un'agenzia Ue ha indicato uno stop ai voli fino al 4 gennaio.\n\nDall'opposizione, Nicola Fratoianni di Avs accusa Trump di fare “carta straccia del diritto internazionale”, critica ripresa da Angelo Bonelli.",
+   "why_it_matters": "La crisi tocca la sicurezza di cittadini italiani, il traffico aereo verso i Caraibi e la posizione dell'Italia tra alleato americano e partner europei.",
+   "talking_point": "Con i voli sospesi fino al 4 gennaio, avete persone, fornitori o clienti esposti sull'area caraibica e un piano di contingenza pronto?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/1c435d38607a3369f519329244c3a6424cd407f3/skytg24/it/politica/video/2026/12/28/1150078_1798448369386_thumb_494.0000001_1798449222802.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -490,8 +483,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nSono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento: dopo l'approvazione della Camera il 22 dicembre, manca solo l'ok del Senato, atteso per il 29 dicembre.\nQuello che devi sapere\nProroga di un anno del bonus da 1.500…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -504,8 +496,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/08ad234f5b5bcee7eb98835a9278a2e3819ebbf0/skytg24/it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato/01_ansa_meloni_fiducia_governo_senato.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il governo guidato da Giorgia Meloni ha posto la questione di fiducia sulla Legge di Bilancio per il 2027 - l’ultima di questa legislatura - in Aula al Senato. Dalle 11 di martedì 29 dicembre sono previste le dichiarazioni di voto in diretta televisiva e, dalle 12.30 circa, la chiama per appello nominale dei senatori. A seguire il voto finale sul provvedimento, già approvato dalla Camera il 22…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -594,12 +585,12 @@
    ],
    "section": "politica",
    "score": 5.6211,
-   "headline": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
-   "teaser": "Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra 2027, oggi al Senato fiducia e voto finale",
+   "teaser": "Il governo ha posto la fiducia sulla legge di Bilancio da 26 miliardi, già approvata dalla Camera. Opposizioni all'attacco, malumori della Lega sull'idroelettrico.",
+   "body": "Ultimo passaggio per la legge di Bilancio 2027, l'ultima della legislatura. Il ministro per i Rapporti con il Parlamento, Luca Ciriani, ha posto a nome del governo la questione di fiducia sull'articolo 1, nel testo identico a quello approvato dalla Camera il 22 dicembre.\n\nIl calendario di oggi prevede dalle 11 le dichiarazioni di voto in diretta televisiva e, dalle 12.30 circa, la chiama per appello nominale dei senatori, seguita dal voto finale sul provvedimento.\n\nSecondo RaiNews la manovra vale 26 miliardi e interviene su fisco, lavoro, famiglie, imprese e sanità. Molte misure sono però finanziate per un solo anno e restano nodi aperti, dall'idroelettrico al condono sui conti cointestati. Sky TG24 segnala diversi bonus prorogati o modificati e alcune novità.\n\nIl passaggio non è stato privo di tensioni: AGI riferisce di proteste delle opposizioni e di malumori della Lega sul tema dell'idroelettrico, mentre l'ANSA parla di un'ultima battaglia in Aula.",
+   "why_it_matters": "Con il via libera definitivo diventano operative le misure fiscali, sul lavoro e i bonus che toccano famiglie e imprese.",
+   "talking_point": "Molte misure della manovra valgono solo un anno: come pianificate investimenti e assunzioni sapendo che gli incentivi potrebbero non essere rinnovati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -625,8 +616,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7691bb4d9a71259a0713e3bb3c43e593db8de3ca/skytg24/it/mondo/2026/12/28/attacco-a-cuba-diaz-canel-grazie-per-la-solidarieta/GettyImages-2310855018.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente di Cuba, Miguel Diaz-Canel, ha ringraziato per le dichiarazioni di solidarietà arrivate all'Avana a seguito degli attacchi lanciati nella notte contro installazioni militari all'Avana. \"A nome di Cuba ringraziamo per le manifestazioni di solidarietà ricevute da ogni parte del mondo, compresi gli Stati Uniti, contro le crescenti minacce di aggressione militare, la guerra economica e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -639,8 +629,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/931d05816ada4c8b608a7b0cb903b4a69176097d/skytg24/it/mondo/video/2026/12/28/1150212_1798489680892_thumb_494.0000001_1798489787770.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente cubano Miguel Díaz-Canel ha parlato dell'attacco subito da parte degli Stati Uniti, negando qualsiasi accusa di poter essere una minaccia offensiva per gli Usa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -653,8 +642,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d29bc55dbfc203b2776daea45eaf9bb7a0c480f6/skytg24/it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel/Screenshot_2026-12-28_alle_21.43.28.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente cubano Miguel Díaz-Canel ha radunato migliaia di manifestanti davanti all’ambasciata statunitense all’Avana, in seguito agli attacchi degli Stati Uniti contro la capitale cubana. Rivolgendosi ai presenti, il presidente ha assicurato che il popolo cubano non si arrenderà mai. “Nessuno qui si arrende!”, ha dichiarato Díaz-Canel, ribadendo che Cuba “non è mai stata una minaccia” per…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -841,12 +829,12 @@
    ],
    "section": "esteri",
    "score": 5.7,
-   "headline": "Usa attaccano Cuba, Trump: \"Eliminati droni e missili\". Diaz-Canel: \"Vogliono sterminarci\"",
-   "teaser": "(Adnkronos) - Il presidente americano: \"L'isola usata come base per attività di spionaggio e altre attività minacciose da parte di potenze straniere\". Il presidente cubano: \"Non rinunceremo mai al diritto di difenderci\". Oggi riunione Consiglio Sicurezza Onu",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuba, Díaz-Canel: “Non siamo una minaccia”, migliaia davanti all'ambasciata Usa",
+   "teaser": "Il presidente cubano parla di soli feriti lievi, nega dialoghi con Washington e chiede di evitare l'escalation. Trump rivendica la distruzione di droni e missili.",
+   "body": "Dopo gli attacchi statunitensi contro installazioni militari all'Avana, il presidente cubano Miguel Díaz-Canel ha riferito che ci sono stati solo feriti lievi e ha chiesto di evitare un'escalation. Sui social ha ringraziato per la solidarietà arrivata “da ogni parte del mondo, compresi gli Stati Uniti”.\n\nDíaz-Canel ha poi radunato migliaia di manifestanti davanti all'ambasciata americana nella capitale, assicurando che il popolo cubano non si arrenderà. Ha contestato le motivazioni di Washington, sostenendo che Cuba non sviluppa armamenti offensivi e non è mai stata una minaccia, e ha smentito l'esistenza di un dialogo con gli Usa dopo il raid. Secondo Adnkronos ha anche affermato: “Vogliono sterminarci”.\n\nSul fronte opposto, Trump ha dichiarato che sono stati eliminati droni e missili e che l'isola veniva usata come base per attività di spionaggio e altre attività minacciose da parte di potenze straniere.\n\nAdnkronos segnala una riunione del Consiglio di sicurezza dell'Onu sulla crisi.",
+   "why_it_matters": "Uno scontro militare diretto tra Stati Uniti e Cuba riapre un fronte di tensione internazionale con possibili ricadute diplomatiche e sui mercati.",
+   "talking_point": "Dopo Cuba, quanto pesa il rischio geopolitico nelle vostre scelte di catena di fornitura e di presenza nei mercati dell'America Latina?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/7691bb4d9a71259a0713e3bb3c43e593db8de3ca/skytg24/it/mondo/2026/12/28/attacco-a-cuba-diaz-canel-grazie-per-la-solidarieta/GettyImages-2310855018.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -872,8 +860,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3e658501428408bd5d1dd6dbf512403bc996d460/skytg24/it/mondo/video/2026/12/28/1150081_1798449616763_thumb_494.0000001_1798450332749.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Almeno quattro persone sono morte negli attacchi notturni lanciati dalle forze russe su diverse regioni dell'Ucraina. Tre vittime si registrano a Zaporizhzhia, dove un raid ha distrutto un'abitazione, mentre nella regione di Zhytomyr un uomo di 55 anni è stato ucciso in un attacco a un'infrastruttura di trasporto. Droni russi hanno colpito anche Kiev, provocando incendi nei distretti di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -886,8 +873,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/42ccd070f09f466ed6b10c1506cd22a9f0e9c4fb/skytg24/it/mondo/video/2026/12/28/1150193_1798481770356_thumb_494.0000001_1798482259321.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre. Zelensky avverte, Mosca starebbe preparando un nuovo massiccio attacco sul Paese, mentre il premier slovacco Fico a sorpresa vola a Mosca e incontra il capo del Cremlino"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -900,8 +886,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/de1b713b85c242bef235ad0d84c2e6fae58e0bdd/skytg24/it/mondo/video/2026/12/28/1150220_1798497634034_thumb_494.0000001_1798498013415.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre, ma nega gli incidenti in Polonia e Moldavia. Zelensky avverte: Mosca starebbe preparando un nuovo massiccio attacco sul Paese a ridosso della tregua di Capodanno, mentre il premier slovacco Fico a sopresa vola a Mosca e incontra il capo del Cremlino"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -995,12 +980,12 @@
    ],
    "section": "esteri",
    "score": 5.5755,
-   "headline": "Guerra Ucraina, Stubb: Putin ha riconosciuto violazione missile per malfunzionamento",
-   "teaser": "Il presidente finlandese ha avuto un colloquio telefonico con Putin in merito alla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki, il leader russo \"ha riconosciuto che il missile era effettivamente di fabbricazione russa”. Putin ha assicurato che Mosca \"svolgerà le necessarie indagini\" sull'episodio. Intanto, Zelensky ha avvertito che Mosca starebbe preparando un nuovo attacco massiccio con circa 70 missili. Un attacco russo ha provocato 4 morti nella regione di Kharkiv",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, raid russi notturni e Putin ammette il missile in Finlandia",
+   "teaser": "Vittime a Zaporizhzhia, Zhytomyr e Kharkiv, incendi a Kiev. Putin riconosce con Stubb lo sconfinamento del 23 dicembre; Zelensky teme un attacco con circa 70 missili.",
+   "body": "Almeno quattro persone sono morte negli attacchi russi della notte su diverse regioni dell'Ucraina: tre a Zaporizhzhia, dove un raid ha distrutto un'abitazione, e un uomo nella regione di Zhytomyr, colpito durante un attacco a un'infrastruttura di trasporto. Droni hanno raggiunto anche Kiev, provocando incendi nei distretti di Dniprovskyi e Darnytskyi. Secondo la Repubblica, a Kharkiv droni russi hanno colpito due auto causando quattro morti.\n\nSul piano diplomatico, il presidente finlandese Stubb ha avuto un colloquio telefonico con Putin sulla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki, Putin ha riconosciuto che il missile era di fabbricazione russa, parlando di un malfunzionamento, e ha promesso indagini; ha invece negato gli incidenti in Polonia e Moldavia.\n\nZelensky avverte che Mosca starebbe preparando un nuovo attacco massiccio con circa 70 missili contro impianti energetici, infrastrutture critiche e reti idriche, a ridosso della tregua di Capodanno. Intanto il premier slovacco Fico è volato a sorpresa a Mosca per incontrare Putin.",
+   "why_it_matters": "L'ammissione sul missile in Finlandia e la visita di Fico mostrano tensioni e divisioni che toccano direttamente la sicurezza dell'Unione europea.",
+   "talking_point": "Con la visita di Fico a Mosca, quanto è solida la linea comune europea su Russia ed energia e cosa cambia per le imprese esposte all'Est?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/3e658501428408bd5d1dd6dbf512403bc996d460/skytg24/it/mondo/video/2026/12/28/1150081_1798449616763_thumb_494.0000001_1798450332749.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1026,8 +1011,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/24a09aedf20c4790db1196e1a32c449e0f967621/skytg24/it/mondo/video/2026/12/28/1150117_1798459495542_thumb_494.0000001_1798460446196.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Come la morsa Usa ha messo in ginocchio l'economia di Cuba\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1040,8 +1024,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2025/8/27/689be5d25f52c1810e6228a61a591adc.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "(di Francesca Pierleoni)\n   \"Lo strangolamento lento di Cuba\navviene da 60 anni però soprattutto con l'amministrazione Trump\nc'è stata, negli ultimi mesi, un'escalation. Le notizie che\narrivavano da inizio dicembre facevano intendere che qualcosa di\nsimile potesse avvenire\". Lo dice all'ANSA, commentando\nl'attacco contro l'isola da parte degli Stati Uniti, Tommaso\nSantambrogio,  pluripremiato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1058,8 +1041,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/28/1798485510573_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'offensiva arriva da lontano: lenta ma inesorabile la manovra di soffocamento dell'isola, tra sanzioni economiche e blocco petrolifero"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1079,12 +1061,12 @@
    ],
    "section": "esteri",
    "score": 4.6,
-   "headline": "Come la morsa Usa ha messo in ginocchio l'economia di Cuba",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Sanzioni e blocco petrolifero: come gli Usa hanno stretto Cuba",
+   "teaser": "Prima dell'attacco militare, anni di pressione economica. Nel mirino anche Gaesa, il conglomerato delle forze armate che secondo Washington controlla il 40% dell'economia.",
+   "body": "L'operazione militare statunitense contro Cuba arriva dopo una lunga pressione economica, sottolinea RaiNews: sanzioni e blocco petrolifero hanno progressivamente soffocato l'economia dell'isola.\n\nUno dei bersagli principali delle misure americane è Gaesa, il Grupo de Administración Empresarial, conglomerato di imprese statali controllato dalle forze armate cubane, attivo in settori che vanno dal turismo alla finanza. Secondo il Dipartimento di Stato Usa gestirebbe almeno il 40% dell'economia dell'isola, una stima che AGI precisa non essere confermata da dati contabili pubblici indipendenti.\n\nIl regista italiano Tommaso Santambrogio, che ha raccontato Cuba nei suoi film, ha detto all'ANSA che lo “strangolamento lento” dell'isola dura da sessant'anni, ma che con l'amministrazione Trump negli ultimi mesi c'è stata un'escalation, e che già dalle notizie di inizio dicembre si intuiva che qualcosa di simile potesse accadere. Santambrogio definisce nocive le ingerenze Usa e chiede alla comunità internazionale di reagire.",
+   "why_it_matters": "Le sanzioni su Gaesa toccano turismo e finanza cubani e possono coinvolgere anche imprese straniere che operano sull'isola.",
+   "talking_point": "Con Gaesa nel mirino delle sanzioni Usa, avete verificato l'esposizione di partner e fornitori?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/24a09aedf20c4790db1196e1a32c449e0f967621/skytg24/it/mondo/video/2026/12/28/1150117_1798459495542_thumb_494.0000001_1798460446196.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1109,8 +1091,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b10cadacf26b7112e70ff6d447b2168abcdc4be1/skytg24/it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato/argint_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nella chiesa di Santa Maria del Rosario a Milano si sono tenuti i funerali di Riccardo Argint, il sedicenne ucciso con una coltellata lo scorso 8 dicembre nel parchetto di via Dezza, nell'ambito di una lite per spaccio. Per l'omicidio sono in carcere il 21enne David Gatti e il 22enne Gennaro Tufano. A celebrare la funzione, a cui hanno preso parte centinaia di ragazzi, è stato don Marco Artoni,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1123,8 +1104,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f609506be0d0cdb2f1770b30a17d09bccf457c40/skytg24/it/cronaca/video/2026/12/28/1150205_1798485137180_thumb_494.0000001_1798485382702.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Parenti, amici e compagni di scuola si sono riuniti nella chiesa di Santa Maria del Rosario, a Milano, per l'ultimo saluto a Riccardo Argint, il 16enne ucciso con una coltellata la sera dell'8 dicembre al parco di via Dezza. Sul feretro bianco, portato in spalla dai compagni di classe, una corona di rose con la scritta \"Ti vogliamo bene tutti noi\". All'uscita dalla chiesa sono stati liberati in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1137,8 +1117,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c55a6348a76377be7177f54e43099015e409efa3/skytg24/it/cronaca/video/2026/12/28/1150199_1798483611786_thumb_494.0000001_1798486724761.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A Milano, nella chiesa di Santa Maria del Rosario, si sono svolti i funerali di Riccardo Argint, il 16enne accoltellato a morte lo scorso 8 dicembre per un debito di 500 euro"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1201,12 +1180,12 @@
    ],
    "section": "cronaca",
    "score": 4.7211,
-   "headline": "Riccardo Argint, centinaia di persone ai funerali a Milano. Il padre: “Perdonami”",
-   "teaser": "Nella chiesa di Santa Maria del Rosario si è tenuta la cerimonia per il giovane ucciso lo scorso 8 dicembre nel parchetto di via Dezza. L'autopsia ha mostrato la presenza di un'unica ferita al torace e la mancanza di segni di difesa. Per l’omicidio sono in carcere il ventunenne David Gatti e il 22enne Gennaro Tufano",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Milano, centinaia ai funerali di Riccardo Argint, ucciso a 16 anni",
+   "teaser": "Chiesa gremita per l'addio al ragazzo accoltellato l'8 dicembre nel parco di via Dezza. Il padre: “Perdonami”. In carcere due giovani di 21 e 22 anni.",
+   "body": "Centinaia di persone, soprattutto ragazzi, hanno partecipato nella chiesa di Santa Maria del Rosario a Milano ai funerali di Riccardo Argint, il sedicenne ucciso con una coltellata la sera dell'8 dicembre nel parco di via Dezza. Secondo le fonti l'omicidio è maturato nell'ambito di una lite legata allo spaccio, per un debito di 500 euro.\n\nIl feretro bianco è stato portato in spalla dai compagni di classe, con una corona di rose e la scritta “Ti vogliamo bene tutti noi”; all'uscita sono stati liberati palloncini bianchi. La funzione è stata celebrata da don Marco Artoni.\n\nParole toccanti dal padre, che ha chiesto perdono al figlio dicendo che avrebbe dovuto dirgli dei no e che nell'ultimo anno non era stato una guida per lui.\n\nL'autopsia ha rilevato un'unica ferita al torace e l'assenza di segni di difesa. Per l'omicidio sono in carcere David Gatti, 21 anni, e Gennaro Tufano, 22 anni.",
+   "why_it_matters": "Il caso riaccende l'attenzione su violenza giovanile e spaccio nelle aree urbane, temi al centro del dibattito su sicurezza e prevenzione.",
+   "talking_point": "Casi come questo interrogano scuola, famiglie e imprese: che ruolo possono avere le aziende nei progetti di prevenzione per i giovani nei quartieri?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b10cadacf26b7112e70ff6d447b2168abcdc4be1/skytg24/it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato/argint_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1231,8 +1210,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/29e92674c8099c1f2916384833b079ed213d92e4/skytg24/it/cronaca/2026/12/15/centro-commerciale-savona-malore/ambulanza_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un'anziana e la badante che la assisteva sono state trovate morte nella casa dove vivevano a Castiglione del Lago, in provincia di Perugia, sulla sponda occidentale del Lago Trasimeno. Per ricostruire le cause dei decessi e quanto successo sono in corso indagini dei carabinieri. Sui corpi - secondo le prime indiscrezioni - non sarebbe stati trovati segni evidenti di violenza. Porte e finestre non…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1261,8 +1239,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/28/1798492836915_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Due donne sono state trovate morte in una casa privata tra via Cavour e via Pellico, a Castiglione del Lago, in provincia di Perugia. circa un'ora fa. Si tratta di una 98 enne del posto e della sua badante, di 62 anni, di nazionalità polacca.\nL'allarme è stato dato ai Carabinieri dal figlio della anziana che non aveva notizia della madre dal giorno di Natale.\nSi ipotizza l'omicidio-suicidio ma…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1275,8 +1252,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/bd238d60cb253280e0c52273fa41accd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Due donne trovate morte in casa a Castiglione del Lago, una ultra novantenne sul letto con un cuscino sul volto e la sua badante, riversa a terra poco lontano e con una coperta in parte sul corpo. Nessun segno di violenza evidente sui cadaveri o elementi indiscutibili nell'appartamento da far mettere un punto fermo all'indagine dei carabinieri coordinati dalla Procura di Perugia. L'ipotesi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1348,12 +1324,12 @@
    ],
    "section": "cronaca",
    "score": 4.6211,
-   "headline": "Castiglione del Lago, anziana e badante trovate morte in casa nel Perugino",
-   "teaser": "A dare l'allarme sarebbe stato il figlio della donna, che viveva in casa con una badante. Quando l'uomo ha raggiunto l'abitazione, perché non riusciva a mettersi in contatto con la madre, ha trovato i due corpi. Indagini in corso, tra le ipotesi anche quella dell'omicidio-suicidio",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Castiglione del Lago, anziana e badante trovate morte in casa",
+   "teaser": "Nel Perugino due donne senza vita nella stessa abitazione: l'anziana a letto con un cuscino sul volto. Tra le ipotesi l'omicidio-suicidio, ma nessuna pista è esclusa.",
+   "body": "Due donne sono state trovate morte in un'abitazione di Castiglione del Lago, in provincia di Perugia, sulla sponda occidentale del Trasimeno. Si tratta di un'anziana del posto, 98 anni secondo RaiNews, e della badante che la assisteva, una donna polacca di 62 anni.\n\nA dare l'allarme ai carabinieri è stato il figlio dell'anziana, che non aveva sue notizie dal giorno di Natale. Il corpo dell'anziana è stato trovato sul letto con un cuscino sul volto; quello della badante a terra vicino all'ingresso, coperto in parte da una coperta.\n\nSecondo le prime informazioni non ci sarebbero segni evidenti di violenza sui corpi né elementi nell'appartamento che consentano di fissare un punto fermo. Le indagini dei carabinieri, coordinate dalla Procura di Perugia, considerano anche l'ipotesi dell'omicidio-suicidio, ma restano aperte tutte le piste.\n\nLe fonti divergono sull'età dell'anziana: l'ANSA la indica come ultranovantenne, RaiNews come 98enne.",
+   "why_it_matters": "Il caso richiama l'attenzione sulla fragilità degli anziani soli e dell'assistenza domiciliare affidata alle badanti.",
+   "talking_point": "L'assistenza domiciliare agli anziani coinvolge molte famiglie: le politiche di welfare aziendale potrebbero sostenere meglio i dipendenti caregiver?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/29e92674c8099c1f2916384833b079ed213d92e4/skytg24/it/cronaca/2026/12/15/centro-commerciale-savona-malore/ambulanza_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1378,8 +1354,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/809744330984687456402c1b4247766274c1d94a/skytg24/it/salute-e-benessere/2024/12/16/influenza-picco-esperti/influenza_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nCon oltre 600mila nuovi casi settimanali di infezioni respiratorie in Italia, tra influenza, Covid-19 e virus parainfluenzali, cresce l'attenzione in vista dei festeggiamenti di Capodanno. Cenoni, feste e ritrovi in ambienti chiusi e affollati possono infatti favorire la circolazione dei virus, aumentando i rischi soprattutto per anziani, immunodepressi e persone con patologie…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1392,8 +1367,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e4db4c637535c7ea17f78a8da450d1211fae5bbd/skytg24/it/cronaca/video/2026/12/28/1150173_1798472775856_thumb_494.0000001_1798474424047.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In aumento i contagi di covid e influenza e in tutta Italia i pronto soccorso sono sotto pressione così come i medici di famiglia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1406,18 +1380,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/faf75f1f5bca07e5e46585c1ee307a7e.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La diffusione dell'influenza è agli inizi e il picco è atteso con la riapertura delle scuole, mentre il Covid circola molto più rispetto al 2025 ma senza segni di una maggiore gravità. Lo indica Francesco Broccolo, professore di Microbiologia all'Università del Salento e direttore della Microbiologia e Virologia del P.O. Vito Fazzi di Lecce.\n\"L'influenza di quest'anno è l'H1N1 ed è appena…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 2.4377,
-   "headline": "Covid e influenza, contagi in aumento: errori da evitare per non rovinarsi il Capodanno",
-   "teaser": "Con oltre 600mila nuovi casi settimanali di infezioni respiratorie in Italia, tra influenza , Covid-19 e virus parainfluenzali, cresce l'attenzione in vista dei festeggiamenti di Capodanno. Cenoni, feste e ritrovi in ambienti chiusi e affollati possono infatti favorire la circolazione dei virus, aumentando i rischi soprattutto per anziani, immunodepressi e persone con patologie croniche. In vista del picco atteso dopo l'Epifania, ecco un decalogo di comportamenti da mettere in atto per proteggersi durante le festività, stilato da Fabrizio Pregliasco, virologo dell'Università di Milano.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Covid e influenza in crescita, pronto soccorso sotto pressione",
+   "teaser": "Oltre 600mila casi settimanali di infezioni respiratorie in Italia. L'influenza è agli inizi, con picco atteso alla riapertura delle scuole; il Covid circola di più ma non è più grave.",
+   "body": "In Italia si contano oltre 600mila nuovi casi settimanali di infezioni respiratorie, tra influenza, Covid-19 e virus parainfluenzali. Secondo Sky TG24 pronto soccorso e medici di famiglia sono sotto pressione in tutto il Paese.\n\nFrancesco Broccolo, professore di Microbiologia all'Università del Salento, spiega all'ANSA che la diffusione dell'influenza, quest'anno di tipo H1N1, è appena agli inizi e che il picco è atteso con la riapertura delle scuole, dopo l'Epifania. Il Covid circola molto più rispetto al 2025, ma senza segnali di una maggiore gravità.\n\nIn vista di Capodanno, cenoni, feste e ritrovi in ambienti chiusi e affollati possono favorire la circolazione dei virus, con rischi maggiori per anziani, immunodepressi e persone con patologie croniche. Per questo vengono raccomandati comportamenti di prevenzione durante i festeggiamenti.",
+   "why_it_matters": "Il picco atteso a gennaio può tradursi in assenze dal lavoro e in ulteriore carico su un sistema sanitario già sotto pressione.",
+   "talking_point": "Con il picco influenzale atteso alla ripresa di gennaio, avete previsto flessibilità o lavoro da remoto per limitare contagi e assenze?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/809744330984687456402c1b4247766274c1d94a/skytg24/it/salute-e-benessere/2024/12/16/influenza-picco-esperti/influenza_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1446,18 +1419,17 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/28/1798490639049_router.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sempre più video, social network, servizi cloud e applicazioni di intelligenza artificiale.\nNel 2026 cresce l'intensità con cui gli italiani utilizzano Internet: a novembre il traffico dati sulla rete Open Fiber è aumentato del 67% rispetto allo stesso mese del 2025, mentre i volumi in upload hanno registrato un incremento del 63%.\nÈ quanto emerge dall'analisi dei flussi di traffico…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 0.9269,
-   "headline": "Video e social trainano il traffico Internet: +67% sulla rete in fibra di Open Fiber",
-   "teaser": "Cinque piattaforme generano il 45% dei dati scaricati, il cloud pesa per oltre il 25% dei caricamenti. L'AI incide ancora poco sul traffico",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Traffico Internet in fibra Open Fiber cresce del 67%",
+   "teaser": "A novembre il traffico sulla rete Open Fiber sale del 67% sull'anno e l'upload del 63%. Video e social dominano, l'intelligenza artificiale pesa ancora poco.",
+   "body": "Gli italiani usano Internet in modo sempre più intenso. Secondo un'analisi dei flussi di traffico sulla rete in fibra di Open Fiber, riportata da RaiNews, a novembre 2026 il traffico dati è aumentato del 67% rispetto allo stesso mese del 2025, mentre i volumi in upload sono cresciuti del 63%.\n\nA trainare la crescita sono soprattutto video e social network: cinque piattaforme generano da sole il 45% dei dati scaricati. Sul fronte dei caricamenti, i servizi cloud pesano per oltre il 25% del totale.\n\nLe applicazioni di intelligenza artificiale sono in aumento, ma secondo l'analisi incidono ancora poco sul volume complessivo del traffico.",
+   "why_it_matters": "La crescita dei consumi di dati conferma il valore delle reti in fibra e spinge operatori e piattaforme a investire in capacità.",
+   "talking_point": "Il cloud vale già un quarto dell'upload: la vostra connettività regge la crescita dei servizi cloud e, in prospettiva, dell'intelligenza artificiale?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/12/28/1798490639049_router.jpg",
    "image_credit": "RaiNews",
    "reader_outlet": "RaiNews",
@@ -1479,8 +1451,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/1e02f3d64bf906763861ba24c60440dbbb13a57e/skytg24/it/spettacolo/cinema/2026/12/28/bentornati-al-sud-film-incassi/Webphoto_Bentornati_al_sud_079328_02.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La prima volta, a spedire Alberto Colombo a Castellabate furono le Poste. Sedici anni dopo, a richiamarlo nel Cilento è il postino, l’amico Mattia Volpe. Bentornati al Sud, la commedia di Luca Miniero con Claudio Bisio e Alessandro Siani, è in testa alla classifica degli incassi in Italia nel weekend di Natale. Tra venerdì 25 e domenica 27 dicembre Cinetel ha registrato per Bentornati al Sud…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1493,18 +1464,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/34b7510056bb721e0c8bddb84a7e6766.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "(di Francesca Pierleoni)\n   Bentornati al sud, il terzo capitolo\n(uscito a 14 anni dal secondo, Benvenuti al nord) della saga in\ncommedia con Claudio Bisio e Alessandro Siani spodesta in Italia\nil ritorno degli Avengers con Doomsday e conquista il primo\nposto al botteghino del weekend di Natale. Il film di Luca\nMiniero, stando ai dati Cinetel del weekend (24 - 27 dicembre) \nin tre giorni (è…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cultura",
    "score": 2.35,
-   "headline": "Bentornati al Sud, il film con Bisio e Siani incassa 7,7 milioni nel weekend di Natale",
-   "teaser": "Bentornati al Sud è il film più visto in Italia nel weekend di Natale, con 955.802 presenze in tre giorni. Sedici anni dopo Benvenuti al Sud , Luca Miniero riporta Claudio Bisio e Alessandro Siani a Castellabate. Alberto è in pensione e sogna una casa in Liguria. Mattia ha altri piani per la liquidazione dell’amico. Vorrebbe investirla in un castello del Cilento da trasformare in un bed and breakfast",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bentornati al Sud primo al botteghino di Natale, superati gli Avengers",
+   "teaser": "La commedia con Bisio e Siani incassa 7,7 milioni e quasi 956mila presenze in tre giorni. Bene il cinema italiano con Milani, Ozpetek e Moretti in classifica.",
+   "body": "Bentornati al Sud, la commedia di Luca Miniero con Claudio Bisio e Alessandro Siani, è il film più visto in Italia nel weekend di Natale. Secondo i dati Cinetel ha incassato 7,7 milioni di euro con 955.802 presenze in tre giorni, superando il ritorno degli Avengers con Doomsday.\n\nSi tratta del terzo capitolo della saga, sedici anni dopo Benvenuti al Sud. Nella nuova storia Alberto è in pensione e sogna una casa in Liguria, ma l'amico Mattia, il postino, lo richiama a Castellabate con l'idea di investire la sua liquidazione in un castello del Cilento da trasformare in bed and breakfast.\n\nIl cinema italiano tiene bene anche nel resto della classifica, secondo l'ANSA: quarto il film di Milani “Salute!”, quinto quello di Ozpetek, ottavo Moretti.",
+   "why_it_matters": "Il risultato conferma che le produzioni italiane possono competere con i grandi titoli americani nel periodo più redditizio dell'anno per le sale.",
+   "talking_point": "Una commedia italiana batte gli Avengers al botteghino: il contenuto locale vince ancora sui grandi marchi globali anche nel vostro mercato?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/1e02f3d64bf906763861ba24c60440dbbb13a57e/skytg24/it/spettacolo/cinema/2026/12/28/bentornati-al-sud-film-incassi/Webphoto_Bentornati_al_sud_079328_02.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1527,8 +1497,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/ec2bbc551079a14e3a5d93f8f03f337d11073414/skytg24/it/sport/2026/12/28/musetti-alcaraz-six-kings-slam/lorenzo-musetti-GettyImages-2311045568.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Continua lo straordinario finale di stagione di Lorenzo Musetti. Il tennista azzurro, grande protagonista nella vittoria azzurra in Coppa Davis, ha raggiunto la finale del Six Kings Slam battendo Carlos Alcaraz in semifinale col punteggio di due set a zero (6-4; 7-5). Nel primo turno, Musetti aveva superato invece il russo Daniil Medvedev.\nLa finale il 30 dicembre\nMercoledì 30 dicembre, Musetti…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1541,8 +1510,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/3d5d933f00e6ead8ea1b2c7dbb33c4e4.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lorenzo Musetti è in finale al Six Kings Slam, il torneo-esibizione in corso a Riad (Arabia Saudita), trasmesso in esclusiva su Netflix. Con una prestazione superlativa, il giocatore di Massa Carrara ha battuto Carlos Alcaraz, finalista delle ultime due edizioni, con il punteggio di 6-4, 7-5 in un'ora e mezza. In finale affronterà il redivivo Nole Djiokovic che nell'altra semifibnale ha superato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1565,8 +1533,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/28/1798468153095_Lorenzo_Musetti_e_Carlos_Alcaraz.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sarà Novak Djokovic a sfidare mercoledì 30 l'azzurro Lorenzo Musetti nella finale del Six Kings Slam di Riad, in corso sul cemento indoor della Anb Arena.\nNella seconda semifinale il campione serbo, n.12 del ranking Atp, ha sconfitto il tedesco Alexander Zverev, leader della classifica mondiale, con il punteggio di 6-3 6-4, maturato in un'ora e 31 minuti di gioco.\nLorenzo Musetti è in finale al…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1642,12 +1609,12 @@
    ],
    "section": "sport",
    "score": 3.255,
-   "headline": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
-   "teaser": "L'italiano vince 6-4, 7-5 con un break per set: 'La Davis mi ha dato tanta fiducia'. Il serbo ha superato in due set il n.1 del mondo Zverev",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Musetti batte Alcaraz e sfida Djokovic nella finale di Riad",
+   "teaser": "Al Six Kings Slam l'azzurro supera lo spagnolo 6-4, 7-5. Mercoledì 30 dicembre la finale contro Djokovic, che ha battuto il numero uno Zverev.",
+   "body": "Lorenzo Musetti è in finale al Six Kings Slam, il torneo esibizione in corso a Riad, in Arabia Saudita, trasmesso in esclusiva su Netflix. L'azzurro ha battuto in semifinale Carlos Alcaraz, finalista delle ultime due edizioni, con il punteggio di 6-4, 7-5, un break per set, in circa un'ora e mezza. Al primo turno aveva superato Daniil Medvedev.\n\nMusetti, protagonista della vittoria italiana in Coppa Davis, ha detto che quel successo gli ha dato “tanta fiducia”.\n\nIn finale, mercoledì 30 dicembre, affronterà Novak Djokovic. Il serbo, numero 12 del ranking Atp, ha sconfitto nell'altra semifinale il tedesco Alexander Zverev, numero uno del mondo, per 6-3, 6-4 in un'ora e 31 minuti. Musetti proverà a succedere a Sinner, vincitore delle due precedenti edizioni.",
+   "why_it_matters": "Il torneo saudita, in esclusiva su Netflix, mostra quanto lo sport d'élite sia ormai anche un prodotto per piattaforme e investimenti del Golfo.",
+   "talking_point": "Esibizioni come il Six Kings Slam spostano lo sport verso streaming e capitali del Golfo: che opportunità vedete per sponsor e brand italiani?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ec2bbc551079a14e3a5d93f8f03f337d11073414/skytg24/it/sport/2026/12/28/musetti-alcaraz-six-kings-slam/lorenzo-musetti-GettyImages-2311045568.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1672,8 +1639,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/15986994a02c41088ae0388d575c900ea5a8fa2b/skytg24/it/cronaca/2026/10/05/sigfrido-ranucci-sospeso-per-dieci-giorni-dalla-rai/ranucci_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Giudizio immediato per i quattro componenti della banda che ha compiuto l'attentato nei confronti del giornalista Sigfrido Ranucci nell'ottobre del 2025. Il gip ha accolto la richiesta della Procura di Roma e ha fissato l'udienza davanti al tribunale di Velletri al prossimo 16 febbraio.\nQuindici giorni di tempo per chiedere rito abbreviato\nA Saverio Mutone, Pellegrino D'Avino, Antonio Passariello…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1686,8 +1652,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/62d5c05d5fea85879b604723fcddb935.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'esplosione davanti alla villetta di Sigfrido Ranucci, le due automobili distrutte, i danni al cancello e al muro perimetrale dell'abitazione. Un attentato compiuto su mandato dell'imprenditore Valter Lavitola - reo confesso - e che ora approda davanti a un tribunale.\nIl gip di Roma ha disposto il giudizio immediato per i quattro componenti della banda che il 16 ottobre del 2025 piazzò un…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1705,8 +1670,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/28/1798465964765__.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "“La verità emerge da sola, la menzogna ha bisogno di complici. E presto li conosceremo: quelli in alto, quelli sotto, quelli a fianco, quelli consapevoli e quelli inconsapevoli. Ma c'è anche chi ha avuto il coraggio di non prestarsi”, scrive Ranucci sui social.\nIl giudice per le indagini preliminari ha disposto il giudizio immediato per i quattro presunti esecutori materiali dell'attacco…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1727,12 +1691,12 @@
    ],
    "section": "cronaca",
    "score": 4.6,
-   "headline": "Attentato a Ranucci, i 4 membri della banda a processo a febbraio",
-   "teaser": "Il gip ha accolto la richiesta della Procura di Roma e ha fissato l'udienza davanti al tribunale di Velletri al prossimo 16 febbraio. Per la posizione di Valter Lavitola, reo confesso e mandante dell'azione dinamitarda, i magistrati hanno ancora un mese di tempo per decidere su un eventuale giudizio immediato",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attentato a Ranucci, giudizio immediato per i quattro esecutori",
+   "teaser": "Il gip ha fissato il processo al 16 febbraio davanti al tribunale di Velletri. Valter Lavitola, reo confesso mandante, resta in attesa di decisione dei pm.",
+   "body": "Il gip di Roma ha accolto la richiesta della Procura e disposto il giudizio immediato per i quattro accusati dell'attentato contro il giornalista Sigfrido Ranucci, avvenuto nella notte tra il 16 e il 17 ottobre 2025. Quella notte un ordigno rudimentale aveva distrutto l'auto del giornalista e quella della figlia, parcheggiate davanti all'abitazione, danneggiando anche cancello e muro di cinta.\n\nA processo andranno Pellegrino D'Avino, Antonio Passariello, Saverio Mutone e Marika De Filippis, accusati con diversi ruoli della preparazione e dell'esecuzione. L'udienza è fissata per il 16 febbraio davanti al tribunale di Velletri; gli imputati hanno quindici giorni per chiedere il rito abbreviato.\n\nL'imprenditore Valter Lavitola, ex direttore de L'Avanti!, ha ammesso di essere il mandante, sostenendo però di aver agito per proteggere il giornalista; la sua posizione è al vaglio degli inquirenti, che hanno ancora un mese per decidere su un eventuale giudizio immediato.\n\nRanucci, che si costituirà parte civile, ha scritto sui social che presto si conosceranno i complici, “quelli in alto, quelli sotto, quelli a fianco”.",
+   "why_it_matters": "Il processo riguarda un attacco a un giornalista d'inchiesta e tocca il tema della tutela della libertà di stampa in Italia.",
+   "talking_point": "Il caso Ranucci riporta al centro la sicurezza di chi fa informazione: quanto conta per un'azienda la qualità dell'informazione indipendente che consulta?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/15986994a02c41088ae0388d575c900ea5a8fa2b/skytg24/it/cronaca/2026/10/05/sigfrido-ranucci-sospeso-per-dieci-giorni-dalla-rai/ranucci_ansa.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1806,5 +1770,6 @@
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-29T05:38:28.417852+00:00"
 }
