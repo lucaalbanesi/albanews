@@ -1,0 +1,1810 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T05:36:04.927930+00:00",
+ "local_time": "06:36",
+ "top": [
+  "f19f053236",
+  "d3bff35820",
+  "609f1e35c9",
+  "279aa491fc",
+  "c4980aa27a"
+ ],
+ "sections": {
+  "economia": [
+   "6b66204df6",
+   "9a15f0d527",
+   "64e0b2b3e9"
+  ],
+  "esteri": [
+   "ab83652723"
+  ],
+  "cronaca": [
+   "8219b1aa5f",
+   "f07e86a090"
+  ],
+  "scienza": [
+   "5b84a31f2a"
+  ],
+  "tecnologia": [
+   "b7fafa767b"
+  ],
+  "cultura": [
+   "f576383a4f"
+  ],
+  "sport": [
+   "e35176fbb9"
+  ]
+ },
+ "stories": [
+  {
+   "id": "6b66204df6",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, Parsi: Trump ha attaccato per successo a poco prezzo",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/parsi-a-sky-tg24-1150079",
+     "published": "2026-12-29T05:36:06.463706+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6d80ff88af9326effed9e3ccf8c58feac0ac38a0/skytg24/it/mondo/video/2026/12/28/1150079_1798448746209_thumb_494.0000001_1798449258690.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Cuba, Parsi: Trump ha attaccato per successo a poco prezzo\nMondo"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
+     "summary": "Brent passa di mano a 90,77 dollari",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-petrolio-poco-mosso-wti-scambiato-a-8113-dollari_b41108c5-d636-45ed-8b63-2e42d915372b.html",
+     "published": "2026-12-28T12:42:40+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Prezzo del petrolio poco mosso questa\nmattina sui mercati delle materie prime: il Wti con consegna a\nfebbraio passa di mano a 81,13 dollari al barile con una\ncrescita dello 0,25% mentre il Brent sempre con consegna a\nfebbraio è scambiato a 90,77 dollari al barile con una flessione\ndello 0,03%. \n                                    \nRiproduzione riservata © Copyright ANSA"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Prezzo oro in calo, Spot scambiato a 3.607 dollari",
+     "summary": "Quotazione scende dello 0,86%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-oro-in-calo-spot-scambiato-a-3.607-dollari_463acf0b-98ad-4569-b7d5-282f1ab60ace.html",
+     "published": "2026-12-28T12:42:12+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/3/30/738f329973995cc1c0304066c7fa5dc3.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Prezzo dell'oro in calo questa\nmattina sui mercati delle materie prime: il metallo prezioso con\nconsegna immediata passa di mano a 3.697,9800 dollari l'oncia\ncon una flessione dello 0,86% mentre l'oro con consegna a\nfebbraio (Comex) è scambiato a 3.623,10 dollari l'oncia con una\nriduzione dello 0,65%. \n                                    \nRiproduzione riservata © Copyright ANSA"
+    }
+   ],
+   "section": "economia",
+   "score": 2.4377,
+   "headline": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
+   "teaser": "Brent passa di mano a 90,77 dollari",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/6d80ff88af9326effed9e3ccf8c58feac0ac38a0/skytg24/it/mondo/video/2026/12/28/1150079_1798448746209_thumb_494.0000001_1798449258690.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "9a15f0d527",
+   "articles": [
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La manovra vede il traguardo. Mef: il rischio è l’inflazione",
+     "summary": "Il governo pone la fiducia. Oggi approvazione finale al Senato della legge di Bilancio. Il ministero dell’Economia avverte: “I prezzi dell’energia possono frenare il potere d’acquisto delle famiglie e i consumi”",
+     "url": "https://www.repubblica.it/economia/2026/12/29/news/manovra_legge_bilancio_senato_fiducia_inflazione-425831764/",
+     "published": "2026-12-29T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
+     "summary": "Trascinamento del 2026 migliora le prospettive 2027 ma resta incertezza",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/mef-inflazione-principale-fattore-di-rischio-caro-energia-puo-frenare-consumi_d2622d33-5b1d-404b-b59b-2759485da002.html",
+     "published": "2026-12-28T16:55:53+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/92cfe03f214f61a42c7406e254a1da48.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'inflazione rimane \"il principale\nfattore di rischio per le prospettive economiche a breve\ntermine\". L'elevato livello dei prezzi dell'energia \"potrebbe\nfrenare il potere d'acquisto delle famiglie e i consumi\". E'\nquanto sottolinea il Dipartimento del Tesoro del Mef nel\nProgramma trimestrale di emissione relativo al primo trimestre\ndel 2027.\n                                    \nGli indicatori…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.0986,
+   "headline": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
+   "teaser": "Trascinamento del 2026 migliora le prospettive 2027 ma resta incertezza",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/92cfe03f214f61a42c7406e254a1da48.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "64e0b2b3e9",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
+     "summary": "Incassati tutti i 194 miliardi Ue. Fitto: 'Percorso importante'. Foti: 'Risultato storico'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
+     "published": "2026-12-28T18:25:23+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/5488e807e99a3b420f9c2dcd45f85bfd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'Italia incassa l'intera dotazione del Pnrr, dopo aver centrato tutti gli obiettivi del più grande piano nazionale di ripresa e resilienza d'Europa: la Commissione europea ha versato a Roma i 28,4 miliardi della decima e ultima rata del Piano, portando a 194,4 miliardi il totale dei fondi del Recovery erogati al Paese. L'Ue conclude poi tutti i versamenti programmati a livello europeo, pari a…"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "All’Italia l’ultima rata del Pnrr. Fitto: «Un percorso importante per il Paese». Foti: «Risultato storico»",
+     "summary": "La Commissione europea ha erogato all’Italia 28,4 miliardi di euro, corrispondenti alla decima e ultima richiesta di pagamento nell’ambito del Piano nazionale di ripresa e resilienza. Con il versamento dell’ultima rata l’Italia ha ricevuto il 100% delle risorse complessivamente assegnate al Paese",
+     "url": "https://www.ilsole24ore.com/art/all-italia-l-ultima-rata-pnrr-fitto-un-percorso-importante-il-paese-foti-risultato-storico-AJKjbmyC",
+     "published": "2026-12-28T11:23:17+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/AdobeStock_431235361-U56026438243dJp-1440x752@IlSole24Ore-Web.jpeg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 1.9966,
+   "headline": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
+   "teaser": "Incassati tutti i 194 miliardi Ue. Fitto: 'Percorso importante'. Foti: 'Risultato storico'",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/5488e807e99a3b420f9c2dcd45f85bfd.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "f19f053236",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco Usa contro Cuba, da Palazzo Chigi a Schlein: le reazioni della politica italiana",
+     "summary": "Dopo l'attacco Usa contro Cuba ( GLI AGGIORNAMENTI IN DIRETTA ), immediate le reazioni internazionali ma anche quelle del mondo della politica nazionale, in primis del ministro degli Esteri Tajani che a Sky TG24 non ha nascosto la speranza che non vi siano escalation e ha detto aver convocato una riunione per “una valutazione più approfondita della situazione”. Per Fratoianni, di Avs, “ancora una volta Trump fa carta straccia del diritto internazionale”. Gli fa eco Angelo Bonelli, deputato di Alleanza Verdi e Sinistra, per il quale “Trump è un criminale di guerra”.",
+     "url": "https://tg24.sky.it/politica/2026/12/28/attacco-usa-cuba-reazioni-politica-italiana",
+     "published": "2026-12-29T05:36:06.461729+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/341b001e778049443a9b19073b5cd49ba71751df/skytg24/it/politica/2026/12/28/attacco-usa-cuba-reazioni-politica-italiana/collage_cuba_reax_ansa.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nDopo l'attacco Usa contro Cuba (GLI AGGIORNAMENTI IN DIRETTA), immediate le reazioni internazionali ma anche quelle del mondo della politica nazionale, in primis del ministro degli Esteri Tajani che a Sky TG24 non ha nascosto la speranza che non vi siano escalation e ha detto aver convocato una riunione per “una valutazione più approfondita della situazione”. Per Fratoianni, di Avs,…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
+     "summary": "L'Agenzia Ue: 'Stop ai voli fino al 4 gennaio'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+     "published": "2026-12-28T20:27:27+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/2/d08a18be5aa741ef92941ef8698cade9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Il Governo, pur avendo presenti le preoccupazioni degli Stati Uniti per la sicurezza della regione, auspica che queste vengano affrontate nel rispetto del diritto internazionale e che si evitino ulteriori azioni militari e una pericolosa escalation che rischierebbe di aumentare l'instabilità globale\". Così una nota di Palazzo Chigi è intervenuta sulla situazione di Cuba, in cui si auspica anche…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Palazzo Chigi: su Cuba \"si rispetti il diritto internazionale\"",
+     "summary": "AGI - \"Il governo , pur avendo presenti le preoccupazioni degli Stati Uniti per la sicurezza della regione, auspica che queste vengano affrontate nel rispetto del diritto internazionale e che si evitino ulteriori azioni militari e una pericolosa escalation che rischierebbe di aumentare l'instabilità globale\". Così in una nota di palazzo Chigi in merito all' attacco americano a Cuba . \"L' Italia lavorerà con i partner europei e del G7 perché prevalgano il dialogo e la responsabilità\". L'Italia oltre a lavorare affinché \"prevalgano il dialogo e la responsabilità\" continuerà \"altresì a sostenere l'aspirazione del popolo cubano alla libertà e a una reale transizione democratica \". \"In costante contatto con Tajani\" \"Il governo segue con la massima attenzione l'evolversi della situazione a Cuba . Il presidente del Consiglio, Giorgia Meloni , è in stretto contatto con il vicepremier e ministro degli Esteri, Antonio Tajani , e in costante raccordo con la nostra ambasciata all'Avana e con l' unità di crisi della Farnesina \". Tajani: \"Chiederemo agli Usa di fermare gli attacchi\" L'Italia chiederà agli Stati Uniti di cessare gli attacchi a Cuba, ha riferito il ministro degli Esteri Antonio Tajani, al Tg2. \" Chiederemo agli Stati Uniti di cessare gli attacchi \", ha detto, \"ho parlato con la presidente del Consiglio\" Giorgia Meloni e \"questa \"è la posizione italiana\". Nel raid notturni, ha confermato, \"sono stati colpiti quattro magazzini u sati per l'assemblaggio, lo stoccaggio e il collaudo di droni anche subacquei, e unità di superficie senza equipaggio\". \"C'è un dialogo in corso, vedremo come procederà quando riprenderà, tra qualche giorno, tra gli emissari del vice di Castro e gli emissari americani\", ha spiegato Tajani. \"I cubani sono pronti a liberare prigionieri politici, questo è il problema dei problemi, però non sono disponibili a un cambio di regime e questo è il tema fondamentale\", ha sottolineato. Sull'isola 600 italiani, \"nessuna notizia preoccupante\" Non sono arrivate notizie preoccupanti sugli italiani che si trovano a Cuba, dopo l'attacco americano di questa mattina all'Avana, ha riferito Tajani. \"Sto seguendo con l'Unità di crisi la situazione. Ci sono circa seicento italiani che vivono lì, ma non arrivano notizie preoccupanti per alcuno\", ha detto a Sky Tg24. Il ministro, ha fatto poi sapere la Farnesina, sta seguendo gli sviluppi della nuova fase della crisi a Cuba in costante raccordo con il presidente del Consiglio Giorgia Meloni. Da giorni Tajani era in contatto con l'ambasciatrice a L'Avana, che ha sentito anche questa mattina, e con l'ambasciatore a Washington. I connazionali sull'isola, una comunità di alcune centinaia di persone cui si aggiungono alcune decine di turisti, sono assistiti. Alle 10:30 si terrà al ministero una riunione del ministro con gli ambasciatori d'area e i dirigenti del dicastero per fare il punto sulla nuova condizione politica nella regione e verificare le necessita' di assistenza ai connazionali a Cuba, spiega ancora la Farnesina. Tajani: \"Molti italiani non vogliono lasciare l'isola\" Molti degli italiani che vivono a Cuba \"fanno parte di famiglie miste, alcuni hanno anche doppia nazionalità, e non credo vogliano lasciare l'isola\", ha dichiarato Tajani a Mattino Cinque.",
+     "url": "https://www.agi.it/politica/news/2026-12-28/cuba-chigi-diritto-internazionale-40698764/",
+     "published": "2026-12-28T15:06:01+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/10/23/092214462-b1ac1d6e-ab54-47dd-9424-5407b77ef953.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta",
+     "summary": "In costante raccordo con l'ambasciata a L'Avana",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html",
+     "published": "2026-12-28T14:40:32+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "P. Chigi, per Cuba si rispetti il diritto internazionale, evitare l'escalation",
+     "summary": "Rischierebbe di aumentare l'instabilità globale",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_fc136838-97e1-41fc-b984-8dc78e6e9d58.html",
+     "published": "2026-12-28T14:33:09+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Cuba, Tajani: \"Chiediamo agli Usa di fermare gli attacchi\"",
+     "summary": "AGI - L'Italia chiederà agli Stati Uniti di cessare gli attacchi a Cuba. Lo ha riferito il ministro degli Esteri Antonio Tajani, al Tg2. \"Chiederemo agli Stati Uniti di cessare gli attacchi\", ha detto, \"ho parlato con la presidente del Consiglio\" Giorgia Meloni e \"questa \"è la posizione italiana\". Nel raid notturni, ha confermato, \"sono stati colpiti quattro magazzini usati per l'assemblaggio, lo stoccaggio e il collaudo di droni anche subacquei, e unità di superficie senza equipaggio\". Tajani, si è augurato che l'attacco americano su Cuba non porti a un'escalation . \" È stato un attacco mirato, speriamo che non ci sia un'escalation, dipenderà da come reagirà a Cuba. Ci auguriamo che non ci siano ulteriori azioni belliche \", ha detto a Sky Tg24. \" C'è un dialogo in corso, vedremo come procederà quando riprenderà, tra qualche giorno, tra gli emissari del vice di Castro e gli emissari americani \", ha spiegato Tajani. \" I cubani sono pronti a liberare prigionieri politici, questo è il problema dei problemi, però non sono disponibili a un cambio di regime e questo è il tema fondamentale \", ha sottolineato. Sull'isola 600 italiani, \"nessuna notizia preoccupante\" Non sono arrivate notizie preoccupanti sugli italiani che si trovano a Cuba, dopo l'attacco americano di questa mattina all'Avana, ha riferito Tajani. \" Sto seguendo con l'Unità di crisi la situazione. Ci sono circa seicento italiani che vivono lì, ma non arrivano notizie preoccupanti per alcuno \", ha detto a Sky Tg24. Il ministro, ha fatto poi sapere la Farnesina, sta seguendo gli sviluppi della nuova fase della crisi a Cuba in costante raccordo con il presidente del Consiglio Giorgia Meloni. Da giorni Tajani era in contatto con l'ambasciatrice a L'Avana, che ha sentito anche questa mattina, e con l'ambasciatore a Washington. I connazionali sull'isola, una comunità di alcune centinaia di persone cui si aggiungono alcune decine di turisti, sono assistiti. Alle 10:30 si terrà al ministero una riunione del ministro con gli ambasciatori d'area e i dirigenti del dicastero per fare il punto sulla nuova condizione politica nella regione e verificare le necessita' di assistenza ai connazionali a Cuba, spiega ancora la Farnesina. Tajani: \"Molti italiani non vogliono lasciare l'isola\" Molti degli italiani che vivono a Cuba \"fanno parte di famiglie miste, alcuni hanno anche doppia nazionalità, e non credo vogliano lasciare l'isola\", ha dichiarato Tajani a Mattino Cinque. Schlein: \"Ferma condanna, il governo si attivi\" \"Condanniamo con la massima fermezza l'attacco militare a Cuba, voluto da Donald Trump, in piena violazione del diritto internazionale. Esprimiamo la forte solidarietà con il popolo cubano, che già soffriva una crisi umanitaria senza precedenti nell'isola, a causa delle sanzioni unilaterali illegali americane\". Lo afferma la segretaria del Pd Elly Schlein che aggiunge: \"Il Governo italiano condanni con nettezza questa ennesima violazione del diritto internazionale e si attivi, anche a livello europeo, per fermare le azioni di Trump, anche in virtù del rapporto storico di amicizia che lega il nostro paese a Cuba\". \"Con ogni evidenza - osserva ancora la leader dei dem - l'isola non rappresenta una minaccia agli Usa. La vera minaccia per la pace e la sicurezza di tutti, è rappresentata dal tentativo di sostituire il diritto internazionale con la legge del più forte e del più ricco\", conclude Schlein. Bonelli: \"L'Italia condanni l'attacco\" \"Quello che è accaduto questa notte è di una gravità inaudita. Trump ha bombardato L'Avana, ha attaccato uno Stato sovrano senza alcuna giustificazione. Non è un cowboy: è un criminale di guerra, che pensa di poter disporre del mondo a proprio piacimento solo perché ha in mano una grande potenza militare\". Lo afferma Angelo Bonelli, deputato di Alleanza Verdi e Sinistra e portavoce dei Verdi. \"Siamo a un passaggio drammatico: il diritto internazionale viene calpestato da criminali che usano la guerra per affermare il proprio potere. Oggi tocca a Cuba. Se il mondo tace, domani toccherà a chiunque non si pieghi al più forte. Le bombe cadono su un popolo già stremato dall'embargo, dove secondo l'ONU manca il 76% dei farmaci essenziali e 900 mila persone sono in emergenza alimentare. Usare la fame come strumento di guerra è una violazione delle Convenzioni di Ginevra\".",
+     "url": "https://www.agi.it/politica/news/2026-12-28/cuba-tajani-ue-escalation-40688084/",
+     "published": "2026-12-28T10:17:39+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/28/101700038-9a0ddc0a-e7bd-4a1b-951b-bf6da0c9726f.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Cuba, Palazzo Chigi: «Meloni in contatto con Tajani, si evitino ulteriori azioni militari»",
+     "summary": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
+     "url": "https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC",
+     "published": "2026-12-28T10:02:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/16d30c23fd9ab716f32001cd73fbc9eb-U45344332618RSo-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, Tajani: attacco mirato, speriamo non ci sia escalation",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/28/cuba-tajani-attacco-mirato-speriamo-non-ci-sia-escalation-1150078",
+     "published": "2026-12-29T05:36:06.463726+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1c435d38607a3369f519329244c3a6424cd407f3/skytg24/it/politica/video/2026/12/28/1150078_1798448369386_thumb_494.0000001_1798449222802.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Raid Usa su Cuba, Tajani a Sky TG24: “Speriamo che non ci sia un'escalation”",
+     "summary": "\"Ci auguriamo che non ci siano ulteriori azioni belliche\", ha affermato il ministro degli Esteri a Sky TG24. Nella notte italiana le forze armate statunitensi, come reso noto da Trump su Truth, \"hanno sferrato un attacco di precisione contro Cuba per eliminare il suo programma di droni e missili offensivi\". Terminata la riunione convocata alle 10,30 con gli ambasciatori d'Italia a Cuba e a Washington: \"L'Italia chiede agli Stati Uniti di non continuare gli attacchi e segue gli italiani a Cuba\"",
+     "url": "https://tg24.sky.it/politica/2026/12/28/usa-cuba-antonio-tajani",
+     "published": "2026-12-29T05:36:06.463063+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6c0d574971d54465c0c3294560f48aca1fb45b66/skytg24/it/politica/video/2026/12/23/1149282_1798027481369_thumb_494.0000001_1798028411981.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tajani, l'Italia chiede agli Usa di fermare attacchi su Cuba",
+     "summary": "'Ho parlato con Meloni, non abbiamo bisogno di un'altra guerra'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/tajani-litalia-chiede-agli-usa-di-fermare-attacchi-su-cuba_91b1ef52-4038-42eb-9718-2e5ca508c539.html",
+     "published": "2026-12-28T10:16:22+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco Usa a Cuba, Teheran: \"Condanniamo fermamente\"",
+     "summary": "L'Iran è stato fra i primi Paesi a reagire pubblicamente all'attacco statunitense a Cuba. \"Condanniamo con la massima fermezza questo crimine e questo atto di aggressione militare\", ha detto il portavoce del Ministero degli Esteri di Teheran",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-a-cuba-teheran-condanniamo-fermamente-1150095",
+     "published": "2026-12-29T05:36:06.462849+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b51c67b2f0f8ca430fe1217b1c6b93d7a9bd1106/skytg24/it/mondo/video/2026/12/28/1150095_1798455025160_thumb_494.0000001_1798457065116.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\"",
+     "summary": "\"Condanniamo l'aggressione militare degli Stati Uniti contro Cuba\", ha affermato il portavoce del ministero degli Esteri dell'Iran Esmaeil Baghaei. Intanto, tre petroliere hanno preso fuoco nello Stretto di Hormuz dopo aver urtato alcune mine: cercavano di passare su una rotta non autorizzata, come ha reso noto l'esercito iraniano in una nota. Secondo l'agenzia britannica per la sicurezza marittima Ukmto, a dicembre si sono registrati finora 37 incidenti nel Golfo Persico, nello Stretto di Hormuz e nel Golfo di Oman",
+     "url": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta",
+     "published": "2026-12-29T05:36:06.460314+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/2b42a55925eae1029d9b27b318e2f1c5c5871f72/skytg24/it/mondo/2026/11/27/guerra-iran-usa-trump-news-diretta/ansa-iran_bandiera.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cuba, Pirondini: ennessima violazione diritto internazionale, Meloni condanni",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/28/cuba-pirondini-ennessima-violazione-diritto-internazionale-meloni-condanni-1150118",
+     "published": "2026-12-29T05:36:06.462371+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/806276c0663bb0df06792ab7bbc90e9bd6c9454c/skytg24/it/politica/video/2026/12/28/1150118_1798459853802_thumb_494.0000001_1798460446934.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, Malan: Non condividiamo questa azione",
+     "summary": "",
+     "url": "https://tg24.sky.it/politica/video/2026/12/28/attacco-a-cuba-malan-non-condividiamo-questa-azione-1150178",
+     "published": "2026-12-29T05:36:06.461232+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f689f26ef2816c8e9a9731c8e1fcd70b4001e255/skytg24/it/politica/video/2026/12/28/1150178_1798474168665_thumb_494.0000001_1798474925863.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, le reazioni della politica italiana",
+     "summary": "L’attacco americano a Cuba apre un nuovo fronte di tensione anche nella politica italiana. Il governo indica come priorità tutelare la sicurezza dei connazionali sull’isola e scongiurare il rischio di escalation militare. Una posizione insufficiente e pavida, secondo le opposizioni, che anche in Aula al Senato hanno chiesto all'esecutivo di Giorgia Meloni una condanna esplicita del raid Usa",
+     "url": "https://tg24.sky.it/politica/video/2026/12/28/attacco-cuba-reazioni-politica-italiana-1150216",
+     "published": "2026-12-29T05:36:06.460454+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/25543e905e600999a4a6e840f83ab629230a0e09/skytg24/it/politica/video/2026/12/28/1150216_1798491629166_thumb_494.0000001_1798492442538.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Attacco a Cuba, la politica italiana si divide",
+     "summary": "Il governo: \"Capiamo le preoccupazioni di Trump ma no all'escalation\". Le opposizioni: \"Violato il diritto internazionale, incredibile che non si condanni l'attacco\". Tajani oggi alle 9 riferisce al Senato",
+     "url": "https://www.rainews.it/video/2026/12/attacco-a-cuba-la-politica-italiana-si-divide-massi-reazioni-32f83937-1e16-450d-b086-31d1b523c570.html",
+     "published": "2026-12-29T00:24:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "escalation",
+      "attacco a cuba",
+      "Diritto internazionale",
+      "Guerra a Cuba",
+      "reazioni",
+      "Italia",
+      "Stati Uniti",
+      "Cuba",
+      "Tajani",
+      "meloni",
+      "Lega",
+      "campo largo",
+      "Stati Uniti",
+      "Schlein",
+      "Governo",
+      "Cuba",
+      "Trump"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798503898417_Massi_su_reazioni_italiane_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Cuba, Europa e Onu chiedono moderazione dopo l'intervento Usa",
+     "summary": "Londra prende le distanze dall'operazione di Washington. Macron condanna l'ingerenza militare, mentre Merz richiama al rispetto della Carta delle Nazioni Unite. Anche il Canada sollecita una soluzione diplomatica",
+     "url": "https://www.rainews.it/video/2026/12/cuba-europa-e-onu-chiedono-moderazione-dopo-lintervento-usa-e782e422-385e-4e6e-893f-10d7fc6b959a.html",
+     "published": "2026-12-28T18:32:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "reazioni",
+      "Cuba"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798482859377_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 6.0131,
+   "headline": "Attacco Usa contro Cuba, da Palazzo Chigi a Schlein: le reazioni della politica italiana",
+   "teaser": "Dopo l'attacco Usa contro Cuba ( GLI AGGIORNAMENTI IN DIRETTA ), immediate le reazioni internazionali ma anche quelle del mondo della politica nazionale, in primis del ministro degli Esteri Tajani che a Sky TG24 non ha nascosto la speranza che non vi siano escalation e ha detto aver convocato una riunione per “una valutazione più approfondita della situazione”. Per Fratoianni, di Avs, “ancora una volta Trump fa carta straccia del diritto internazionale”. Gli fa eco Angelo Bonelli, deputato di Alleanza Verdi e Sinistra, per il quale “Trump è un criminale di guerra”.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1c435d38607a3369f519329244c3a6424cd407f3/skytg24/it/politica/video/2026/12/28/1150078_1798448369386_thumb_494.0000001_1798449222802.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "Il Sole 24 Ore",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "609f1e35c9",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Manovra 2027, tutti i Bonus previsti dalla Legge di Bilancio: ecco quali sono",
+     "summary": "Sono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento: dopo l'approvazione della Camera il 22 dicembre , manca solo l'ok del Senato, atteso per il 29 dicembre.",
+     "url": "https://tg24.sky.it/economia/approfondimenti/bonus-2027-legge-di-bilancio",
+     "published": "2026-12-29T05:36:06.462819+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nSono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento: dopo l'approvazione della Camera il 22 dicembre, manca solo l'ok del Senato, atteso per il 29 dicembre.\nQuello che devi sapere\nProroga di un anno del bonus da 1.500…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Legge di Bilancio 2027, governo pone la fiducia in Senato. Oggi il via libera finale",
+     "summary": "Dalle 11 sono previste le dichiarazioni di voto in diretta televisiva e, dalle 12.30 circa, la chiama per appello nominale dei senatori. A seguire il voto finale sul provvedimento, già approvato dalla Camera il 22 dicembre. Ieri ancora scontro tra maggioranza e opposizioni sulle misure previste",
+     "url": "https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato",
+     "published": "2026-12-29T05:36:06.460173+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/08ad234f5b5bcee7eb98835a9278a2e3819ebbf0/skytg24/it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato/01_ansa_meloni_fiducia_governo_senato.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il governo guidato da Giorgia Meloni ha posto la questione di fiducia sulla Legge di Bilancio per il 2027 - l’ultima di questa legislatura - in Aula al Senato. Dalle 11 di martedì 29 dicembre sono previste le dichiarazioni di voto in diretta televisiva e, dalle 12.30 circa, la chiama per appello nominale dei senatori. A seguire il voto finale sul provvedimento, già approvato dalla Camera il 22…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Manovra, il governo pone la fiducia al Senato. Proteste delle opposizioni, tensioni nella ...",
+     "summary": "AGI - Il governo blinda la manovra al Senato con la fiducia , tra le proteste delle opposizioni e i malumori della Lega sull'idroelettrico. Con mandato del governo, il ministro per i Rapporti con il Parlamento, Luca Ciriani, ha posto la questione di fiducia sull'articolo 1 della legge di bilancio, nel testo identico a quello approvato dalla Camera. Oggi dalle 11 le dichiarazioni di voto, seguite dalla chiama per il voto di fiducia, in vista del via libera definitivo all'ultima manovra della legislatura. Una finanziaria da 26 miliardi che diventa l'occasione per un bilancio dei cinque anni di governo Meloni, in un clima di campagna elettorale. Per le opposizioni è una manovra \"da consumarsi preferibilmente prima delle prossime elezioni\", per la maggioranza la conferma di un percorso di risanamento dei conti senza austerità. Le proteste delle opposizioni e i malumori della maggioranza Incardinata in commissione Bilancio il 23 dicembre, la manovra è approdata in Aula senza mandato al relatore, con 1.252 emendamenti e 79 ordini del giorno presentati . Una \"pagina nera\" per il Parlamento, denuncia il dem Daniele Manca. Ma il rammarico per l'impossibilità di intervenire sul testo accomuna anche esponenti della maggioranza. Il leghista Claudio Borghi auspica che dalla prossima legislatura si torni alle tre letture parlamentari, \"una minima indicazione di civiltà parlamentare\". La replica del governo su Superbonus, sanità e pensioni A difendere le scelte dell'esecutivo, nella replica al termine della discussione generale, è la sottosegretaria all'Economia Lucia Albano. \"La qualità della legge di bilancio non è certo legata alla sua dimensione finanziaria\", rivendica, ricordando che nel 2027 i crediti del Superbonus peseranno per 26 miliardi, una cifra pari all'intera manovra, e per 147 miliardi in quattro anni . E alle opposizioni che chiedono maggiori stanziamenti per sanità, pensioni e scuola replica che \"è anche necessario indicare come finanziare queste richieste\", perché \"nessuna di queste è gratis\". Idroelettrico, la Lega attacca l'articolo 78 Ma a tenere banco anche a Palazzo Madama è la partita dell'idroelettrico. Il capogruppo della Lega Massimiliano Romeo torna all'attacco dell'articolo 78, che \"stravolge l'autonomia energetica\". Un \"errore\" che rischia di \"mortificare interi territori, soprattutto quelli montani\", per uno sconto in bolletta di appena 10-15 euro all'anno a famiglia . Romeo ringrazia la premier per il tavolo con le Regioni, pur osservando che \"magari sarebbe stato anche più bello riuscire a farlo un po' prima\", e si scusa con Meloni per i toni utilizzati durante un comizio in Valtellina. Ma non arretra sull'obiettivo di ottenere che la norma venga \"radicalmente rivista o, meglio ancora, rimandata alle calende greche\". E segnala altre due criticità, dalle risorse per la sanità che \"probabilmente non bastano\" al rischio di un ammanco tra i 40 e gli 80 milioni per la Lombardia per l'esenzione del bollo auto. Lo scontro sull'autonomia energetica e le critiche alla Lega Sul nodo dell'idroelettrico Lega e Forza Italia rilanciano anche con gli ordini del giorno la necessità di un confronto con i territori. La leghista Elena Testor confessa di avere \"un po' l'amaro in bocca\". Per Enrico Borghi di Italia viva è \"il più grande esproprio non retribuito\" della storia repubblicana, mentre il dem Antonio Misiani ironizza sul Carroccio che \"ha inventato l'autonomia a corrente alternata\" , votando a Roma una norma contro la quale i governatori leghisti ricorrono alla Consulta. Le opposizioni: \"Una manovra con la data di scadenza\" Ed è sempre Misiani a paragonare la manovra a uno yogurt, con \"la data di scadenza stampata sulla confezione\", per il carattere temporaneo delle principali misure, dal taglio dell'Irpef a Quota 64. E riprendendo il paragone di Giorgetti con l'arte contemporanea, aggiunge che la finanziaria \"costa molto, non si capisce che cosa voglia dire e soprattutto a fine mostra si smonta\". Per Raffaella Paita (Iv) il governo ha sprecato la dote dei 200 miliardi del Pnrr mettendo in campo \"il vuoto cosmico\". Il pentastellato Mario Turco parla di \"manovra di guerra\" con \"oltre 270 mancette elettorali\", mentre il capogruppo Stefano Patuanelli accusa Meloni di aver conservato il consenso facendo governare il Paese \"al pilota automatico\". I 18 emendamenti unitari delle opposizioni Le opposizioni hanno provato a fare fronte comune con 18 emendamenti unitari . Tra le proposte, oltre 14 miliardi nel triennio da sottrarre all'ammodernamento degli armamenti per finanziare sanità ed edilizia scolastica, 4,5 miliardi per restituire il drenaggio fiscale, il salario minimo a 10 euro lordi l'ora, il ripristino di Opzione donna e lo stop alla stretta sulla rivalutazione delle pensioni e al condono edilizio. La maggioranza respinge le accuse: \"Conti in ordine\" Il centrodestra respinge l'accusa di aver varato una finanziaria elettorale. Per Mariastella Gelmini di Noi Moderati è \"una falsità\", mentre il leghista Massimo Garavaglia rivendica di aver tenuto \"i conti in ordine\" senza tagliare la sanità . \"Gli italiani ci daranno ragione al momento del voto\", assicura Raoul Russo di FdI, che definisce il reddito di cittadinanza \"la più grande operazione di voto di scambio organizzata che potesse esistere\". Guarda già alla prossima legislatura anche il forzista Dario Damiani. \"Vorrei rassicurare tutti gli attenti osservatori politici, non sarà l'ultima manovra ma questo governo ne farà ancora tante altre\". Diritti tv della Serie A, scommesse e medaglie agli animali Tra gli ordini del giorno della maggioranza spiccano infine quelli dell'azzurro Claudio Lotito, che chiede la possibilità di prorogare per altre due stagioni i contratti per i diritti tv della Serie A e di eliminare il divieto di pubblicità indiretta delle scommesse, destinando il 10% delle maggiori risorse al contrasto della ludopatia. La Lega propone invece di istituire una medaglia nazionale al valore e al servizio degli animali , da conferire anche alla memoria.",
+     "url": "https://www.agi.it/politica/news/2026-12-29/manovra-governo-fiducia-senato--40707793/",
+     "published": "2026-12-29T02:57:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2024/06/18/164444193-67c1728d-124c-4228-87ee-ab72c4f6d97c.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "La manovra al rush finale, tutti i contenuti",
+     "summary": "26 miliardi che toccano fisco, lavoro, famiglie, imprese e sanità. Molte misure sono finanziate solo per un anno, restano nodi irrisolti dall'idroelettrico al condono ai conti cointestati",
+     "url": "https://www.rainews.it/video/2026/12/legge-bilancio-manovra-rush-finale-tutti-i-contenuti-cappuccio-52a955ab-e4e1-4c2d-aaea-447dac8018a2.html",
+     "published": "2026-12-29T00:20:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica economica",
+      "sanità",
+      "pensioni",
+      "Imprese",
+      "famiglie",
+      "manovra 2027",
+      "Fisco",
+      "Manovra",
+      "legge di bilancio",
+      "Italia",
+      "opposizioni",
+      "Raffaele Cappuccio",
+      "Parlamento",
+      "Governo"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798503639622_Cappuccio_sui_contenuti_della_manovra_.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Manovra, governo pone la fiducia al Senato: oggi voto finale",
+     "summary": "(Adnkronos) - In giornata è atteso l'ok definitivo alla finanziaria",
+     "url": "https://www.adnkronos.com/politica/manovra-fiducia-senato-oggi-voto-finale_26yDGZ4ba66SEo3uk2FbSG",
+     "published": "2026-12-28T23:05:01+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226afad8786c-7a765d9456da-1000/format/medium/senato_aula8_fg_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
+     "summary": "Voto finale in Senato. Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+     "published": "2026-12-28T20:51:47+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
+     "summary": "Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html",
+     "published": "2026-12-28T20:45:18+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 5.6211,
+   "headline": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
+   "teaser": "Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "Adnkronos",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "d3bff35820",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, Diaz-Canel: \"Solo feriti lievi, va evitata escalation\"",
+     "summary": "\"A nome di Cuba ringraziamo per le manifestazioni di solidarietà ricevute da ogni parte del mondo, compresi gli Stati Uniti, contro le crescenti minacce di aggressione militare, la guerra economica e le sanzioni collettive imposte al popolo cubano\", ha scritto il presidente cubano sui propri profili social",
+     "url": "https://tg24.sky.it/mondo/2026/12/28/diaz-canel-attacco-usa-cuba",
+     "published": "2026-12-29T05:36:06.463851+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7691bb4d9a71259a0713e3bb3c43e593db8de3ca/skytg24/it/mondo/2026/12/28/attacco-a-cuba-diaz-canel-grazie-per-la-solidarieta/GettyImages-2310855018.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente di Cuba, Miguel Diaz-Canel, ha ringraziato per le dichiarazioni di solidarietà arrivate all'Avana a seguito degli attacchi lanciati nella notte contro installazioni militari all'Avana. \"A nome di Cuba ringraziamo per le manifestazioni di solidarietà ricevute da ogni parte del mondo, compresi gli Stati Uniti, contro le crescenti minacce di aggressione militare, la guerra economica e…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, Díaz-Canel: \"Non siamo una minaccia\"",
+     "summary": "Il presidente cubano Miguel Díaz-Canel ha parlato dell'attacco subito da parte degli Stati Uniti, negando qualsiasi accusa di poter essere una minaccia offensiva per gli Usa",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-cuba-diaz-canel-1150212",
+     "published": "2026-12-29T05:36:06.460532+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/931d05816ada4c8b608a7b0cb903b4a69176097d/skytg24/it/mondo/video/2026/12/28/1150212_1798489680892_thumb_494.0000001_1798489787770.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente cubano Miguel Díaz-Canel ha parlato dell'attacco subito da parte degli Stati Uniti, negando qualsiasi accusa di poter essere una minaccia offensiva per gli Usa"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, Díaz-Canel davanti all’ambasciata Usa: “Non siamo un minaccia”",
+     "summary": "Il presidente cubano ha radunato migliaia di manifestanti davanti all’ambasciata statunitense all’Avana, assicurando che il popolo cubano non si arrenderà. Ha inoltre contestato le motivazioni degli attacchi di Washington, ribadendo che Cuba “non sviluppa armamenti offensivi”. E ha smentito che esista un dialogo con gli Usa dopo il raid",
+     "url": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel",
+     "published": "2026-12-29T05:36:06.460500+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d29bc55dbfc203b2776daea45eaf9bb7a0c480f6/skytg24/it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel/Screenshot_2026-12-28_alle_21.43.28.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente cubano Miguel Díaz-Canel ha radunato migliaia di manifestanti davanti all’ambasciata statunitense all’Avana, in seguito agli attacchi degli Stati Uniti contro la capitale cubana. Rivolgendosi ai presenti, il presidente ha assicurato che il popolo cubano non si arrenderà mai. “Nessuno qui si arrende!”, ha dichiarato Díaz-Canel, ribadendo che Cuba “non è mai stata una minaccia” per…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Cuba: Díaz-Canel, il burocrate che non vuole arrendersi: “Vogliono sterminarci”",
+     "summary": "Il presidente scelto da Fidel e Raúl e rimasto fedele al castrismo cerca di alternare diplomazia e calma ma invita il suo popolo a reagire e combattere",
+     "url": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_diaz_canel_burocrate_non_vuole_arrendersi_usa_vogliono_sterminarci-425831564/",
+     "published": "2026-12-29T00:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Usa attaccano Cuba, Trump: \"Eliminati droni e missili\". Diaz-Canel: \"Vogliono sterminarci\"",
+     "summary": "(Adnkronos) - Il presidente americano: \"L'isola usata come base per attività di spionaggio e altre attività minacciose da parte di potenze straniere\". Il presidente cubano: \"Non rinunceremo mai al diritto di difenderci\". Oggi riunione Consiglio Sicurezza Onu",
+     "url": "https://www.adnkronos.com/internazionale/esteri/usa-attacco-cuba-il-punto-ultime-news_4qoSACm4FtNwqddOvD9Yr0",
+     "published": "2026-12-28T23:05:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226afb19fbae-f1de9876ac17-1000/format/medium/trump_canel_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Díaz-Canel, 'ogni aggressione ci unisce, difenderemo la patria'",
+     "summary": "Il presidente di Cuba denuncia il raid Usa, 'qui non si arrende nessuno, dannazione!'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html",
+     "published": "2026-12-28T22:00:53+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
+     "summary": "Così il presidente di Cuba in un video pubblicato sui social",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html",
+     "published": "2026-12-28T18:59:01+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Diaz-Canel, 'attacco Usa pretestuoso, falso che abbiamo armi per colpirli'",
+     "summary": "'La nostra nazione ama la pace e farà tutto il possibile per evitare un'escalation'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-attacco-usa-pretestuoso-falso-che-abbiamo-armi-per_73dade86-3ed5-4ba8-a725-b22d2450d0c3.html",
+     "published": "2026-12-28T12:14:28+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco a Cuba, Trump: \"I missili potevano raggiungere USA\"",
+     "summary": "L'attacco a Cuba da parte degli Stati Uniti. Ad annunciare l'operazione è stato il presidente Donald Trump su Truth social. Un \"attacco di precisione\" su strutture e depositi nel porto de L'Avana. Non sono previsti altri raid, al momento, ma Trump paventa una ulteriorie e più potette risposta in caso di reazione da parte di Cuba",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221",
+     "published": "2026-12-29T05:36:06.460221+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/827d2bfad46214e945f22776743942757815fc79/skytg24/it/mondo/video/2026/12/29/1150221_1798498845865_thumb_494.0000001_1798499145672.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'scopriremo chi ha fornito a Cuba armi sofisticate'",
+     "summary": "Lo ha detto nel corso della conferenza stampa a Mar-a-Lago",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html",
+     "published": "2026-12-28T15:06:16+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba",
+     "summary": "Deputato Khanna: 'Prima cosa da fare il 3 gennaio, quando ci insedieremo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
+     "published": "2026-12-28T14:45:58+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Cuba, il Partito comunista convoca una protesta davanti all'ambasciata Usa",
+     "summary": "Manifestazione dopo l'attacco militare, iniziative annunciate in tutte le province",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/cuba-il-partito-comunista-convoca-una-protesta-davanti-allambasciata-usa_06945345-56e7-4b73-91aa-858dd02dbf9b.html",
+     "published": "2026-12-28T14:02:19+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'Avana, 'attacco lieve, solo un ferito'",
+     "summary": "Il presidente Diaz-Canel su X, 'pronti a respingere ogni aggressione'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-attacco-lieve-solo-un-ferito_0dce0613-956f-4cd1-8f96-c228cb6fa587.html",
+     "published": "2026-12-28T11:46:33+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Trump: \"Abbiamo colpito il corrotto e violento regime cubano\". Dìaz-Canel: \"Non attacchere...",
+     "summary": "AGI - Il Consiglio di Sicurezza delle Nazioni Unite terrà oggi una riunione d'urgenza sugli attacchi statunitensi contro Cuba, su richiesta di Russia e Cina. Lo ha reso noto ieri la Missione permanente russa presso le Nazioni Unite e lo ha confermato la Liberia, che attualmente presiede il Consiglio. \"Il 29 dicembre alle 10, ora di New York (le 16 in Italia) si terrà una riunione d'emergenza del Consiglio di Sicurezza delle Nazioni Unite, su richiesta di Russia e Cina, in relazione all'uso illegale della forza da parte degli Stati Uniti contro Cuba\". La comunità internazionale ha già ampiamente condannato l'attacco statunitense avvenuto nelle prime ore di lunedì 28 dicembre contro un cantiere navale dell'Avana. Il Segretario generale delle Nazioni Unite Antonio Guterres l'ha definita una violazione del diritto internazionale. La rivendicazione di Trump Gli Stati Uniti hanno colpito il \"corrotto e violento regime cubano\". Così ieri il presidente americano Donald Trump ha rivendicato, in un messaggio pronunciato dopo il bombardamento di un cantiere navale militare all'Avana, l'attacco contro Cuba . Il capo della Casa Bianca ha accusato il governo dell'isola di aver sviluppato segretamente un programma di armamenti avanzati che, secondo Washington, rappresentava una minaccia diretta per la sicurezza degli Stati Uniti. Il presidente Trump ha sottolineato, incontrando i giornalisti, che \"Cuba ha costruito, sviluppato e testato segretamente un programma di armamenti che comprendeva droni aerei, missili minacciosi e sistemi d'attacco subacquei senza pilota, tra cui sistemi di una sofisticatezza incredibile\". E per questo \" siamo rimasti sorpresi nello scoprire che disponevano di siluri . Siluri estremamente sofisticati. Scopriremo da dove li hanno ottenuti\", ha aggiunto nel suo messaggio dopo l'attacco americano condotto contro Cuba nella notte. L'attacco segna una drastica escalation nei rapporti tra i due Paesi. Il governo cubano ha condannato il raid, annunciato la rottura delle relazioni diplomatiche con Washington e convocato una manifestazione davanti all'ambasciata americana nella capitale. Il sostegno di Rubio e la posizione di Vance Il segretario di Stato americano Marco Rubio ha difeso la decisione di Washington, citando \"l'esistenza di capacità offensive sofisticate dei loro droni, a novanta miglia dalle nostre coste, in mano a un regime\". Secondo una fonte vicina al vicepresidente americano, citata dalla Cnn, JD Vance non avrebbe mosso obiezioni all'intervento militare , considerata la natura mirata dell'operazione. Il numero due della Casa Bianca non sarebbe stato particolarmente coinvolto nelle discussioni su Cuba delle ultime settimane, ma sarebbe stato tenuto costantemente aggiornato sugli sviluppi. Vance si trovava in Ohio e non era presente a Mar-a-Lago con Trump, il segretario di Stato Marco Rubio e il capo del Pentagono Pete Hegseth. Finora Vance, che in passato non aveva nascosto la propria contrarietà alla guerra contro l'Iran, non ha rilasciato dichiarazioni ufficiali sull'attacco a Cuba. Lo stesso Trump, interpellato dal Wall Street Journal, si è rifiutato di commentare la posizione del suo vicepresidente. Trump: \"L'attacco era previsto da tempo\" In un'intervista a Fox News, Trump aveva già affermato di aver ipotizzato da tempo un intervento militare contro Cuba e di aver contattato alcuni membri del Congresso prima del raid. \"Ci siamo sbarazzati di un gran numero di armi pericolose che avevano in dotazione. Si trattava di materiale davvero scioccante\", ha dichiarato il presidente americano, definendo l'operazione \"un grande successo\" . \"Abbiamo forze armate eccezionali. L'operazione è stata ben pianificata e nessuno è stato colpito. Non c'è stato alcuno scambio di fuoco\", ha aggiunto. Alla domanda se stesse preparando da tempo l'intervento militare, Trump ha risposto: \"La risposta è sì. Prevedevo che sarebbe accaduta. Con la guerra non si sa mai, giusto? Ma sì, pensavo che sarebbe successo. Si è presentata un'ottima opportunità\". L'attacco americano su Cuba Il bombardamento di un cantiere navale militare all'Avana ha provocato la dura reazione del governo cubano e suscitato critiche a livello internazionale, dalla Francia alla Russia. Paura e panico si sono diffusi nella capitale dell'isola durante il bombardamento. \"Ci è sembrato che il mondo stesse crollando\" , ha raccontato all'Afp Amanda Rivero Tamayo, una residente dell'Avana. Il governo comunista cubano ha condannato l'attacco e convocato una manifestazione davanti all'ambasciata americana nella capitale. Il ministero degli Esteri dell'Avana ha inoltre annunciato la rottura delle relazioni diplomatiche con gli Stati Uniti . L'attacco rappresenta una drastica escalation della campagna di pressione condotta da tempo da Washington nei confronti di Cuba, il cui obiettivo dichiarato è porre fine al governo comunista dell'isola. Da diversi giorni gli Stati Uniti stavano rafforzando la propria presenza militare nelle basi della vicina Florida, come emerso anche da un'analisi dei dati di volo condotta dall'Afp. Il presidente cubano Miguel Díaz-Canel ha definito l'attacco \"limitato\", sostenendo che abbia provocato un piccolo incendio e il ferimento di una persona. I giornalisti dell'Afp hanno tuttavia constatato ingenti danni all'interno del cantiere navale, dove alcuni militari in uniforme verde oliva si muovevano tra cumuli di macerie e lastre di cemento crollate. Cuba, \"non attaccheremo mai gli Usa ma ci difenderemo\" Cuba non attaccherà \"mai\" gli Stati Uniti, ma che l'isola non rinuncerà \"mai\" al proprio diritto di difendersi. Lo ha detto il presidente cubano Miguel Diaz-Canel a proposito del monito di Donald Trump a non replicare all'attacco aereo condotto la notte scorsa sul porto dell'Avana. \"Ribadiamo ancora una volta che Cuba non attaccherà mai gli Stati Uniti né alcun'altra nazione, ma non rinunceremo mai al nostro diritto sovrano di difenderci\", ha affermato Dìaz-Canel in un videomessaggio preregistrato, pubblicato sul canale YouTube della Presidenza cubana e condiviso dal leader anche sui propri profili social.",
+     "url": "https://www.agi.it/estero/news/2026-12-28/trump-cuba-ragioni-attacco-40699223/",
+     "published": "2026-12-28T23:00:07+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Agi Desk",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/28/145750437-dd577576-88e7-4127-a798-4f4489b396d7.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Gli Usa attaccano Cuba. Trump: \"Li abbiamo avvertiti e abbiamo cancellato il loro arsenale...",
+     "summary": "AGI - \"Le Forze armate e il Comando Sud degli Stati Uniti (United States Southern Command) hanno sferrato un attacco di precisione contro Cuba per eliminare il suo programma di droni e missili offensivi , un programma di notevole entità\". Lo ha annunciato su Truth il presidente Usa, Donald Trump. Secondo la Cbs, nell'attacco sono stati colpiti quattro depositi e non sono in programma nuovi raid. Trump ha riferito che il governo cubano è stato avvertito prima dei raid. Dopo il raid americano sul porto dell'Avana, nella capitale cubana sono state udite detonazioni. A riferirlo è stata la giornalista dissidente Yoani Sanchez, direttrice del quotidiano 14ymedio. \"Diversi residenti della zona di Luyano' e nelle vicinanze della baia de L'Avana segnalano detonazioni\", ha scritto su X. \"Si sentono sirene nelle zone vicine alla baia dell'Avana , mentre nei pressi della Plaza de la Revolucion e del Ministero delle Forze Armate la situazione sembra calma per il momento. La televisione nazionale non ha ancora detto nulla\", ha riferito. Nella maggior parte della città c'è la corrente elettrica. Cosa è stato distrutto nell'attacco a Cuba L'operazione, ha raccontato l'emittente americana, \"è iniziata alle 2 del mattino\" ora locale e sono stati colpiti all'Avana \"quattro magazzini che ospitavano i droni subacquei e aerei dell'esercito cubano\". La missione \"è stata limitata e non sono in programma ulteriori attacchi\", hanno riferito le fonti. Dall'amministrazione Trump è partito un messaggio diretto a esponenti del governo cubano per spiegare che gli attacchi sono stati localizzati. BREAKING: Video shows the Naval Shipyard in the Port of Havana in Cuba being demolished by U.S. military forces at 2:00 AM Havana time. https://t.co/qiGYIxV3tv — Mila Joy (@Milajoy) December 28, 2026 > \"Abbiamo distrutto la struttura militare e il cantiere navale nel porto dell'Avana, dove il regime cubano costruiva, assemblava e testava vari droni d'attacco - sia anfibi che aerei - in grado di minacciare direttamente gli Stati Uniti\", ha riferito il capo della Casa Bianca nel suo post. \"Si tratta solo di alcune delle potentissime armi che Cuba stava accumulando e che avrebbero potuto essere impiegate contro gli Stati Uniti d'America, le nostre navi, le nostre rotte commerciali, i nostri velivoli e altro ancora (immagini qui sotto)\", prosegue il post di Trump. \"Nel raid su quattro depositi nel porto dell'Avana i jet americani hanno sganciato \"32 bombe a guida di precisione\", ha reso noto il presidente americano, sentito da Fox News. \"Avevano armi potenti su quell'isola, che ora sono state cancellate dalla faccia della Terra\", ha assicurato, \"avevano molti siluri, anche di grandi dimensioni\". Trump dopo il raid: \"Sono pronti a trattare\" Dopo il raid americano di questa notte, il governo cubano è pronto a trattare, ha assicurato Trump, intervistato da Politico. Cuba \"è pronta a dialogare\", ha detto, \"fortemente, molto fortemente direi\". E anche Washington lo è. \"Vogliamo che l'isola sia libera, ora è un campo di prigionia\", ha detto Trump che però non si è voluto sbilanciare se l'obbiettivo sia un cambio di regime. \"La gente ha vissuto come un inferno\" a Cuba, ha detto anche al New York Times. Alla domanda se il cambio di regime alla fine potrebbe essere un obiettivo, ha risposto: \"E' un termine molto interessante, come, quando si parla di Iran, ho messo fuori gioco un regime, e poi in un altro, abbiamo abbattuto quello, poi abbiamo eliminato meta' di quello attuale. A un certo punto bisogna iniziare a parlare anche con le persone\". Trump: \"Ci sono persone che possono gestire Cuba\" Trump ha spiegato in un'intervista al New York Times di avere in mente un piano per Cuba. \"Ci sono alcune persone che pensiamo farebbero un buon lavoro. C'è ancora bisogno di gente che entri e la gestisca\", ha detto. Non come accaduto in Iraq. \"Non avevano la gente per gestirlo, e si è aggravato. È diventato l'Isis\", ha ricordato. Trump: \"L'attacco è stato un totale successo\" \"L'attacco contro Cuba è stato un successo totale: tutte le armi offensive - e ce n'erano molte - sono state eliminate e distrutte\", ha assicurato Trump. A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP — The White House (@WhiteHouse) December 28, 2026 > Trump: \"Se Cuba risponde sferreremo attacchi più potenti\" \"Qualora Cuba dovesse intraprendere qualsiasi azione offensiva contro gli Stati Uniti, dovrà affrontare un attacco ancora più potente e severo\", ha minacciato Trump. \"Siamo pronti, armati e determinati! Cuba non può continuare a costruire e stoccare armi micidiali senza subire ritorsioni o conseguenze\", ha avvertito. \"Invece di sprecare denaro in armamenti, i funzionari cubani dovrebbero concentrarsi sull'aiutare il loro grande popolo che, dal 1 gennaio 1959 - ovvero da 68 anni - subisce torture, incarcerazioni, uccisioni, stenti e sofferenze come accade in ben poche altre nazioni al mondo\", prosegue il capo della Casa Bianca. \"Si tratta, ed è tuttora, di una dittatura brutale che non deve essere più tollerata. Gli Stati Uniti sono pronti, disposti e in grado di aiutare Cuba a diventare un Paese libero, felice e prospero\", conclude Trump.",
+     "url": "https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/",
+     "published": "2026-12-28T13:43:59+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/28/133818213-172d13e8-cbe3-4a16-9c13-cdd50c510b47.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Cuba, dai droni iraniani e russi ai missili sovietici: cosa si sa sulle armi nel mirino di Trump",
+     "summary": "(Adnkronos) - Il presidente Usa ha annunciato che \"le forze armate americane hanno sferrato attacco di precisione\" a Cuba, definendolo \"un successo totale\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/cuba-dai-droni-iraniani-e-russi-ai-missili-sovietici-cosa-si-sa-sulle-armi-nel-mirino-di-trump_7g9CBLNEvFqhhbGD3LNEx2",
+     "published": "2026-12-28T18:19:18+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-225228883a22-d797f39015fc-1000/format/medium/trump-donald-miami-g20-afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.7,
+   "headline": "Usa attaccano Cuba, Trump: \"Eliminati droni e missili\". Diaz-Canel: \"Vogliono sterminarci\"",
+   "teaser": "(Adnkronos) - Il presidente americano: \"L'isola usata come base per attività di spionaggio e altre attività minacciose da parte di potenze straniere\". Il presidente cubano: \"Non rinunceremo mai al diritto di difenderci\". Oggi riunione Consiglio Sicurezza Onu",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/7691bb4d9a71259a0713e3bb3c43e593db8de3ca/skytg24/it/mondo/2026/12/28/attacco-a-cuba-diaz-canel-grazie-per-la-solidarieta/GettyImages-2310855018.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "Adnkronos",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "279aa491fc",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, raid russi nella notte: morti. Incendi a Kiev",
+     "summary": "Almeno quattro persone sono morte negli attacchi notturni lanciati dalle forze russe su diverse regioni dell'Ucraina. Tre vittime si registrano a Zaporizhzhia, dove un raid ha distrutto un'abitazione, mentre nella regione di Zhytomyr un uomo di 55 anni è stato ucciso in un attacco a un'infrastruttura di trasporto. Droni russi hanno colpito anche Kiev, provocando incendi nei distretti di Dniprovskyi e Darnytskyi, e un nuovo attacco è stato registrato in mattinata anche a Obolonskyi. Intanto Putin parla di pace dicendo di avere \"fiducia\" in Trump e di essere pronto a riaprire con l'Europa.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/ucraina-raid-russi-nella-notte-morti-incendi-a-kiev-1150081",
+     "published": "2026-12-29T05:36:06.463615+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/3e658501428408bd5d1dd6dbf512403bc996d460/skytg24/it/mondo/video/2026/12/28/1150081_1798449616763_thumb_494.0000001_1798450332749.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Almeno quattro persone sono morte negli attacchi notturni lanciati dalle forze russe su diverse regioni dell'Ucraina. Tre vittime si registrano a Zaporizhzhia, dove un raid ha distrutto un'abitazione, mentre nella regione di Zhytomyr un uomo di 55 anni è stato ucciso in un attacco a un'infrastruttura di trasporto. Droni russi hanno colpito anche Kiev, provocando incendi nei distretti di…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina accusa Mosca: \"Pronta a massicci attacchi\"",
+     "summary": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre. Zelensky avverte, Mosca starebbe preparando un nuovo massiccio attacco sul Paese, mentre il premier slovacco Fico a sorpresa vola a Mosca e incontra il capo del Cremlino",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/ucraina-intelligence-attacchi-russia-1150193",
+     "published": "2026-12-29T05:36:06.461010+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/42ccd070f09f466ed6b10c1506cd22a9f0e9c4fb/skytg24/it/mondo/video/2026/12/28/1150193_1798481770356_thumb_494.0000001_1798482259321.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre. Zelensky avverte, Mosca starebbe preparando un nuovo massiccio attacco sul Paese, mentre il premier slovacco Fico a sorpresa vola a Mosca e incontra il capo del Cremlino"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Putin-Stubb: Mosca ammette incidente missile in Finlandia",
+     "summary": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre, ma nega gli incidenti in Polonia e Moldavia. Zelensky avverte: Mosca starebbe preparando un nuovo massiccio attacco sul Paese a ridosso della tregua di Capodanno, mentre il premier slovacco Fico a sopresa vola a Mosca e incontra il capo del Cremlino",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/putin-stubb-russia-finlandia-1150220",
+     "published": "2026-12-29T05:36:06.460411+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/de1b713b85c242bef235ad0d84c2e6fae58e0bdd/skytg24/it/mondo/video/2026/12/28/1150220_1798497634034_thumb_494.0000001_1798498013415.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre, ma nega gli incidenti in Polonia e Moldavia. Zelensky avverte: Mosca starebbe preparando un nuovo massiccio attacco sul Paese a ridosso della tregua di Capodanno, mentre il premier slovacco Fico a sopresa vola a Mosca e incontra il capo del Cremlino"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, Stubb: Putin ha riconosciuto violazione missile per malfunzionamento",
+     "summary": "Il presidente finlandese ha avuto un colloquio telefonico con Putin in merito alla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki, il leader russo \"ha riconosciuto che il missile era effettivamente di fabbricazione russa”. Putin ha assicurato che Mosca \"svolgerà le necessarie indagini\" sull'episodio. Intanto, Zelensky ha avvertito che Mosca starebbe preparando un nuovo attacco massiccio con circa 70 missili. Un attacco russo ha provocato 4 morti nella regione di Kharkiv",
+     "url": "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-29T05:36:06.460371+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8584163afbed06e5ef2c616028aec21a05447117/skytg24/it/mondo/2026/12/24/finlandia-velivolo-russia/abbattimento_velivolo_finlandia_ansa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+     "summary": "La tela del capo del Cremlino per mostrarsi più vicino all’Europa: ieri ha ricevuto il premier slovacco che importa gas da Mosca",
+     "url": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/",
+     "published": "2026-12-29T00:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Guerra Ucraina - Russia, le news di oggi. Droni russi colpiscono due auto a Kharkiv: quattro morti. Altre tre vittime nel Nord-Est",
+     "summary": "Secondo Zelensky, i russi punteranno circa 70 missili contro impianti energetici, infrastrutture critiche e sistemi di approvvigionamento idrico in vista della nuova tregua",
+     "url": "https://www.repubblica.it/esteri/2026/12/29/diretta/guerra_ucraina_russia_news_oggi-425831925/",
+     "published": "2026-12-28T23:24:23+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Guerra Russia Ucraina"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Missile russo nello spazio aereo finlandese, Putin adesso ammette la violazione",
+     "summary": "AGI - Il presidente russo Vladimir Putin ha ammesso che un missile (seguito il 23 dicembre per 35 minuti da caccia F/A-18 Hornet, prima di essere intercettato nel centro della Finlandia, a Pyhajarvi, e poi abbattuto, ndr) ha violato lo spazio aereo finlandese ma a causa di un guasto. Lo ha riferito il presidente finlandese Alexander Stubb che ha ricevuto una telefonata dal capo del Cremlino al riguardo. L'ammissione di Putin \"Il presidente Putin ha riconosciuto che il missile era russo ed era entrato nello spazio aereo finlandese a causa di un malfunzionamento tecnico\" , ha spiegato Stubb in un comunicato. Proprio oggi il ministero degli Affari esteri di Helsinki aveva convocato l'ambasciatore russo e chiesto spiegazioni in merito all'incidente del 25 dicembre nel Golfo di Finlandia, al largo di Porvoo. Anche Putin ha riferito della conversazione telefonica con Stubb. \"L'oggetto di questa discussione è l'incidente avvenuto il 23 dicembre, quando un missile russo, purtroppo, ha violato lo spazio aereo della Repubblica di Finlandia ed è caduto in territorio finlandese\", ha dichiarato lo 'zar' ai giornalisti. Putin ha sottolineato che l'attacco è stato involontario e che il missile ha deviato dalla sua traiettoria prevista a causa di un malfunzionamento tecnico. Ha identificato il missile come un missile da crociera Kh-101. Alle forze russe era stato ordinato di abbatterlo , ma a causa della breve distanza dal confine, non sono state in grado di farlo. Il leader russo ha assicurato che la violazione è stata involontaria e che Mosca è consapevole della gravità dell'accaduto. Putin ha confermato anche lo sconfinamento di un aereo militare russo diretto a Kaliningrad, riconducendolo a un problema tecnico. Il presidente russo ha inoltre chiesto a Stubb di informare le autorità polacche in merito a un episodio che ha coinvolto un drone russo, auspicando che non vengano creati \"problemi mediatici dal nulla\". Gli accertamenti della polizia finlandese Ieri, comunque, a scanso di equivoci, era arrivata la conferma della polizia finlandese sulla matrice russa del missile. Secondo i primi elementi dell'inchiesta, l'ordigno era diretto verso un deposito di munizioni situato ad Haapajarvi, un comune che si trova a circa quaranta chilometri dal luogo dell'abbattimento, nel cuore della foresta. Le autorità finlandesi erano state avvertite dal controllo del traffico aereo della regione russa di San Pietroburgo prima che il velivolo entrasse nel loro spazio aereo, aveva riferito il capo dell'aeronautica militare finlandese, Timo Herranen. E' in corso un'indagine preliminare, condotta congiuntamente dalla polizia e dalle guardie di frontiera. \"Sulla base degli esami effettuati congiuntamente dalle autorità sul luogo dell'impatto, è ora possibile confermare che il missile penetrato nello spazio aereo finlandese il 23 dicembre 2026 era un missile da crociera russo Kh-101\", aveva dichiarato la polizia in un comunicato. Gli investigatori stanno inoltre cercando di determinare la natura e la quantità di esplosivo contenuto nel missile, nonchè la sua destinazione iniziale. \"I componenti elettronici recuperati sul luogo dell'impatto svolgono un ruolo essenziale nelle indagini. Stiamo esaminando gli elementi raccolti sul posto per determinare quali informazioni sia possibile estrarre da tali componenti\", aveva affermato Mikko Salminen, ispettore di polizia. Le guardie di frontiera finlandesi hanno assicurato di essere in costante contatto con le loro controparti russe. Due giorni dopo l'accaduto, Helsinki ha ipotizzato una nuova violazione del proprio spazio aereo da parte della Russia, questa volta a opera di un velivolo militare russo al largo di Porvoo, nel Mar Baltico. Sostenitrice di Kiev, la Finlandia condivide con la Russia un confine di 1.340 chilometri ed è entrata a far parte della Nato nel 2023, in seguito all'invasione dell'Ucraina da parte di Mosca. Quest'anno, il Paese nordico è stato interessato da diverse incursioni di droni.",
+     "url": "https://www.agi.it/estero/news/2026-12-28/missile-russo-finlandia-putin-40701205/",
+     "published": "2026-12-28T16:48:09+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/28/163934786-76f3ded0-76d0-493c-8a86-e607078054bf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Putin telefona a Stubb: \"Missile russo in Finlandia per guasto tecnico\"",
+     "summary": "(Adnkronos) - Il presidente russo ha parlato con l'omologo finlandese dopo la violazione dello spazio aereo della scorsa settimana",
+     "url": "https://www.adnkronos.com/internazionale/esteri/finlandia-putin-stubb-missile-confine_6pnThdMX6LmexbrbAY4axY",
+     "published": "2026-12-28T16:16:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226a68b98d62-5b5237f75438-1000/format/medium/putin_stubb_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Stubb sente Putin, 'ha riconosciuto violazione missile per malfunzionamento'",
+     "summary": "'La telefonata su iniziativa del presidente russo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html",
+     "published": "2026-12-28T15:29:21+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 5.5755,
+   "headline": "Guerra Ucraina, Stubb: Putin ha riconosciuto violazione missile per malfunzionamento",
+   "teaser": "Il presidente finlandese ha avuto un colloquio telefonico con Putin in merito alla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki, il leader russo \"ha riconosciuto che il missile era effettivamente di fabbricazione russa”. Putin ha assicurato che Mosca \"svolgerà le necessarie indagini\" sull'episodio. Intanto, Zelensky ha avvertito che Mosca starebbe preparando un nuovo attacco massiccio con circa 70 missili. Un attacco russo ha provocato 4 morti nella regione di Kharkiv",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/3e658501428408bd5d1dd6dbf512403bc996d460/skytg24/it/mondo/video/2026/12/28/1150081_1798449616763_thumb_494.0000001_1798450332749.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "AGI",
+    "Adnkronos",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "ab83652723",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Come la morsa Usa ha messo in ginocchio l'economia di Cuba",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/28/come-la-morsa-usa-ha-messo-in-ginocchio-leconomia-di-cuba-1150117",
+     "published": "2026-12-29T05:36:06.462411+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/24a09aedf20c4790db1196e1a32c449e0f967621/skytg24/it/mondo/video/2026/12/28/1150117_1798459495542_thumb_494.0000001_1798460446196.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Come la morsa Usa ha messo in ginocchio l'economia di Cuba\nMondo"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Regista Santambrogio, 'Cuba in ginocchio, le ingerenze Usa sono nocive'",
+     "summary": "Il cineasta italiano che ha raccontato l'isola, 'la comunità internazionale ora si svegli'",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/regista-santambrogio-cuba-in-ginocchio-le-ingerenze-usa-sono-nocive_9cd42084-9ae1-4326-9425-348962fc26ed.html",
+     "published": "2026-12-28T17:30:08+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/8/27/689be5d25f52c1810e6228a61a591adc.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "(di Francesca Pierleoni)\n   \"Lo strangolamento lento di Cuba\navviene da 60 anni però soprattutto con l'amministrazione Trump\nc'è stata, negli ultimi mesi, un'escalation. Le notizie che\narrivavano da inizio dicembre facevano intendere che qualcosa di\nsimile potesse avvenire\". Lo dice all'ANSA, commentando\nl'attacco contro l'isola da parte degli Stati Uniti, Tommaso\nSantambrogio,  pluripremiato…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Prima l'assedio economico a stelle e strisce poi l'operazione militare per mettere in ginocchio Cuba",
+     "summary": "L'offensiva arriva da lontano: lenta ma inesorabile la manovra di soffocamento dell'isola, tra sanzioni economiche e blocco petrolifero",
+     "url": "https://www.rainews.it/video/2026/12/guerrizzotg1-f4826de1-0d71-4568-8eaf-431e30731fc6.html",
+     "published": "2026-12-28T19:16:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "attacco",
+      "Cuba"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798485510573_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'offensiva arriva da lontano: lenta ma inesorabile la manovra di soffocamento dell'isola, tra sanzioni economiche e blocco petrolifero"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Gaesa, il colosso economico di Cuba nel mirino degli Usa",
+     "summary": "È uno dei principali pilastri dell'economia di Cuba, controlla attività strategiche che spaziano dal turismo alla finanza ed è da anni nel mirino delle sanzioni degli Stati Uniti. Il Grupo de Administración Empresarial S.A. (GAESA) è un conglomerato di imprese statali controllato dalle forze armate cubane che, secondo Washington, gestirebbe almeno il 40% dell'economia dell'isola. Una stima del Dipartimento di Stato americano, non confermata da dati contabili pubblici indipendenti, che dà la misura del peso attribuito al gruppo nell'equilibrio economico e politico del Paese. Nato negli anni Novanta, durante il cosiddetto \"Periodo speciale\", la grave crisi economica seguita al crollo dell'Unione Sovietica, il GAESA è stato concepito per riunire imprese capaci di generare valuta estera e risorse finanziarie. Nel corso degli anni ha esteso le proprie attività a settori cruciali dell'economia cubana, tra cui il turismo, la gestione alberghiera, gli investimenti finanziari, il commercio internazionale e le rimesse degli emigrati . Tra le società riconducibili al conglomerato figurano il gruppo turistico Gaviota e FINCIMEX, attiva nei servizi finanziari e nei trasferimenti di denaro dall'estero. Le sanzioni degli Stati Uniti Proprio il controllo di queste attività ha trasformato il GAESA in uno dei principali bersagli della politica americana nei confronti dell'Avana. Washington accusa il conglomerato di rappresentare il principale strumento economico delle forze armate cubane e di contribuire al finanziamento dell'apparato di sicurezza del governo. Già nel 2020 il Dipartimento del Tesoro americano aveva inserito il GAESA nella lista delle entità soggette a restrizioni finanziarie, colpendo anche alcune società controllate. Il 7 maggio 2026 l'amministrazione statunitense ha annunciato nuove sanzioni contro il gruppo nell'ambito dell'ordine esecutivo 14404, volto a colpire i soggetti accusati di sostenere la repressione a Cuba e di rappresentare una minaccia per la sicurezza nazionale americana. Secondo il Dipartimento di Stato americano, il GAESA disporrebbe di un patrimonio del valore di 20 miliardi di dollari e registrerebbe ricavi superiori a tre volte il bilancio statale cubano. Le misure adottate nel 2026 dagli Stati Uniti espongono imprese e istituzioni finanziarie straniere al rischio di sanzioni per determinate transazioni con il GAESA e con le società di cui il conglomerato detiene, direttamente o indirettamente, almeno il 50% del capitale. L'obiettivo dichiarato di Washington è limitare l'accesso delle strutture economiche controllate dai militari cubani ai circuiti finanziari internazionali. La posizione del governo di Cuba Il governo dell'Avana respinge le accuse e difende il ruolo economico del conglomerato. In una dichiarazione ufficiale del giugno 2026, le autorità cubane hanno sostenuto che il GAESA non costituisce una struttura parallela allo Stato, ma uno strumento fondamentale per contrastare gli effetti dell'embargo americano e finanziare investimenti pubblici, infrastrutture e programmi sociali. Il governo cubano ha denunciato le nuove sanzioni come parte di una strategia di Washington volta a isolare economicamente e finanziariamente l'isola.",
+     "url": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/",
+     "published": "2026-12-28T23:24:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/28/131637938-f90dd9e2-e0e5-4727-b56e-08754967a9d9.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6,
+   "headline": "Come la morsa Usa ha messo in ginocchio l'economia di Cuba",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/24a09aedf20c4790db1196e1a32c449e0f967621/skytg24/it/mondo/video/2026/12/28/1150117_1798459495542_thumb_494.0000001_1798460446196.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  },
+  {
+   "id": "c4980aa27a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Riccardo Argint, centinaia di persone ai funerali a Milano. Il padre: “Perdonami”",
+     "summary": "Nella chiesa di Santa Maria del Rosario si è tenuta la cerimonia per il giovane ucciso lo scorso 8 dicembre nel parchetto di via Dezza. L'autopsia ha mostrato la presenza di un'unica ferita al torace e la mancanza di segni di difesa. Per l’omicidio sono in carcere il ventunenne David Gatti e il 22enne Gennaro Tufano",
+     "url": "https://tg24.sky.it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato",
+     "published": "2026-12-29T05:36:06.461467+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b10cadacf26b7112e70ff6d447b2168abcdc4be1/skytg24/it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato/argint_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nella chiesa di Santa Maria del Rosario a Milano si sono tenuti i funerali di Riccardo Argint, il sedicenne ucciso con una coltellata lo scorso 8 dicembre nel parchetto di via Dezza, nell'ambito di una lite per spaccio. Per l'omicidio sono in carcere il 21enne David Gatti e il 22enne Gennaro Tufano. A celebrare la funzione, a cui hanno preso parte centinaia di ragazzi, è stato don Marco Artoni,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Milano, chiesa gremita per i funerali di Riccardo Argint",
+     "summary": "Parenti, amici e compagni di scuola si sono riuniti nella chiesa di Santa Maria del Rosario, a Milano, per l'ultimo saluto a Riccardo Argint, il 16enne ucciso con una coltellata la sera dell'8 dicembre al parco di via Dezza. Sul feretro bianco, portato in spalla dai compagni di classe, una corona di rose con la scritta \"Ti vogliamo bene tutti noi\". All'uscita dalla chiesa sono stati liberati in cielo numerosi palloncini bianchi.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/28/milano-chiesa-gremita-per-i-funerali-di-riccardo-argint-1150205",
+     "published": "2026-12-29T05:36:06.460827+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f609506be0d0cdb2f1770b30a17d09bccf457c40/skytg24/it/cronaca/video/2026/12/28/1150205_1798485137180_thumb_494.0000001_1798485382702.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Parenti, amici e compagni di scuola si sono riuniti nella chiesa di Santa Maria del Rosario, a Milano, per l'ultimo saluto a Riccardo Argint, il 16enne ucciso con una coltellata la sera dell'8 dicembre al parco di via Dezza. Sul feretro bianco, portato in spalla dai compagni di classe, una corona di rose con la scritta \"Ti vogliamo bene tutti noi\". All'uscita dalla chiesa sono stati liberati in…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Funerali Riccardo Argint, il padre: Non ho capito il dolore",
+     "summary": "A Milano, nella chiesa di Santa Maria del Rosario, si sono svolti i funerali di Riccardo Argint, il 16enne accoltellato a morte lo scorso 8 dicembre per un debito di 500 euro",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/28/funerali-riccardo-argint-milano-1150199",
+     "published": "2026-12-29T05:36:06.460634+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c55a6348a76377be7177f54e43099015e409efa3/skytg24/it/cronaca/video/2026/12/28/1150199_1798483611786_thumb_494.0000001_1798486724761.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A Milano, nella chiesa di Santa Maria del Rosario, si sono svolti i funerali di Riccardo Argint, il 16enne accoltellato a morte lo scorso 8 dicembre per un debito di 500 euro"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'addio commosso a Riccardo Argint, il padre: 'Perdonami, dovevo dirti dei no'",
+     "summary": "Chiesa gremita ai funerali del 16enne accoltellato l'8 dicembre",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/i-funerali-di-riccardo-argint-il-padre-perdonami-nellultimo-anno-non-sono-stato_0388090b-ef6b-468d-b27c-585d1b6999d3.html",
+     "published": "2026-12-28T18:50:36+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "L'ultimo saluto a Riccardo Argint: folla e commozione al funerale del 16enne ucciso",
+     "summary": "Centinaia di persone, soprattutto ragazzi, hanno partecipato alla cerimonia. Il dolore dei genitori e degli amici",
+     "url": "https://www.rainews.it/video/2026/12/lultimo-saluto-a-riccardo-argint-folla-e-commozione-al-funerale-del-16enne-ucciso-c382814d-7997-4ba1-bf10-149c838ecbf0.html",
+     "published": "2026-12-28T18:40:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Funerali",
+      "Italia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798483298177_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il padre del sedicenne accoltellato a Milano, 'perdonami'",
+     "summary": "I funerali di Riccardo Argint, 'nell'ultimo anno non sono stato una guida per te'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/il-padre-del-sedicenne-accoltellato-a-milano-perdonami_7b03e9e2-7a49-437d-8b59-23c5c0daa86c.html",
+     "published": "2026-12-28T15:47:14+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Tanti ragazzi ai funerali di Riccardo Argint. Il papà: “Perdonami, avrei dovuto dirti dei no”",
+     "summary": "L’ultimo saluto al 16enne nella chiesa di Santa Maria del Rosario. Il sacerdote: “Aveva una gran fretta di vivere, voleva stringere a se la vita e spremerne il succo”",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/28/news/funerali_riccardo_argint_accoltellato_dezza_milano_ragazzi_cerimonia-425830738/",
+     "published": "2026-12-28T14:35:38+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.7211,
+   "headline": "Riccardo Argint, centinaia di persone ai funerali a Milano. Il padre: “Perdonami”",
+   "teaser": "Nella chiesa di Santa Maria del Rosario si è tenuta la cerimonia per il giovane ucciso lo scorso 8 dicembre nel parchetto di via Dezza. L'autopsia ha mostrato la presenza di un'unica ferita al torace e la mancanza di segni di difesa. Per l’omicidio sono in carcere il ventunenne David Gatti e il 22enne Gennaro Tufano",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b10cadacf26b7112e70ff6d447b2168abcdc4be1/skytg24/it/cronaca/2026/12/28/riccardo-argint-funerali-milano-accoltellato/argint_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "8219b1aa5f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Castiglione del Lago, anziana e badante trovate morte in casa nel Perugino",
+     "summary": "A dare l'allarme sarebbe stato il figlio della donna, che viveva in casa con una badante. Quando l'uomo ha raggiunto l'abitazione, perché non riusciva a mettersi in contatto con la madre, ha trovato i due corpi. Indagini in corso, tra le ipotesi anche quella dell'omicidio-suicidio",
+     "url": "https://tg24.sky.it/cronaca/2026/12/28/anziana-badante-morte-castiglione-del-lago-perugia",
+     "published": "2026-12-29T05:36:06.461045+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/29e92674c8099c1f2916384833b079ed213d92e4/skytg24/it/cronaca/2026/12/15/centro-commerciale-savona-malore/ambulanza_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un'anziana e la badante che la assisteva sono state trovate morte nella casa dove vivevano a Castiglione del Lago, in provincia di Perugia, sulla sponda occidentale del Lago Trasimeno. Per ricostruire le cause dei decessi e quanto successo sono in corso indagini dei carabinieri. Sui corpi - secondo le prime indiscrezioni - non sarebbe stati trovati segni evidenti di violenza. Porte e finestre non…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Castiglione del Lago, due donne trovate morte in casa: forse un omicidio-suicidio",
+     "summary": "Le vittime sono Egle Danesi, 98 anni, e la sua badante polacca di 62. Il corpo dell'anziana è stato trovato nel letto, con un cuscino sul viso; quello della badante all'ingresso, parzialmente sotto una coperta. Restano aperte tutte le ipotesi",
+     "url": "https://www.rainews.it/video/2026/12/castiglione-del-lago-due-donne-trovate-morte-in-casa-forse-un-omicidio-suicidio-f9ab5bc2-5543-48ff-b6b4-a9d991871897.html",
+     "published": "2026-12-28T21:19:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "trovate morte",
+      "omicidio",
+      "omicidio-suicidio",
+      "provincia di perugia",
+      "via Pellico",
+      "Via Cavour",
+      "Perugia",
+      "Umbria",
+      "Castiglione del Lago",
+      "badante",
+      "Anziana",
+      "Donna anziana",
+      "Carabinieri",
+      "Egle Danesi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798492836915_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Due donne sono state trovate morte in una casa privata tra via Cavour e via Pellico, a Castiglione del Lago, in provincia di Perugia. circa un'ora fa. Si tratta di una 98 enne del posto e della sua badante, di 62 anni, di nazionalità polacca.\nL'allarme è stato dato ai Carabinieri dal figlio della anziana che non aveva notizia della madre dal giorno di Natale.\nSi ipotizza l'omicidio-suicidio ma…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Un'anziana e la badante morte in casa, la 90enne aveva cuscino sul volto",
+     "summary": "E' successo a Castiglione del Lago, ipotesi omicidio-suicidio ma nessun punto fermo",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/unanziana-e-la-badante-trovate-morte-in-casa-tra-le-ipotesi-lomicidio-suicidio_d95ae3cb-c193-4dce-ab3e-6490cfa4a5b3.html",
+     "published": "2026-12-28T20:31:03+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/bd238d60cb253280e0c52273fa41accd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Due donne trovate morte in casa a Castiglione del Lago, una ultra novantenne sul letto con un cuscino sul volto e la sua badante, riversa a terra poco lontano e con una coperta in parte sul corpo. Nessun segno di violenza evidente sui cadaveri o elementi indiscutibili nell'appartamento da far mettere un punto fermo all'indagine dei carabinieri coordinati dalla Procura di Perugia. L'ipotesi…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Anziana morta con badante, aveva cuscino sul volto",
+     "summary": "Varie ipotesi al vaglio, nella casa nessuna evidenza considerata definitiva",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_53fe0f75-9467-43b4-9244-8a8ec7910e68.html",
+     "published": "2026-12-28T19:40:00+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Anziana e badante trovate morte in casa, indagini in corso",
+     "summary": "Sui corpi non ci sarebbero segni evidenti di violenza. La donna di 98 anni è stata trovata sul letto con un cuscino sul volto. La badante di 62 anni in terra con sopra una coperta",
+     "url": "https://www.rainews.it/articoli/2026/12/anziana-e-badante-trovate-morte-in-casa-tra-le-ipotesi-quella-di-omicidio-suicidio-60b03539-97b4-49d9-b7dc-2acd6f1de22c.html",
+     "published": "2026-12-28T19:09:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "trovate morte",
+      "morte",
+      "badante",
+      "Anziana",
+      "provincia di perugia",
+      "Perugia",
+      "Castiglione del Lago",
+      "Alicia Poswiata",
+      "arma",
+      "Carabinieri",
+      "Egle Danesi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798493590202_cdellago.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Perugia, anziana e badante trovate morte in casa a Castiglione del Lago",
+     "summary": "(Adnkronos) - Le indagini non escludono alcuna pista, compresa quella di un possibile omicidio-suicidio",
+     "url": "https://www.adnkronos.com/cronaca/perugia-anziana-e-badante-trovate-morte-castiglione-del-lago_12sE93zl81OJ3qaxl6dIuS",
+     "published": "2026-12-28T18:26:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02a3-2038f2dbde4b-a527bde66261-1000/format/medium/carabinieri_auto23_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Anziana e badante trovate morte in casa, tra ipotesi omicidio-suicidio",
+     "summary": "Indagano i carabinieri, sui corpi non ci sarebbero segni evidenti di violenza",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-e-badante-trovate-morte-in-casa-tra-ipotesi-omicidio-suicidio_4cd82da0-bcfb-4ba4-bce3-6ab53aed9ddb.html",
+     "published": "2026-12-28T17:47:07+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6211,
+   "headline": "Castiglione del Lago, anziana e badante trovate morte in casa nel Perugino",
+   "teaser": "A dare l'allarme sarebbe stato il figlio della donna, che viveva in casa con una badante. Quando l'uomo ha raggiunto l'abitazione, perché non riusciva a mettersi in contatto con la madre, ha trovato i due corpi. Indagini in corso, tra le ipotesi anche quella dell'omicidio-suicidio",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/29e92674c8099c1f2916384833b079ed213d92e4/skytg24/it/cronaca/2026/12/15/centro-commerciale-savona-malore/ambulanza_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "5b84a31f2a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Covid e influenza, contagi in aumento: errori da evitare per non rovinarsi il Capodanno",
+     "summary": "Con oltre 600mila nuovi casi settimanali di infezioni respiratorie in Italia, tra influenza , Covid-19 e virus parainfluenzali, cresce l'attenzione in vista dei festeggiamenti di Capodanno. Cenoni, feste e ritrovi in ambienti chiusi e affollati possono infatti favorire la circolazione dei virus, aumentando i rischi soprattutto per anziani, immunodepressi e persone con patologie croniche. In vista del picco atteso dopo l'Epifania, ecco un decalogo di comportamenti da mettere in atto per proteggersi durante le festività, stilato da Fabrizio Pregliasco, virologo dell'Università di Milano.",
+     "url": "https://tg24.sky.it/salute-e-benessere/2026/12/28/covid-influenza-contagi-errori-da-evitare",
+     "published": "2026-12-29T05:36:06.463422+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/809744330984687456402c1b4247766274c1d94a/skytg24/it/salute-e-benessere/2024/12/16/influenza-picco-esperti/influenza_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nCon oltre 600mila nuovi casi settimanali di infezioni respiratorie in Italia, tra influenza, Covid-19 e virus parainfluenzali, cresce l'attenzione in vista dei festeggiamenti di Capodanno. Cenoni, feste e ritrovi in ambienti chiusi e affollati possono infatti favorire la circolazione dei virus, aumentando i rischi soprattutto per anziani, immunodepressi e persone con patologie…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Covid e influenza, ospedali e studi medici sotto pressione",
+     "summary": "In aumento i contagi di covid e influenza e in tutta Italia i pronto soccorso sono sotto pressione così come i medici di famiglia",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/28/covid-e-influenza-ospedali-e-studi-medici-sotto-pressione-1150173",
+     "published": "2026-12-29T05:36:06.461311+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e4db4c637535c7ea17f78a8da450d1211fae5bbd/skytg24/it/cronaca/video/2026/12/28/1150173_1798472775856_thumb_494.0000001_1798474424047.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In aumento i contagi di covid e influenza e in tutta Italia i pronto soccorso sono sotto pressione così come i medici di famiglia"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Influenza in fase iniziale, Covid più diffuso ma non più grave",
+     "summary": "Esperto: 'il picco influenzale atteso con la riapertura delle scuole'",
+     "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/28/influenza-in-fase-iniziale-covid-piu-diffuso-ma-non-piu-grave_aa23174a-a591-4410-aa07-f293ca62c2b3.html",
+     "published": "2026-12-28T15:46:12+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/faf75f1f5bca07e5e46585c1ee307a7e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La diffusione dell'influenza è agli inizi e il picco è atteso con la riapertura delle scuole, mentre il Covid circola molto più rispetto al 2025 ma senza segni di una maggiore gravità. Lo indica Francesco Broccolo, professore di Microbiologia all'Università del Salento e direttore della Microbiologia e Virologia del P.O. Vito Fazzi di Lecce.\n\"L'influenza di quest'anno è l'H1N1 ed è appena…"
+    }
+   ],
+   "section": "scienza",
+   "score": 2.4377,
+   "headline": "Covid e influenza, contagi in aumento: errori da evitare per non rovinarsi il Capodanno",
+   "teaser": "Con oltre 600mila nuovi casi settimanali di infezioni respiratorie in Italia, tra influenza , Covid-19 e virus parainfluenzali, cresce l'attenzione in vista dei festeggiamenti di Capodanno. Cenoni, feste e ritrovi in ambienti chiusi e affollati possono infatti favorire la circolazione dei virus, aumentando i rischi soprattutto per anziani, immunodepressi e persone con patologie croniche. In vista del picco atteso dopo l'Epifania, ecco un decalogo di comportamenti da mettere in atto per proteggersi durante le festività, stilato da Fabrizio Pregliasco, virologo dell'Università di Milano.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/809744330984687456402c1b4247766274c1d94a/skytg24/it/salute-e-benessere/2024/12/16/influenza-picco-esperti/influenza_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "b7fafa767b",
+   "articles": [
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Video e social trainano il traffico Internet: +67% sulla rete in fibra di Open Fiber",
+     "summary": "Cinque piattaforme generano il 45% dei dati scaricati, il cloud pesa per oltre il 25% dei caricamenti. L'AI incide ancora poco sul traffico",
+     "url": "https://www.rainews.it/articoli/2026/12/video-e-social-trainano-il-traffico-internet-67-sulla-rete-in-fibra-di-open-fiber-1633feae-1e8d-4952-96b5-42cf55d2ef8c.html",
+     "published": "2026-12-28T20:36:00+00:00",
+     "section": "tecnologia",
+     "categories": [
+      "Tech",
+      "Fibra",
+      "traffico internet",
+      "Italia",
+      "Open fiber"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798490639049_router.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sempre più video, social network, servizi cloud e applicazioni di intelligenza artificiale.\nNel 2026 cresce l'intensità con cui gli italiani utilizzano Internet: a novembre il traffico dati sulla rete Open Fiber è aumentato del 67% rispetto allo stesso mese del 2025, mentre i volumi in upload hanno registrato un incremento del 63%.\nÈ quanto emerge dall'analisi dei flussi di traffico…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 0.9269,
+   "headline": "Video e social trainano il traffico Internet: +67% sulla rete in fibra di Open Fiber",
+   "teaser": "Cinque piattaforme generano il 45% dei dati scaricati, il cloud pesa per oltre il 25% dei caricamenti. L'AI incide ancora poco sul traffico",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.rainews.it/dl/img/2026/12/28/1798490639049_router.jpg",
+   "image_credit": "RaiNews",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "f576383a4f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bentornati al Sud, il film con Bisio e Siani incassa 7,7 milioni nel weekend di Natale",
+     "summary": "Bentornati al Sud è il film più visto in Italia nel weekend di Natale, con 955.802 presenze in tre giorni. Sedici anni dopo Benvenuti al Sud , Luca Miniero riporta Claudio Bisio e Alessandro Siani a Castellabate. Alberto è in pensione e sogna una casa in Liguria. Mattia ha altri piani per la liquidazione dell’amico. Vorrebbe investirla in un castello del Cilento da trasformare in un bed and breakfast",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/28/bentornati-al-sud-film-incassi",
+     "published": "2026-12-29T05:36:06.463279+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1e02f3d64bf906763861ba24c60440dbbb13a57e/skytg24/it/spettacolo/cinema/2026/12/28/bentornati-al-sud-film-incassi/Webphoto_Bentornati_al_sud_079328_02.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La prima volta, a spedire Alberto Colombo a Castellabate furono le Poste. Sedici anni dopo, a richiamarlo nel Cilento è il postino, l’amico Mattia Volpe. Bentornati al Sud, la commedia di Luca Miniero con Claudio Bisio e Alessandro Siani, è in testa alla classifica degli incassi in Italia nel weekend di Natale. Tra venerdì 25 e domenica 27 dicembre Cinetel ha registrato per Bentornati al Sud…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale",
+     "summary": "Regge bene il cinema italiano, quarto Milani con Salute! quinto Ozpetek, ottavo Moretti",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
+     "published": "2026-12-28T11:28:06+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/34b7510056bb721e0c8bddb84a7e6766.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "(di Francesca Pierleoni)\n   Bentornati al sud, il terzo capitolo\n(uscito a 14 anni dal secondo, Benvenuti al nord) della saga in\ncommedia con Claudio Bisio e Alessandro Siani spodesta in Italia\nil ritorno degli Avengers con Doomsday e conquista il primo\nposto al botteghino del weekend di Natale. Il film di Luca\nMiniero, stando ai dati Cinetel del weekend (24 - 27 dicembre) \nin tre giorni (è…"
+    }
+   ],
+   "section": "cultura",
+   "score": 2.35,
+   "headline": "Bentornati al Sud, il film con Bisio e Siani incassa 7,7 milioni nel weekend di Natale",
+   "teaser": "Bentornati al Sud è il film più visto in Italia nel weekend di Natale, con 955.802 presenze in tre giorni. Sedici anni dopo Benvenuti al Sud , Luca Miniero riporta Claudio Bisio e Alessandro Siani a Castellabate. Alberto è in pensione e sogna una casa in Liguria. Mattia ha altri piani per la liquidazione dell’amico. Vorrebbe investirla in un castello del Cilento da trasformare in un bed and breakfast",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1e02f3d64bf906763861ba24c60440dbbb13a57e/skytg24/it/spettacolo/cinema/2026/12/28/bentornati-al-sud-film-incassi/Webphoto_Bentornati_al_sud_079328_02.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "e35176fbb9",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Tennis, Musetti batte Alcaraz al Six Kings Slam e va in finale",
+     "summary": "Il tennista carrarino affronterà Djokovic mercoledì 30 dicembre per provare a succedere a Sinner, vincitore delle due precedenti edizioni",
+     "url": "https://tg24.sky.it/sport/2026/12/28/musetti-alcaraz-six-kings-slam",
+     "published": "2026-12-29T05:36:06.460924+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/ec2bbc551079a14e3a5d93f8f03f337d11073414/skytg24/it/sport/2026/12/28/musetti-alcaraz-six-kings-slam/lorenzo-musetti-GettyImages-2311045568.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Continua lo straordinario finale di stagione di Lorenzo Musetti. Il tennista azzurro, grande protagonista nella vittoria azzurra in Coppa Davis, ha raggiunto la finale del Six Kings Slam battendo Carlos Alcaraz in semifinale col punteggio di due set a zero (6-4; 7-5). Nel primo turno, Musetti aveva superato invece il russo Daniil Medvedev.\nLa finale il 30 dicembre\nMercoledì 30 dicembre, Musetti…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
+     "summary": "L'italiano vince 6-4, 7-5 con un break per set: 'La Davis mi ha dato tanta fiducia'. Il serbo ha superato in due set il n.1 del mondo Zverev",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html",
+     "published": "2026-12-28T20:33:58+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/3d5d933f00e6ead8ea1b2c7dbb33c4e4.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lorenzo Musetti è in finale al Six Kings Slam, il torneo-esibizione in corso a Riad (Arabia Saudita), trasmesso in esclusiva su Netflix. Con una prestazione superlativa, il giocatore di Massa Carrara ha battuto Carlos Alcaraz, finalista delle ultime due edizioni, con il punteggio di 6-4, 7-5 in un'ora e mezza. In finale affronterà il redivivo Nole Djiokovic che nell'altra semifibnale ha superato…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Six Kings Slam 2026. la prima semifinale: Musetti batte Alcaraz ed è in finale. Impresa dell'azzurro",
+     "summary": "Mercoledì 30 l'azzurro affronterà Djokovic che nella seconda semifinale ha superato Zverev: con il punteggio di 6-3, 6-4",
+     "url": "https://www.rainews.it/articoli/2026/12/tennis-six-kings-slam-esibizione-arabia-saudita-riad-seconda-giornata-semifinali-musetti-alcaraz-djokovic-zverev-da82e6dc-3aea-4554-b4b4-466f5e921a6b.html",
+     "published": "2026-12-28T20:31:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Tennis",
+      "Semifinali",
+      "Tennis",
+      "Six Kings Slam",
+      "Riad",
+      "Alexander Zverev",
+      "Lorenzo Musetti",
+      "Carlos Alcaraz",
+      "Novak Djokovic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798468153095_Lorenzo_Musetti_e_Carlos_Alcaraz.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sarà Novak Djokovic a sfidare mercoledì 30 l'azzurro Lorenzo Musetti nella finale del Six Kings Slam di Riad, in corso sul cemento indoor della Anb Arena.\nNella seconda semifinale il campione serbo, n.12 del ranking Atp, ha sconfitto il tedesco Alexander Zverev, leader della classifica mondiale, con il punteggio di 6-3 6-4, maturato in un'ora e 31 minuti di gioco.\nLorenzo Musetti è in finale al…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis: Six Kings Slam, Djokovic in finale contro Musetti",
+     "summary": "Il serbo ha battuto Zverev in due set per 6-3 6-4 a Riad",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html",
+     "published": "2026-12-28T20:30:10+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Musetti batte Alcaraz e vola in finale nel Six Kings Slam",
+     "summary": "(Adnkronos) - L'azzurro supera lo spagnolo in 2 set",
+     "url": "https://www.adnkronos.com/sport/musetti-alcaraz-risultato-six-kings-slam_5s9LJleWeJPNuo5E1uVFhK",
+     "published": "2026-12-28T18:33:39+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226a99cc0595-a0903b82f3cd-1000/format/medium/musetti_afp_2812.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Six Kings Slam, Musetti supera Alcaraz in due set e vola in finale",
+     "summary": "(Adnkronos) - L'azzurro si impone sullo spagnolo e ora in finale attende il vincente della sfida tra Djokovic e Zverev",
+     "url": "https://www.adnkronos.com/sport/si-x-kings-slam-musetti-alcaraz_78kJPa4erQD6jYldBzI9yo",
+     "published": "2026-12-28T18:32:02+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-2268a2d88a84-5bd240b37697-1000/format/medium/musetti88_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis: Six Kings Slam, Musetti batte Alcaraz ed é in finale",
+     "summary": "Lo spagnolo esce di scena dopo essere stato sconfitto in due set",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-musetti-batte-alcaraz-ed-e-in-finale_dc489a91-51a9-407d-ac96-38c1ed0dc62a.html",
+     "published": "2026-12-28T18:29:08+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Six Kings Slam, oggi la semifinale Zverev-Djokovic: orario e dove vederla in tv",
+     "summary": "(Adnkronos) - Il tennista tedesco sfida il serbo nel torneo-esibizione di Riad",
+     "url": "https://www.adnkronos.com/sport/six-kings-slam-oggi-semifinale-zverev-djokovic-orario-dove-vederla-tv_1i8oaSwgqdbQuK8dthGAXK",
+     "published": "2026-12-28T16:26:11+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ab-2221327268a8-912c613e554d-1000/format/medium/alexander_zverev.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 3.255,
+   "headline": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
+   "teaser": "L'italiano vince 6-4, 7-5 con un break per set: 'La Davis mi ha dato tanta fiducia'. Il serbo ha superato in due set il n.1 del mondo Zverev",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/ec2bbc551079a14e3a5d93f8f03f337d11073414/skytg24/it/sport/2026/12/28/musetti-alcaraz-six-kings-slam/lorenzo-musetti-GettyImages-2311045568.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "f07e86a090",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attentato a Ranucci, i 4 membri della banda a processo a febbraio",
+     "summary": "Il gip ha accolto la richiesta della Procura di Roma e ha fissato l'udienza davanti al tribunale di Velletri al prossimo 16 febbraio. Per la posizione di Valter Lavitola, reo confesso e mandante dell'azione dinamitarda, i magistrati hanno ancora un mese di tempo per decidere su un eventuale giudizio immediato",
+     "url": "https://tg24.sky.it/cronaca/2026/12/28/attentato-ranucci-banda-processo",
+     "published": "2026-12-29T05:36:06.463350+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/15986994a02c41088ae0388d575c900ea5a8fa2b/skytg24/it/cronaca/2026/10/05/sigfrido-ranucci-sospeso-per-dieci-giorni-dalla-rai/ranucci_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Giudizio immediato per i quattro componenti della banda che ha compiuto l'attentato nei confronti del giornalista Sigfrido Ranucci nell'ottobre del 2025. Il gip ha accolto la richiesta della Procura di Roma e ha fissato l'udienza davanti al tribunale di Velletri al prossimo 16 febbraio.\nQuindici giorni di tempo per chiedere rito abbreviato\nA Saverio Mutone, Pellegrino D'Avino, Antonio Passariello…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Giudizio immediato per la banda dell'attentato a Ranucci",
+     "summary": "Il gip accoglie la richiesta della Dda di Roma. Il giornalista: 'Presto conosceremo i complici'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/attentato-a-ranucci-giudizio-immediato-per-la-banda_64d61370-cfa3-45bb-964b-32b63bca5c94.html",
+     "published": "2026-12-28T17:57:10+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/62d5c05d5fea85879b604723fcddb935.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'esplosione davanti alla villetta di Sigfrido Ranucci, le due automobili distrutte, i danni al cancello e al muro perimetrale dell'abitazione. Un attentato compiuto su mandato dell'imprenditore Valter Lavitola - reo confesso - e che ora approda davanti a un tribunale.\nIl gip di Roma ha disposto il giudizio immediato per i quattro componenti della banda che il 16 ottobre del 2025 piazzò un…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Caso Ranucci, processo agli attentatori il 16 febbraio. Lavitola ammette di essere il mandante",
+     "summary": "Giudizio immediato per i quattro presunti esecutori materiali dell'attentato al conduttore di Report. L'ex direttore de \"L'Avanti!\" sostiene di aver agito per proteggere il giornalista, ma la sua posizione resta al vaglio degli inquirenti",
+     "url": "https://www.rainews.it/video/2026/12/caso-ranucci-processo-agli-attentatori-il-16-febbraio-lavitola-ammette-di-essere-il-mandante-02c27386-f4c5-49a7-a54c-829c5071e2ff.html",
+     "published": "2026-12-28T17:06:00+00:00",
+     "section": null,
+     "categories": [
+      "Giornalismo investigativo",
+      "Ranucci",
+      "Tg1",
+      "Leonardo Zellino"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798465964765__.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "“La verità emerge da sola, la menzogna ha bisogno di complici. E presto li conosceremo: quelli in alto, quelli sotto, quelli a fianco, quelli consapevoli e quelli inconsapevoli. Ma c'è anche chi ha avuto il coraggio di non prestarsi”, scrive Ranucci sui social.\nIl giudice per le indagini preliminari ha disposto il giudizio immediato per i quattro presunti esecutori materiali dell'attacco…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ranucci: giudizio immediato per la 'banda' di esecutori dell'attentato. L'ex conduttore di...",
+     "summary": "AGI - Giudizio immediato per Pellegrino D'Avino , Antonio Passariello , Saverio Mutone e Marika De Filippis , accusati \"con differenti modalità di contribuzione, nella preparazione e nell'esecuzione\" dell' attentato nei confronti di Sigfrido Ranucci , avvenuto nella notte tra il 16 e il 17 ottobre 2025 , quando un ordigno rudimentale aveva distrutto l'auto dell'ex conduttore di Report e quella della figlia che erano parcheggiate davanti alla loro abitazione. Ranucci si \"costituirà parte civile\" Sigfrido Ranucci si costituirà parte civile, assistito dall'avvocato Roberto De Vita, nel processo a carico dei quattro a cui sono contestati i reati di detenzione, porto in luogo pubblico e uso di ordigno esplosivo, minaccia e danneggiamento, aggravati dall'aver agito in più di cinque persone e con modalità di tipo mafioso. Ora dalla fissazione del giudizio immediato i difensori dei quattro hanno 15 giorni di tempo per optare per il giudizio abbreviato. Il processo Il gip di Roma Iole Moricca ha accolto la richiesta del procuratore Francesco Lo Voi e del pm Edoardo De Santis : il processo è stato fissato per il prossimo 16 febbraio davanti al tribunale di Velletri . Dopo le indagini svolte dal Nucleo investigativo dei carabinieri di Roma e Frascati, in particolare, era emerso che \"Passariello e Mutone si erano occupati della fase esecutiva dell'azione consistita nel raggiungimento del luogo dell'attentato con l'autovettura utilizzata per il delitto e nel collocamento dell'ordigno esplosivo\". Passariello si sarebbe occupato dell'organizzazione dell'attentato, mentre l'apporto materiale di D'Avino e De Filippis avrebbe riguardato la fase preparatoria, con il sopralluogo svolto il 10 ottobre 2025 presso l'abitazione del giornalista, sopralluogo al quale risulta avere partecipato anche Saverio Mutone. Un ruolo centrale nell'approvvigionamento del materiale esplosivo e nei rapporti con gli altri componenti del gruppo, inoltre, sarebbe stato svolto da Pellegrino D'Avino. I quattro 'bombaroli' furono arrestati nel giugno scorso, dopo che gli accertamenti tecnici avevano consentito di identificare il veicolo utilizzato per la realizzazione dell'attentato, una Fiat 500X , presente sul luogo dell'esplosione immediatamente prima e dopo la deflagrazione. Un elemento investigativo decisivo nella scoperta degli autori dell'attentato è stato il contratto di noleggio del mezzo risultato intestato a Elio De Luca, zio di Concetta De Luca, figlia della convivente di Passariello, Marotta Benita, e che fu consegnato ai carabinieri dal titolare della società di autonoleggio, Manda Rent S.r.l , Carmine Colucci. Quest'ultimo, in sede di interrogatorio, aveva confermato che l'auto era stata ritirata da Concetta De Luca insieme a Antonio Passariello. Non soltanto. Un'ulteriore conferma ai sospetti, poi, gli investigatori l'hanno trovata nelle conversazioni intercettate di Colucci e dall'analisi dei tabulati telefonici e degli agganci di cella, dalla quale è emerso che tre delle quattro persone componenti la 'banda di bombaroli', \"il 10 ottobre 2025 compivano uno spostamento coordinato dalla provincia di Avellino fino a Torvaianica , con localizzazione nell'area dell'abitazione di Ranucci\", si leggeva nell'ordinanza di custodia cautelare. L'aggravante del metodo mafioso e la posizione di Walter Lavitola Nei mesi scorsi, il tribunale del Riesame aveva respinto il ricorso di uno degli indagati per ottenere la scarcerazione, sottolineando \"l'elevata capacità intimidatoria dell'azione, per il compimento della quale è stato impiegato materiale esplosivo, mezzo certamente idoneo a realizzare un'intimidazione particolarmente potente e a trasmettere un messaggio di forza criminale\". E che - scriveva il gip Francesca Coculo -, \"l'azione era diretta nei confronti di un soggetto che svolge attività di giornalista d'inchiesta e, pertanto, la stessa natura del bersaglio concorre a rivelare una valenza intimidatoria che trascende la mera lesione individuale\". Proprio in virtù di queste considerazioni, agli indagati per cui oggi è stato chiesto il giudizio è stata contestata l'aggravante del metodo mafioso . Stessa sorte per il reo confesso e mandante dell'attentato, l'ex faccendiere Walter Lavitola . \"Mi assumo tutte le responsabilità rispetto all'attentato, Gomes. Avevo la necessità di proteggere Ranucci perché sono suo amico e, per questo, per due mesi, gli ho rappresentato che la sua scorta doveva essere potenziata. Non esiste nessun movente politico, anche perché Ranucci non ha mai manifestato l'intenzione di candidarsi ed entrare in politica\". È questa la versione di Walter Lavitola, recluso dal 10 agosto scorso nel carcere di Rebibbia , anche per lui nelle prossime settimane potrebbero essere chiuse le indagini. Intanto, il factotum del faccendiere, Gomes Tavares , colui che avrebbe preso contatti con la banda e avrebbe fatto da tramite tra il mandante e l'esecutore materiale, risulta ancora latitante e i pm di Roma ne hanno chiesto l' estradizione in Camerun attraverso l'emissione di un mandato di arresto internazionale .",
+     "url": "https://www.agi.it/cronaca/news/2026-12-28/ranucci-giudizio-immediato-esecutori-attentato-40691059/",
+     "published": "2026-12-28T09:58:47+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2022/05/24/181734712-11ca3351-4a59-4d8e-bac9-c9607ef55343.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6,
+   "headline": "Attentato a Ranucci, i 4 membri della banda a processo a febbraio",
+   "teaser": "Il gip ha accolto la richiesta della Procura di Roma e ha fissato l'udienza davanti al tribunale di Velletri al prossimo 16 febbraio. Per la posizione di Valter Lavitola, reo confesso e mandante dell'azione dinamitarda, i magistrati hanno ancora un mese di tempo per decidere su un eventuale giudizio immediato",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/15986994a02c41088ae0388d575c900ea5a8fa2b/skytg24/it/cronaca/2026/10/05/sigfrido-ranucci-sospeso-per-dieci-giorni-dalla-rai/ranucci_ansa.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
+   "source": "ANSA",
+   "published": "2026-12-28T17:09:30+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo",
+   "source": "ANSA",
+   "published": "2026-12-28T16:56:10+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude a +0,40% con Leonardo in testa",
+   "source": "ANSA",
+   "published": "2026-12-28T16:53:15+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Borsa: l'Europa prosegue cauta, cala il petrolio",
+   "source": "ANSA",
+   "published": "2026-12-28T14:59:30+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
+   "source": "ANSA",
+   "published": "2026-12-28T09:41:37+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 781,
+  "facts": 224,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (11)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (48)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (18)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (74)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (61)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (86)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (29)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (12)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (23)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
+ }
+}
