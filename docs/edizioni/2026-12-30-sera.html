@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Mercoledì 30 dicembre 2026 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Mercoledì 30 dicembre 2026 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Spread · 18:10</b>Lo spread tra Btp e Bund chiude sopra i 107 punti</div><div class="tick"><b>Borse europee · 17:51</b>Borsa: l&#39;Europa chiude positiva, Francoforte +0,35%</div><div class="tick"><b>Borsa Milano · 17:47</b>Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce</div><div class="tick"><b>Wall Street · 15:46</b>Borsa: l&#39;Europa in cauto rialzo con Wall Street, focus su verbali Fed</div><div class="tick"><b>Petrolio · 14:10</b>Borsa: l&#39;Europa resta cauta in attesa di Wall Street, giù il petrolio</div><div class="tick"><b>Gas · 08:13</b>Il prezzo del gas viaggia in calo a 63 euro al megawattora</div>
+  </nav>
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="69b2bfabbd">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Manovra 2027 è legge: Irpef, pensioni, bonus famiglie e imprese</h3>
+            <p class="teaser">Il Senato ha approvato in via definitiva il 29 dicembre la quinta legge di bilancio del governo Meloni, da 26 miliardi, con misure per famiglie, lavoro e pensioni.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>La legge di bilancio per il 2027 ha ottenuto il via libera definitivo del Senato il 29 dicembre. È la quinta manovra del governo Meloni ed era arrivata in Parlamento a inizio novembre con una dotazione di 26 miliardi.</p><p>Tra le misure principali ci sono l&#39;estensione del taglio Irpef, con il secondo scaglione al 33% che viene allargato, e l&#39;abolizione del bollo auto. Per il lavoro sono previsti incentivi come un premio per i lavoratori under 30 e la proroga della Zes. Per le famiglie il testo raccoglie sostegni diversi: strumenti per accantonare risparmi a favore dei figli, aiuti per passare più tempo con loro nei primi anni di vita e contributi per le spese legate al lavoro dei genitori. Viene prorogato di un anno il bonus da 1.500 euro per le scuole paritarie.</p><p>Sulle pensioni non arriva una riforma complessiva: le novità riguardano la rivalutazione degli assegni all&#39;inflazione, con una stretta che le fonti definiscono divisiva, e la sperimentazione di Quota 64 per l&#39;uscita anticipata.</p><p>Durante l&#39;esame parlamentare il testo ha perso alcune misure rilevanti, come l&#39;aumento dell&#39;Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola. Sono invece entrati un condono e nuove risorse per la sanità.</p>
+      
+      <div class="box why"><b>Perché conta</b>Definisce le regole fiscali e previdenziali del 2027 per buste paga, pensionati, famiglie e imprese, incluse le banche che evitano l&#39;aumento Ires.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>La manovra ha tolto l&#39;aumento Ires per le banche e introdotto Quota 64: come cambiano piani del personale e costo del lavoro nel 2027?</div>
+      <a class="readmore" href="https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/bonus-2027-legge-di-bilancio" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/pensioni-manovra-2027" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/video/2026/12/29/sky-cube-la-manovra-2027-e-legge-quali-misure-prevede-1150320" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/29/manovra-2027-voto-senato-1150354" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-2027-dalla-pensione-a-64-anni-al-taglio-irpef-103bd647-abe3-4767-9852-7957557dc1c1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/novita-manovra-2027-approvata-definitiva-senato-legge-bilancio-38010534-0277-4237-bcfd-a4a4736fce53.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="81086068ef">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.adnkronos.com/resources/02ac-226ca02cecc3-29794f4bb2a4-1000/format/medium/psn_nuovo_assetto_azionario_us.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">19:43 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Polo strategico nazionale: Tim, Leonardo e Poste nuovi soci</h3>
+            <p class="teaser">Completata la riorganizzazione azionaria del Psn, l&#39;infrastruttura cloud per la Pubblica amministrazione: ora Tim ha il 45%, Leonardo il 35% e Poste Italiane il 20%.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Adnkronos</div>
+    <div class="body">
+      
+        <p>Il Polo strategico nazionale (Psn), la società che deve accompagnare le Pubbliche amministrazioni nel completamento della migrazione al cloud, ha un nuovo assetto azionario. Lo ha comunicato la stessa società annunciando il perfezionamento delle operazioni societarie.</p><p>La nuova ripartizione vede Tim al 45%, Leonardo al 35% e Poste Italiane al 20%. Poste ha rilevato la sua quota del 20% da Cdp Equity, mentre Leonardo ha aumentato la propria partecipazione.</p><p>Secondo il Psn, la presenza dei tre gruppi industriali e tecnologici italiani rafforza il ruolo del Polo nella modernizzazione delle infrastrutture digitali strategiche del Paese. Nei prossimi anni la società dovrà sostenere le amministrazioni nei percorsi di migrazione al cloud già avviati.</p><p>La notizia è confermata anche dal Sole 24 Ore, che sottolinea l&#39;ingresso in campo di Poste Italiane e Leonardo.</p>
+      
+      <div class="box why"><b>Perché conta</b>Cambia la governance dell&#39;infrastruttura che ospita dati e servizi digitali della Pa, con l&#39;uscita di Cdp Equity e il rafforzamento di gruppi industriali.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con Poste e Leonardo nel Psn, che opportunità si aprono per i fornitori della Pa sul cloud e sulla sicurezza dei dati?</div>
+      <a class="readmore" href="https://www.adnkronos.com/cronaca/polo-strategico-nazionale-con-poste-tim-leonardo-a-sostegno-della-trasformazione-digitale-della-pa_2E4P13i2wBOnaUSJXlCmqu" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Adnkronos →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.adnkronos.com/cronaca/polo-strategico-nazionale-con-poste-tim-leonardo-a-sostegno-della-trasformazione-digitale-della-pa_2E4P13i2wBOnaUSJXlCmqu" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/polo-strategico-nazionale-cambia-assetto-azionario-campo-poste-italiane-e-leonardo-AJcFZ7zC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2a8ab27318">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0d34698ea6708b6cdb375732303ad3d9470137ba/skytg24/it/politica/video/2026/12/29/1150294_1798554911551_thumb_494.0000001_1798557161853.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Decreto Ucraina approvato, Salvini: nessuna nuova arma fino a fine legislatura</h3>
+            <p class="teaser">Il Consiglio dei ministri ha varato il decreto cornice per gli aiuti a Kiev nel 2027; Salvini sostiene di aver ottenuto da Meloni l&#39;impegno a non inviare nuove armi fino al voto.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il Consiglio dei ministri ha approvato il nuovo decreto legge che fa da cornice per il 2027 all&#39;invio di aiuti, anche militari, all&#39;Ucraina. Il testo proroga al 31 dicembre 2027, previo atto di indirizzo delle Camere, l&#39;autorizzazione a cedere mezzi, materiali ed equipaggiamenti militari e di difesa civile, con priorità a quelli logistici, sanitari, a uso civile e di protezione da attacchi aerei, missilistici, con droni e informatici.</p><p>Prima della riunione il vicepremier e leader della Lega Matteo Salvini, parlando fuori dal Senato, si è detto soddisfatto: a suo dire c&#39;è l&#39;impegno del governo ad approvare il decreto senza nuovi invii di armi fino alla fine della legislatura. Ha aggiunto che la parola della premier vale &#34;più di un atto notarile&#34; e che gli aiuti umanitari non sono in discussione.</p><p>Secondo la Repubblica, Salvini non ha partecipato al Consiglio dei ministri. Fazzolari ha definito la situazione &#34;fisiologica&#34; e, secondo lo stesso quotidiano, ha indicato spedizioni a fine 2027.</p><p>Il Sole 24 Ore conferma il via libera e la posizione della Lega.</p>
+      
+      <div class="box why"><b>Perché conta</b>Fissa il quadro giuridico del sostegno italiano a Kiev per il 2027 e mostra le tensioni nella maggioranza sulla politica di difesa.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Il sostegno militare all&#39;Ucraina resta un tema divisivo nella maggioranza: che riflessi può avere sulle commesse dell&#39;industria della difesa italiana?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/29/guerra-ucraina-salvini-stop-a-nuovo-invio-di-armi-per-kiev-1150294" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/29/guerra-ucraina-salvini-stop-a-nuovo-invio-di-armi-per-kiev-1150294" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/economia/2026/12/29/salvini-ce-limpegno-di-meloni-a-non-inviare-armi-a-kiev-entro-fine-legislatura_ca250218-84e1-4b1c-89fc-eb93178a4365.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ilsole24ore.com/art/ucraina-via-libera-nuovo-decreto-aiuti-salvini-c-e-l-impegno-meloni-non-inviare-nuove-armi-entro-fine-legislatura-AJxSBqzC" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://tg24.sky.it/politica/2026/12/29/decreto-ucraina-aiuti-armi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2026/12/29/news/decreto_armi_ucraina_salvini_fuori_dal_cdm-425833683/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="c59e15fc63">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a4562a433b21b6c6cb887071bf10152572612c29/skytg24/it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa/tajani_cuba_senato_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Attacco Usa a Cuba, Tajani: l&#39;opzione militare non è la soluzione</h3>
+            <p class="teaser">Nell&#39;informativa al Senato il ministro degli Esteri ha chiesto il rispetto del diritto internazionale senza condannare apertamente Washington; le opposizioni chiedono una condanna esplicita.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il ministro degli Esteri Antonio Tajani ha riferito al Senato sull&#39;attacco degli Stati Uniti a Cuba. &#34;Il mondo non ha bisogno di un nuovo conflitto&#34;, ha detto, spiegando che l&#39;Italia ha subito chiesto agli Usa di fermare gli attacchi per evitare un&#39;escalation.</p><p>La linea del governo, ha spiegato, è comprendere le preoccupazioni americane sulla sicurezza della regione, ritenendo però che l&#39;opzione militare non possa risolvere il problema; l&#39;Italia chiede il rispetto del diritto internazionale e sostiene la via diplomatica. Tajani ha anche affermato che il popolo cubano vive sotto repressione.</p><p>Sulla sicurezza dei connazionali, il ministro ha riferito che a Cuba si trovano circa 1.500 italiani, di cui circa 700 all&#39;Avana, e che non si registrano criticità.</p><p>Secondo l&#39;ANSA, il governo evita una condanna esplicita per non compromettere il rapporto con Donald Trump. Le opposizioni insistono nel chiedere di condannare il raid e hanno accusato l&#39;esecutivo di comportarsi da &#34;vassalli&#34;.</p>
+      
+      <div class="box why"><b>Perché conta</b>Definisce la posizione italiana in una crisi che coinvolge gli Stati Uniti, principale alleato, e la sicurezza di circa 1.500 connazionali sull&#39;isola.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Come bilanciare il rapporto con Washington e il richiamo al diritto internazionale? Le aziende con interessi nei Caraibi stanno rivedendo i piani di rischio?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/29/cuba-tajani-italia-chiede-rispetto-diritto-internazionale-1150328" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c69e40d9-50cc-4d09-b94e-9f791b223ab3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_a3f9e81d-6b38-466f-b316-5f18efe2decc.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-29/cuba-attacco-gran-bretagna-40713038/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="573b71cffe">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/abc6a83ed757b4dcfb9250707d55b8710cd4affc/skytg24/it/politica/video/2026/12/29/1150247_1798537886777_thumb_494.0000001_1798539405341.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, Guterres all&#39;Onu: l&#39;attacco Usa viola il diritto internazionale</h3>
+            <p class="teaser">Alla riunione d&#39;emergenza del Consiglio di sicurezza, chiesta da Russia e Cina, il segretario generale ha condannato l&#39;operazione americana; Washington la difende come difesa del proprio territorio.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il Consiglio di sicurezza delle Nazioni Unite si è riunito d&#39;urgenza, su richiesta di Russia e Cina, dopo l&#39;attacco degli Stati Uniti a Cuba. Aprendo la seduta, il segretario generale uscente Antonio Guterres ha condannato l&#39;operazione militare, definendola una violazione del diritto internazionale, e ha detto che &#34;la forza del diritto deve prevalere sul diritto della forza&#34;.</p><p>Guterres ha chiesto di fermare l&#39;escalation e di tenere al centro il popolo cubano, che affronta gravi difficoltà economiche e umanitarie.</p><p>L&#39;ambasciatore statunitense Mike Waltz ha difeso il presidente Trump: secondo lui l&#39;azione è servita a proteggere il territorio americano da una minaccia crescente e una rotta marittima fondamentale. L&#39;Avana ha replicato di non possedere armi offensive, posizione sostenuta anche dall&#39;ambasciatore russo. Mosca e Pechino hanno parlato di violazione del diritto internazionale e Putin, in una telefonata con Miguel Díaz-Canel, ha condannato l&#39;attacco contro una nazione sovrana.</p><p>Secondo la Repubblica, gli Stati Uniti sono rimasti isolati nel Consiglio, con il solo sostegno di Panama.</p>
+      
+      <div class="box why"><b>Perché conta</b>La crisi apre un fronte diplomatico tra Washington e le altre potenze, con possibili ricadute su stabilità regionale e rotte marittime nei Caraibi.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Un nuovo focolaio di tensione tra grandi potenze: quanto pesa sulla percezione del rischio geopolitico nelle nostre scelte di investimento?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-guterres-onu-1150371" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-guterres-onu-1150371" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/29/cuba-attacco-usa-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/antonio-guterres-la-forza-della-legge-deve-prevalere-sulla-legge-della-forza-d8aeb697-5b8f-458a-9c6b-59dde1a5557b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-consiglio-onu_6qQo9TqQBQQ9hvIzjVnoFY" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-29/cuba-onu-condanna-usa-40717152/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/usa-mentre-cresce-la-protesta-contro-lattacco-a-cuba-si-riunisce-il-consiglio-di-sicurezza-onu-cf9f1cb7-7f86-415d-8fd7-cb45d48700fe.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-29/trump-putin-attacco-cuba--40712021/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/cremlino-manteniamo-il-dialogo-con-gli-usa-anche-dopo-lattacco-a-cuba_7b2b0747-9adb-4dd6-8c6a-647731e8607d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/diaz-canel-su-conversazione-con-putin-dalla-russia-sostegno-e-solidarieta-con_90f2e26e-4367-48d5-a55d-222f7cc55a32.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_0304a75f-ce8a-48ff-a2f7-363a622cba6c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/politica/video/2026/12/29/attacco-a-cuba-licheri-governo-non-riesce-a-condannare-usa-1150247" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-presidente-canel-tentativo-di-genocidio-1150255" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/economia/video/2026/12/29/cuba-privatizzazioni-rotte-cobalto-1150344" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/trump-vuole-cuba-protettorato-ma-i-sondaggi-lo-bocciano-piro-usa-092543e5-b38e-407d-b83a-c132e68b5530.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_b198079c-3a83-487d-9cf0-207860c05ac0.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="09cb67cd23">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Spagna, il re incarica Feijóo di formare il nuovo governo</h3>
+            <p class="teaser">Dopo le consultazioni, Felipe VI ha proposto il leader popolare alla guida dell&#39;esecutivo; Vox garantisce il voto, ma un accordo di coalizione ancora manca.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il re di Spagna Felipe VI ha incaricato Alberto Núñez Feijóo, leader del Partito popolare, di formare il nuovo governo. L&#39;annuncio è arrivato dalla presidente del Congresso, Cayetana Álvarez de Toledo, dopo un incontro con il sovrano al Palazzo della Zarzuela, al termine delle consultazioni seguite alle elezioni del 29 novembre.</p><p>Feijóo ha accettato, definendo l&#39;incarico &#34;un onore e una responsabilità&#34;. Nelle consultazioni il re aveva ricevuto i rappresentanti di PP, PSOE e Vox.</p><p>Popolari e Vox hanno insieme la maggioranza assoluta, con 186 seggi su 350. Il leader di Vox Santiago Abascal ha garantito il sostegno all&#39;investitura, ma un accordo di coalizione non è stato ancora raggiunto. Secondo la Repubblica resta sul tavolo anche l&#39;ipotesi di un appoggio esterno e le trattative proseguiranno fino all&#39;11 gennaio.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un cambio di governo a Madrid può modificare equilibri politici europei e orientamenti di politica economica in Spagna.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con un governo PP sostenuto da Vox, cosa può cambiare per le imprese italiane che operano o investono in Spagna?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/29/spagna-re-felipe-vi-incontra-i-leader-dei-partiti-1150275" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/29/spagna-re-felipe-vi-incontra-i-leader-dei-partiti-1150275" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/29/governo-spagna-re-felipe-incarico-feijoo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/spagna-re-felipe-indica-feijo-come-premier-1378d691-3a24-436c-9ef6-6f77024d73f8.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_9e1f99d4-c505-48cb-a636-789533b66d0a.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="34d8549ca3">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/9f9a0403e4237717405525edb76ce2b81b006771/skytg24/it/mondo/video/2026/12/29/1150337_1798563022883_thumb_494.0000001_1798563123090.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, gli Usa mostrano all&#39;Onu foto di droni: crescono i dubbi</h3>
+            <p class="teaser">L&#39;ambasciatore Waltz ha esibito immagini di presunte armi d&#39;attacco cubane; secondo Cnn e New York Times alcuni droni sarebbero modelli economici acquistabili online.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Durante il Consiglio di sicurezza dell&#39;Onu sulla crisi cubana, l&#39;ambasciatore statunitense Mike Waltz ha mostrato alcune fotografie che, secondo lui, documentano armi cubane &#34;sofisticate&#34; e d&#39;attacco, una minaccia per la sicurezza degli Stati Uniti. Sono le stesse immagini già pubblicate sui social dal presidente Donald Trump.</p><p>L&#39;amministrazione americana sostiene che il programma cubano comprendesse droni aerei, missili, imbarcazioni senza equipaggio, siluri e mezzi subacquei in grado di minacciare forze, rotte marittime e territorio degli Stati Uniti. L&#39;Avana ha respinto le accuse come &#34;calunniose e false&#34;.</p><p>Le prove sono contestate. Secondo Cnn e New York Times, alcuni droni nelle foto somiglierebbero a un modello commerciale acquistabile online a meno di 200 dollari, avrebbero cariche esplosive limitate e non raggiungerebbero Key West, a 145 chilometri. Di parere opposto l&#39;imprenditore tecnologico Palmer Luckey, secondo cui quei velivoli avrebbero potuto colpire gli Stati Uniti.</p><p>Secondo RaiNews, nell&#39;attacco i caccia F-35 americani hanno bombardato alcuni magazzini sull&#39;isola.</p>
+      
+      <div class="box why"><b>Perché conta</b>La solidità delle prove influisce sulla legittimità dell&#39;attacco e sulla tenuta del consenso internazionale verso Washington.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Droni da poche centinaia di dollari diventano una questione di sicurezza nazionale: quanto incide la tecnologia a basso costo sui rischi che sottovalutiamo?</div>
+      <a class="readmore" href="https://www.rainews.it/video/2026/12/droni-cubani-nel-mirino-perplessita-sugli-f-35-palmer-luckey-sfida-gli-esperti-b3029ca3-18fa-4a58-a83d-403bf9246768.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/29/cuba-waltz-onu-foto-droni-missili-1150337" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/droni-cubani-nel-mirino-perplessita-sugli-f-35-palmer-luckey-sfida-gli-esperti-b3029ca3-18fa-4a58-a83d-403bf9246768.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-29/cuba-onu-usa-foto-false-40718777/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.agi.it/estero/news/2026-12-29/cuba-droni-trump-dubbi-40713858/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="1eabc26188">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/51a39c7aac7e749150448b7916d09cb733efb5a3/skytg24/it/cronaca/2026/12/29/ragazza-morta-in-casa-bologna/polizia-bologna-ragazza-uccisa-ipa-02.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Bologna, giovane trovata morta in centro: si indaga per omicidio</h3>
+            <p class="teaser">Il corpo, con il volto tumefatto e una gamba carbonizzata, è stato trovato in un appartamento di via San Vitale; potrebbe essere una 22enne brasiliana scomparsa.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 30/12</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Una giovane donna è stata trovata morta in un appartamento di via San Vitale, nel centro di Bologna. Polizia e vigili del fuoco sono entrati nell&#39;abitazione nel pomeriggio, dopo che alcuni residenti avevano segnalato odore di fumo e fuliggine dalla porta d&#39;ingresso.</p><p>Il corpo presentava il volto tumefatto e una gamba carbonizzata: gli investigatori ipotizzano un omicidio. Indagano la squadra mobile e il pm di turno, che disporrà l&#39;autopsia per chiarire le cause della morte. Secondo le prime informazioni, la ragazza non abitava nella casa in cui è stata trovata.</p><p>La vittima non è ancora stata identificata ufficialmente. Gli inquirenti valutano la segnalazione della scomparsa di una 22enne brasiliana arrivata in Italia per lavorare come baby sitter, di cui i familiari non avevano notizie da circa otto giorni e per la quale erano stati lanciati appelli sul web. Per il riconoscimento ci si sta attivando anche con l&#39;ambasciata.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un caso di cronaca grave che riporta l&#39;attenzione sulla violenza contro le donne e sulla tutela di chi lavora lontano dalla propria famiglia.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Notizia di cronaca da maneggiare con cautela: meglio non usarla come spunto di conversazione professionale.</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/29/ragazza-morta-in-casa-bologna" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/bologna-ipotesi-omicidio-giovane-donna-morta-san-vitale-scomparsa-brasiliana-lethicia-aline-willians-novellini-7bba01df-f930-44d3-a6e3-8d05ea37a32d.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-29/bologna-ragazza-morta-omicidio-40721058/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/articoli/2026/12/bologna-giovane-donna-trovata-morta-in-un-appartamento-in-centro-692f665a-51f9-4a03-8b37-b88028a998f4.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_b5fdf8f9-68f7-4a4b-8c15-387f64e9d51c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/cronaca/bologna-corpo-carbonizzato-ventenne_1W9mFqC8zfmFtg1fkrYeV" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://bologna.repubblica.it/cronaca/2026/12/29/news/donna_trovata_morta_casa_omicidio_via_san_vitale_bologna-425833844/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/29/donna-trovata-morta-in-un-fosso-a-foligno_3891c7b5-da09-48a3-b5d1-d11b73379791.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="044bf4bacb">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/542a6a0ad2b7d9c737075da202f16e492d6f9e3c/skytg24/it/mondo/video/2026/12/30/1150413_1798625789956_thumb_494.0000001_1798627559675.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina: Trump sente Putin per 40 minuti: &#34;Vuole la pace&#34;. Attacchi russi a poche ore dall...</h3>
+            <p class="teaser">AGI - Il presidente Usa, Donald Trump , ha annunciato di aver avuto un colloquio telefonico con il leader russo, Vladimir Putin , &#34;in merito alla guerra tra Russia e Ucraina&#34;. &#34;Ho la netta impressione che il presidente Putin desideri porre fine alla guerra e vedere la pace ! Allo stesso modo, anche i leader europei auspicano la pace: si tratta di una combinazione potente!&#34;, ha scritto Trump sul suo social Truth dopo la prima fase dell&#39;ultimo scambio di prigionieri tra Russia e Ucraina, concordato nei negoziati trilaterali mediati dagli Usa. La conversazione telefonica è durata 40 minuti e, come di consueto, è stata riservata, significativa e costruttiva, ha annunciato Yuri Ushakov, consigliere del presidente russo. &#34;Si è trattato di una telefonata in vista del Capodanno, durata 40 minuti&#34;, ha riferito Ushakov ai giornalisti. Commentando i precedenti colloqui telefonici tra i due leader, Ushakov li ha spesso descritti come riservati, significativi e costruttivi. &#34;È stato questo anche lo spirito della conversazione odierna; tra l&#39;altro, si è trattato dell&#39;ottavo colloquio nel 2016&#34;, ha aggiunto. I due leader hanno discusso anche di Cuba Secondo quanto riportato da Ushakov i due leader avrebbero anche discusso la situazione a Cuba nel corso della telefonata. &#34;Il presidente russo ha naturalmente condiviso la sua valutazione sugli attacchi aerei americani contro il porto dell&#39;Avana&#34;, ha dichiarato ai giornalisti, precisando che il colloquio è avvenuto dopo una conversazione con il presidente cubano Miguel Diaz-Canel. Il Cremlino: Trump auspica una rapida conclusione della guerra Il presidente americano, Donald Trump, &#34;come già in precedenti conversazioni, ha ripetutamente sottolineato il suo interesse per una rapida conclusione del conflitto ucraino e per il raggiungimento di un accordo che garantisca la sicurezza sia della Russia che dell&#39;Ucraina. Gli Stati Uniti sono in stretto contatto con europei e ucraini su questo tema&#34;, ha riferito Ushakov. Secondo quanto affermato da Putin, la conversazione telefonica odierna si è svolta su iniziativa della Russia ed è durata 40 minuti. È stata riservata, informativa e costruttiva. Putin ha fornito una valutazione obiettiva della situazione lungo la linea di contatto, dove le forze armate russe detengono un vantaggio strategico, secondo Mosca. Il presidente russo ha espresso soddisfazione per gli sforzi di mediazione di Washington volti a trovare una soluzione, ha detto Ushakov. Infine, i due leader hanno concordato un nuovo ciclo di colloqui trilaterali sulla questione ucraina negli Emirati Arabi Uniti. Edificio distrutto a Kiev, si scava sotto le macerie Un&#39;esplosione di origine sconosciuta ha sventrato un edificio nella capitale ucraina. Lo ha reso noto il sindaco di Kiev, Vitali Klitschko, aggiungendo che &#34;secondo le prime informazioni, alcune persone sono rimaste bloccate sotto le macerie&#34;. L&#39;incidente è avvenuto in un momento in cui non era in corso alcun allarme aereo. &#34;Un&#39;esplosione e un incendio si sono verificati in un edificio per uffici nel distretto di Sviatochynsky&#34;, una zona prevalentemente residenziale, ha scritto sui social media il sindaco. &#34;La polizia sta indagando sulle circostanze dell&#39;incidente. Pattugliamenti di polizia, soccorritori e medici sono stati inviati sul posto&#34;, ha aggiunto Klitschko. La Russia bombarda l&#39;Ucraina centrale Un attacco russo ha lasciato la città ucraina centrale di Kryvyi Rig senza elettricità , bloccando centinaia di minatori nel sottosuolo; lo ha reso noto mercoledì il capo dell&#39;amministrazione militare regionale. Kryvyi Rig, città natale del presidente Volodymyr Zelensky, si trova a circa 60 chilometri dalla linea del fronte, nella regione centrale ucraina di Dnipropetrovsk, ed è stata ripetutamente presa di mira da droni e missili russi. Gli ultimi raid hanno provocato almeno un morto e un ferito. &#34;A seguito degli attacchi nemici al sistema energetico ucraino, la città è completamente al buio. Ove possibile, tutti i sistemi stanno passando all&#39;alimentazione di emergenza&#34;, ha detto su Telegram Oleksandr Vilkul, capo del consiglio di difesa locale. Blackout a Kryvyi Rig, 223 minatori bloccati nel sottosuolo Vilkul ha aggiunto che 223 minatori sono rimasti bloccati nel sottosuolo a causa dell&#39;interruzione di corrente. &#34;È stata avviata un&#39; operazione di salvataggio per riportare tutti i minatori in superficie&#34;, ha affermato. Scambiati 700 prigionieri di guerra Mosca e Kiev hanno effettuato uno scambio di prigionieri , nel formato di &#39;350 per 350&#39;, per un totale di 700. Lo ha reso noto il ministero della Difesa russo. Gli Emirati Arabi Uniti e gli Stati Uniti hanno fornito una mediazione umanitaria per l&#39;operazione. Lo riferisce Ria Novosti Colpita la rete elettrica L&#39;interruzione si inserisce nel contesto di un più ampio guasto alla rete elettrica ucraina , verificatosi durante la notte. La compagnia elettrica regionale non ha specificato quando l&#39;erogazione di energia potrà essere ripristinata. Vilkul ha invitato i residenti a limitare gli spostamenti, avvertendo che i mezzi di trasporto alimentati a elettricità – tra cui i filobus, utilizzati quotidianamente da oltre 200.000 persone – non potranno funzionare regolarmente. A Kiev, inoltre, questa mattina si sono udite delle esplosioni , poche ore dopo che il presidente Volodymyr Zelensky aveva messo in guardia contro un possibile attacco massiccio da parte della Russia, in vista della tregua per il Capodanno che entrerà n vigore alla mezzanotte di oggi. A seguito di tali attacchi nella capitale, la &#34;situazione relativa all&#39;approvvigionamento elettrico rimane difficile&#34;, ha comunicato l&#39;operatore energetico privato Dtek. Nel nord-est del Paese, il consiglio comunale di Kharkiv ha inoltre segnalato un&#39;interruzione totale dell&#39;elettricità nella città e nella sua regione, attribuendola ad attacchi contro infrastrutture essenziali. Attacchi alla vigilia della tregua di Capodanno Una tregua di 48 ore - la seconda di tre cessate il fuoco previsti per il periodo di Natale e Capodanno, mediati dagli Stati Uniti - entrerà in vigore mercoledì alle 22:01. Ma nonostante l&#39;accordo per una sospensione temporanea degli attacchi, non è stato compiuto alcun progresso verso un cessate il fuoco duraturo o un&#39;intesa per porre fine al conflitto, il più sanguinoso in Europa dalla Seconda guerra mondiale. Guasto generalizzato al sistema energetico ucraino Il blackout rientra in un guasto di portata più ampia, ha comunicato su Telegram la società Kropyvnytskyi Electric Networks. &#34;Alle 2:55 si è verificato un guasto generalizzato nel sistema energetico unificato dell&#39;Ucraina, che ha interrotto completamente l&#39;erogazione di energia elettrica agli utenti, inclusi quelli della regione di Kirovohrad. Non è ancora noto quando la fornitura verrà ripristinata&#34;, si legge nella nota. Vilkul ha invitato i residenti a evitare spostamenti non essenziali durante l&#39;interruzione, sottolineando l&#39;impossibilità di mantenere attivi i servizi di trasporto che dipendono dall&#39;energia elettrica, come i filobus, utilizzati quotidianamente da oltre 200.000 persone. Kharkiv senza elettricità, attacco ucraino in Crimea Nel nord-est, il consiglio comunale di Kharkiv ha segnalato un&#39;interruzione totale dell&#39;energia elettrica in città e nella regione circostante, attribuendola ad attacchi contro infrastrutture critiche nelle vicinanze. In Crimea, territorio annesso dalla Russia, Mikhail Razvozhayev - governatore di Sebastopoli nominato da Mosca - ha dichiarato che le difese aeree e le unità mobili hanno respinto un attacco ucraino, neutralizzando 15 droni. I servizi di emergenza locali hanno riferito che un&#39;abitazione ha preso fuoco vicino alla baia di Streletska e che alcuni detriti sono caduti sul tetto di un edificio. Esplosioni a Kiev, un morto e un ferito a Boryspil Mercoledì mattina si sono udite esplosioni anche a Kiev, poche ore dopo che Zelensky aveva avvertito della possibilità di un massiccio attacco russo in vista della tregua di Capodanno. A Boryspil, un sobborgo della capitale, una persona è rimasta uccisa e un&#39;altra ferita in un &#34;attacco nemico&#34;, ha detto Tymur Tkachenko, capo dell&#39;amministrazione militare della capitale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Mentre si lavora al ritorno a casa di prigionieri ucraini e russi, nuovi attacchi del Cremlino hanno colpito diverse città, da Kyiv a Kryvyj Rih e si registrano almeno 2 morti E ora si guarda anche alla possibilità di una tregua per Capodanno.</p><p>RaiNews: Attacco ucraino nel Kursk, 10 morti. La Francia si offre di intercettare missili russi sull&#39;Ucraina, il Cremlino: &#34;Provocazione&#34;. Al via scambio di 350 prigionieri, domani altri 350 per parte. Un altro scambio il 7 gennaio. La tregua stasera alle 22</p><p>ANSA: Lo ha detto il suo consigliere Yuri Ushakov, citato dall&#39;agenzia Tass.</p><p>ANSA: &#39;Anche gli europei la auspicano, è una combinazione molto significativa&#39;</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/30/ucraina-tra-scambio-di-prigionieri-e-attacchi-russi-1150413" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-a-trump-la-russia-non-vuole-un-breve-armistizio-ma-una-pace-solida_c4728fbf-3657-46c0-b88c-3e32dd32b47d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-ho-parlato-con-putin-ho-la-netta-limpressione-che-voglia-la-pace_3932c7f5-a031-4887-9280-c1f143fb8fbd.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="8dabb02ca8">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0ab25b3c0f3fc903d7ff08d391e05b79b1e658b6/skytg24/it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa/497BE9512D47D4DAEFAF3D4606392AB4.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, l’appello del Papa a Usa e L’Avana: “Dialogo sincero, fermare ogni forma di violenza”</h3>
+            <p class="teaser">“È quanto mai urgente che le autorità degli Stati Uniti d’America e di Cuba avviino un dialogo sincero e costruttivo&#34;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Il bene del popolo cubano deve essere al centro di ogni considerazione e deve orientare ogni decisione&#34;, ha aggiunto il Pontefice: &#34; È necessario superare ogni forma di violenza e favorire un percorso di dialogo e pace nel pieno rispetto della dignità umana, dei diritti umani,…</p><p>ANSA: Il governo offre fino a 2,7 milioni di euro per il leader della guerriglia Iván Márquez</p><p>RaiNews: “È quanto mai urgente che le autorità degli Stati Uniti d’America e di Cuba avviino un dialogo sincero e costruttivo&#34;</p><p>AGI: AGI - Il bene del popolo di Cuba , già provato da una grave crisi economica, deve orientare ogni decisione, serve un &#34;dialogo costruttivo&#34; tra Washington e l&#39;Avana per scongiurare il rischio di un&#39;escalation. Papa Leone segue con &#34;profonda preoccupazione&#34;, la crisi sull&#39;isola…</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/escalation-di-violenza-in-colombia-maxi-taglia-sul-guerrigliero-piu-ricercato_ebb20718-2518-4c4c-a723-066155230768.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/escalation-di-violenza-in-colombia-maxi-taglia-sul-guerrigliero-piu-ricercato_ebb20718-2518-4c4c-a723-066155230768.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/cuba-lappello-del-papa-a-usa-e-lavana-dialogo-sincero-fermare-ogni-forma-di-violenza-760ea6f0-6a98-42c3-abdf-ccf7cc90504b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-30/cuba-papa-leone-usa-40731271/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="740410d25a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4ce8941c5fe4a500c5813b133df5d1df9c07abbd/skytg24/it/cronaca/video/2026/12/30/1150453_1798636175171_thumb_494.0000001_1798636358869.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Roma, sequestrate oltre 2 tonnellate di botti illegali</h3>
+            <p class="teaser">Controlli straordinari in vista di Capodanno a Roma e provincia. Carabinieri e Polizia hanno sequestrato complessivamente oltre due tonnellate e 450 chili di fuochi d&#39;artificio illegali. Sette le persone denunciate dai Carabinieri. Fondamentali anche le segnalazioni dei cittadini attraverso l&#39;app YouPol.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Controlli straordinari in vista di Capodanno a Roma e provincia. Carabinieri e Polizia hanno sequestrato complessivamente oltre due tonnellate e 450 chili di fuochi d&#39;artificio illegali. Sette le persone denunciate dai Carabinieri. Fondamentali anche le segnalazioni dei…</p><p>AGI: AGI - Oltre due tonnellate di botti sequestrati e fatti brillare dalla Polizia di Stato. È il bilancio dei controlli disposti dalla Questura di Roma in tutta la città e intensificati con l&#39;avvicinarsi del Capodanno.. A guidare l&#39;operato degli agenti della Questura di Roma anche…</p><p>RaiNews: Un magazzino colmo di scatoloni con dentro fuochi artificiali pronti per essere smerciati per la festa dell&#39;ultimo dell&#39;anno</p><p>ANSA: Oltre 240mila articoli pirotecnici conservati pericolosamente, denunciati titolari negozi</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/video/2026/12/botti-illegali-il-maxi-sequestro-da-5-tonnellate-della-finanza-tra-guidonia-e-monterotondo-il-video-6c953e0b-3e7f-440f-a43b-3bf0f1514e27.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/video/2026/12/30/roma-sequestro-botti-illegali-1150453" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-30/botti-capodanno-sequestri-roma-40731265/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2026/12/botti-illegali-il-maxi-sequestro-da-5-tonnellate-della-finanza-tra-guidonia-e-monterotondo-il-video-6c953e0b-3e7f-440f-a43b-3bf0f1514e27.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/lazio/notizie/2026/12/30/guardia-di-finanza-sequestra-7-quintali-di-botti-nel-viterbese_6da8edc2-b9b6-4f81-887e-45860f762323.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="b633c5dd4a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cdfa315f7357680eb32c6034f382d517309439b1/skytg24/it/cronaca/2026/12/29/anziana-badante-morte-castiglione-del-lago-indagini-news/anziana_badante_morte_castiglione_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Donne morte a Castiglione del Lago, rintracciato in Polonia il figlio della badante</h3>
+            <p class="teaser">L&#39;uomo, indagato in Italia per duplice omicidio, è stato individuato dalle autorità polacche a seguito di una segnalazione diramata da quelle italiane. Al momento non risulta destinatario di alcun provvedimento restrittivo, ma è stato soltanto rintracciato</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: L&#39;uomo, indagato in Italia per duplice omicidio, è stato individuato dalle autorità polacche a seguito di una segnalazione diramata da quelle italiane. Al momento non risulta destinatario di alcun provvedimento restrittivo, ma è stato soltanto rintracciato</p><p>Adnkronos: (Adnkronos) - L&#39;uomo è indagato per duplice omicidio: si trova negli uffici della polizia polacca</p><p>ANSA: In Brasile il calcio femminile. In calendario gli eventi iridati di sci, atletica e rugby</p><p>RaiNews: A Natale l&#39;uomo era stato a trovare la madre che assisteva una signora di 98 anni, poi aveva fatto perdere le sue tracce</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/sport/2026/12/30/dai-mondiali-donne-allamericas-cup-tutto-lo-sport-del-2027_c6b29e34-ead3-4ee8-85b4-46e7acab099c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/30/anziana-badante-morte-castiglione-del-lago-ultime-notizie" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/cronaca/anziana-badante-castiglione-lago-figlio_GHMnpIEaTb8HZJUNSCHOg" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/sport/2026/12/30/dai-mondiali-donne-allamericas-cup-tutto-lo-sport-del-2027_c6b29e34-ead3-4ee8-85b4-46e7acab099c.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/anziana-uccisa-assieme-alla-badante-i-sospetti-sul-figlio-della-62enne--bd051210-952b-4c40-86b5-871a8e3f07d7.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/30/donne-morte-in-umbria-rintracciato-in-polonia-figlio-della-badante_b75f8d11-649d-456a-9b6f-548c0cfe4669.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/castiglione-del-lago-anziana-e-badante-trovate-morte-doppio-omicidio-4cffc3dc-c175-4127-8d75-a3a29f7d4d52.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cultura</h2>
+  
+  <details class="story" data-id="c97ad743a7">
+    <summary>
+      
+        <div class="row">
+          <img src="https://www.ansa.it/webimages/img_1280x720/2026/9/8/e0bd56c083265cc67c97093c6ad0427d.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:06 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>BellaMa&#39;, sospensione temporanea dal 4 gennaio al 22 febbraio. Diaco: &#34;La mia buona fede tradita da vocabolario non apprezzato da alcuni collaboratori&#34;</h3>
+            <p class="teaser">(Adnkronos) - La Rai: &#34;Gli accertamenti hanno evidenziato criticità nelle modalità di conduzione dell&#39;intervista ad Alberto Ravagnani&#34;. Due ipotesi per sostituire BellaMa&#39;, in pole allungamento Sottile e Delogu</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: ANSA</div>
+    <div class="body">
+      
+        <p>ANSA: Si chiude l&#39;audit interno, scattano &#34;conseguenti iniziative disciplinari e contrattuali&#34;</p><p>RaiNews: Nota della Rai dopo un audit: criticità nelle modalità di conduzione dell&#39;intervista ad Alberto Ravagnani e nella gestione produttiva e organizzativa del programma. La replica: sono in buona fede</p><p>Adnkronos: (Adnkronos) - La Rai: &#34;Gli accertamenti hanno evidenziato criticità nelle modalità di conduzione dell&#39;intervista ad Alberto Ravagnani&#34;. Due ipotesi per sostituire BellaMa&#39;, in pole allungamento Sottile e Delogu</p><p>la Repubblica: Concluso l’audit interno sul programma di Rai 2, sono state rilevate criticità nella conduzione dell’intervista ad Alberto Ravagnani e nella gestione produttiva e organizzativa. La puntata del 31 dicembre andrà regolarmente in onda</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/rai-per-diaco-sospensione-temporanea-del-programma-da-4-gennaio-a-22-febbraio-426da3b1-47f2-4deb-b7ee-9c10559b7189.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/spettacoli/bellama-sospensione-temporanea-programma_62M1vfPr7igcgrlA3G4wNN" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/spettacoli/tv-radio/2026/12/30/news/bellama__stop_temporaneo_per_diaco_dal_4_gennaio_al_22_febbraio_avviate_iniziative_disciplinari-425835987/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 231 · 839 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2026-12-30-sera.html">30/12 sera</a><a href="../edizioni/2026-12-30-mattino.html">30/12 mattino</a><a href="../edizioni/2026-12-29-sera.html">29/12 sera</a><a href="../edizioni/2026-12-29-mattino.html">29/12 mattino</a><a href="../edizioni/2026-12-28-sera.html">28/12 sera</a><a href="../edizioni/2026-12-28-mattino.html">28/12 mattino</a><a href="../edizioni/2026-12-27-sera.html">27/12 sera</a><a href="../edizioni/2026-12-27-mattino.html">27/12 mattino</a><a href="../edizioni/2026-12-26-sera.html">26/12 sera</a><a href="../edizioni/2026-12-26-mattino.html">26/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>

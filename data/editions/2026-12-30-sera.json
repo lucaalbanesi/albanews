@@ -1,0 +1,593 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T17:36:11.683939+00:00",
+ "local_time": "18:36",
+ "top": [],
+ "sections": {
+  "esteri": [
+   "044bf4bacb",
+   "8dabb02ca8"
+  ],
+  "cronaca": [
+   "740410d25a",
+   "b633c5dd4a"
+  ],
+  "cultura": [
+   "c97ad743a7"
+  ]
+ },
+ "stories": [
+  {
+   "id": "044bf4bacb",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, tra scambio di prigionieri e attacchi russi",
+     "summary": "Mentre si lavora al ritorno a casa di prigionieri ucraini e russi, nuovi attacchi del Cremlino hanno colpito diverse città, da Kyiv a Kryvyj Rih e si registrano almeno 2 morti E ora si guarda anche alla possibilità di una tregua per Capodanno.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/30/ucraina-tra-scambio-di-prigionieri-e-attacchi-russi-1150413",
+     "published": "2026-12-30T17:36:13.330287+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/542a6a0ad2b7d9c737075da202f16e492d6f9e3c/skytg24/it/mondo/video/2026/12/30/1150413_1798625789956_thumb_494.0000001_1798627559675.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Mentre si lavora al ritorno a casa di prigionieri ucraini e russi, nuovi attacchi del Cremlino hanno colpito diverse città, da Kyiv a Kryvyj Rih e si registrano almeno 2 morti E ora si guarda anche alla possibilità di una tregua per Capodanno."
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Trump: \"Ho parlato con Putin, vuole la pace\". Nuovo round di colloqui Russia-Ucraina-Usa a gennaio",
+     "summary": "Attacco ucraino nel Kursk, 10 morti. La Francia si offre di intercettare missili russi sull'Ucraina, il Cremlino: \"Provocazione\". Al via scambio di 350 prigionieri, domani altri 350 per parte. Un altro scambio il 7 gennaio. La tregua stasera alle 22",
+     "url": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html",
+     "published": "2026-12-30T15:24:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "tregua",
+      "aiuti",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Mosca",
+      "Stati Uniti",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Europa",
+      "Kiev",
+      "Donald Trump",
+      "Unione Europea",
+      "Ucraina",
+      "NATO",
+      "Vladimir Putin",
+      "Commissione Europea",
+      "onu",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/19/1795064981374_RainewsScreenshotms.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "“Il direttore è russo”: Tv baltiche boicottano Concerto di Capodanno di Vienna\nLe emittenti pubbliche di Lettonia, Lituania ed Estonia non trasmetteranno il tradizionale Concerto di Capodanno della Filarmonica di Vienna in programma il 1° gennaio, in segno di protesta contro la partecipazione del direttore d'orchestra russo Tugan Sokhiev. La decisione, resa nota dalle tv Lsm, Lrt ed Err e…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Al via lo scambio di prigionieri Mosca-Kiev, atterrato in Bielorussia volo con ucraini",
+     "summary": "",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html",
+     "published": "2026-12-30T12:37:02+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/5/6/49a6dc8684bdaa4d68ba48fa82fda88a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Al via lo scambio di prigionieri tra\nRussia e Ucraina, parte degli accordi che hanno portato alle\ntregue natalizie tra i due Paesi. Il primo aereo da trasporto\nmilitare con a bordo prigionieri di guerra ucraini è atterrato\nall'aeroporto bielorusso di Gomel, ha riferito l'agenzia\nbielorussa Belta. Gli ucraini viaggeranno in autobus fino al\ncheckpoint di Novaya Guta, dove avverrà lo scambio.\n      …"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Putin a Trump, 'la Russia non vuole un breve armistizio ma una pace solida'",
+     "summary": "Lo ha detto il suo consigliere Yuri Ushakov, citato dall'agenzia Tass.",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-a-trump-la-russia-non-vuole-un-breve-armistizio-ma-una-pace-solida_c4728fbf-3657-46c0-b88c-3e32dd32b47d.html",
+     "published": "2026-12-30T15:35:17+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Trump, 'ho parlato con Putin, ho la netta l'impressione che voglia la pace'",
+     "summary": "'Anche gli europei la auspicano, è una combinazione molto significativa'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-ho-parlato-con-putin-ho-la-netta-limpressione-che-voglia-la-pace_3932c7f5-a031-4887-9280-c1f143fb8fbd.html",
+     "published": "2026-12-30T14:11:08+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ucraina: Trump sente Putin per 40 minuti: \"Vuole la pace\". Attacchi russi a poche ore dall...",
+     "summary": "AGI - Il presidente Usa, Donald Trump , ha annunciato di aver avuto un colloquio telefonico con il leader russo, Vladimir Putin , \"in merito alla guerra tra Russia e Ucraina\". \"Ho la netta impressione che il presidente Putin desideri porre fine alla guerra e vedere la pace ! Allo stesso modo, anche i leader europei auspicano la pace: si tratta di una combinazione potente!\", ha scritto Trump sul suo social Truth dopo la prima fase dell'ultimo scambio di prigionieri tra Russia e Ucraina, concordato nei negoziati trilaterali mediati dagli Usa. La conversazione telefonica è durata 40 minuti e, come di consueto, è stata riservata, significativa e costruttiva, ha annunciato Yuri Ushakov, consigliere del presidente russo. \"Si è trattato di una telefonata in vista del Capodanno, durata 40 minuti\", ha riferito Ushakov ai giornalisti. Commentando i precedenti colloqui telefonici tra i due leader, Ushakov li ha spesso descritti come riservati, significativi e costruttivi. \"È stato questo anche lo spirito della conversazione odierna; tra l'altro, si è trattato dell'ottavo colloquio nel 2016\", ha aggiunto. I due leader hanno discusso anche di Cuba Secondo quanto riportato da Ushakov i due leader avrebbero anche discusso la situazione a Cuba nel corso della telefonata. \"Il presidente russo ha naturalmente condiviso la sua valutazione sugli attacchi aerei americani contro il porto dell'Avana\", ha dichiarato ai giornalisti, precisando che il colloquio è avvenuto dopo una conversazione con il presidente cubano Miguel Diaz-Canel. Il Cremlino: Trump auspica una rapida conclusione della guerra Il presidente americano, Donald Trump, \"come già in precedenti conversazioni, ha ripetutamente sottolineato il suo interesse per una rapida conclusione del conflitto ucraino e per il raggiungimento di un accordo che garantisca la sicurezza sia della Russia che dell'Ucraina. Gli Stati Uniti sono in stretto contatto con europei e ucraini su questo tema\", ha riferito Ushakov. Secondo quanto affermato da Putin, la conversazione telefonica odierna si è svolta su iniziativa della Russia ed è durata 40 minuti. È stata riservata, informativa e costruttiva. Putin ha fornito una valutazione obiettiva della situazione lungo la linea di contatto, dove le forze armate russe detengono un vantaggio strategico, secondo Mosca. Il presidente russo ha espresso soddisfazione per gli sforzi di mediazione di Washington volti a trovare una soluzione, ha detto Ushakov. Infine, i due leader hanno concordato un nuovo ciclo di colloqui trilaterali sulla questione ucraina negli Emirati Arabi Uniti. Edificio distrutto a Kiev, si scava sotto le macerie Un'esplosione di origine sconosciuta ha sventrato un edificio nella capitale ucraina. Lo ha reso noto il sindaco di Kiev, Vitali Klitschko, aggiungendo che \"secondo le prime informazioni, alcune persone sono rimaste bloccate sotto le macerie\". L'incidente è avvenuto in un momento in cui non era in corso alcun allarme aereo. \"Un'esplosione e un incendio si sono verificati in un edificio per uffici nel distretto di Sviatochynsky\", una zona prevalentemente residenziale, ha scritto sui social media il sindaco. \"La polizia sta indagando sulle circostanze dell'incidente. Pattugliamenti di polizia, soccorritori e medici sono stati inviati sul posto\", ha aggiunto Klitschko. La Russia bombarda l'Ucraina centrale Un attacco russo ha lasciato la città ucraina centrale di Kryvyi Rig senza elettricità , bloccando centinaia di minatori nel sottosuolo; lo ha reso noto mercoledì il capo dell'amministrazione militare regionale. Kryvyi Rig, città natale del presidente Volodymyr Zelensky, si trova a circa 60 chilometri dalla linea del fronte, nella regione centrale ucraina di Dnipropetrovsk, ed è stata ripetutamente presa di mira da droni e missili russi. Gli ultimi raid hanno provocato almeno un morto e un ferito. \"A seguito degli attacchi nemici al sistema energetico ucraino, la città è completamente al buio. Ove possibile, tutti i sistemi stanno passando all'alimentazione di emergenza\", ha detto su Telegram Oleksandr Vilkul, capo del consiglio di difesa locale. Blackout a Kryvyi Rig, 223 minatori bloccati nel sottosuolo Vilkul ha aggiunto che 223 minatori sono rimasti bloccati nel sottosuolo a causa dell'interruzione di corrente. \"È stata avviata un' operazione di salvataggio per riportare tutti i minatori in superficie\", ha affermato. Scambiati 700 prigionieri di guerra Mosca e Kiev hanno effettuato uno scambio di prigionieri , nel formato di '350 per 350', per un totale di 700. Lo ha reso noto il ministero della Difesa russo. Gli Emirati Arabi Uniti e gli Stati Uniti hanno fornito una mediazione umanitaria per l'operazione. Lo riferisce Ria Novosti Colpita la rete elettrica L'interruzione si inserisce nel contesto di un più ampio guasto alla rete elettrica ucraina , verificatosi durante la notte. La compagnia elettrica regionale non ha specificato quando l'erogazione di energia potrà essere ripristinata. Vilkul ha invitato i residenti a limitare gli spostamenti, avvertendo che i mezzi di trasporto alimentati a elettricità – tra cui i filobus, utilizzati quotidianamente da oltre 200.000 persone – non potranno funzionare regolarmente. A Kiev, inoltre, questa mattina si sono udite delle esplosioni , poche ore dopo che il presidente Volodymyr Zelensky aveva messo in guardia contro un possibile attacco massiccio da parte della Russia, in vista della tregua per il Capodanno che entrerà n vigore alla mezzanotte di oggi. A seguito di tali attacchi nella capitale, la \"situazione relativa all'approvvigionamento elettrico rimane difficile\", ha comunicato l'operatore energetico privato Dtek. Nel nord-est del Paese, il consiglio comunale di Kharkiv ha inoltre segnalato un'interruzione totale dell'elettricità nella città e nella sua regione, attribuendola ad attacchi contro infrastrutture essenziali. Attacchi alla vigilia della tregua di Capodanno Una tregua di 48 ore - la seconda di tre cessate il fuoco previsti per il periodo di Natale e Capodanno, mediati dagli Stati Uniti - entrerà in vigore mercoledì alle 22:01. Ma nonostante l'accordo per una sospensione temporanea degli attacchi, non è stato compiuto alcun progresso verso un cessate il fuoco duraturo o un'intesa per porre fine al conflitto, il più sanguinoso in Europa dalla Seconda guerra mondiale. Guasto generalizzato al sistema energetico ucraino Il blackout rientra in un guasto di portata più ampia, ha comunicato su Telegram la società Kropyvnytskyi Electric Networks. \"Alle 2:55 si è verificato un guasto generalizzato nel sistema energetico unificato dell'Ucraina, che ha interrotto completamente l'erogazione di energia elettrica agli utenti, inclusi quelli della regione di Kirovohrad. Non è ancora noto quando la fornitura verrà ripristinata\", si legge nella nota. Vilkul ha invitato i residenti a evitare spostamenti non essenziali durante l'interruzione, sottolineando l'impossibilità di mantenere attivi i servizi di trasporto che dipendono dall'energia elettrica, come i filobus, utilizzati quotidianamente da oltre 200.000 persone. Kharkiv senza elettricità, attacco ucraino in Crimea Nel nord-est, il consiglio comunale di Kharkiv ha segnalato un'interruzione totale dell'energia elettrica in città e nella regione circostante, attribuendola ad attacchi contro infrastrutture critiche nelle vicinanze. In Crimea, territorio annesso dalla Russia, Mikhail Razvozhayev - governatore di Sebastopoli nominato da Mosca - ha dichiarato che le difese aeree e le unità mobili hanno respinto un attacco ucraino, neutralizzando 15 droni. I servizi di emergenza locali hanno riferito che un'abitazione ha preso fuoco vicino alla baia di Streletska e che alcuni detriti sono caduti sul tetto di un edificio. Esplosioni a Kiev, un morto e un ferito a Boryspil Mercoledì mattina si sono udite esplosioni anche a Kiev, poche ore dopo che Zelensky aveva avvertito della possibilità di un massiccio attacco russo in vista della tregua di Capodanno. A Boryspil, un sobborgo della capitale, una persona è rimasta uccisa e un'altra ferita in un \"attacco nemico\", ha detto Tymur Tkachenko, capo dell'amministrazione militare della capitale.",
+     "url": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/",
+     "published": "2026-12-30T16:09:32+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/30/071200807-0f4ec597-cd19-4498-b55f-a7b618322ac2.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6877,
+   "headline": "Ucraina: Trump sente Putin per 40 minuti: \"Vuole la pace\". Attacchi russi a poche ore dall...",
+   "teaser": "AGI - Il presidente Usa, Donald Trump , ha annunciato di aver avuto un colloquio telefonico con il leader russo, Vladimir Putin , \"in merito alla guerra tra Russia e Ucraina\". \"Ho la netta impressione che il presidente Putin desideri porre fine alla guerra e vedere la pace ! Allo stesso modo, anche i leader europei auspicano la pace: si tratta di una combinazione potente!\", ha scritto Trump sul suo social Truth dopo la prima fase dell'ultimo scambio di prigionieri tra Russia e Ucraina, concordato nei negoziati trilaterali mediati dagli Usa. La conversazione telefonica è durata 40 minuti e, come di consueto, è stata riservata, significativa e costruttiva, ha annunciato Yuri Ushakov, consigliere del presidente russo. \"Si è trattato di una telefonata in vista del Capodanno, durata 40 minuti\", ha riferito Ushakov ai giornalisti. Commentando i precedenti colloqui telefonici tra i due leader, Ushakov li ha spesso descritti come riservati, significativi e costruttivi. \"È stato questo anche lo spirito della conversazione odierna; tra l'altro, si è trattato dell'ottavo colloquio nel 2016\", ha aggiunto. I due leader hanno discusso anche di Cuba Secondo quanto riportato da Ushakov i due leader avrebbero anche discusso la situazione a Cuba nel corso della telefonata. \"Il presidente russo ha naturalmente condiviso la sua valutazione sugli attacchi aerei americani contro il porto dell'Avana\", ha dichiarato ai giornalisti, precisando che il colloquio è avvenuto dopo una conversazione con il presidente cubano Miguel Diaz-Canel. Il Cremlino: Trump auspica una rapida conclusione della guerra Il presidente americano, Donald Trump, \"come già in precedenti conversazioni, ha ripetutamente sottolineato il suo interesse per una rapida conclusione del conflitto ucraino e per il raggiungimento di un accordo che garantisca la sicurezza sia della Russia che dell'Ucraina. Gli Stati Uniti sono in stretto contatto con europei e ucraini su questo tema\", ha riferito Ushakov. Secondo quanto affermato da Putin, la conversazione telefonica odierna si è svolta su iniziativa della Russia ed è durata 40 minuti. È stata riservata, informativa e costruttiva. Putin ha fornito una valutazione obiettiva della situazione lungo la linea di contatto, dove le forze armate russe detengono un vantaggio strategico, secondo Mosca. Il presidente russo ha espresso soddisfazione per gli sforzi di mediazione di Washington volti a trovare una soluzione, ha detto Ushakov. Infine, i due leader hanno concordato un nuovo ciclo di colloqui trilaterali sulla questione ucraina negli Emirati Arabi Uniti. Edificio distrutto a Kiev, si scava sotto le macerie Un'esplosione di origine sconosciuta ha sventrato un edificio nella capitale ucraina. Lo ha reso noto il sindaco di Kiev, Vitali Klitschko, aggiungendo che \"secondo le prime informazioni, alcune persone sono rimaste bloccate sotto le macerie\". L'incidente è avvenuto in un momento in cui non era in corso alcun allarme aereo. \"Un'esplosione e un incendio si sono verificati in un edificio per uffici nel distretto di Sviatochynsky\", una zona prevalentemente residenziale, ha scritto sui social media il sindaco. \"La polizia sta indagando sulle circostanze dell'incidente. Pattugliamenti di polizia, soccorritori e medici sono stati inviati sul posto\", ha aggiunto Klitschko. La Russia bombarda l'Ucraina centrale Un attacco russo ha lasciato la città ucraina centrale di Kryvyi Rig senza elettricità , bloccando centinaia di minatori nel sottosuolo; lo ha reso noto mercoledì il capo dell'amministrazione militare regionale. Kryvyi Rig, città natale del presidente Volodymyr Zelensky, si trova a circa 60 chilometri dalla linea del fronte, nella regione centrale ucraina di Dnipropetrovsk, ed è stata ripetutamente presa di mira da droni e missili russi. Gli ultimi raid hanno provocato almeno un morto e un ferito. \"A seguito degli attacchi nemici al sistema energetico ucraino, la città è completamente al buio. Ove possibile, tutti i sistemi stanno passando all'alimentazione di emergenza\", ha detto su Telegram Oleksandr Vilkul, capo del consiglio di difesa locale. Blackout a Kryvyi Rig, 223 minatori bloccati nel sottosuolo Vilkul ha aggiunto che 223 minatori sono rimasti bloccati nel sottosuolo a causa dell'interruzione di corrente. \"È stata avviata un' operazione di salvataggio per riportare tutti i minatori in superficie\", ha affermato. Scambiati 700 prigionieri di guerra Mosca e Kiev hanno effettuato uno scambio di prigionieri , nel formato di '350 per 350', per un totale di 700. Lo ha reso noto il ministero della Difesa russo. Gli Emirati Arabi Uniti e gli Stati Uniti hanno fornito una mediazione umanitaria per l'operazione. Lo riferisce Ria Novosti Colpita la rete elettrica L'interruzione si inserisce nel contesto di un più ampio guasto alla rete elettrica ucraina , verificatosi durante la notte. La compagnia elettrica regionale non ha specificato quando l'erogazione di energia potrà essere ripristinata. Vilkul ha invitato i residenti a limitare gli spostamenti, avvertendo che i mezzi di trasporto alimentati a elettricità – tra cui i filobus, utilizzati quotidianamente da oltre 200.000 persone – non potranno funzionare regolarmente. A Kiev, inoltre, questa mattina si sono udite delle esplosioni , poche ore dopo che il presidente Volodymyr Zelensky aveva messo in guardia contro un possibile attacco massiccio da parte della Russia, in vista della tregua per il Capodanno che entrerà n vigore alla mezzanotte di oggi. A seguito di tali attacchi nella capitale, la \"situazione relativa all'approvvigionamento elettrico rimane difficile\", ha comunicato l'operatore energetico privato Dtek. Nel nord-est del Paese, il consiglio comunale di Kharkiv ha inoltre segnalato un'interruzione totale dell'elettricità nella città e nella sua regione, attribuendola ad attacchi contro infrastrutture essenziali. Attacchi alla vigilia della tregua di Capodanno Una tregua di 48 ore - la seconda di tre cessate il fuoco previsti per il periodo di Natale e Capodanno, mediati dagli Stati Uniti - entrerà in vigore mercoledì alle 22:01. Ma nonostante l'accordo per una sospensione temporanea degli attacchi, non è stato compiuto alcun progresso verso un cessate il fuoco duraturo o un'intesa per porre fine al conflitto, il più sanguinoso in Europa dalla Seconda guerra mondiale. Guasto generalizzato al sistema energetico ucraino Il blackout rientra in un guasto di portata più ampia, ha comunicato su Telegram la società Kropyvnytskyi Electric Networks. \"Alle 2:55 si è verificato un guasto generalizzato nel sistema energetico unificato dell'Ucraina, che ha interrotto completamente l'erogazione di energia elettrica agli utenti, inclusi quelli della regione di Kirovohrad. Non è ancora noto quando la fornitura verrà ripristinata\", si legge nella nota. Vilkul ha invitato i residenti a evitare spostamenti non essenziali durante l'interruzione, sottolineando l'impossibilità di mantenere attivi i servizi di trasporto che dipendono dall'energia elettrica, come i filobus, utilizzati quotidianamente da oltre 200.000 persone. Kharkiv senza elettricità, attacco ucraino in Crimea Nel nord-est, il consiglio comunale di Kharkiv ha segnalato un'interruzione totale dell'energia elettrica in città e nella regione circostante, attribuendola ad attacchi contro infrastrutture critiche nelle vicinanze. In Crimea, territorio annesso dalla Russia, Mikhail Razvozhayev - governatore di Sebastopoli nominato da Mosca - ha dichiarato che le difese aeree e le unità mobili hanno respinto un attacco ucraino, neutralizzando 15 droni. I servizi di emergenza locali hanno riferito che un'abitazione ha preso fuoco vicino alla baia di Streletska e che alcuni detriti sono caduti sul tetto di un edificio. Esplosioni a Kiev, un morto e un ferito a Boryspil Mercoledì mattina si sono udite esplosioni anche a Kiev, poche ore dopo che Zelensky aveva avvertito della possibilità di un massiccio attacco russo in vista della tregua di Capodanno. A Boryspil, un sobborgo della capitale, una persona è rimasta uccisa e un'altra ferita in un \"attacco nemico\", ha detto Tymur Tkachenko, capo dell'amministrazione militare della capitale.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/542a6a0ad2b7d9c737075da202f16e492d6f9e3c/skytg24/it/mondo/video/2026/12/30/1150413_1798625789956_thumb_494.0000001_1798627559675.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "8dabb02ca8",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Papa Leone: \"Percorso di dialogo tra Cuba e Usa è urgente, scongiurare escalation\"",
+     "summary": "\"Il bene del popolo cubano deve essere al centro di ogni considerazione e deve orientare ogni decisione\", ha aggiunto il Pontefice: \" È necessario superare ogni forma di violenza e favorire un percorso di dialogo e pace nel pieno rispetto della dignità umana, dei diritti umani, delle libertà civili e della sovranità nazionale\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa",
+     "published": "2026-12-30T17:36:13.330484+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0ab25b3c0f3fc903d7ff08d391e05b79b1e658b6/skytg24/it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa/497BE9512D47D4DAEFAF3D4606392AB4.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Anche Papa Leone è intervenuto con un appello per fermare la possibile escalation militare a seguito dell'attacco ordinato da Donald Trump contro Cuba (TUTTI GLI AGGIORNAMENTI IN DIRETTA).\n\"Seguo con profonda preoccupazione le notizie che giungono da Cuba\", ha detto il Pontefice al termine dell'Udienza Generale. \"È quanto mai urgente che le autorità degli Stati Uniti d'America e di Cuba avviino…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Escalation di violenza in Colombia, maxi taglia sul guerrigliero più ricercato",
+     "summary": "Il governo offre fino a 2,7 milioni di euro per il leader della guerriglia Iván Márquez",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/escalation-di-violenza-in-colombia-maxi-taglia-sul-guerrigliero-piu-ricercato_ebb20718-2518-4c4c-a723-066155230768.html",
+     "published": "2026-12-30T16:37:54+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2025/8/11/07a919670d28bd65512e4df9c29e3a67.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il governo colombiano di Abaleardo\nde la Espriella offre una ricompensa fino a 10 miliardi di pesos\n(oltre 2,7 milioni di euro) per informazioni che portino alla\ncattura del capo delle fazioni dissidenti delle ex Farc (Forze\narmate rivoluzionarie della Colombia), Luciano Marín, meglio\nconosciuto come 'Iván Márquez'.\n                                    \nSu di lui pende anche una richiesta di…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Cuba, l’appello del Papa a Usa e L’Avana: “Dialogo sincero, fermare ogni forma di violenza”",
+     "summary": "“È quanto mai urgente che le autorità degli Stati Uniti d’America e di Cuba avviino un dialogo sincero e costruttivo\"",
+     "url": "https://www.rainews.it/articoli/2026/12/cuba-lappello-del-papa-a-usa-e-lavana-dialogo-sincero-fermare-ogni-forma-di-violenza-760ea6f0-6a98-42c3-abdf-ccf7cc90504b.html",
+     "published": "2026-12-30T12:40:00+00:00",
+     "section": null,
+     "categories": [
+      "Vaticano",
+      "attacco a cuba",
+      "Cuba",
+      "Papa Leone XIV"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798630178924_rainewscceddeb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dopo la catechesi, pronunciata durante l’ultima udienza generale dell’anno nell’Aula Paolo VI, la voce di Papa Leone XIV si leva con accenti di forte preoccupazione sulla crisi tra Stati Uniti e Cuba. Il Pontefice afferma di seguire con “profonda preoccupazione” le notizie che giungono dall’isola e rivolge un accorato appello alle autorità dei due Paesi:\n“È quanto mai urgente che le autorità…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "L'appello di Leone per l'Avana: \"Cuba e gli Usa dialoghino per il bene del popolo\"",
+     "summary": "AGI - Il bene del popolo di Cuba , già provato da una grave crisi economica, deve orientare ogni decisione, serve un \"dialogo costruttivo\" tra Washington e l'Avana per scongiurare il rischio di un'escalation. Papa Leone segue con \"profonda preoccupazione\", la crisi sull'isola caraibica dopo l' azione militare avvenuta nella notte di lunedì 28 dicembre ordinata da Donald Trump. Leone: \"tra Cuba e Stati Uniti ci sia un dialogo costruttivo\" \"Seguo con profonda preoccupazione le notizie che giungono da Cuba. E' quanto mai urgente che le autorità degli Stati Uniti d'America e di Cuba avviino un dialogo sincero e costruttivo per scongiurare un'iniziativa che possa ulteriormente peggiorare le difficili condizioni di un popolo già duramente provato da una grave crisi economica\", ha detto Papa Leone al termine dell'Udienza Generale. \"Il bene del popolo cubano orienti ogni decisione\" \"Il bene del popolo cubano deve essere al centro di ogni considerazione e deve orientare ogni decisione. E' necessario superare ogni forma di violenza e favorire un percorso di dialogo e pace nel pieno rispetto della dignità umana dei diritti umani, delle libertà civili e della sovranità nazionale\", è l'appello del Pontefice. Incertezze ma anche fiducia per il nuovo anno \"Al termine di quest’anno vi invito ad affidare a Dio le gioie e le sofferenze dell’anno trascorso. Chiediamo al Signore di portare a compimento ciò che abbiamo iniziato nel suo nome. Entriamo , nonostante tutte le preoccupazioni e le incertezze , con fiducia nel nuovo anno, nella salda speranza dell’aiuto e del sostegno di Dio\", sono le parole di Papa Leone, nell'Udienza Generale, pronunciate durante i saluti ai fedeli di lingua tedesca. Una bimba si sporge da transenne e il Papa la prende \"al volo\" Poi un curioso 'fuoriprogramma'. Papa Leone ha abbracciato una bambina , di circa 4 anni, \"prendendola al volo\", durante la sua entrata in Aula Paolo VI per l'Udienza Generale. I fedeli si sono accalcati lungo le transenne per salutare il Pontefice. Un papà, aveva fatto sedere sua figlia sulla transenna e quando Leone è passato, si è fermato accanto a loro per prendere dei doni che la piccola e il papà avevano preparato. Ma la bambina si è sporta un po' troppo e il Papa l'ha presa in braccio. Dall'Aula è partito un grande applauso .",
+     "url": "https://www.agi.it/estero/news/2026-12-30/cuba-papa-leone-usa-40731271/",
+     "published": "2026-12-30T11:36:34+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/30/102334480-77980a07-51f7-4105-8fb7-a9224d1f3c8e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6,
+   "headline": "Cuba, l’appello del Papa a Usa e L’Avana: “Dialogo sincero, fermare ogni forma di violenza”",
+   "teaser": "“È quanto mai urgente che le autorità degli Stati Uniti d’America e di Cuba avviino un dialogo sincero e costruttivo\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/0ab25b3c0f3fc903d7ff08d391e05b79b1e658b6/skytg24/it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa/497BE9512D47D4DAEFAF3D4606392AB4.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  },
+  {
+   "id": "740410d25a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Roma, sequestrate oltre 2 tonnellate di botti illegali",
+     "summary": "Controlli straordinari in vista di Capodanno a Roma e provincia. Carabinieri e Polizia hanno sequestrato complessivamente oltre due tonnellate e 450 chili di fuochi d'artificio illegali. Sette le persone denunciate dai Carabinieri. Fondamentali anche le segnalazioni dei cittadini attraverso l'app YouPol.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/30/roma-sequestro-botti-illegali-1150453",
+     "published": "2026-12-30T17:36:13.324033+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4ce8941c5fe4a500c5813b133df5d1df9c07abbd/skytg24/it/cronaca/video/2026/12/30/1150453_1798636175171_thumb_494.0000001_1798636358869.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Controlli straordinari in vista di Capodanno a Roma e provincia. Carabinieri e Polizia hanno sequestrato complessivamente oltre due tonnellate e 450 chili di fuochi d'artificio illegali. Sette le persone denunciate dai Carabinieri. Fondamentali anche le segnalazioni dei cittadini attraverso l'app YouPol."
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Capodanno, oltre due tonnellate di botti illegali fatti brillare dagli artificieri a Roma",
+     "summary": "AGI - Oltre due tonnellate di botti sequestrati e fatti brillare dalla Polizia di Stato. È il bilancio dei controlli disposti dalla Questura di Roma in tutta la città e intensificati con l'avvicinarsi del Capodanno.. A guidare l'operato degli agenti della Questura di Roma anche i cittadini, che sono ricorsi all'applicazione YouPol della Polizia di Stato per segnalare situazioni di illegalità nella vendita dei fuochi. I sequestri a Trastevere, San Basilio e nel quartiere Casilino Nel dettaglio, a Trastevere, epicentro della movida notturna, all'interno di un'attività commerciale, i poliziotti del commissariato di zona hanno rinvenuto diversi artifici pirotecnici esposti sul bancone dei gelati e destinati alla vendita in assenza delle licenze del caso. A San Basilio, numerosi fuochi, in parte scaduti, sono stati trovati all'interno di un negozio di casalinghi, esposti sugli scaffali. Grazie alle segnalazioni arrivate via YouPol è stato invece possibile risalire a diverse auto in sosta, in particolare nel quartiere Casilino, i cui bagagliai, appena socchiusi, lasciavano vedere il materiale illegale. I controlli a Frascati e Tivoli A Frascati il materiale pirotecnico, anche in questo caso privo dei requisiti di legge, era stoccato all'interno di un veicolo parcheggiato in un'area privata. Uno scenario 'casalingo' è quello riscontrato dagli agenti del commissariato di Tivoli, imbattutisi in diverse batterie di fuochi d'artificio, razzi e prodotti idonei a generare emissioni sonore. Tutti i prodotti sequestrati sono stati fatti brillare in condizioni di sicurezza dal personale specializzato del Nucleo artificieri dell'Ufficio prevenzione generale e soccorso pubblico della Questura. Le raccomandazioni della Questura per un Capodanno in sicurezza Alla vigilia del Capodanno la stessa Questura raccomanda \"l'acquisto di prodotti rispondenti ai requisiti di legalità, attraverso una filiera di distribuzione certificata ed affidata ad attività commerciali munite delle autorizzazioni amministrative prescritte. Si sensibilizza a diffidare da filiere di distribuzione improvvisate sulla sede stradale attraverso attività di vendita ambulante, così come a scongiurare l'acquisto di prodotti privi della marcatura CE e delle indicazioni utili alle modalità di utilizzo\". Nell'interesse della pubblica incolumità, \"è possibile far pervenire alla Polizia di Stato segnalazioni anche in forma anonima, circa modalità e strumenti di vendita di prodotti pirotecnici illegali che potrebbero esporre a gravi conseguenze per la salute fisica gli incauti acquirenti e/o utilizzatori\". Controlli e bonifiche anche nelle prossime ore I controlli proseguiranno nelle prossime ore, orientati non solo al rintraccio e al sequestro di materiale illegale, ma anche all'attività di bonifica di eventuali prodotti pirotecnici inesplosi e/o incombusti, che, nelle prossime ore, dovessero essere rinvenuti lungo le strade o in aree pubbliche.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-30/botti-capodanno-sequestri-roma-40731265/",
+     "published": "2026-12-30T10:17:02+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/30/100838386-e5165bdc-ff24-4d57-948c-b8043d195ec8.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Botti illegali, il maxi sequestro da 5 tonnellate della Finanza tra Guidonia e Monterotondo",
+     "summary": "Un magazzino colmo di scatoloni con dentro fuochi artificiali pronti per essere smerciati per la festa dell'ultimo dell'anno",
+     "url": "https://www.rainews.it/video/2026/12/botti-illegali-il-maxi-sequestro-da-5-tonnellate-della-finanza-tra-guidonia-e-monterotondo-il-video-6c953e0b-3e7f-440f-a43b-3bf0f1514e27.html",
+     "published": "2026-12-30T08:01:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "sequestro botti capodanno",
+      "Lazio"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798607060564_sequestro_botti_guidonia_ok.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Continuano i controlli in vista del Capodanno. La Guardia di Finanza di Roma ha condotto due distinte operazioni a Guidonia Montecelio e Monterotondo: sequestrati complessivamente circa 245mila articoli pirotecnici, per un peso superiore a 5,4 tonnellate. A Guidonia sono state denunciate due persone, dopo il ritrovamento di oltre 5,1 kg di materiale esplodente custodito abusivamente in due…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Guardia di Finanza sequestra 7 quintali di botti nel Viterbese",
+     "summary": "Oltre 240mila articoli pirotecnici conservati pericolosamente, denunciati titolari negozi",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/30/guardia-di-finanza-sequestra-7-quintali-di-botti-nel-viterbese_6da8edc2-b9b6-4f81-887e-45860f762323.html",
+     "published": "2026-12-30T14:19:09+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6,
+   "headline": "Roma, sequestrate oltre 2 tonnellate di botti illegali",
+   "teaser": "Controlli straordinari in vista di Capodanno a Roma e provincia. Carabinieri e Polizia hanno sequestrato complessivamente oltre due tonnellate e 450 chili di fuochi d'artificio illegali. Sette le persone denunciate dai Carabinieri. Fondamentali anche le segnalazioni dei cittadini attraverso l'app YouPol.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/4ce8941c5fe4a500c5813b133df5d1df9c07abbd/skytg24/it/cronaca/video/2026/12/30/1150453_1798636175171_thumb_494.0000001_1798636358869.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "b633c5dd4a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Donne morte a Castiglione del Lago, rintracciato in Polonia il figlio della badante",
+     "summary": "L'uomo, indagato in Italia per duplice omicidio, è stato individuato dalle autorità polacche a seguito di una segnalazione diramata da quelle italiane. Al momento non risulta destinatario di alcun provvedimento restrittivo, ma è stato soltanto rintracciato",
+     "url": "https://tg24.sky.it/cronaca/2026/12/30/anziana-badante-morte-castiglione-del-lago-ultime-notizie",
+     "published": "2026-12-30T17:36:13.323424+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cdfa315f7357680eb32c6034f382d517309439b1/skytg24/it/cronaca/2026/12/29/anziana-badante-morte-castiglione-del-lago-indagini-news/anziana_badante_morte_castiglione_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È stato rintracciato in Polonia il figlio della badante trovata morta insieme all'anziana che assisteva in un'abitazione di Castiglione del Lago, in provincia di Perugia. È quanto apprende l'Ansa da fonti investigative. L'uomo, indagato in Italia per duplice omicidio, è stato individuato dalle autorità polacche a seguito di una segnalazione diramata da quelle italiane. Al momento non risulta…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Donne trovate morte in casa a Perugia, figlio della badante rintracciato in Polonia",
+     "summary": "(Adnkronos) - L'uomo è indagato per duplice omicidio: si trova negli uffici della polizia polacca",
+     "url": "https://www.adnkronos.com/cronaca/anziana-badante-castiglione-lago-figlio_GHMnpIEaTb8HZJUNSCHOg",
+     "published": "2026-12-30T16:23:41+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ab-2205a730da13-4a37e106f696-1000/format/medium/omicidio_carabinieri_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "L'uomo è indagato per duplice omicidio: si trova negli uffici della polizia polacca\nE' stato rintracciato in Polonia il figlio di Alicia Poswiata, la badante di 62 anni trovata morta il 28 dicembre insieme alla 98enne assistita Egle Danesi, a Castiglione del Lago, in provincia di Perugia. Inizialmente si era pensato all'ipotesi di un omicidio-suicidio, pista poi tramontata in base a quanto…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Dai mondiali donne all'America's Cup, tutto lo sport del 2027",
+     "summary": "In Brasile il calcio femminile. In calendario gli eventi iridati di sci, atletica e rugby",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/dai-mondiali-donne-allamericas-cup-tutto-lo-sport-del-2027_c6b29e34-ead3-4ee8-85b4-46e7acab099c.html",
+     "published": "2026-12-30T16:17:52+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/ef621faaac9ce436eefbb7b7337e725b.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dai mondiali di calcio donne con l'Italia in campo all'America's Cup, il 2027 si annuncia pieno di grandi avvenimenti sportivi.\nNell'anno preolimpico con vista su di Los Angeles, tutte le grandi discipline protagoniste ai Giochi sono attese dai propri eventi iridati: il nuoto a Budapest da fine giugno, l'atletica a Pechino a settembre, il basket sempre in estate in Qatar e ancora la ginnastica…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Donne morte in Umbria, rintracciato in Polonia il figlio della badante: indagato per omicidio",
+     "summary": "A Natale l'uomo era stato a trovare la madre che assisteva una signora di 98 anni, poi aveva fatto perdere le sue tracce",
+     "url": "https://www.rainews.it/articoli/2026/12/anziana-uccisa-assieme-alla-badante-i-sospetti-sul-figlio-della-62enne--bd051210-952b-4c40-86b5-871a8e3f07d7.html",
+     "published": "2026-12-30T16:04:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "badante",
+      "anziana uccisa",
+      "Castiglione del Lago"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/28/1798492836915_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Donne morte in Umbria, rintracciato in Polonia figlio della badante",
+     "summary": "L'uomo è indagato per duplice omicidio, al momento non risultano provvedimenti restrittivi",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/donne-morte-in-umbria-rintracciato-in-polonia-figlio-della-badante_b75f8d11-649d-456a-9b6f-548c0cfe4669.html",
+     "published": "2026-12-30T15:50:18+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Castiglione del Lago, anziana e badante trovate morte: è stato doppio omicidio",
+     "summary": "Gli investigatori sono sulle tracce del figlio dell'assistente famigliare, forse partito per la Polonia",
+     "url": "https://www.rainews.it/video/2026/12/castiglione-del-lago-anziana-e-badante-trovate-morte-doppio-omicidio-4cffc3dc-c175-4127-8d75-a3a29f7d4d52.html",
+     "published": "2026-12-30T09:37:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Doppio omicidio",
+      "badante",
+      "Anziana",
+      "Castiglione del Lago"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798623495471_rossini_doppio_omicidio.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.5877,
+   "headline": "Donne morte a Castiglione del Lago, rintracciato in Polonia il figlio della badante",
+   "teaser": "L'uomo, indagato in Italia per duplice omicidio, è stato individuato dalle autorità polacche a seguito di una segnalazione diramata da quelle italiane. Al momento non risulta destinatario di alcun provvedimento restrittivo, ma è stato soltanto rintracciato",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/cdfa315f7357680eb32c6034f382d517309439b1/skytg24/it/cronaca/2026/12/29/anziana-badante-morte-castiglione-del-lago-indagini-news/anziana_badante_morte_castiglione_ansa.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "Adnkronos",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "c97ad743a7",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
+     "summary": "Si chiude l'audit interno, scattano \"conseguenti iniziative disciplinari e contrattuali\"",
+     "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
+     "published": "2026-12-30T17:06:55+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/9/8/e0bd56c083265cc67c97093c6ad0427d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A un mese e mezzo dall'avvio dell'audit interno, arriva la decisione della Rai su BellaMa': il programma di Pierluigi Diaco sarà sospeso dal 4 gennaio al 22 febbraio, per consentirne \"una revisione dell'impostazione editoriale e dell'assetto organizzativo\"; scattano inoltre \"le conseguenti iniziative disciplinari e contrattuali\".\n\"Sono in buona fede\", il commento in diretta del conduttore, che si…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Rai: per Diaco sospensione temporanea del programma da 4 gennaio a 22 febbraio",
+     "summary": "Nota della Rai dopo un audit: criticità nelle modalità di conduzione dell'intervista ad Alberto Ravagnani e nella gestione produttiva e organizzativa del programma. La replica: sono in buona fede",
+     "url": "https://www.rainews.it/articoli/2026/12/rai-per-diaco-sospensione-temporanea-del-programma-da-4-gennaio-a-22-febbraio-426da3b1-47f2-4deb-b7ee-9c10559b7189.html",
+     "published": "2026-12-30T16:20:00+00:00",
+     "section": null,
+     "categories": [
+      "Rai",
+      "Programma",
+      "rai",
+      "Italia",
+      "Diaco"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/04/1793808082950_rainewsfefafcccaddcfbd.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Rai \"comunica la conclusione dell'audit interno, disposto lo scorso 13 novembre in relazione alla gestione del programma 'BellaMà', in onda su Rai 2. Gli accertamenti hanno evidenziato criticità nelle modalità di conduzione dell'intervista ad Alberto Ravagnani del 3 novembre scorso, nonché nella gestione produttiva e organizzativa del programma. Alla luce delle risultanze dell'audit, l'Azienda…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "BellaMa', sospensione temporanea dal 4 gennaio al 22 febbraio. Diaco: \"La mia buona fede tradita da vocabolario non apprezzato da alcuni collaboratori\"",
+     "summary": "(Adnkronos) - La Rai: \"Gli accertamenti hanno evidenziato criticità nelle modalità di conduzione dell'intervista ad Alberto Ravagnani\". Due ipotesi per sostituire BellaMa', in pole allungamento Sottile e Delogu",
+     "url": "https://www.adnkronos.com/spettacoli/bellama-sospensione-temporanea-programma_62M1vfPr7igcgrlA3G4wNN",
+     "published": "2026-12-30T15:14:00+00:00",
+     "section": "cultura",
+     "categories": [
+      "spettacoli"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226e5d09d042-f5ab431abe5f-1000/format/medium/diaco99_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La Rai \"comunica la conclusione dell'audit interno, disposto lo scorso 13 novembre in relazione alla gestione del programma. Gli accertamenti hanno evidenziato criticità nelle modalità di conduzione dell'intervista ad Alberto Ravagnani\"\nLa Rai \"comunica la conclusione dell’audit interno, disposto lo scorso 13 novembre in relazione alla gestione del programma 'BellaMa', in onda su Rai 2. Gli…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "BellaMa’, stop per Diaco, avviate iniziative disciplinari: “Sono in buona fede, sono un soldato”",
+     "summary": "Concluso l’audit interno sul programma di Rai 2, sono state rilevate criticità nella conduzione dell’intervista ad Alberto Ravagnani e nella gestione produttiva e organizzativa. La puntata del 31 dicembre andrà regolarmente in onda",
+     "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/30/news/bellama__stop_temporaneo_per_diaco_dal_4_gennaio_al_22_febbraio_avviate_iniziative_disciplinari-425835987/",
+     "published": "2026-12-30T14:55:43+00:00",
+     "section": "cultura",
+     "categories": [
+      "TV"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "cultura",
+   "score": 4.4519,
+   "headline": "BellaMa', sospensione temporanea dal 4 gennaio al 22 febbraio. Diaco: \"La mia buona fede tradita da vocabolario non apprezzato da alcuni collaboratori\"",
+   "teaser": "(Adnkronos) - La Rai: \"Gli accertamenti hanno evidenziato criticità nelle modalità di conduzione dell'intervista ad Alberto Ravagnani\". Due ipotesi per sostituire BellaMa', in pole allungamento Sottile e Delogu",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/9/8/e0bd56c083265cc67c97093c6ad0427d.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA",
+    "RaiNews",
+    "Adnkronos",
+    "la Repubblica"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
+   "source": "ANSA",
+   "published": "2026-12-30T17:10:46+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa chiude positiva, Francoforte +0,35%",
+   "source": "ANSA",
+   "published": "2026-12-30T16:51:39+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce",
+   "source": "ANSA",
+   "published": "2026-12-30T16:47:17+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: l'Europa in cauto rialzo con Wall Street, focus su verbali Fed",
+   "source": "ANSA",
+   "published": "2026-12-30T14:46:11+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Borsa: l'Europa resta cauta in attesa di Wall Street, giù il petrolio",
+   "source": "ANSA",
+   "published": "2026-12-30T13:10:54+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il prezzo del gas viaggia in calo a 63 euro al megawattora",
+   "source": "ANSA",
+   "published": "2026-12-30T07:13:15+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 839,
+  "facts": 231,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (9)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (31)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (31)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (45)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (105)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (119)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (26)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (22)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (32)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
