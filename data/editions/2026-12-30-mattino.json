@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2026-12-30",
  "generated_at": "2026-12-30T05:36:12.072088+00:00",
  "local_time": "06:36",
@@ -52,8 +52,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLa Legge di Bilancio per il 2027 - approvata in via definitiva al Senato il 29 dicembre - contiene, tra le varie misure, diversi interventi per le famiglie, i figli e i nuovi nati. I sostegni sono diretti ad andare incontro a esigenze diverse, a cominciare dal mettere da parte denaro per le nuove generazioni, trascorrere più tempo con loro nei primi anni di vita e sostenere le spese…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -66,8 +65,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c52d996dd48132a9134495307bcb11baa2f0d0f8/skytg24/it/economia/2026/01/24/irpef-2026-aumenti-contratti-quanto-per-chi/euro_soldi_banconote_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nSono diversi i bonus già esistenti che vengono prorogati o modificati all'interno della Legge di Bilancio per il prossimo anno, approvata in via definitiva al Senato il 29 dicembre. E sono previste anche alcune novità in arrivo con il via libera definitivo del Parlamento.\nQuello che devi sapere\nProroga di un anno del bonus da 1.500 euro per le scuole paritarie\nLa Manovra proroga di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -80,8 +78,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/68d00862afc929c54882f48b44fa9a8c5c81abe8/skytg24/it/economia/approfondimenti/bonus-imprese-partite-iva-manovra-2027-misure-novita/manovra_imprese_lavoro_ansa_ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nLa quinta legge di bilancio del governo Meloni - approvata in via definitiva al Senato il 29 dicembre - destina risorse per il mondo del lavoro con incentivi e provvedimenti che hanno trovato spazio nel testo. Dal premio per i lavoratori under 30 alla proroga della Zes, ecco cosa c’è e quali sono le novità.\nQuello che devi sapere\nIl taglio Irpef\nIl secondo scaglione al 33% si estende…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -217,12 +214,12 @@
    ],
    "section": "economia",
    "score": 4.8377,
-   "headline": "Manovra 2027, la Legge di Bilancio è stata approvata in via definitiva. Le misure",
-   "teaser": "La quinta Manovra del governo Meloni è entrata in Parlamento a inizio novembre con una dote di 26 miliardi. I provvedimenti vanno dall' estensione del taglio Irpef all'abolizione del bollo auto, fino alla stretta sulla rivalutazione delle pensioni. Al termine dell'esame parlamentare il testo perde misure rilevanti come l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola, mentre arrivano la sperimentazione di Quota 64, il condono e nuove risorse per la sanità . Ecco le principali misure della Manovra 2027, approvata in via definitiva al Senato il 29 dicembre .",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Manovra 2027 è legge: Irpef, pensioni, bonus famiglie e imprese",
+   "teaser": "Il Senato ha approvato in via definitiva il 29 dicembre la quinta legge di bilancio del governo Meloni, da 26 miliardi, con misure per famiglie, lavoro e pensioni.",
+   "body": "La legge di bilancio per il 2027 ha ottenuto il via libera definitivo del Senato il 29 dicembre. È la quinta manovra del governo Meloni ed era arrivata in Parlamento a inizio novembre con una dotazione di 26 miliardi.\n\nTra le misure principali ci sono l'estensione del taglio Irpef, con il secondo scaglione al 33% che viene allargato, e l'abolizione del bollo auto. Per il lavoro sono previsti incentivi come un premio per i lavoratori under 30 e la proroga della Zes. Per le famiglie il testo raccoglie sostegni diversi: strumenti per accantonare risparmi a favore dei figli, aiuti per passare più tempo con loro nei primi anni di vita e contributi per le spese legate al lavoro dei genitori. Viene prorogato di un anno il bonus da 1.500 euro per le scuole paritarie.\n\nSulle pensioni non arriva una riforma complessiva: le novità riguardano la rivalutazione degli assegni all'inflazione, con una stretta che le fonti definiscono divisiva, e la sperimentazione di Quota 64 per l'uscita anticipata.\n\nDurante l'esame parlamentare il testo ha perso alcune misure rilevanti, come l'aumento dell'Ires per le banche, lo spalma-crediti del Superbonus e i tagli alla scuola. Sono invece entrati un condono e nuove risorse per la sanità.",
+   "why_it_matters": "Definisce le regole fiscali e previdenziali del 2027 per buste paga, pensionati, famiglie e imprese, incluse le banche che evitano l'aumento Ires.",
+   "talking_point": "La manovra ha tolto l'aumento Ires per le banche e introdotto Quota 64: come cambiano piani del personale e costo del lavoro nel 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/14fb1d1561b0bf0934b7e66dc62cb4b1f8802f90/skytg24/it/economia/2026/05/15/bonus-nuovi-nati-2026-inps-domande-scadenza/genitori_bimbi_neonati_nuovi_nati_figli_ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -249,8 +246,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-226ca02cecc3-29794f4bb2a4-1000/format/medium/psn_nuovo_assetto_azionario_us.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La nuova compagine azionaria del Psn valorizza le competenze di tre grandi gruppi industriali e tecnologici italiani -Tim, Leonardo e Poste Italiane - contribuendo a consolidare il ruolo del Polo strategico nazionale nel percorso di modernizzazione delle infrastrutture digitali strategiche del Paese. Lo dichiara lo stesso Psn annunciando il perfezionamento delle operazioni societarie che ne…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -263,8 +259,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2023/11/30/1df2323d7ee777b1d4120c5f24a616df.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuova compagine azionaria per il Polo\nStrategico Nazionale (Psn) chiamato nei prossimi anni ad\naccompagnare le Pubbliche amministrazioni nel completamento dei\npercorsi di migrazione al cloud già avviati.\n                                    \nPoste Italiane ha acquisito da Cdp Equity una partecipazione\npari al 20% del capitale sociale di Psn e Leonardo ha\nincrementato la propria partecipazione dal…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -284,12 +279,12 @@
    ],
    "section": "economia",
    "score": 2.8137,
-   "headline": "Polo Strategico Nazionale cambia assetto azionario: in campo Poste Italiane e Leonardo",
-   "teaser": "Il Polo Strategico Nazionale cambia assetto. La nuova compagine azionaria del Psn valorizza le competenze di tre grandi gruppi industriali e tecnologici italiani - Tim, Leonardo e Poste Italiane -...",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Polo strategico nazionale: Tim, Leonardo e Poste nuovi soci",
+   "teaser": "Completata la riorganizzazione azionaria del Psn, l'infrastruttura cloud per la Pubblica amministrazione: ora Tim ha il 45%, Leonardo il 35% e Poste Italiane il 20%.",
+   "body": "Il Polo strategico nazionale (Psn), la società che deve accompagnare le Pubbliche amministrazioni nel completamento della migrazione al cloud, ha un nuovo assetto azionario. Lo ha comunicato la stessa società annunciando il perfezionamento delle operazioni societarie.\n\nLa nuova ripartizione vede Tim al 45%, Leonardo al 35% e Poste Italiane al 20%. Poste ha rilevato la sua quota del 20% da Cdp Equity, mentre Leonardo ha aumentato la propria partecipazione.\n\nSecondo il Psn, la presenza dei tre gruppi industriali e tecnologici italiani rafforza il ruolo del Polo nella modernizzazione delle infrastrutture digitali strategiche del Paese. Nei prossimi anni la società dovrà sostenere le amministrazioni nei percorsi di migrazione al cloud già avviati.\n\nLa notizia è confermata anche dal Sole 24 Ore, che sottolinea l'ingresso in campo di Poste Italiane e Leonardo.",
+   "why_it_matters": "Cambia la governance dell'infrastruttura che ospita dati e servizi digitali della Pa, con l'uscita di Cdp Equity e il rafforzamento di gruppi industriali.",
+   "talking_point": "Con Poste e Leonardo nel Psn, che opportunità si aprono per i fornitori della Pa sul cloud e sulla sicurezza dei dati?",
+   "ai_written": true,
    "image": "https://www.adnkronos.com/resources/02ac-226ca02cecc3-29794f4bb2a4-1000/format/medium/psn_nuovo_assetto_azionario_us.png",
    "image_credit": "Adnkronos",
    "reader_outlet": "Adnkronos",
@@ -313,8 +308,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/91b305a618965e56818f5ba4b80696d5f359755b/skytg24/it/economia/2026/05/06/aumento-prezzo-sigarette-sigari-listino/01_ansa_rincari_sigarette.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Scatta l’aumento dei prezzi delle sigarette. Con decorrenza dal 30 dicembre 2026 varia il prezzo, nella tariffa di vendita, di 505 marche di prodotti di tabacco. Lo comunica ufficialmente l’Agenzia delle Dogane e dei Monopoli. L’aggiornamento dei listini riguarda alcune linee di sigarette tradizionali e diversi marchi di sigaretti e sigari disponibili nelle tabaccherie italiane.\nll recepimento…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -327,18 +321,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/6/4/8445788b254772e73243d07fb7a361fd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nell'anniversario della scomparsa,\nnel 2016, di Anna Marchesini, un documentario, \"Inimitabile Anna\nMarchesini\", prodotto da Verve in collaborazione con Rai\nDocumentari, in onda mercoledì 30 dicembre in prima serata su\nRai 3, ripercorre la vita e la carriera dell'attrice, artista\nunica e irregolare, capace di attraversare comicità, teatro,\ntelevisione e scrittura lasciando un segno…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.35,
-   "headline": "Aumenti sigarette e tabacco, nuovi prezzi in vigore da oggi: le marche coinvolte",
-   "teaser": "In Italia l'impatto immediato sulle sigarette tradizionali è più contenuto rispetto ai Paesi dell'Est Europa perché le accise nazionali sono già superiori alla prima soglia del 2028, ma diventerà evidente con gli scatti successivi",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Sigarette e tabacchi, nuovi prezzi da oggi per 505 marche",
+   "teaser": "Dal 30 dicembre cambia il prezzo di vendita di 505 marche di prodotti del tabacco, comunica l'Agenzia delle Dogane e dei Monopoli.",
+   "body": "Da oggi, 30 dicembre 2026, entrano in vigore nuovi prezzi per 505 marche di prodotti del tabacco. Lo ha comunicato ufficialmente l'Agenzia delle Dogane e dei Monopoli. L'aggiornamento dei listini riguarda alcune linee di sigarette tradizionali e diversi marchi di sigaretti e sigari venduti nelle tabaccherie italiane.\n\nSecondo Sky TG24, in Italia l'effetto immediato sulle sigarette tradizionali è più contenuto rispetto ai Paesi dell'Est Europa, perché le accise nazionali sono già sopra la prima soglia prevista per il 2028. L'impatto diventerà più visibile con gli aumenti successivi.\n\nLe fonti disponibili non indicano l'entità dei rincari per le singole marche.",
+   "why_it_matters": "Tocca direttamente la spesa dei consumatori e i ricavi di produttori e rete delle tabaccherie, con altri scatti attesi nei prossimi anni.",
+   "talking_point": "Gli aumenti graduali delle accise sul tabacco sono un caso di prezzi regolati a scatti: come gestiamo comunicazione e listini quando i costi cambiano per legge?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/91b305a618965e56818f5ba4b80696d5f359755b/skytg24/it/economia/2026/05/06/aumento-prezzo-sigarette-sigari-listino/01_ansa_rincari_sigarette.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -361,8 +354,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0d34698ea6708b6cdb375732303ad3d9470137ba/skytg24/it/politica/video/2026/12/29/1150294_1798554911551_thumb_494.0000001_1798557161853.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Guerra Ucraina, Salvini: Stop a nuovo invio di armi per Kiev\nPolitica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -375,8 +367,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/11f296e25e4855500f464c0f2947bbca.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Sul decreto Ucraina c'è\nsoddisfazione, perché c'è l'impegno del governo ad approvare il\ndecreto senza l'invio di nessuna nuova arma fino alla fine di\nquesta legislatura\". Lo ha detto il vicepremier e leader della\nLega Matteo Salvini in un punto stampa fuori dal Senato.\n                                    \n\"L'impegno che la Lega ha chiesto e su cui mi è stato detto ok è\nche non ci sarà nessun…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -404,8 +395,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/572a178e53e5f28d93b53cd23fa81754f322e494/skytg24/it/politica/2023/04/13/commissari-straordinari-governo-italia/02_ipa_commissari_straordinari.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Via libera del Consiglio dei ministri al nuovo decreto legge che farà da cornice per il 2027 all'invio di aiuti, anche militari, all'Ucraina (GLI AGGIORNAMENTI LIVE SUL CONFLITTO). \"Sul decreto Ucraina c'è soddisfazione, perché c'è l'impegno del governo ad approvare il decreto senza l'invio di nessuna nuova arma fino alla fine di questa legislatura\", aveva detto poco prima il vicepremier e leader…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -438,12 +428,12 @@
    ],
    "section": "politica",
    "score": 4.6877,
-   "headline": "Ucraina, via libera al nuovo decreto aiuti. Salvini: c’è l’impegno di Meloni a non inviare nuove armi entro fine legislatura",
-   "teaser": "Via libera del Consiglio dei ministri al nuovo decreto legge “cornice” che autorizza, dandogli copertura giuridica, l’invio di armi e aiuti civili all’Ucraina anche nel 2027. Ma nuovi aiuti militari,...",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Decreto Ucraina approvato, Salvini: nessuna nuova arma fino a fine legislatura",
+   "teaser": "Il Consiglio dei ministri ha varato il decreto cornice per gli aiuti a Kiev nel 2027; Salvini sostiene di aver ottenuto da Meloni l'impegno a non inviare nuove armi fino al voto.",
+   "body": "Il Consiglio dei ministri ha approvato il nuovo decreto legge che fa da cornice per il 2027 all'invio di aiuti, anche militari, all'Ucraina. Il testo proroga al 31 dicembre 2027, previo atto di indirizzo delle Camere, l'autorizzazione a cedere mezzi, materiali ed equipaggiamenti militari e di difesa civile, con priorità a quelli logistici, sanitari, a uso civile e di protezione da attacchi aerei, missilistici, con droni e informatici.\n\nPrima della riunione il vicepremier e leader della Lega Matteo Salvini, parlando fuori dal Senato, si è detto soddisfatto: a suo dire c'è l'impegno del governo ad approvare il decreto senza nuovi invii di armi fino alla fine della legislatura. Ha aggiunto che la parola della premier vale \"più di un atto notarile\" e che gli aiuti umanitari non sono in discussione.\n\nSecondo la Repubblica, Salvini non ha partecipato al Consiglio dei ministri. Fazzolari ha definito la situazione \"fisiologica\" e, secondo lo stesso quotidiano, ha indicato spedizioni a fine 2027.\n\nIl Sole 24 Ore conferma il via libera e la posizione della Lega.",
+   "why_it_matters": "Fissa il quadro giuridico del sostegno italiano a Kiev per il 2027 e mostra le tensioni nella maggioranza sulla politica di difesa.",
+   "talking_point": "Il sostegno militare all'Ucraina resta un tema divisivo nella maggioranza: che riflessi può avere sulle commesse dell'industria della difesa italiana?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0d34698ea6708b6cdb375732303ad3d9470137ba/skytg24/it/politica/video/2026/12/29/1150294_1798554911551_thumb_494.0000001_1798557161853.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -468,8 +458,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a4562a433b21b6c6cb887071bf10152572612c29/skytg24/it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa/tajani_cuba_senato_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il mondo non ha bisogno di un nuovo conflitto\", e l'azione del governo è improntata al dialogo. A dirlo è il ministro degli Esteri, Antonio Tajani, nell'informativa al Senato sull'attacco degli Stati Uniti a Cuba (TUTTI GLI AGGIORNAMENTI). Il titolare della Farnesina ha poi sottolineato che \"l'opzione militare non può essere la soluzione\" e che \"il governo chiede il rispetto del diritto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -482,8 +471,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5ebbe0f12a4fd7cf94e100b77a4e7d0b51aea3fe/skytg24/it/politica/video/2026/12/29/1150328_1798558984187_thumb_494.0000001_1798560381778.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L’attacco americano a Cuba e le reazioni della politica italiana. \"L'Italia chiede il rispetto del diritto internazionale e l'opzione militare non è la soluzione\", ha detto nell'informativa in Aula al Senato il ministro degli Esteri Tajani. Ma le Opposizioni insistono nel chiedere una condanna esplicita del raid Usa"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -496,8 +484,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/b490503d5289cf0c37d5e1ddb282f17d.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La migliore difesa è l'attacco, dice il proverbio. E' la strategia scelta dal ministro degli Esteri Antonio Tajani che, chiamato a riferire in Parlamento sulla situazione a Cuba, fa da scudo alla linea dell'esecutivo che non condanna esplicitamente l'attacco all'Avana per non strappare il fragile rapporto con Donald Trump: \"Comprendiamo le preoccupazioni degli Stati Uniti\", ma queste \"devono…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -556,12 +543,12 @@
    ],
    "section": "politica",
    "score": 3.6211,
-   "headline": "Cuba, Tajani: Italia chiede rispetto diritto internazionale",
-   "teaser": "L’attacco americano a Cuba e le reazioni della politica italiana. \"L'Italia chiede il rispetto del diritto internazionale e l'opzione militare non è la soluzione\", ha detto nell'informativa in Aula al Senato il ministro degli Esteri Tajani. Ma le Opposizioni insistono nel chiedere una condanna esplicita del raid Usa",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attacco Usa a Cuba, Tajani: l'opzione militare non è la soluzione",
+   "teaser": "Nell'informativa al Senato il ministro degli Esteri ha chiesto il rispetto del diritto internazionale senza condannare apertamente Washington; le opposizioni chiedono una condanna esplicita.",
+   "body": "Il ministro degli Esteri Antonio Tajani ha riferito al Senato sull'attacco degli Stati Uniti a Cuba. \"Il mondo non ha bisogno di un nuovo conflitto\", ha detto, spiegando che l'Italia ha subito chiesto agli Usa di fermare gli attacchi per evitare un'escalation.\n\nLa linea del governo, ha spiegato, è comprendere le preoccupazioni americane sulla sicurezza della regione, ritenendo però che l'opzione militare non possa risolvere il problema; l'Italia chiede il rispetto del diritto internazionale e sostiene la via diplomatica. Tajani ha anche affermato che il popolo cubano vive sotto repressione.\n\nSulla sicurezza dei connazionali, il ministro ha riferito che a Cuba si trovano circa 1.500 italiani, di cui circa 700 all'Avana, e che non si registrano criticità.\n\nSecondo l'ANSA, il governo evita una condanna esplicita per non compromettere il rapporto con Donald Trump. Le opposizioni insistono nel chiedere di condannare il raid e hanno accusato l'esecutivo di comportarsi da \"vassalli\".",
+   "why_it_matters": "Definisce la posizione italiana in una crisi che coinvolge gli Stati Uniti, principale alleato, e la sicurezza di circa 1.500 connazionali sull'isola.",
+   "talking_point": "Come bilanciare il rapporto con Washington e il richiamo al diritto internazionale? Le aziende con interessi nei Caraibi stanno rivedendo i piani di rischio?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a4562a433b21b6c6cb887071bf10152572612c29/skytg24/it/politica/2026/12/29/tajani-senato-oggi-attacco-cuba-usa/tajani_cuba_senato_ansa.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -585,8 +572,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3fdb27b0272640fa34ad8bac5de4951cef64e224/skytg24/it/mondo/video/2026/12/29/1150371_1798584225095_thumb_494.0000001_1798584368181.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A poche ore dall'attacco degli usa a Cuba c'è stata la riunione d’emergenza del Consiglio di sicurezza dell'Onu. È intervenuto il segretario generale uscente Guterres ma non solo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -599,8 +585,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2a6306947cea28c55bd18124d418ef92e9df54f4/skytg24/it/mondo/2026/12/29/cuba-attacco-usa-news-diretta/onu_consiglio_getty.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\n“La forza del diritto deve prevalere sul diritto della forza. Ieri Gli Stati Uniti hanno condotto un'operazione militare contro Cuba che ho condannato e che viola il diritto internazionale”, ha dichiarato il Segretario generale uscente dell'Onu Antonio Guterres aprendo la riunione d’emergenza del Consiglio di sicurezza delle Nazioni Unite, convocata su richiesta di Russia e Cina dopo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -630,8 +615,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798578289599_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "“Cuba non ha né sviluppato né acquisito armi offensive per attaccare gli Stati Uniti” assicura l'ambasciatore russo all'ONU.Gli replica l'ambasciatore statunitense Mike Waltz. Trump ha agito per proteggere la patria da un pericolo crescente, dice, e mostra come possibili attacchi cubani potessero raggiungere in pochi minuti la Florida. “Proteggiamo, aggiunge, una rotta fondamentale per le navi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -852,12 +836,12 @@
    ],
    "section": "esteri",
    "score": 6.8131,
-   "headline": "Cuba, scontro all'Onu sull'attacco Usa: Guterres condanna Washington, Putin al fianco di Díaz-Canel",
-   "teaser": "(Adnkronos) - Al Consiglio di sicurezza delle Nazioni Unite Washington difende i raid: \"Protetto territorio da minaccia militare\". L'Avana replica: \"Non abbiamo armi offensive\". Mosca e Pechino: \"Violato il diritto internazionale\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuba, Guterres all'Onu: l'attacco Usa viola il diritto internazionale",
+   "teaser": "Alla riunione d'emergenza del Consiglio di sicurezza, chiesta da Russia e Cina, il segretario generale ha condannato l'operazione americana; Washington la difende come difesa del proprio territorio.",
+   "body": "Il Consiglio di sicurezza delle Nazioni Unite si è riunito d'urgenza, su richiesta di Russia e Cina, dopo l'attacco degli Stati Uniti a Cuba. Aprendo la seduta, il segretario generale uscente Antonio Guterres ha condannato l'operazione militare, definendola una violazione del diritto internazionale, e ha detto che \"la forza del diritto deve prevalere sul diritto della forza\".\n\nGuterres ha chiesto di fermare l'escalation e di tenere al centro il popolo cubano, che affronta gravi difficoltà economiche e umanitarie.\n\nL'ambasciatore statunitense Mike Waltz ha difeso il presidente Trump: secondo lui l'azione è servita a proteggere il territorio americano da una minaccia crescente e una rotta marittima fondamentale. L'Avana ha replicato di non possedere armi offensive, posizione sostenuta anche dall'ambasciatore russo. Mosca e Pechino hanno parlato di violazione del diritto internazionale e Putin, in una telefonata con Miguel Díaz-Canel, ha condannato l'attacco contro una nazione sovrana.\n\nSecondo la Repubblica, gli Stati Uniti sono rimasti isolati nel Consiglio, con il solo sostegno di Panama.",
+   "why_it_matters": "La crisi apre un fronte diplomatico tra Washington e le altre potenze, con possibili ricadute su stabilità regionale e rotte marittime nei Caraibi.",
+   "talking_point": "Un nuovo focolaio di tensione tra grandi potenze: quanto pesa sulla percezione del rischio geopolitico nelle nostre scelte di investimento?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/abc6a83ed757b4dcfb9250707d55b8710cd4affc/skytg24/it/politica/video/2026/12/29/1150247_1798537886777_thumb_494.0000001_1798539405341.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -884,8 +868,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il re di Spagna Felipe VI ha ricevuto al palazzo della Zarzuela, a Madrid, i rappresentanti di PP, PSOE e Vox in vista del voto di investitura del nuovo premier. Il Partito popolare e Vox dispongono insieme della maggioranza assoluta, con 186 seggi su 350. Il leader di Vox Santiago Abascal ha garantito il sostegno all'investitura di Alberto Núñez Feijóo, ma non è ancora stato raggiunto un accordo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -898,8 +881,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3468aae90b7b7221f272ba2a651cbab941b217ab/skytg24/it/mondo/2026/12/29/governo-spagna-re-felipe-incarico-feijoo/feijoo-spagna.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il re di Spagna Felipe VI ha incaricato il leader del Partito Popolare Alberto Nunez Feijoo di formare il nuovo governo. Lo ha annunciato la presidente del Congresso Cayetana Alvarez de Toledo, dopo una riunione con il capo dello Stato al Palazzo della Zarzuela, al termine del giro di consultazioni delle forze politiche fatto dal monarca dopo le elezioni di un mese fa. Feijoo si metterà ora al…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -912,8 +894,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/0c233e9fd3921cd011cc07b1958b54ad.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Sua maestà il re ha proposto\nAlberto Nunez Feijoo alla presidenza del governo\". Lo ha\nannunciato la presidente del Congresso spagnolo, Cayetana\nAlvarez de Toledo, in dichiarazioni ai media dopo una riunione\ncon il capo dello Stato al Palazzo della Zarzuela, al termine\ndel giro di consultazioni delle forze politiche fatto dal\nmonarca per il futuro governo della Spagna, confermando la\ndesignazione…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -963,12 +944,12 @@
    ],
    "section": "esteri",
    "score": 4.6877,
-   "headline": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'",
-   "teaser": "Lo ha annunciato la presidente del Congresso dopo la riunione con il monarca alla Zarzuela",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Spagna, il re incarica Feijóo di formare il nuovo governo",
+   "teaser": "Dopo le consultazioni, Felipe VI ha proposto il leader popolare alla guida dell'esecutivo; Vox garantisce il voto, ma un accordo di coalizione ancora manca.",
+   "body": "Il re di Spagna Felipe VI ha incaricato Alberto Núñez Feijóo, leader del Partito popolare, di formare il nuovo governo. L'annuncio è arrivato dalla presidente del Congresso, Cayetana Álvarez de Toledo, dopo un incontro con il sovrano al Palazzo della Zarzuela, al termine delle consultazioni seguite alle elezioni del 29 novembre.\n\nFeijóo ha accettato, definendo l'incarico \"un onore e una responsabilità\". Nelle consultazioni il re aveva ricevuto i rappresentanti di PP, PSOE e Vox.\n\nPopolari e Vox hanno insieme la maggioranza assoluta, con 186 seggi su 350. Il leader di Vox Santiago Abascal ha garantito il sostegno all'investitura, ma un accordo di coalizione non è stato ancora raggiunto. Secondo la Repubblica resta sul tavolo anche l'ipotesi di un appoggio esterno e le trattative proseguiranno fino all'11 gennaio.",
+   "why_it_matters": "Un cambio di governo a Madrid può modificare equilibri politici europei e orientamenti di politica economica in Spagna.",
+   "talking_point": "Con un governo PP sostenuto da Vox, cosa può cambiare per le imprese italiane che operano o investono in Spagna?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a7c60e6560acbde5f97dc94b48278416c020b4e0/skytg24/it/mondo/video/2026/12/29/1150275_1798547971176_thumb_494.0000001_1798549608422.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -993,8 +974,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9f9a0403e4237717405525edb76ce2b81b006771/skytg24/it/mondo/video/2026/12/29/1150337_1798563022883_thumb_494.0000001_1798563123090.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'ambasciatore Usa Mike Waltz, nel suo intervento al Consiglio di sicurezza dell'Onu sulla crisi cubana, ha mostrato alcune foto che, a suo dire, documenterebbero l'esistenza di armi \"sofisticate\" e d'\"attacco\" che avrebbero messo a rischio la sicurezza degli Stati Uniti. Le immagini sono le stesse già postate sui social dal presidente degli Stati Uniti Donald Trump e circolate ieri sui media.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1011,8 +991,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798571953529_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dopo il bombardamento dei F-35 statunitensi su alcuni magazzini a Cuba, le foto diffuse dall'amministrazione Trump alimentano lo scetticismo internazionale. Secondo Cnn e New York Times, i droni mostrati dal Pentagono, simili allo Skywalker X8 acquistabile online per poche centinaia di euro, avrebbero cariche esplosive limitate e non coprirebbero i 145 chilometri fino a Key West. Stesse riserve…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1049,12 +1028,12 @@
    ],
    "section": "esteri",
    "score": 3.4,
-   "headline": "Cuba, Waltz mostra all'Onu foto droni e missili cubani",
-   "teaser": "L'ambasciatore Usa Mike Waltz, nel suo intervento al Consiglio di sicurezza dell'Onu sulla crisi cubana, ha mostrato alcune foto che, a suo dire, documenterebbero l'esistenza di armi \"sofisticate\" e d'\"attacco\" che avrebbero messo a rischio la sicurezza degli Stati Uniti. Le immagini sono le stesse già postate sui social dal presidente degli Stati Uniti Donald Trump e circolate ieri sui media. Secondo la Cnn, alcuni droni mostrati nelle fotografie sarebbero acquistabili online a meno di 200 dollari",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuba, gli Usa mostrano all'Onu foto di droni: crescono i dubbi",
+   "teaser": "L'ambasciatore Waltz ha esibito immagini di presunte armi d'attacco cubane; secondo Cnn e New York Times alcuni droni sarebbero modelli economici acquistabili online.",
+   "body": "Durante il Consiglio di sicurezza dell'Onu sulla crisi cubana, l'ambasciatore statunitense Mike Waltz ha mostrato alcune fotografie che, secondo lui, documentano armi cubane \"sofisticate\" e d'attacco, una minaccia per la sicurezza degli Stati Uniti. Sono le stesse immagini già pubblicate sui social dal presidente Donald Trump.\n\nL'amministrazione americana sostiene che il programma cubano comprendesse droni aerei, missili, imbarcazioni senza equipaggio, siluri e mezzi subacquei in grado di minacciare forze, rotte marittime e territorio degli Stati Uniti. L'Avana ha respinto le accuse come \"calunniose e false\".\n\nLe prove sono contestate. Secondo Cnn e New York Times, alcuni droni nelle foto somiglierebbero a un modello commerciale acquistabile online a meno di 200 dollari, avrebbero cariche esplosive limitate e non raggiungerebbero Key West, a 145 chilometri. Di parere opposto l'imprenditore tecnologico Palmer Luckey, secondo cui quei velivoli avrebbero potuto colpire gli Stati Uniti.\n\nSecondo RaiNews, nell'attacco i caccia F-35 americani hanno bombardato alcuni magazzini sull'isola.",
+   "why_it_matters": "La solidità delle prove influisce sulla legittimità dell'attacco e sulla tenuta del consenso internazionale verso Washington.",
+   "talking_point": "Droni da poche centinaia di dollari diventano una questione di sicurezza nazionale: quanto incide la tecnologia a basso costo sui rischi che sottovalutiamo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/9f9a0403e4237717405525edb76ce2b81b006771/skytg24/it/mondo/video/2026/12/29/1150337_1798563022883_thumb_494.0000001_1798563123090.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1078,8 +1057,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/51a39c7aac7e749150448b7916d09cb733efb5a3/skytg24/it/cronaca/2026/12/29/ragazza-morta-in-casa-bologna/polizia-bologna-ragazza-uccisa-ipa-02.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una giovane donna è stata trovata morta in un appartamento del centro di Bologna, via San Vitale, e si ipotizza che sia stata uccisa. La vittima presentava il volto tumefatto e una gamba carbonizzata. La polizia, con la squadra mobile, e il pm di turno sono al lavoro per chiarire quello che è successo. Dalle prime informazioni pare che la ragazza non vivesse nella casa in cui è stata trovata…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1104,8 +1082,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/30/1798588773301_SON_Novellini_Bo.transferframe.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il volto tumefatto e una gamba carbonizzata: così si presentava il corpo di una giovane donna a polizia e vigili del fuoco quando, nel pomeriggio, sono entrati in una casa del centro di Bologna, dopo che i residenti nel palazzo avevano segnalato odore di fumo e fuliggine dalla porta di ingresso.\nBisognerà attendere un riconoscimento ufficiale, ma vari elementi lasciano pensare che la ragazza…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1118,8 +1095,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/756fb6bdd850e3fcb05d7c3720859eeb.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il volto tumefatto e una gamba carbonizzata: così si presentava il corpo di una giovane donna a polizia e vigili del fuoco quando, nel pomeriggio, sono entrati in una casa del centro di Bologna, dopo che i residenti nel palazzo avevano segnalato odore di fumo e fuliggine dalla porta di ingresso. Bisognerà attendere un riconoscimento ufficiale e ci si sta attivando, anche con l'ambasciata, in…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1220,12 +1196,12 @@
    ],
    "section": "cronaca",
    "score": 6.6755,
-   "headline": "Bologna, ragazza trovata morta in una casa in centro. Ipotesi omicidio",
-   "teaser": "Il corpo della giovane è stato trovato in un'abitazione nel centro storico del capoluogo emiliano. La vittima è in corso di identificazione. Il pm disporrà l'autopsia per chiarire le cause della morte. Al vaglio degli investigatori la segnalazione della scomparsa di una ragazza di cui non si hanno notizie dal 21 dicembre",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bologna, giovane trovata morta in centro: si indaga per omicidio",
+   "teaser": "Il corpo, con il volto tumefatto e una gamba carbonizzata, è stato trovato in un appartamento di via San Vitale; potrebbe essere una 22enne brasiliana scomparsa.",
+   "body": "Una giovane donna è stata trovata morta in un appartamento di via San Vitale, nel centro di Bologna. Polizia e vigili del fuoco sono entrati nell'abitazione nel pomeriggio, dopo che alcuni residenti avevano segnalato odore di fumo e fuliggine dalla porta d'ingresso.\n\nIl corpo presentava il volto tumefatto e una gamba carbonizzata: gli investigatori ipotizzano un omicidio. Indagano la squadra mobile e il pm di turno, che disporrà l'autopsia per chiarire le cause della morte. Secondo le prime informazioni, la ragazza non abitava nella casa in cui è stata trovata.\n\nLa vittima non è ancora stata identificata ufficialmente. Gli inquirenti valutano la segnalazione della scomparsa di una 22enne brasiliana arrivata in Italia per lavorare come baby sitter, di cui i familiari non avevano notizie da circa otto giorni e per la quale erano stati lanciati appelli sul web. Per il riconoscimento ci si sta attivando anche con l'ambasciata.",
+   "why_it_matters": "Un caso di cronaca grave che riporta l'attenzione sulla violenza contro le donne e sulla tutela di chi lavora lontano dalla propria famiglia.",
+   "talking_point": "Notizia di cronaca da maneggiare con cautela: meglio non usarla come spunto di conversazione professionale.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/51a39c7aac7e749150448b7916d09cb733efb5a3/skytg24/it/cronaca/2026/12/29/ragazza-morta-in-casa-bologna/polizia-bologna-ragazza-uccisa-ipa-02.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1252,8 +1228,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/27ba4af44e30d782dea383aa0a55f45e32fecf74/skytg24/it/cronaca/video/2026/12/29/1150297_1798556341606_thumb_494.0000001_1798556678404.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un ingente quantitativo di prodotti pirotecnici illegali, privi di autorizzazioni e certificazioni di sicurezza, è stato fatto brillare nel porto di Gioia Tauro, in provincia di Reggio Calabria. Il materiale era stato sequestrato nei giorni scorsi durante i controlli di Guardia di Finanza, Agenzia delle Dogane e dei Monopoli in vista delle festività. Le operazioni si sono svolte secondo rigidi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1266,8 +1241,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fb3016247bb4eb4355ae824d741eb9ad459a72a1/skytg24/it/cronaca/video/2026/12/29/1150345_1798567372486_thumb_494.0000001_1798567661241.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In vista del Capodanno si intensificano le operazioni delle forze dell'ordine per il sequestro dei botti illegali che rappresentano come ogni anno un rischio per l'incolumità delle persone. E si contano già i primi feriti: due ragazzini di 13 anni"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1286,8 +1260,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798569456913_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dalla periferia di Roma, dove i carabinieri hanno scovato un deposito da tre milioni di euro, fino a Gioia Tauro, Matera, La Spezia, Varese e San Severo, il bilancio dei controlli supera 9,2 milioni di botti e sei tonnellate e mezzo di polvere pirica. Il materiale illegale veniva occultato ovunque, perfino dietro un muro di cartongesso vicino a una stufa accesa.\nA Napoli preoccupa la cosiddetta…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1350,12 +1323,12 @@
    ],
    "section": "cronaca",
    "score": 4.8211,
-   "headline": "Sequestri record di botti illegali: blitz da Roma a Napoli per Capodanno",
-   "teaser": "Oltre nove milioni di ordigni nascosti in negozi e box, mentre crescono i divieti comunali dopo i feriti dello scorso anno",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Capodanno, sequestrati oltre 9 milioni di botti illegali",
+   "teaser": "In vista di fine anno controlli e sequestri in tutta Italia, da Roma a Gioia Tauro; diverse città vietano i botti e si contano già i primi feriti.",
+   "body": "Con l'avvicinarsi del Capodanno si moltiplicano i controlli contro i fuochi d'artificio illegali. Secondo RaiNews, il bilancio delle operazioni supera 9,2 milioni di botti e sei tonnellate e mezzo di polvere pirica, con interventi dalla periferia di Roma a Gioia Tauro, Matera, La Spezia, Varese e San Severo. Il materiale veniva nascosto ovunque, anche dietro una parete in cartongesso vicina a una stufa accesa.\n\nIl sequestro più grande è avvenuto tra Roma e provincia: i carabinieri hanno trovato oltre 9 milioni di articoli, per un valore di circa 3 milioni, e più di 6,5 tonnellate di esplosivo; due persone sono state denunciate. Nel porto di Gioia Tauro un ingente carico pirotecnico, privo di autorizzazioni e certificazioni, sequestrato da Guardia di Finanza e Agenzia delle Dogane, è stato fatto brillare dagli artificieri.\n\nIl Viminale chiede di rafforzare i controlli sulle vendite online. A Roma i botti sono vietati dal 31 dicembre al 6 gennaio e ordinanze analoghe riguardano Venezia, Pisa e Pescara. Si registrano già i primi feriti: due ragazzini di 13 anni.",
+   "why_it_matters": "Il mercato illegale dei botti pesa su sicurezza pubblica, sanità e concorrenza verso i rivenditori autorizzati.",
+   "talking_point": "Il Viminale punta sulle vendite online di prodotti illegali: quanto sono attrezzate le piattaforme di e-commerce a filtrare merce pericolosa?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/27ba4af44e30d782dea383aa0a55f45e32fecf74/skytg24/it/cronaca/video/2026/12/29/1150297_1798556341606_thumb_494.0000001_1798556678404.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1380,18 +1353,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0045b0579d03c15d9b9a671c174d16fb78409bf9/skytg24/it/ambiente/video/2026/12/29/1150274_1798547968395_thumb_494.0000001_1798549598787.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il 2026 sarà tra i quattro anni più caldi mai registrati, secondo il rapporto annuale di World Weather Attribution e Climate Central. El Niño, il più intenso dal 1950, ha contribuito a diversi eventi meteorologici estremi, ma molti altri sono legati soprattutto al riscaldamento globale. In 19 dei 24 fenomeni estremi analizzati in sei continenti è stata rilevata l'influenza del cambiamento…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 1.0,
-   "headline": "Clima, 2026 di eventi estremi: non è solo El Niño",
-   "teaser": "Il 2026 sarà tra i quattro anni più caldi mai registrati, secondo il rapporto annuale di World Weather Attribution e Climate Central. El Niño, il più intenso dal 1950, ha contribuito a diversi eventi meteorologici estremi, ma molti altri sono legati soprattutto al riscaldamento globale. In 19 dei 24 fenomeni estremi analizzati in sei continenti è stata rilevata l'influenza del cambiamento climatico.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Clima, il 2026 tra gli anni più caldi: non solo El Niño",
+   "teaser": "Secondo World Weather Attribution e Climate Central, il cambiamento climatico ha influito su 19 dei 24 eventi estremi analizzati nell'anno.",
+   "body": "Il 2026 si chiuderà tra i quattro anni più caldi mai registrati. Lo indica il rapporto annuale di World Weather Attribution e Climate Central.\n\nNel corso dell'anno ha agito El Niño, il più intenso dal 1950, che ha contribuito a diversi eventi meteorologici estremi. Secondo il rapporto, però, molti di questi fenomeni sono legati soprattutto al riscaldamento globale.\n\nGli autori hanno analizzato 24 eventi estremi in sei continenti e hanno rilevato l'influenza del cambiamento climatico in 19 casi.",
+   "why_it_matters": "Gli eventi estremi legati al clima incidono su assicurazioni, agricoltura, infrastrutture e catene di fornitura.",
+   "talking_point": "Se 19 eventi estremi su 24 portano il segno del cambiamento climatico, quanto è aggiornata la nostra valutazione dei rischi fisici su sedi e fornitori?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0045b0579d03c15d9b9a671c174d16fb78409bf9/skytg24/it/ambiente/video/2026/12/29/1150274_1798547968395_thumb_494.0000001_1798549598787.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1413,8 +1385,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/46c420c4a6cb1493cb1b5d604d63c8fae273a88c/skytg24/it/tecnologia/2026/07/16/google-android-ia-concorrenza-commissione-ue/google-gemini-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Alcuni codici di modelli di intelligenza artificiale di Google sono stati rubati da un hacker che si sarebbe impossessato delle copie dei modelli di Gemini 4 Hydrogen e 4 Carbon, già disponibili al pubblico. Lo ha annunciato la stessa Google sul proprio blog in cui si legge che tra il 24 e il 25 dicembre grazie a una vulnerabilità attraverso le credenziali di un dipendente è stato eseguito un…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1429,18 +1400,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-226ca9be3665-aff84be2c205-1000/format/medium/google6_taglio_afp.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il furto avvenuto tra 24 e 25 dicembre: grazie a una vulnerabilità attraverso le credenziali di un dipendente è stato eseguito un accesso a un ambiente cloud di test\nAlcuni codici di modelli di intelligenza artificiale di Google sono stati rubati da un hacker che si sarebbe impossessato delle copie dei modelli di Gemini 4 Hydrogen e 4 Carbon, già disponibili al pubblico. Lo ha annunciato la…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 2.05,
-   "headline": "IA, Google denuncia furto delle copie di due modelli di Gemini",
-   "teaser": "Ad annunciarlo è stata la stessa società. Il furto sarebbe avvenuto tra il 24 e il 25 dicembre attraverso le credenziali di un dipendente. \"Contrastare avversari rapidi che prendono di mira le principali aziende di Ai richiede una difesa collettiva\", spiega Google",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Google denuncia il furto di copie di due modelli Gemini 4",
+   "teaser": "Tra il 24 e il 25 dicembre un hacker ha usato le credenziali di un dipendente per accedere a un ambiente cloud di test e copiare Gemini 4 Hydrogen e Carbon.",
+   "body": "Google ha annunciato sul proprio blog il furto di copie di due suoi modelli di intelligenza artificiale, Gemini 4 Hydrogen e Gemini 4 Carbon, già disponibili al pubblico.\n\nSecondo la ricostruzione dell'azienda, l'attacco è avvenuto tra il 24 e il 25 dicembre: sfruttando una vulnerabilità legata alle credenziali di un dipendente, un hacker è riuscito ad accedere a un ambiente cloud di test.\n\nGoogle ha commentato che \"contrastare avversari rapidi che prendono di mira le principali aziende di Ai richiede una difesa collettiva\". Le fonti non indicano chi sia il responsabile né quali conseguenze abbia avuto l'accesso.",
+   "why_it_matters": "Mostra che anche i grandi gruppi tecnologici sono vulnerabili e che i modelli di IA sono diventati beni da proteggere come segreti industriali.",
+   "talking_point": "Se un singolo account compromesso basta a sottrarre modelli di Google, come proteggiamo noi credenziali e ambienti di test?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/46c420c4a6cb1493cb1b5d604d63c8fae273a88c/skytg24/it/tecnologia/2026/07/16/google-android-ia-concorrenza-commissione-ue/google-gemini-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -1463,8 +1433,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/625f34ae10386affc9ac62914200d904f944462c/skytg24/it/cronaca/2026/12/29/treccani-libro-anno-protagonisti-2026/collage_treccani_ansa.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ci sono Ulisse, il regista Christopher Nolan ma anche la sindaca giapponese Shoko Kawata, la mezzofondista Nadia Battocletti, la nuotatrice Sara Curtis e l'artista Maurizio Cattelan tra i personaggi dell’anno 2026 secondo la Treccani. I protagonisti dei dodici mesi che stanno per concludersi sono raccolti e raccontati nel Libro dell’anno dell’enciclopedia italiana che, nella sua nuova edizione,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1477,8 +1446,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/5ac63b0dbb329094db85504cbcd1f6e3.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Odisseo, l'epico eroe omerico, irrompe sulla scena contemporanea e torna a parlare di noi al punto da riservarsi un posto tra i protagonisti del 2026 scelti dal Libro dell'anno Treccani. Con lui entra tra i personaggi dell'anno anche il suo nuovo \"sponsor\", il regista Christopher Nolan per \"aver rinnovato l'interesse per un mito che affronta uno dei temi più drammatici del nostro tempo, l'orrore…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1491,8 +1459,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/4/d017d7a3e5c540cfc9affbbe77203d9b.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Erano tante le speranze, ma sono state maggiori le promesse mantenute dai giovani talenti italiani in questo 2026 che sta per concludersi. Teenager o poco più che hanno scritto tante pagine dello sport azzurro, a cominciare da ANDREA KIMI ANTONELLI, che ha fatto davvero la storia diventando a 20 anni il più giovane di sempre a vincere il mondiale di Formula 1, primo pilota italiano dopo Alberto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1523,12 +1490,12 @@
    ],
    "section": "cultura",
    "score": 2.5483,
-   "headline": "Treccani, l'Ulisse omerico tra i personaggi dell'anno, insieme a Nolan e Kimi Antonelli",
-   "teaser": "Protagoniste del 2026 anche la sindaca Shoko Kawata, Nadia Battocletti e Sara Curtis",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Treccani, Ulisse e Nolan tra i personaggi dell'anno 2026",
+   "teaser": "Il Libro dell'anno dell'enciclopedia sceglie l'eroe omerico, il regista Christopher Nolan, Kimi Antonelli, Sara Curtis, Nadia Battocletti, Maurizio Cattelan e la sindaca Shoko Kawata.",
+   "body": "Il Libro dell'anno Treccani ha scelto i suoi protagonisti del 2026. La nuova edizione raccoglie fatti di cronaca, arte e cultura da novembre 2025 a ottobre 2026, con commenti e approfondimenti firmati dal direttore del volume e da altri giornalisti.\n\nTra i personaggi c'è Ulisse, l'eroe omerico, insieme al regista Christopher Nolan, premiato per aver rinnovato l'interesse per un mito che affronta temi drammatici del nostro tempo. Nell'elenco compaiono anche la sindaca giapponese di Yawata Shoko Kawata, che ha riaperto il dibattito sulla parità di genere nel suo Paese, la mezzofondista Nadia Battocletti, la nuotatrice Sara Curtis, l'artista Maurizio Cattelan e il pilota Kimi Antonelli.\n\nProprio Antonelli, secondo l'ANSA, è diventato a 20 anni il più giovane campione del mondo di Formula 1 di sempre. La moneta dedicata al suo titolo è stata votata come la più bella del 2026, con il 14,2% delle preferenze.",
+   "why_it_matters": "Il bilancio culturale dell'anno segnala temi e figure destinati a orientare il dibattito pubblico, dalla parità di genere ai giovani talenti italiani.",
+   "talking_point": "Treccani mette insieme un mito antico e campioni ventenni: che cosa ci dice sul tipo di leadership che oggi il pubblico riconosce?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/625f34ae10386affc9ac62914200d904f944462c/skytg24/it/cronaca/2026/12/29/treccani-libro-anno-protagonisti-2026/collage_treccani_ansa.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1559,8 +1526,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798566587981_BeFunkycollage.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ci sarà ancora il serbo, a Riad, dall'altra parte della rete, per l'ultimo match dell'anno: in palio i sei milioni di dollari (più una racchetta tutta d'oro) destinati al vincitore del Six Kings Slam e la possibilità, per l'azzurro, di un ulteriore bagno di fiducia dopo i trionfi da trascinatore in Coppa Davis.\n\"Novak è un campione del nostro sport, non ho un buon bilancio contro di lui ma mi…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1580,8 +1546,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798569357437_New.Sequence.frame.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lorenzo Musetti: da Carrara al Six Kings Slam di Riad per una carriera ancora più vincente\nUn percorso accidentato per il tennista toscano che, dopo le vicissitudini e gli infortuni del 2026 è ora pronto per conquistare i tornei più prestigiosi"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1594,18 +1559,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/8d144c61d5acb64bbf9660791b2e8b69.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In zona Cesarini, il 2026 offre a Lorenzo Musetti l'occasione di chiudere un cerchio. Contro Novak Djokovic, a gennaio, erano cominciati i travagli di una stagione da calvario: erano i quarti degli Australian Open, il carrarino giocava su una nuvola ed era avanti due set a zero, poi l'infortunio - il primo di una lunga serie - che lo costrinse al ritiro. Ci sarà ancora il serbo, domani a Riad,…"
+     "fulltext_allowed": true
     }
    ],
    "section": "sport",
    "score": 1.5628,
-   "headline": "Six Kings Slam 2026: Musetti-Djokovic la finale. L'azzurro insegue la rivincita",
-   "teaser": "In zona Cesarini, il 2026 offre al carrarino l'occasione di chiudere un cerchio: contro il serbo, a gennaio, ai quarti degli Australian Open, l'infortunio e il ritiro quando era avanti due set a zero",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Six Kings Slam, finale Musetti-Djokovic a Riad",
+   "teaser": "Il tennista azzurro sfida il serbo nell'esibizione saudita da sei milioni di dollari al vincitore, cercando una rivincita dopo il ritiro agli Australian Open.",
+   "body": "Sarà Lorenzo Musetti contro Novak Djokovic la finale del Six Kings Slam di Riad, l'ultimo incontro dell'anno. Al vincitore vanno sei milioni di dollari e una racchetta d'oro.\n\nPer l'azzurro è l'occasione di chiudere un cerchio. Proprio contro Djokovic, a gennaio, nei quarti degli Australian Open, Musetti era avanti di due set quando un infortunio, il primo di una lunga serie, lo costrinse al ritiro. Da lì è iniziata una stagione difficile, chiusa però con i successi da trascinatore in Coppa Davis.\n\nMusetti ha riconosciuto di non avere un buon bilancio contro il serbo, definendolo un campione del tennis. Secondo l'ANSA, i tornei di esibizione continuano ad attirare giocatori nonostante le proteste sul calendario troppo fitto.",
+   "why_it_matters": "Le esibizioni milionarie in Arabia Saudita mostrano il peso crescente degli investimenti del Golfo nello sport professionistico.",
+   "talking_point": "I premi delle esibizioni saudite superano molti tornei ufficiali: che effetto ha sul mercato delle sponsorizzazioni sportive?",
+   "ai_written": true,
    "image": "https://www.rainews.it/dl/img/2026/12/29/1798566587981_BeFunkycollage.jpg",
    "image_credit": "RaiNews",
    "reader_outlet": "ANSA",
@@ -1628,8 +1592,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Consiglio dei ministri, secondo quanto si apprende, ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico succede ad Andrea De Gennaro.\nChi è\nUmberto Sirico, classe 62, è nato a Napoli. Ha tre lauree : Giurisprudenza, Scienze della sicurezza economico-finanziaria e Scienze internazionali e diplomatiche. È…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1646,8 +1609,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798560779554_rainewsdeadeedaffcadaddac.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico succede ad Andrea De Gennaro.\nSirico, 64 anni, è di origini napoletane e fu ammesso all'accademia della Guardia finanza nel 1982. Da allora ha rivestito diverse cariche prestigiose e nel 2018 è stato nominato capo di Stato Maggiore…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1660,8 +1622,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/bac5529efb19473b0e8c0bed3907eeb4.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico, attuale comandante in seconda, comandante generale della Guardia di Finanza. Sirico, che succede ad Andrea De Gennaro, ha 64 anni, è di origini napoletane e fu ammesso all'accademia della Guardia finanza nel 1982. Da allora ha rivestito diverse cariche prestigiose e nel 2018 è stato nominato capo di Stato Maggiore…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -1681,12 +1642,12 @@
    ],
    "section": "cronaca",
    "score": 4.7,
-   "headline": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
-   "teaser": "Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. \"Sentito ringraziamento a De Gennaro per l'impegno e la dedizione\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Umberto Sirico nominato comandante generale della Guardia di Finanza",
+   "teaser": "Il Consiglio dei ministri ha scelto l'attuale comandante in seconda per guidare le Fiamme gialle: succede ad Andrea De Gennaro.",
+   "body": "Il Consiglio dei ministri ha nominato il generale di Corpo d'Armata Umberto Sirico comandante generale della Guardia di Finanza. Sirico, finora comandante in seconda del Corpo, prende il posto di Andrea De Gennaro.\n\nSirico ha 64 anni ed è di origini napoletane. È entrato all'accademia della Guardia di Finanza nel 1982 e nel 2018 è diventato capo di Stato Maggiore. Ha tre lauree: Giurisprudenza, Scienze della sicurezza economico-finanziaria e Scienze internazionali e diplomatiche.\n\nSecondo il Sole 24 Ore, sul suo nome si è registrata la convergenza tra il ministro dell'Economia e quello della Difesa. Il viceministro Leo si è congratulato con Sirico e ha ringraziato De Gennaro per l'impegno e la dedizione.",
+   "why_it_matters": "Cambia la guida del corpo responsabile dei controlli fiscali, doganali e antifrode, con effetti sulle priorità della lotta all'evasione.",
+   "talking_point": "Con un nuovo comandante alla Guardia di Finanza, quali priorità su controlli fiscali e frodi dovremmo aspettarci per le imprese nel 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b6cc8c0b0b58b93db6efaa7bca55eda8cf5525a7/skytg24/it/cronaca/2026/12/29/gdf-umberto-sirico-comandante-generale/umberto_sirico.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1760,5 +1721,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2026-12-30T05:38:12.876056+00:00"
 }
