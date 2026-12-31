@@ -1,0 +1,838 @@
+{
+ "edition": "sera",
+ "status": "draft",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T17:36:06.827414+00:00",
+ "local_time": "18:36",
+ "top": [],
+ "sections": {
+  "esteri": [
+   "cc1395eb36",
+   "4b448d86ac"
+  ],
+  "cronaca": [
+   "aeb9d024f4",
+   "85a4acb53a",
+   "7ae7c81ff8"
+  ]
+ },
+ "stories": [
+  {
+   "id": "aeb9d024f4",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bologna, tensioni durante lo sgombero di un rave party. Feriti alcuni agenti",
+     "summary": "Gli scontri sono avvenuti presso l'area della ex caserma Stamoto. Secondo quanto emerso, dall'interno della struttura è partito un lancio di sassi e bottiglie con alcuni agenti che sono rimasti contusi",
+     "url": "https://tg24.sky.it/cronaca/2026/12/31/sgombero-rave-party-tensioni-bologna",
+     "published": "2026-12-31T17:36:08.706323+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f4595a95d7c2afd39bd953c9afb9cabe6bd68b89/skytg24/it/cronaca/2026/12/31/sgombero-rave-party-tensioni-bologna/bologna_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Momenti di tensione si sono registrati nel corso di un intervento della polizia presso l'area della ex caserma Stamoto, in periferia a Bologna. Secondo quanto emerso, all'interno della struttura, come successo anche in altre circostanze, era stato organizzato un rave party abusivo. Ventisei i poliziotti rimasti feriti durante lo sgombero. \"La mia solidarietà agli agenti rimasti feriti a Bologna -…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bologna, scontri durante sgombero del rave all'ex Stamoto",
+     "summary": "Tensioni e scontri all'ex Stamoto, caserma abbandonata alla periferia di Bologna, durante lo sgombero di un rave illegale cui hanno partecipato diverse centinaia di persone. Dopo l'abbattimento di una cancellata d'ingresso, ci sono stati tafferugli tra agenti in tenuta antisommossa e partecipanti barricati all'interno. Le forze dell'ordine hanno impiegato anche l'idrante. Nel corso delle proteste sono stati danneggiati i vetri della ruspa utilizzata per aprire l'accesso.",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/31/bologna-scontri-sgombero-rave-ex-stamoto-1150611",
+     "published": "2026-12-31T17:36:08.706096+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/6ef4c3a48f70a4f4c2864357bdfa7b0d920367c3/skytg24/it/cronaca/video/2026/12/31/1150611_1798720469022_thumb_494.0000001_1798720558050.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tensioni e scontri all'ex Stamoto, caserma abbandonata alla periferia di Bologna, durante lo sgombero di un rave illegale cui hanno partecipato diverse centinaia di persone. Dopo l'abbattimento di una cancellata d'ingresso, ci sono stati tafferugli tra agenti in tenuta antisommossa e partecipanti barricati all'interno. Le forze dell'ordine hanno impiegato anche l'idrante. Nel corso delle proteste…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Tensioni per sgombero di un rave a Bologna, 4 agenti feriti",
+     "summary": "A Bologna le forze dell'ordine sono intervenute per sgomberare un rave party in un' ex caserma. Ci sono stati dei momenti di tensione",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/31/tensioni-per-sgombero-di-un-rave-a-bologna-4-agenti-feriti-1150645",
+     "published": "2026-12-31T17:36:08.705597+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c2b4c936d7839f61569dee7d72682214c4e1dbf9/skytg24/it/cronaca/video/2026/12/31/1150645_1798730993080_thumb_494.0000001_1798731236243.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A Bologna le forze dell'ordine sono intervenute per sgomberare un rave party in un' ex caserma. Ci sono stati dei momenti di tensione"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tensioni a Bologna durante lo sgombero di un rave party, la polizia entra nell'area dell'ex caserma Stamoto",
+     "summary": "All'esterno i resti delle barricate, utilizzati lacrimogeni e idrante. All'interno restano centinaia di persone",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/tensioni-a-bologna-durante-lo-sgombero-di-un-rave-party_5f988b57-f5fc-459e-94e4-50f591aa22d5.html",
+     "published": "2026-12-31T16:29:00+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Rave party abusivo a Bologna, scontri tra forze dell'ordine e partecipanti durante lo sgombero",
+     "summary": "Gli agenti hanno fatto irruzione all'ex Stamoto, una caserma abbandonata, per interrompere la festa non autorizzata. Cinque poliziotti feriti. Duecento le persone all'interno identificate",
+     "url": "https://www.rainews.it/articoli/2026/12/rave-party-abusivo-a-bologna-scontri-tra-forze-dellordine-e-partecipanti-durante-lo-sgombero-7badf120-bd36-4d28-9211-adc72e4c0680.html",
+     "published": "2026-12-31T16:09:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "rave party illegale",
+      "Bologna",
+      "Forze dell'ordine"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798717062958_ex_stamoto.PNG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Rave party non autorizzato a Bologna, la polizia entra nell'ex caserma Stamoto",
+     "summary": "Quattro poliziotti feriti nella guerriglia che si è scatenata",
+     "url": "https://www.rainews.it/video/2026/12/bologna-scontro-polizia-partecipanti-rave-party-ex-caserma-stamoto-909346de-b7aa-4b1d-a85c-590391756a86.html",
+     "published": "2026-12-31T15:46:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Rave party",
+      "rave party illegale",
+      "Bologna"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798717062958_ex_stamoto.PNG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Guerriglia urbana a Bologna, centinaia di partecipanti a un rave party non autorizzato",
+     "summary": "Scontri tra le forze dell'ordine e le persone arrivate all'ex caserma Stamoto per partecipare alla festa illegale",
+     "url": "https://www.rainews.it/video/2026/12/rave-party-bologna-non-autorizzato-scontri-sgombero-ex-stamoto-46ec3086-f32a-425e-99da-f2c665b817e8.html",
+     "published": "2026-12-31T14:05:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "rave",
+      "Bologna",
+      "Giuseppe La Venia",
+      "Tg1",
+      "La Venia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798721737964_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Bologna, tensioni e scontri per sgombero rave party: 26 poliziotti feriti",
+     "summary": "(Adnkronos) - Centinaia di persone all'ex caserma Stamoto: polizia usa idranti e lacrimogeni. Piantedosi: \"Chi colpisce le forze dell'ordine colpisce l'intera comunità\"",
+     "url": "https://www.adnkronos.com/cronaca/bologna-rave-caserma-stamoto-scontri-polizia_6jvutTvdPdNYhmPMUumBh6",
+     "published": "2026-12-31T11:44:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-227020bd4861-7b2d970f332a-1000/format/medium/bologna_stamoto_ipa.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Rave all’ex Stamoto a Bologna, sgombero con ruspe e idranti. Scontri, bombe carta, agenti feriti",
+     "summary": "Scontri durissimi tra i partecipanti e le forze dell’ordine. Lepore: “Ferma condanna”. Ambulanze sul posto, appello ai soccorritori: servono rinforzi",
+     "url": "https://bologna.repubblica.it/cronaca/2026/12/31/news/rave_party_ex_caserma_stamoto_bologna_sgombero_polizia-425837776/",
+     "published": "2026-12-31T10:12:21+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Partecipanti al rave a Bologna lanciano sassi e bottiglie, agenti feriti",
+     "summary": "Sul posto, vigili del fuoco, Digos, blindati della polizia e anche un idrante",
+     "url": "https://www.ilsole24ore.com/art/tensioni-bologna-lo-sgombero-un-rave-party-AJCgHd1C",
+     "published": "2026-12-31T09:33:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/Imagoeconomica_2835568-U34038786712iMI-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Bologna, scontri al rave party: cinque agenti feriti",
+     "summary": "AGI - Scontri a Bologna durante un rave party non autorizzato nella periferia cittadina. Idranti in azione per disperdere manifestanti e lancio di bottiglie contro le forze dell'ordine. Cinque agenti sono rimasti feriti . Mattinata di tensione nella città delle Due Torri. Per aprirsi un varco tra le barricate di fortuna, i vigili hanno messo in campo pure una ruspa . Il raduno è un 'bis' del ritrovo dello scorso anno, nella stessa location, ovvero l'ex caserma Stamamoto , in zona Massarenti, nella prima periferia del capoluogo emiliano. Bologna, tensioni al rave party Circa un migliaio di persone sono arrivate anche in camper per festeggiare il Capodanno e si sono accampate in viale Felsina , poi il via alla festa con musica ad alto volume. Stamattina lo sgombero, con tensioni e un lancio di bottiglie , petardi e fumogeni nei confronti di polizia e carabinieri. Le forze dell'ordine hanno anche utilizzato un idrante . L'operazione è scattata dopo le 11, preceduta da una trattativa con gli occupanti dell'edificio. Dopo aver sfondato il cancello d’ingresso alla Stamoto, agenti e militari dell'Arma si sono trovati di fronte a barricate di fortuna . I vigili del fuoco hanno aperto un varco di circa un metro ed è arrivata una ruspa usata per abbattere il cancello . I posti di blocco sono serviti anche a identificare i partecipanti al rave. La polizia, ha sequestrato le casse acustiche, e continua a identificare i partecipanti, controllando furgoni e veicoli all'interno dell'area. Cinque feriti tra le forze dell'ordine “Sono già cinque i poliziotti dei Reparti Mobili di Bologna e Padova rimasti feriti durante lo sgombero del rave party abusivo organizzato nell’ex caserma Stamoto di Bologna. Un bilancio che rischia di aggravarsi alla luce della violenta resistenza che i partecipanti al rave stanno opponendo agli agenti”. Così in una nota Domenico Pianese, segretario generale del sindacato di polizia Coisp . “A queste forme di illegalità – prosegue – occorre rispondere con fermezza , equilibrio e decisione: non è ammissibile tollerare la violenza contro le forze dell’ordine chiamate a ripristinare la legalità laddove qualcuno pretende di organizzare, nell’assoluto disprezzo delle regole, dei veri e propri supermarket dello sballo in cui droghe e alcolici circolano indiscriminatamente. Il decreto anti-rave ha dotato le forze di polizia degli strumenti necessari per intervenire e contrastare questi fenomeni, ma occorre che all’intervento delle divise seguano risposte giudiziarie altrettanto rapide e rigorose” conclude. Piantedosi: chi colpisce le forze dell'ordine colpisce l'intera comunità \"La mia solidarietà agli agenti rimasti feriti a Bologna durante lo sgombero dell'ex caserma Stamoto. Auguro loro una pronta guarigione e ringrazio tutto il personale che sta operando sul campo, in condizioni difficili, per l'impegno a tutela della legalità e della sicurezza dei cittadini\". A dichiararlo è il ministro dell'Interno Matteo Piantedosi. \"Chi colpisce le forze dell'ordine - sottolinea il titolare del Viminale - colpisce l'intera comunità. A loro va tutta la nostra ammirazione. Ancora una volta è sotto gli occhi di tutti chi lavora per la difesa e l'affermazione dei principi di legalità e giustizia e chi, al contrario, vive solo nella prospettiva di appropriarsi di spazi pubblici per praticare illegalità, prevaricazione e violenza. Gli investigatori sono già al lavoro per identificare tutti coloro che dovranno essere chiamati a rispondere della loro protervia e dei loro reati\". Lepore: \"Netta condanna delle violenze contro la polizia\" \"Siamo in contatto con la Questura e abbiamo messo a disposizione fin da subito la Polizia Locale per garantire, per quanto di nostra competenza, tutto il supporto necessario alle operazioni\". Così il sindaco di Bologna Matteo Lepore e l'assessora Matilde Madrid in una nota stampa congiunta dopo i disordini al rave party. “Condanniamo con fermezza l ’occupazione abusiva dell’area demaniale dell’ex caserma Stamoto - scrivono - dove dalla scorsa notte è in corso un rave non autorizzato\". \"Altrettanto netta è la nostra condanna delle violenze contro le forze dell’ordine i mpegnate nelle operazioni per liberare l’area. Fin dalle prime ore della notte siamo in contatto con la Questura e abbiamo messo a disposizione fin da subito la Polizia Locale per garantire, per quanto di nostra competenza, tutto il supporto necessario alle operazioni. Agli agenti rimasti feriti esprimiamo la nostra vicinanza e auguriamo una pronta guarigione\". \"Ringraziamo tutte le donne e gli uomini impegnati in queste ore in un intervento difficile , proprio in una giornata che ci vede contemporaneamente tutti chiamati a garantire anche la sicurezza dei festeggiamenti di Capodanno. Il Comune continuerà a dare il proprio supporto per tutta la durata delle operazioni”, concludono. Fontana: \"Solidarietà agli agenti\" \"La mia piena solidarietà agli agenti feriti a Bologna durante l’intervento per un rave abusivo, rivolgo loro i miei auguri di pronta guarigione. Condanno con fermezza le violenze contro le Forze dell’ordine. A loro, e al personale dei Vigili del fuoco, rinnovo la mia gratitudine, ancor più in questi giorni di festa, per l’impegno costante a tutela della legalità e della sicurezza dei cittadini\" .Lo riferisce in una nota il presidente della Camera dei deputati, Lorenzo Fontana . Bernini: \"Attacchi gravissimi a uomini in divisa\" \"Quello che sta accadendo a Bologna va ben oltre la violazione delle regole: è una vera e propria offesa alla città e alle forze dell’ordine, che non può essere tollerata. Aggredire chi ogni giorno indossa una divisa e lavora per garantire la sicurezza di tutti è un atto gravissimo e ingiustificabile. Ai poliziotti coinvolti e, in particolare, agli agenti rimasti feriti, rivolgo la mia più sincera vicinanza, con l’augurio di una pronta guarigione\". Così in una nota la ministra dell'Università e della Ricerca, Anna Maria Bernini . \"Un ringraziamento a tutte le donne e gli uomini della polizia di Stato, dei reparti mobili, della Digos, dell’Arma dei carabinieri e dei vigili del fuoco per l’impegno e la professionalità dimostrati. A loro va la nostra gratitudine e la certezza che non saranno mai lasciati soli: siamo al loro fianco\", conclude.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-31/bologna-rave-party-scontri-40751487/",
+     "published": "2026-12-31T17:34:52+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/31/135105404-383aa827-5d09-4dea-85d4-8366c8004996.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 7.8189,
+   "headline": "Bologna, tensioni durante lo sgombero di un rave party. Feriti alcuni agenti",
+   "teaser": "Gli scontri sono avvenuti presso l'area della ex caserma Stamoto. Secondo quanto emerso, dall'interno della struttura è partito un lancio di sassi e bottiglie con alcuni agenti che sono rimasti contusi",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/f4595a95d7c2afd39bd953c9afb9cabe6bd68b89/skytg24/it/cronaca/2026/12/31/sgombero-rave-party-tensioni-bologna/bologna_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "Adnkronos",
+    "la Repubblica",
+    "Il Sole 24 Ore",
+    "AGI"
+   ]
+  },
+  {
+   "id": "85a4acb53a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Crans-Montana, rimosso il telo dal memoriale dopo le proteste dei familiari",
+     "summary": "Le recinzioni bianche che coprivano parte del luogo del ricordo delle 41 vittime del rogo del locale Le Constellation sono state rimosse prima dell'alba dal Cantone, che le aveva installate. La decisione arriva dopo le proteste delle famiglie. La madre di Arthur a Sky TG24: \"Non siamo in uno zoo\"",
+     "url": "https://tg24.sky.it/cronaca/2026/12/31/crans-montana-memoriale-coperto-da-telo",
+     "published": "2026-12-31T17:36:08.706973+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8b2c9a0abc3da17c11f5ffa413aa69b6d6e27070/skytg24/it/cronaca/2026/12/31/crans-montana-memoriale-coperto-da-telo/memoriale_.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È stato rimosso questa mattina, prima dell'alba, il telo bianco installato attorno al memoriale dedicato alle vittime dell'incendio del locale Le Constellation, Crans-Montana, in Svizzera, dove 41 ragazzi persero la vita nella notte di Capodanno. La rimozione, effettuata dal Cantone che aveva installato le barriere per tutelare la privacy dei familiari delle vittime, arriva dopo le proteste di…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+     "summary": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
+     "published": "2026-12-31T17:02:52+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/f61f9e7cd2fb6cfde33e1595daee1aff.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dopo le proteste di alcuni genitori delle vittime dell'incendio del Crans-Montana, nelle prime ore di oggi sono stati rimossi i teli bianchi con cui, su disposizione del Cantone del Vallese, era stato recintato il memoriale davanti al Constellation per proteggere la privacy dei familiari che questa notte si raccoglieranno nel luogo della tragedia. La protezione alta un metro e sessanta, che era…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Crans Montana, rimossi i teli attorno al memoriale dopo le proteste",
+     "summary": "(Adnkronos) - Al loro posto sono state collocate barriere metalliche senza coperture per mantenere il perimetro di sicurezza",
+     "url": "https://www.adnkronos.com/internazionale/esteri/crans-montana-strage-svizzera-teli-memoriale_458wtulxzZVkPvow2Egwd2",
+     "published": "2026-12-31T16:24:06+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-227074693ec1-0280d62cdc7b-1000/format/medium/memoriale_cransmontana_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Al loro posto sono state collocate barriere metalliche senza coperture per mantenere il perimetro di sicurezza\nSono stati rimossi questa mattina, prima dell'alba, i teloni bianchi installati attorno al luogo di raccoglimento, realizzato davanti al locale Constellation di Crans-Montana. Nell'incendio del locale svizzero persero la vita 41 ragazzi nella notte del Capodanno scorso. Al loro posto…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Crans-Montana, la rabbia dei parenti delle vittime per il memoriale coperto. Rimossi i teli",
+     "summary": "Il comune nelle prime ore di oggi ha rimosso le barriere dopo le dure proteste dei familiari delle vittime che avevano definito la copertura \"una vergogna\". Oggi si raccoglieranno davanti a Constellation. Domani la cerimonia ufficiale",
+     "url": "https://www.rainews.it/articoli/2026/12/crans-montana-marcia-indietro-del-comune-rimosso-il-telo-bianco-davanti-al-memoriale--e588f600-8bed-4b86-b4ec-e3db112b1f3f.html",
+     "published": "2026-12-31T14:04:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Crans-Montana",
+      "Rogo di Crans-Montana",
+      "Incendio di Crans Montana",
+      "Telo bianco",
+      "Canton Vallese",
+      "Svizzera",
+      "Crans Montana",
+      "Alessandro Vaccaro",
+      "Emanuele Galeppini"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798708469973_WhatsApp_Image__at_...jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Crans, rimosso il “muro bianco” davanti al memoriale: “Ma è stato un insulto a famiglie devastate”",
+     "summary": "Ritorno al Constellation: fiori e peluche sulla scala che portava all’ingresso del locale. Stanotte all’1.27 la veglia all’ora della strage. Niente parenti italiani alla commemorazione ufficiale. I vicini di casa di Jessica Moretti: “Qui si vede poco”",
+     "url": "https://milano.repubblica.it/cronaca/2026/12/31/news/crans_rimosso_telo_bianco_memoriale_insulto_famiglie_devastate_moretti-425838250/",
+     "published": "2026-12-31T13:45:26+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Cronaca"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Il Comune Crans-Montana oggi rimuoverà il telo bianco davanti a memoriale",
+     "summary": "Dopo le proteste dei genitori delle vittime, sarà sostituito con delle barriere di dimensioni ridotte",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/il-comune-crans-montana-oggi-rimuovera-il-telo-bianco-davanti-a-memoriale_b77fb1c6-d14f-4631-830c-8792b43a3626.html",
+     "published": "2026-12-31T08:17:35+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Crans-Montana, Meloni alle famiglie delle vittime: \"Non siete sole\"",
+     "summary": "\"Oggi il mio pensiero va a tutte le vittime, ai nostri sei giovani connazionali Achille Barosi, Chiara Costanzo, Emanuele Galeppini, Riccardo Minghetti, Sofia Prosperi e Giovanni Tamburi e, soprattutto, alle loro famiglie\", lo scrive la presidente del Consiglio, in un post su X",
+     "url": "https://tg24.sky.it/politica/2026/12/31/crans-montana-meloni",
+     "published": "2026-12-31T17:36:08.706012+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/08ad234f5b5bcee7eb98835a9278a2e3819ebbf0/skytg24/it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato/01_ansa_meloni_fiducia_governo_senato.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Meloni a vittime Crans-Montana, Italia si stringe a voi, non siete soli",
+     "summary": "\"Non esistono parole capaci di lenire un dolore così profondo\"",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-vittime-crans-montana-italia-si-stringe-a-voi-non-siete-soli_1fd998ee-ca60-4c43-9889-74c9b1a04556.html",
+     "published": "2026-12-31T15:55:03+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Crans Montana, Meloni alle famiglie delle vittime: \"Non siete sole\"",
+     "summary": "(Adnkronos) - Sui social la vicinanza del governo e la richiesta di giustizia: \"Al vostro fianco nella ricerca della verità\"",
+     "url": "https://www.adnkronos.com/politica/giorgia-meloni-crans-montana-oggi-social_kLw8eiQHREIXS4FWYu4X5",
+     "published": "2026-12-31T13:57:00+00:00",
+     "section": "politica",
+     "categories": [
+      "politica"
+     ],
+     "image": "https://www.adnkronos.com/resources/02a5-208b8c692aac-cb2cf92a8257-1000/format/medium/giorgiameloni_bandiere_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Crans-Montana, il dolore e la rabbia a un anno dalla strage. Meloni alle famiglie delle vi...",
+     "summary": "AGI - Ancora lacrime, un anno dopo. E ancora rabbia. I sopravvissuti del Constellation si preparano a commemorare il primo anniversario della tragedia di Capodanno a Crans-Montana, non senza nuove polemiche dopo quelle infinite che hanno accompagnato la gestione svizzera del disastro. Una cerimonia ufficiale è stata organizzata per domani, ma questa notte giovani e famiglie si sono dati appuntamento davanti al pub all'1:26, la stessa ora in cui era scoppiato l'incendio che ha devastato il locale e provocato 41 vittime, tra cui 6 ragazzi italiani, e 115 feriti . \"Non esistono parole capaci di lenire un dolore così profondo. Ma a queste famiglie voglio dire, con tutto il cuore, che non sono sole \", è in sintesi il messaggio rivolto dalla premier Giorgia Meloni ai parenti delle vittime del rogo di Crans-Montana assicurando loro l'impegno del governo per la \"ricerca della verità e della giustizia \" Le autorità locali hanno eretto una recinzione coperta di teli bianchi davanti al bar. Ufficialmente per \"proteggere la privacy\". Ma questo ha scatenato l'ira di diverse persone. \"Mi sentivo male, ho vomitato! Non rinchiudete dietro teli bianchi il momento peggiore della nostra vita\", ha scritto su Facebook Laetitia Brodard-Sitre, il cui figlio di 16 anni, Arthur, è morto nell'incendio. All'1:27 le chiese di Crans-Montana suoneranno le campane. Un residente ha fatto circolare un appello sui social per chiedere a tutti di mettere una candela alla finestra. Per tutta la notte saranno in strada psicologi per dare sostegno a chi ne avesse necessità. Il memoriale di Crans Montana Il comune di Crans-Montana, il cui sindaco Nicolas Fraud è tra i 17 sotto indagine per la strage, ha consentito che i ritratti delle vittime siano esposti su un nuovo memoriale temporaneo costruito fuori dal Constellation. I nomi sono stati incisi dentro un grande cuore circondato da stelle e, a fianco, la scritta \"Sempre nei nostri cuori\", in francese, italiano e inglese. La cerimonia ufficiale sarà invece domani alle 10:00 a Grône, una quindicina di chilometri da Crans-Montana. Sono attese almeno 500 persone, tra cui Ignazio Cassis, che alla mezzanotte assumerà la presidenza della Svizzera. L'inchiesta e i tempi del processo Con l'avvicinarsi dell'anniversario e i timori manifestati da molti che l'indagine possa andare avanti a lungo, la scorsa settimana i pubblici ministeri hanno assicurato che procederanno \"rapidamente\". Ma difficilmente il processo potrà iniziare prima del 2028 e non si esclude che l'intera vicenda possa chiudersi solo tra 7-8 anni. L'inchiesta è incentrata sui proprietari del Le Constellation, i coniugi francesi Jacques e Jessica Moretti, e sulle responsabilità delle autorità locali. Gli indagati sono diciassette in tutto, ma l'unico in carcere è Jacques Moretti, anche se è stato arrestato solo ad agosto e per l'accusa di violenze sulla moglie. Il 10 dicembre, però, la procura del Vallese ha emesso un nuovo mandato di arresto, questa volta legato all'incendio. Il fascicolo conta 10.572 pagine, più oltre 30.000 di appendici, compresi i verbali di una settantina di interrogatori. I querelanti sono 381. Per la procura, l'incendio è stato provocato da una candela su una bottiglia di champagne avvicinata troppo alla schiuma fonoisolante del soffitto. Dopo la tragedia, i funzionari di Crans-Montana hanno ammesso che nel bar non erano state effettuate ispezioni antincendio o di sicurezza dal 2019 . Si prevede che nella prima metà del 2027 la procura riceverà un rapporto di esperti sull'incendio commissionato dall'Istituto Forense di Zurigo. Parallelamente all'inchiesta del Canton Vallese, l'Italia ha avviato proprie indagini. In questo anno non sono mancate tensioni tra Roma e Berna, soprattutto dopo che alle famiglie dei feriti sono arrivate le esose fatture ospedaliere per le cure prestate. Alla fine il governo svizzero ha rinunciato al rimborso. Meloni ai parenti delle vittime: \"Non siete soli\" \"È trascorso un anno dalla tragedia di Crans-Montana. Una notte che doveva essere di festa e che ha spezzato giovani vite, sogni e speranze. Oggi il mio pensiero va a tutte le vittime, ai nostri sei giovani connazionali Achille Barosi , Chiara Costanzo , Emanuele Galeppini , Riccardo Minghetti , Sofia Prosperi e Giovanni Tamburi e, soprattutto, alle loro famiglie\". Lo scrive Giorgia Meloni , presidente del Consiglio, in un post su X. \"A quei genitori che da un anno convivono con il dolore più grande che si possa immaginare. A chi continua a fare i conti con un’assenza che nessuno potrà mai colmare, con un abbraccio che manca, con una voce che vorrebbe poter ascoltare ancora. Non esistono parole capaci di lenire un dolore così profondo. Ma a queste famiglie voglio dire, con tutto il cuore, che non sono sole . Il governo - prosegue - ha voluto accompagnarle, con rispetto e vicinanza, in quest'anno così difficile. L’Italia si stringe a loro, con affetto e commozione, e continuerà a essere al loro fianco nella ricerca della verità e della giustizia . Un pensiero speciale va anche a chi è sopravvissuto e porta ancora con sé le ferite, visibili e invisibili, di quella tragica notte. A tutti loro il mio abbraccio più sincero e quello dell’intera nazione\".",
+     "url": "https://www.agi.it/estero/news/2026-12-31/crans-mntana-memoriale-strage-rabbia-40749742/",
+     "published": "2026-12-31T13:11:47+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/31/120936299-d792c617-0fa0-4304-9150-53c4cf17e50e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Crans-Montana, un anno dopo - Sky Cube 31/12",
+     "summary": "“Ci stiamo divertendo un sacco, dovresti essere qui anche tu. Ti racconto tutto quando torno”. Sono le ultime parole che Giovanni Tamburi ha detto a sua sorella maggiore Valentina nell'ultima telefonata per scambiarsi gli auguri prima della mezzanotte. Sarebbe stata l’ultima. Giovanni, aveva compiuto 16 anni da dieci giorni, ed è una delle sei vittime italiane morte nel rogo di Capodanno a Crans-Montana. Ad un anno da quella notte Alessandra Del Mondo e Valentina Tamburi ricordano la tragedia di Crans-Montana",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/31/crans-montana-giovanni-tamburi-valentina-intervista-1147872",
+     "published": "2026-12-31T17:36:08.705923+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d4d1fc1cd371d5c347101ae22e49a77ae8debace/skytg24/it/cronaca/video/2026/12/28/1147872_1798420657198_thumb_494_1798420928777.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 6.7189,
+   "headline": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+   "teaser": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/8b2c9a0abc3da17c11f5ffa413aa69b6d6e27070/skytg24/it/cronaca/2026/12/31/crans-montana-memoriale-coperto-da-telo/memoriale_.jpeg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "Adnkronos",
+    "RaiNews",
+    "la Repubblica",
+    "AGI"
+   ]
+  },
+  {
+   "id": "7ae7c81ff8",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Treni, disagi sull'Alta Velocità Roma-Napoli: adesso circolazione regolare",
+     "summary": "Si sono segnalati rallentamenti anche sulla linea AV Roma–Firenze (tra Orte e Capena) per un inconveniente tecnico, con ulteriori ripercussioni a catena sulla rete",
+     "url": "https://tg24.sky.it/cronaca/2026/12/31/disagi-alta-velocita-roma-napoli",
+     "published": "2026-12-31T17:36:08.705691+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/efa0594fae8567a19b524b2845af4b3cd6ba983b/skytg24/it/cronaca/2026/03/31/linea-alta-velocita-roma-firenze-sospesa-11-12-aprile/SKYPAOLINI_20260331123648771_9bc611cd79aaeec6eda0f8a679170324.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La circolazione ferroviaria sull'Alta Velocità Roma-Napoli dalle 14.10 è tornata regolare e non si registrano altri problemi. E' quanto fa sapere Rfi. La circolazione dalle 13 aveva subito rallentamenti per la presenza di persone non autorizzate in prossimità della sede ferroviaria nei pressi di Salone, alla periferia della Capitale. Durante l'intervento delle autorità, diversi convogli sono…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Disagi sull'Alta Velocità Roma-Napoli, ritardi fino a 70 minuti",
+     "summary": "Rfi: 'La circolazione è tornata regolare dopo rallentamenti per la presenza di persone vicino ai binari'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/disagi-sullalta-velocita-roma-napoli-ritardi-fino-a-70-minuti_43f8803d-c21e-44d4-a45d-292dc923ab37.html",
+     "published": "2026-12-31T16:55:37+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/10/2/b0897a3e779feee66b0f4a35a2b69a34.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Disagi sull'Alta velocità Roma-Napoli per la presenza, intorno alle 13, di persone non autorizzate in prossimità della sede ferroviaria nei pressi di Salone, alla periferia della Capitale. La circolazione ferroviaria, in precedenza rallentata, dalle ore 14.10 è tornata regolare e non si registrano altri prioblemi, fa sapere il sito di Rfi. I treni subiranno ritardi fino a 70 minuti.\nRiproduzione…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Treni, disagi sull’Alta Velocità Roma-Napoli: ritardi fino a 70 minuti",
+     "summary": "AGI - Disagi sull’Alta velocità tra Roma e Napoli . Intorno alle 13 di giovedì 31 dicembre la circolazione dei treni è stata rallentata per la presenza di persone non autorizzate vicino ai binari nei pressi di Salone nella periferia est di Roma. Il traffico è tornato regolare dalle 14.10, informa Rfi, ma i treni “potranno comunque subire ritardi fino a 70 minuti ”.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-31/treni-roma-napoli-40752884/",
+     "published": "2026-12-31T14:50:51+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2025/02/14/135156203-c206bd9b-06a0-411f-99ef-af8265d1c858.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Ritardi fino a 70 minuti sulla linea Alta Velocità Roma-Napoli",
+     "summary": "Milano, 31 dic. (LaPresse) - Disagi sulla linea dell’Alta Velocità Roma-Napoli, con ritardi fino a 70 minuti. Lo fa sapere Rfi spiegando che “dalle ore 14:10, la circolazione ferroviaria precedentemente...",
+     "url": "https://www.ilsole24ore.com/art/ritardi-fino-70-minuti-linea-alta-velocita-roma-napoli-AJDBxl1C",
+     "published": "2026-12-31T14:42:46+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/TRASPORTI_FRECCIAROSSA_Fotogramma_FGR1942648-U24220652873Kfe-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Alta velocità Roma-Napoli, circolazione rallentata: ritardi fino a 70 minuti",
+     "summary": "Rfi, circolazione tornata regolare dopo rallentamenti per presenza persone vicino a binari",
+     "url": "https://www.rainews.it/articoli/2026/12/alta-velocita-roma-napoli-circolazione-rallentata-ritardi--def0fa2e-a126-401c-899d-3d00c200cd39.html",
+     "published": "2026-12-31T13:01:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "ritardi",
+      "Alta velocità ferroviaria",
+      "Roma"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/01/14/1768427203353_rainewsfebddda.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.7483,
+   "headline": "Treni, disagi sull’Alta Velocità Roma-Napoli: ritardi fino a 70 minuti",
+   "teaser": "AGI - Disagi sull’Alta velocità tra Roma e Napoli . Intorno alle 13 di giovedì 31 dicembre la circolazione dei treni è stata rallentata per la presenza di persone non autorizzate vicino ai binari nei pressi di Salone nella periferia est di Roma. Il traffico è tornato regolare dalle 14.10, informa Rfi, ma i treni “potranno comunque subire ritardi fino a 70 minuti ”.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/efa0594fae8567a19b524b2845af4b3cd6ba983b/skytg24/it/cronaca/2026/03/31/linea-alta-velocita-roma-firenze-sospesa-11-12-aprile/SKYPAOLINI_20260331123648771_9bc611cd79aaeec6eda0f8a679170324.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI",
+    "Il Sole 24 Ore",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "cc1395eb36",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, scattata tregua di Capodanno tra Mosca e Kiev",
+     "summary": "Si tratta della seconda delle tre finestre temporanee di cessate il fuoco mediate dagli Stati Uniti in occasione delle festività natalizie. La prima tregua, durata anch'essa 48 ore, si era tenuta per il Natale dal 23 al 25 dicembre. La terza e ultima pausa è invece prevista dalla sera del 5 alla sera del 7 gennaio, in coincidenza con le celebrazioni del Natale ortodosso. Trump: \"Ho parlato con Putin, ho la netta impressione che desideri porre fine alla guerra e vedere la pace\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-31T17:36:08.707509+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d898685f4a3d29b93c52cbff7322b7410aea074f/skytg24/it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-1206473871_edited.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nCapodanno all'insegna delle guerre e di Trump. Il presidente americano sente Putin: nuovi negoziati con l'Ucraina a gennaio negli Emirati con la mediazione Usa. \"L'obiettivo della Russia non è una soluzione immediata né un breve armistizio, ma il raggiungimento di una soluzione pacifica completa, solida e orientata al futuro\", è la posizione del Cremlino.\nE' salito ad almeno 18 morti…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, al via tregua e scambio prigionieri",
+     "summary": "Regge, per ora, la tregua di Capodanno tra Russia e Ucraina. Oggi in Bielorussia la seconda parte dello scambio di prigionieri. Ma Mosca accusa Kiev per l'attacco a Lgov, poche ore prima del cessate il fuoco: 19 morti e 40 feriti, secondo le autorità russe.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-al-via-tregua-e-scambio-prigionieri-1150591",
+     "published": "2026-12-31T17:36:08.706487+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8f7590202e23dfacdaf296fdd520cff6290c6378/skytg24/it/mondo/video/2026/12/31/1150591_1798713255975_thumb_494.0000001_1798713599229.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Regge, per ora, la tregua di Capodanno tra Russia e Ucraina. Oggi in Bielorussia la seconda parte dello scambio di prigionieri. Ma Mosca accusa Kiev per l'attacco a Lgov, poche ore prima del cessate il fuoco: 19 morti e 40 feriti, secondo le autorità russe."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina e Russia, scambio di 700 prigionieri di guerra",
+     "summary": "Nuovo scambio di prigionieri tra Ucraina e Russia: 350 militari per parte sono stati liberati giovedì 31 dicembre. Con l'operazione salgono a 1.400 i prigionieri scambiati nel corso della settimana. L'intesa è stata mediata da Stati Uniti ed Emirati Arabi Uniti, nel primo giorno della tregua di Capodanno.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/31/ucraina-russia-scambio-prigionieri-1150619",
+     "published": "2026-12-31T17:36:08.705787+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d4a6d20f7e98106058c5a860791e3d68d1cf37e4/skytg24/it/mondo/video/2026/12/31/1150619_1798727142237_thumb_494.0000001_1798727396235.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nuovo scambio di prigionieri tra Ucraina e Russia: 350 militari per parte sono stati liberati giovedì 31 dicembre. Con l'operazione salgono a 1.400 i prigionieri scambiati nel corso della settimana. L'intesa è stata mediata da Stati Uniti ed Emirati Arabi Uniti, nel primo giorno della tregua di Capodanno."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, in vigore tregua. Discorso di Capodanno di Putin: \"Vinceremo noi\". LIVE",
+     "summary": "Lo ha affermato il presidente russo, ringraziando i concittadini per il fatto di \"rimanere uniti\". Trump intanto ha sentito lo stesso Putin: nuovi negoziati tra Russia e Ucraina sono in programma a gennaio negli Emirati, con la mediazione Usa. Scattata ieri sera la tregua di Capodanno tra Kiev e Mosca. Russia e Ucraina hanno effettuato un nuovo scambio di prigionieri di guerra presso il valico di frontiera di Novaja Guta, in Bielorussia",
+     "url": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2026-12-31T17:36:08.705581+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/014b59a41e75e168463fac61e43cfaea25c5a650/skytg24/it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta/putin_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, tregua violata: a Kharkiv ucciso un bambino",
+     "summary": "Un bambino ucciso a Kharkiv da un drone russo, il padre e il fratello feriti: lo denuncia il sindaco. È il primo giorno della tregua di Capodanno. Mosca accusa Kiev per l'attacco a Lgov, poco prima del cessate il fuoco: 21 morti, secondo le autorità russe. Oggi, intanto, la seconda parte dello scambio di prigionieri",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-tregua-violata-kharkiv-1150647",
+     "published": "2026-12-31T17:36:08.705556+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/03c92f463987a5426cd95d18ce3b3235efea91e4/skytg24/it/mondo/video/2026/12/31/1150647_1798734842790_thumb_494.0000001_1798735235277.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "I video dello scambio di prigionieri di San Silvestro tra Russia e Ucraina",
+     "summary": "Liberati 350 per parte: è la quarta tranche conseguente ai colloqui di Abu Dhabi, coinvolte in tutto 3400 persone. Kiev: presto forse altri mille",
+     "url": "https://www.rainews.it/video/2026/12/i-video-dello-scambio-di-prigionieri-di-san-silvestro-tra-russia-e-ucraina-d697731c-3f62-4c73-bf6c-0fc0c54c7c49.html",
+     "published": "2026-12-31T15:50:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "scambio prigionieri",
+      "Bielorussia",
+      "Ucraina",
+      "Abu Dhabi"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798731613672_edit.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Trump e Putin concordano nuovi colloqui sull'Ucraina negli Emirati per gennaio",
+     "summary": "Feroci le ore prima della tregua di capodanno: oltre 20 morti in un attacco ucraino su Kursk, Zelensky accusa Mosca del lancio di 50 missili",
+     "url": "https://www.rainews.it/video/2026/12/trump-e-putin-concordano-nuovi-colloqui-sullucraina-negli-emirati-per-gennaio-ae500b8f-1f78-488d-8d21-1a231a27d422.html",
+     "published": "2026-12-31T12:12:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Gomel",
+      "Kursk",
+      "Donald Trump",
+      "Yury Ushakov",
+      "Vladimir Putin",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798719192532_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, Putin nel messaggio di Capodanno ai russi: \"Insieme vinceremo\"",
+     "summary": "Il presidente russo ha ringraziato i concittadini per il fatto di essere rimasti uniti e, nel suo discorso, durato tre minuti e mezzo, si è rivolto anche ai soldati che combattono nel conflitto: \"A voi, nostri eroi, congratulazioni speciali e le più sincere parole di gratitudine\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/31/putin-messaggio-capodanno",
+     "published": "2026-12-31T17:36:08.706060+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a011ebecd1a38fc64ed48bf69d315740989331c7/skytg24/it/mondo/2026/12/11/putin/Putin.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
+     "summary": "Nell'Estremo Oriente del Paese è scoccata la mezzanotte",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html",
+     "published": "2026-12-31T12:57:27+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ucraina, droni russi su Kharkiv: ucciso un bimbo durante la tregua di Capodanno. Putin: \"V...",
+     "summary": "AGI - Un cessate il fuoco per il periodo di Capodanno tra Russia e Ucraina, mediato dagli Stati Uniti e previsto per una durata di 48 ore, è entrato in vigore alle 22 di mercoledì 30 dicembre , ora italiana. La tregua durerà fino alla stessa ora del 1 gennaio , come reso noto in precedenza dai comandi militari russo e ucraino. Secondo lo Stato Maggiore ucraino, l'accordo si applica \"a ogni tipo di arma e copre l'intero territorio ucraino, nonché le acque del Mar Nero\". Nei giorni immediatamente precedenti al cessate il fuoco, Mosca e Kiev si sono scambiate accuse reciproche in merito ad attacchi che hanno provocato vittime. Putin nel discorso di Capodanno: \"Vinceremo noi\" Il presidente Vladimir Putin è certo che sarà la Russia a vincere la guerra con l'Ucraina. Nel discorso per Capodanno, Putin si è detto \"fiducioso\" nel trionfo. \"I combattenti dell’operazione militare speciale svolgono coraggiosamente i compiti più difficili, la Russia è orgogliosa di loro\", ha detto a quanto riportato dalla Tass. Il capo del Cremlino ha poi ringraziato i russi per \" il sincero sostegno nazionale \" ai partecipanti all'operazione militare speciale. \"I nostri saluti speciali e le più calorose e sentite espressioni di gratitudine a voi, nostri eroi. Avete fatto un passo avanti per difendere la nostra patria e avete svolto i compiti più impegnativi con onore e coraggio. Siete veri figli e figlie della patria\", ha detto. \"Siamo orgogliosi di te e onoriamo le tue gesta eroiche. Sappiamo anche che insieme vinceremo\", ha assicurato. Droni russi a Kharkiv, morto un bambino Nel primo pomeriggio di giovedì 31 dicembre, droni russi hanno colpito per due volte la città di Kharkiv nonostante la tregua e un bambino è rimasto ucciso. Lo ha reso noto il sindaco della città secondo il quale il piccolo era a bordo di un'auto con il padre e il fratello, rimasti feriti. Poco dopo un secondo attacco con droni ha colpito lo stesso quartiere. Attacchi incrociati tra Mosca e Kiev nelle ore precedenti la tregua Nel giorno della tregua, tuttavia, Ucraina e Russia si sono scambiate pesanti attacchi. A Lgov, nella regione russa di confine di Kursk, 18 persone sono morte e 40 sono rimaste ferite in seguito ad attacchi ucraini che hanno colpito, tra l'altro, un negozio di alimentari \"pieno di clienti che facevano la spesa prima delle feste\" e una stazione di polizia, ha riferito il governatore regionale Aleksandr Khinstein. Altre vittime sono state registrate nella regione russa di confine di Belgorod. Dal canto suo, il presidente ucraino Volodymyr Zelensky ha accusato Mosca di aver lanciato missili e droni contro l'Ucraina, avvertendo che gli attacchi potrebbero proseguire fino all'inizio della tregua, fissata per mezzanotte. Secondo i soccorritori, gli attacchi hanno provocato un morto e due feriti a Boryspil, nella periferia di Kiev. Diverse forti esplosioni hanno scosso Kiev, spingendo gli abitanti a cercare rifugio nelle stazioni della metropolitana. Per Zelensky, gli attacchi hanno \"preso di mira principalmente il settore energetico\". Secondo le autorità ucraine, oltre 400 mila famiglie sono rimaste senza elettricità e la fornitura idrica ha subito interruzioni in tre regioni, inclusa quella di Kiev. L'esercito russo ha dichiarato di aver preso di mira infrastrutture energetiche che, secondo Mosca, riforniscono le forze ucraine. Nonostante le sospensioni temporanee delle ostilità, non è stato compiuto alcun progresso verso un cessate il fuoco duraturo o un accordo che ponga fine al conflitto. Nuovi negoziati, con la mediazione statunitense, potrebbero però tenersi già a gennaio ad Abu Dhabi , come ha reso noto il consigliere diplomatico del Cremlino, Jurij Ushakov, dopo un colloquio telefonico tra i presidenti russo e americano. Blackout in diverse regioni dell'Ucraina Gli attacchi russi hanno causato gravi interruzioni della fornitura elettrica in tutto il Paese. \"La situazione è difficile nella regione di Kiev e nell'est del Paese\", ha dichiarato il ministro dell'Energia, Denys Chmygal. Secondo le autorità, gli attacchi hanno provocato, tra le altre cose, un blackout generale a Kryvyj Rih, centro siderurgico e minerario nell'Ucraina centrale, lasciando bloccati sottoterra per diverse ore oltre 223 minatori. Anche il consiglio comunale di Kharkiv ha segnalato un'interruzione totale dell'energia elettrica in città e nella regione. Lunedì, il capo della diplomazia ucraina, Andrij Sybiga, ha espresso il timore che l'attacco statunitense a Cuba possa \"distogliere l'attenzione\" dall'invasione russa e indebolire il sostegno internazionale a Kiev.",
+     "url": "https://www.agi.it/estero/news/2026-12-30/russi-ucraina-tregua-capodanno-attacchi-40738090/",
+     "published": "2026-12-31T14:57:10+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Agi Desk",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/30/215334820-8d9cd14e-951b-47c6-84a3-d66dca29ca53.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.7983,
+   "headline": "Guerra Ucraina, Putin nel messaggio di Capodanno ai russi: \"Insieme vinceremo\"",
+   "teaser": "Il presidente russo ha ringraziato i concittadini per il fatto di essere rimasti uniti e, nel suo discorso, durato tre minuti e mezzo, si è rivolto anche ai soldati che combattono nel conflitto: \"A voi, nostri eroi, congratulazioni speciali e le più sincere parole di gratitudine\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/d898685f4a3d29b93c52cbff7322b7410aea074f/skytg24/it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta/GettyImages-1206473871_edited.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "4b448d86ac",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Turchia, almeno 23 morti e 25 feriti in incidente autobus",
+     "summary": "Il ministro dell'Interno turco ha reso noto che l'incidente è avvenuto lungo un'autostrada nel nordest del Paese, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti",
+     "url": "https://tg24.sky.it/mondo/2026/12/31/turchia-morti-incidente-autobus",
+     "published": "2026-12-31T17:36:08.707292+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7b901aa745eb34a767fe535978b9f8d71a855a33/skytg24/it/mondo/2026/12/31/turchia-morti-incidente-autobus/turchia_incidente_ok.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Tragedia sulle strade della Turchia. Un autobus si è ribaltato in un fosso lungo un'autostrada nel nordest del Paese, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti. Lo ha reso noto il ministro dell'Interno turco Mustafa Ciftci. \"Purtroppo 23 persone hanno perso la vita e altre 25 sono rimaste ferite in un incidente stradale avvenuto a Erzurum, nel distretto di Tortum\", ha…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bus turistico esce di strada in Turchia: almeno 23 morti",
+     "summary": "Un autobus turistico è uscito di strada, si è ribaltato ed è precipitato per 50 metri lungo una scarpata a Erzurum, nel distretto di Tortum, nel nordest della Turchia, causando almeno 23 morti e 25 feriti. Lo ha reso noto su X il ministro dell'Interno Mustafa Ciftci. Il mezzo, parte di un convoglio di sette veicoli diretto da Diyarbakir verso Batumi e Tbilisi in Georgia, avrebbe perso il controllo a causa del ghiaccio intorno alle 2:30 locali. Sul posto sono subito intervenute le squadre di soccorso e i feriti sono stati trasportati in ospedale.",
+     "url": "https://tg24.sky.it/mondo/video/2026/12/31/bus-incidente-turchia-morti-1150585",
+     "published": "2026-12-31T17:36:08.706657+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/52fcae1af682aad360951cd88655c1e6d7b81c28/skytg24/it/mondo/video/2026/12/31/1150585_1798708904520_thumb_494.0000001_1798709067446.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un autobus turistico è uscito di strada, si è ribaltato ed è precipitato per 50 metri lungo una scarpata a Erzurum, nel distretto di Tortum, nel nordest della Turchia, causando almeno 23 morti e 25 feriti. Lo ha reso noto su X il ministro dell'Interno Mustafa Ciftci. Il mezzo, parte di un convoglio di sette veicoli diretto da Diyarbakir verso Batumi e Tbilisi in Georgia, avrebbe perso il…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Turchia, bus di turisti precipita in un burrone: 23 morti e 25 feriti",
+     "summary": "Almeno 23 persone sono morte e 25 sono rimaste ferite in un incidente stradale avvenuto nell'est della Turchia. Un pullman che trasportava turisti diretti in Georgia per festeggiare il Capodanno è uscito di strada ed è precipitato lungo un pendio di circa 50 metri. Il bilancio è stato reso noto su X dal ministro dell'Interno turco, Mustafa Ciftci.L'incidente è avvenuto nelle prime ore di giovedì 31 dicembre, lungo la strada che collega Erzurum a Tortum. Secondo il governatore della provincia, Aydin Barus, l'autista ha perso il controllo del mezzo a causa del ghiaccio sull'asfalto. La velocità o la condotta di guida, ha spiegato, non erano adeguate alle condizioni della strada e del meteo. Il ministro della Salute, Kemal Memisoglu, ha riferito che tre dei feriti versano in condizioni critiche . Il presidente turco Recep Tayyip Erdogan ha promesso un'indagine approfondita sull'accaduto. A bordo del pullman viaggiavano 45 passeggeri e tre dipendenti della società che aveva organizzato il viaggio. Circa 250 soccorritori, tra agenti di polizia, personale sanitario e squadre della protezione civile, sono intervenuti sul luogo dell'incidente. Venti persone sono morte sul posto, altre tre in ospedale. Le immagini diffuse sui social mostrano i soccorritori farsi strada nella neve alta per raggiungere il veicolo, adagiato su un fianco e completamente scoperchiato. \"Mentre scendevamo, ho visto il pullman davanti a me precipitare lungo il pendio\", ha raccontato all'Afp Cihan Simsek, che viaggiava sul mezzo successivo. \"In fondo ho visto nove o dieci persone che erano state sbalzate fuori dal bus. Erano quelle che non indossavano le cinture di sicurezza. Ho avvolto nel mio cappotto la prima donna che ho raggiunto e l'ho riportata sulla strada\". Secondo una fonte della sicurezza citata dall'Afp, alla guida del pullman c'era Omer Akin, rimasto ferito nell'incidente. Nel tachigrafo, il dispositivo che registra le ore di guida, era stata però inserita la tessera di Ahmet Aslan, titolare della società di viaggi, morto nello schianto. Il viaggio in bus dalla Turchia alla Georgia Il pullman era partito mercoledì sera da Diyarbakir, città a maggioranza curda nel sud-est della Turchia, nell'ambito di un viaggio organizzato dalla Ahura Tours. Era uno dei sette mezzi diretti in Georgia. Poco prima della partenza, la società aveva pubblicato un messaggio su Instagram per annunciare i viaggi di Capodanno verso Tbilisi e Batumi . L'agenzia organizza regolarmente soggiorni di tre giorni in Georgia, con partenze da diverse città della Turchia sudorientale.",
+     "url": "https://www.agi.it/estero/news/2026-12-31/incidente-bus-capodanno-turchia-morti-40747275/",
+     "published": "2026-12-31T10:23:15+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/31/102203292-6152f76a-2d01-4146-b38d-3d022b046293.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Turchia: autobus turistico si ribalta, almeno 23 vittime e 25 feriti",
+     "summary": "Il presidente turco, Recep Tayyip Erdogan, ha promesso un'inchiesta approfondita sul \"tragico\" incidente che ha coinvolto un pullman turistico nel nord-est della Turchia, diretto in Georgia",
+     "url": "https://www.rainews.it/articoli/2026/12/turchia-autobus-turistico-si-ribalta-almeno-23-vittime-e-25-feriti-9c56610c-1c29-4c29-83a6-2667b3bbec82.html",
+     "published": "2026-12-31T08:29:49+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "autobus",
+      "Incidente",
+      "Turchia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798706316994_AFPEPKNWvHighResTopshotTurkeyAccident.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+     "summary": "Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+     "published": "2026-12-31T05:56:03+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6483,
+   "headline": "Turchia, almeno 23 morti e 25 feriti in incidente autobus",
+   "teaser": "Il ministro dell'Interno turco ha reso noto che l'incidente è avvenuto lungo un'autostrada nel nordest del Paese, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/7b901aa745eb34a767fe535978b9f8d71a855a33/skytg24/it/mondo/2026/12/31/turchia-morti-incidente-autobus/turchia_incidente_ok.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "ANSA"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Borse europee",
+   "title": "Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%",
+   "source": "ANSA",
+   "published": "2026-12-31T14:25:09+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Il petrolio corre, +5% a 88 dollari al barile con le nuove tensioni sull'Iran",
+   "source": "ANSA",
+   "published": "2026-12-31T11:12:01+00:00"
+  },
+  {
+   "label": "Gas",
+   "title": "Il gas parte in rialzo (+2,7%) a 65,6 euro al Megawattora",
+   "source": "ANSA",
+   "published": "2026-12-31T07:34:16+00:00"
+  },
+  {
+   "label": "Euro/dollaro",
+   "title": "Euro in lieve calo, scambiato a 1.0588 dollari",
+   "source": "ANSA",
+   "published": "2026-12-31T07:08:23+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 821,
+  "facts": 194,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (9)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (32)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (34)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (99)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (106)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (27)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (26)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (33)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
