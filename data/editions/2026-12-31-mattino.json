@@ -1,0 +1,1459 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T05:36:08.461767+00:00",
+ "local_time": "06:36",
+ "top": [
+  "f350669c85",
+  "841c3c4808",
+  "fc2507cd02",
+  "9c00d79eda",
+  "e734f9e4f1"
+ ],
+ "sections": {
+  "economia": [
+   "5e3646ac6d",
+   "0226a8c3a7",
+   "48b82cc33c"
+  ],
+  "politica": [
+   "bc9b990f08"
+  ],
+  "esteri": [
+   "18124a38f3",
+   "58438d1aba"
+  ],
+  "cronaca": [
+   "febe75503c"
+  ],
+  "scienza": [
+   "d8d4a62a9b"
+  ],
+  "cultura": [
+   "dcc1d3e836"
+  ],
+  "sport": [
+   "dbcb9ad341"
+  ]
+ },
+ "stories": [
+  {
+   "id": "5e3646ac6d",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Tassa di soggiorno, quanto vale e quanto si paga in ogni città. Quali sono le più care?",
+     "summary": "È un tributo locale in Italia disciplinato dall'art. 4 del D.Lgs. 23/2011 e, per le locazioni brevi, dall'art. 4 del D.L. 50/2017. Sono tenuti a pagarla coloro che pernottano in strutture ricettive o locazioni turistiche nei Comuni che la prevedono , con gettito destinato a turismo, beni culturali/ambientali e servizi pubblici locali. A differenza di altre imposte nazionali, l’importo non è lo stesso in ogni città poiché ogni Comune approva un proprio regolamento e le relative tariffe. Secondi i calcoli dell'Osservatorio nazionale di Jfc, nella sola notte di San Silvestro sono stimati incassi record in diverse località.",
+     "url": "https://tg24.sky.it/economia/2026/12/30/tassa-di-soggiorno-citta-italiane-quanto-costa",
+     "published": "2026-12-31T05:36:10.732627+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9ecc641d3e9580d294d85b2e9b5a6dc4c150aef7/skytg24/it/economia/2026/04/13/tassa-di-soggiorno-dove-costa-di-piu/tassa_soggiorno_hero_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nÈ un tributo locale in Italia disciplinato dall'art. 4 del D.Lgs. 23/2011 e, per le locazioni brevi, dall'art. 4 del D.L. 50/2017. Sono tenuti a pagarla coloro che pernottano in strutture ricettive o locazioni turistiche nei Comuni che la prevedono, con gettito destinato a turismo, beni culturali/ambientali e servizi pubblici locali. A differenza di altre imposte nazionali, l’importo…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tassa di soggiorno vale 1,32 miliardi nel 2026, oltre 7 milioni e mezzo a Capodanno",
+     "summary": "Osservatorio Jfc, nel 2027 secondo le prime stime toccherà 1,41 miliardi",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/30/tassa-di-soggiorno-vale-132-miliardi-nel-2026-oltre-7-milioni-e-mezzo_6e51a747-78ff-4571-bc35-9fdb1e7da650.html",
+     "published": "2026-12-30T10:45:46+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/1/1/0cf41c2206f975cbad7869745da97a46.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "(di Cinzia Conti)\n   Fuochi d'artificio anche dalla tassa\ndi soggiorno per Capodanno. Secondo i calcoli dell'Osservatorio\nnazionale di Jfc che l'ANSA pubblica in anteprima gli introiti\nderivanti dall'imposta di soggiorno nella sola notte di San\nSilvestro sono stimati, a livello nazionale, in 7 milioni\n522mila euro, con incassi record per Roma (1 milione 168mila) e\nFirenze (626mila). In tutto il…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.35,
+   "headline": "Tassa di soggiorno, quanto vale e quanto si paga in ogni città. Quali sono le più care?",
+   "teaser": "È un tributo locale in Italia disciplinato dall'art. 4 del D.Lgs. 23/2011 e, per le locazioni brevi, dall'art. 4 del D.L. 50/2017. Sono tenuti a pagarla coloro che pernottano in strutture ricettive o locazioni turistiche nei Comuni che la prevedono , con gettito destinato a turismo, beni culturali/ambientali e servizi pubblici locali. A differenza di altre imposte nazionali, l’importo non è lo stesso in ogni città poiché ogni Comune approva un proprio regolamento e le relative tariffe. Secondi i calcoli dell'Osservatorio nazionale di Jfc, nella sola notte di San Silvestro sono stimati incassi record in diverse località.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/9ecc641d3e9580d294d85b2e9b5a6dc4c150aef7/skytg24/it/economia/2026/04/13/tassa-di-soggiorno-dove-costa-di-piu/tassa_soggiorno_hero_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "0226a8c3a7",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Bolletta luce, Arera: -7,6% nel primo trimestre 2027 per vulnerabili",
+     "summary": "A inizio anno è atteso un calo dei costi nel mercato di maggior tutela. Possibile grazie alla diminuzione dei prezzi all'ingrosso. La spesa annua da aprile a marzo, invece, segnerà un incremento rispetto al periodo 2025-26",
+     "url": "https://tg24.sky.it/economia/2026/12/30/bolletta-luce-2027-vulnerabili",
+     "published": "2026-12-31T05:36:10.731109+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/59af3b7f68c8b19085188112b93535ed6222a3c6/skytg24/it/economia/2021/09/15/aumento-bolletta-elettrica-governo-strategie/contatore_luce_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nel primo trimestre del 2027, la bolletta elettrica per il 'cliente tipo' vulnerabile servito in Maggior Tutela calerà del 7,6% rispetto al trimestre precedente. Lo comunica l'Arera precisando che l'aggiornamento riguarda unicamente i circa 3 milioni di clienti vulnerabili attualmente serviti in 'Maggior Tutela'. Il cliente tipo ha consumi di 2.000 kWh/anno e potenza impegnata di 3kW. L'Autorità…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Boccata d'ossigeno per le bollette, la luce cala del 7,6%",
+     "summary": "L'Arera aggiorna i costi per i clienti vulnerabili nel primo trimestre del 2027",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html",
+     "published": "2026-12-30T17:54:07+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2024/3/14/a61355ef8de848ff3ed2790572ae354d.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Boccata d'ossigeno per la bolletta della luce del primo trimestre del 2027. Almeno per i circa 3 milioni di clienti 'vulnerabili' (che hanno più di 75 anni di età, percepiscono bonus sociale, sono disabili, residenti in un modulo abitativo di emergenza o isola minore non interconnessa, utilizzatore di apparecchiature salva-vita) serviti in 'Maggior tutela' che vedranno un ribasso del 7,6%…"
+    }
+   ],
+   "section": "economia",
+   "score": 2.35,
+   "headline": "Bolletta luce, Arera: -7,6% nel primo trimestre 2027 per vulnerabili",
+   "teaser": "A inizio anno è atteso un calo dei costi nel mercato di maggior tutela. Possibile grazie alla diminuzione dei prezzi all'ingrosso. La spesa annua da aprile a marzo, invece, segnerà un incremento rispetto al periodo 2025-26",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/59af3b7f68c8b19085188112b93535ed6222a3c6/skytg24/it/economia/2021/09/15/aumento-bolletta-elettrica-governo-strategie/contatore_luce_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "48b82cc33c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Mattarella ha promulgato la Legge di Bilancio, le 10 misure simbolo della Manovra 2027",
+     "summary": "Dalla sanità al lavoro, passando per le pensioni e il condono edilizio: sono molti i temi toccati dalla Legge di Bilancio per il 2027, l’ultima di questa legislatura, che ieri ha ottenuto il via libera definitivo dal Senato ed è diventate legge e oggi è stata promulgata dal capo dello Stato. E diverse sono le misure simbolo di questa Manovra, di cui molto si è discusso nelle scorse settimane e che alla fine sono entrate nella versione definitiva del testo.",
+     "url": "https://tg24.sky.it/economia/2026/12/30/legge-di-bilancio-misure-bonus-manovra-2027",
+     "published": "2026-12-31T05:36:10.730675+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5d6dc12b73a4af61cdf9b550fd5b11ed21a70e35/skytg24/it/economia/2026/12/30/legge-di-bilancio-misure-bonus-manovra-2027/01_ansa_giorgia_meloni_manovra_2027.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nDalla sanità al lavoro, passando per le pensioni e il condono edilizio: sono molti i temi toccati dalla Legge di Bilancio per il 2027, l’ultima di questa legislatura, che ieri ha ottenuto il via libera definitivo dal Senato ed è diventate legge e oggi è stata promulgata dal capo dello Stato. E diverse sono le misure simbolo di questa Manovra, di cui molto si è discusso nelle scorse…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "La Manovra è legge, si guarda alla prossima corsa elettorale",
+     "summary": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato la legge di Bilancio approvata definitivamente dal Senato. Il via libera definitivo all'ultima manovra del governo Meloni, però, non spegne lo scontro tra maggioranza e opposizione. Intanto gli alleati di governo varano il decreto-cornice sugli aiuti a Kiev, con l'accordo di non spedire armi prima della fine del prossimo anno",
+     "url": "https://tg24.sky.it/politica/video/2026/12/30/manovra-campagna-elettorale-1150515",
+     "published": "2026-12-31T05:36:10.730169+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/000c2d9a0ef2f94f8a545e67ffc47b62810c350a/skytg24/it/politica/video/2026/12/30/1150515_1798659587795_thumb_494.0000001_1798659847646.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato la legge di Bilancio approvata definitivamente dal Senato. Il via libera definitivo all'ultima manovra del governo Meloni, però, non spegne lo scontro tra maggioranza e opposizione. Intanto gli alleati di governo varano il decreto-cornice sugli aiuti a Kiev, con l'accordo di non spedire armi prima della fine del prossimo anno"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Il presidente Mattarella promulga la legge di Bilancio per il 2027",
+     "summary": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato il Bilancio di previsione dello Stato per l’anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029. Lo si legge sul sito...",
+     "url": "https://www.ilsole24ore.com/art/il-presidente-mattarella-promulga-legge-bilancio-il-2027-AJ1KI80C",
+     "published": "2026-12-30T18:09:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/010-alea9773-1798475865504-U23028134785Gmi-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "economia",
+   "score": 2.3377,
+   "headline": "Mattarella ha promulgato la Legge di Bilancio, le 10 misure simbolo della Manovra 2027",
+   "teaser": "Dalla sanità al lavoro, passando per le pensioni e il condono edilizio: sono molti i temi toccati dalla Legge di Bilancio per il 2027, l’ultima di questa legislatura, che ieri ha ottenuto il via libera definitivo dal Senato ed è diventate legge e oggi è stata promulgata dal capo dello Stato. E diverse sono le misure simbolo di questa Manovra, di cui molto si è discusso nelle scorse settimane e che alla fine sono entrate nella versione definitiva del testo.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/5d6dc12b73a4af61cdf9b550fd5b11ed21a70e35/skytg24/it/economia/2026/12/30/legge-di-bilancio-misure-bonus-manovra-2027/01_ansa_giorgia_meloni_manovra_2027.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "Il Sole 24 Ore"
+   ]
+  },
+  {
+   "id": "f350669c85",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Discorso fine anno, il messaggio di Mattarella tra fiducia e coraggio",
+     "summary": "Il dodicesimo appuntamento con gli italiani di Capodanno del presidente della Repubblica sarà un augurio per affrontare le nuove sfide che il contesto internazionale pone davanti al Paese",
+     "url": "https://tg24.sky.it/politica/2026/12/30/discorso-fine-anno-mattarella-anticipazioni",
+     "published": "2026-12-31T05:36:10.730311+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b9903dcbd98d05fc9e9c737e8198a8a26241f57b/skytg24/it/politica/2026/12/30/discorso-fine-anno-mattarella-anticipazioni/sergio-mattarella-ansa-22.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Più breve, meno di un quarto d'ora. Sergio Mattarella saluterà gli italiani per rivolgere loro i tradizionali auguri di fine anno a reti unificate con un discorso più diretto, come diretto è il suo rapporto con gli italiani. Un messaggio quasi personale il suo. Più che un bilancio sarà quindi un augurio, con un incoraggiamento e la speranza per il futuro.\nUn incontro con la comunità Italia\nI temi…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Discorso fine anno di Mattarella tra fiducia e coraggio",
+     "summary": "Attesa per il messaggio di fine anno del presidente della Repubblica. Il dodicesimo per Sergio Mattarella. Più che un bilancio dei mesi appena trascorsi sarà un augurio, una iniezione di fiducia e coraggio quella del Capo dello Stato per affrontare le nuove sfide che il contesto internazionale pone davanti al Paese",
+     "url": "https://tg24.sky.it/politica/video/2026/12/30/discorso-fine-anno-mattarella-anticipazioni-1150514",
+     "published": "2026-12-31T05:36:10.730220+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a9d2fcef10333629c9e0b5609950d7fdaa675dbb/skytg24/it/politica/video/2026/12/30/1150514_1798658315701_thumb_494.0000001_1798658595758.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Attesa per il messaggio di fine anno del presidente della Repubblica. Il dodicesimo per Sergio Mattarella. Più che un bilancio dei mesi appena trascorsi sarà un augurio, una iniezione di fiducia e coraggio quella del Capo dello Stato per affrontare le nuove sfide che il contesto internazionale pone davanti al Paese"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Mattarella prepara il dodicesimo messaggio di fine anno dalla Galleria dei Busti",
+     "summary": "Tra tv e social un breve discorso su pace, lavoro, cure, disuguaglianze e giovani custodi della Repubblica chiamati a difendere diritti e ascolto",
+     "url": "https://www.rainews.it/video/2026/12/mattarella-prepara-il-dodicesimo-messaggio-di-fine-anno-dalla-galleria-dei-busti-8ffca8b5-c0f2-4b16-9766-fc2d91b843a9.html",
+     "published": "2026-12-30T18:31:00+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "anno",
+      "preparazione",
+      "fine",
+      "discorso",
+      "Quirinale",
+      "Sergio Mattarella"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798655540956_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dal Quirinale si limano gli ultimi dettagli per il dodicesimo discorso di fine anno di Sergio Mattarella, trasmesso tra radio, televisione e social sulla scia di una tradizione inaugurata con Luigi Einaudi. L'intervento, di circa dieci minuti, evita le polemiche di politica interna e punta a parlare direttamente alle famiglie.\nAl centro restano le preoccupazioni concrete del Paese: lavoro,…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Mattarella: nel messaggio di fine anno, pace e diritto violato. E un appello a ritrovare fiducia",
+     "summary": "Il suo dodicesimo discorso agli italiani non sarà un bilancio del 2026. Non citerà Ucraina, Medio Oriente e Cuba ma difenderà il multilateralismo. Nessuna invasione di campo",
+     "url": "https://www.rainews.it/articoli/2026/12/mattarella-parole-nette-su-pace-e-diritto-violato-appello-ai-giovani-ritrovare-la-fiducia-2b79cb10-f016-4572-840b-d8318ccbe343.html",
+     "published": "2026-12-30T18:13:00+00:00",
+     "section": null,
+     "categories": [
+      "Capo dello Stato",
+      "Messaggio di Capodanno",
+      "Italia",
+      "Iran",
+      "Ucraina",
+      "Galleria dei Busti",
+      "Quirinale",
+      "Sergio Mattarella",
+      "Unione Europea",
+      "papa leone"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/15/1797335210236_rainewsaaaedbfbfcdb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace",
+     "summary": "Preoccupazione per le violazioni internazionali. Nel discorso nessuna invasione di campo",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
+     "published": "2026-12-30T18:03:10+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Il discorso del presidente Mattarella in diretta sul Sole 24 Ore Tv",
+     "summary": "Il discorso di fine anno del presidente della Repubblica, Sergio Mattarella, quest’anno andrà in onda in diretta anche su Il Sole 24 Ore Tv. Quello della sera del 31 dicembre...",
+     "url": "https://www.ilsole24ore.com/art/il-discorso-presidente-mattarella-diretta-sole-24-ore-tv-AJPZ440C",
+     "published": "2026-12-30T17:36:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/Sole24ore__TV_black_sfondo-rosa%20copia-U53803105532eQN-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La fiducia, i giovani e la pace: l’anticipazione del 12esimo discorso di fine 2026 di Mattarella",
+     "summary": "Sarà un messaggio breve, meno di un quarto d'ora, dalla Galleria dei Busti, e molto personale.",
+     "url": "https://www.repubblica.it/politica/2026/12/30/news/discorso_mattarella_fine_anno_temi-425836344/",
+     "published": "2026-12-30T16:55:21+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Fiducia, pace e giovani nel messaggio di fine anno di Mattarella",
+     "summary": "Quello di domani a reti unificate sarà il dodicesimo messaggio di fine anno per Sergio Mattarella e per l’occasione il presidente ha scelto di pronunciarlo dalla Galleria dei Busti al piano nobile del Quirinale, appena restaurata",
+     "url": "https://www.ilsole24ore.com/art/fiducia-pace-e-giovani-messaggio-fine-anno-mattarella-AJa7Hy0C",
+     "published": "2026-12-30T16:35:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/imagoeconomica2890212-1797878019294(1)-U03244830023Izf-1440x752@IlSole24Ore-Web.jpg",
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "politica",
+   "score": 5.85,
+   "headline": "Discorso fine anno, il messaggio di Mattarella tra fiducia e coraggio",
+   "teaser": "Il dodicesimo appuntamento con gli italiani di Capodanno del presidente della Repubblica sarà un augurio per affrontare le nuove sfide che il contesto internazionale pone davanti al Paese",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b9903dcbd98d05fc9e9c737e8198a8a26241f57b/skytg24/it/politica/2026/12/30/discorso-fine-anno-mattarella-anticipazioni/sergio-mattarella-ansa-22.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Il Sole 24 Ore",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "bc9b990f08",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
+     "summary": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+     "published": "2026-12-30T22:22:45+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/2/8592b0188b291da56f3fac70a970368a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Le regole delle primarie arriveranno dopo i Re Magi, ma su un punto l'accordo sembra a portata di mano: quello sul voto ai sedicenni. L'accelerata l'ha data un appello lanciato in giornata dalla campagna Voto16 promossa da più Europa e subito firmato da diverse sigle delle formazioni giovanili di centrosinistra, come quelle del M5s, di Avs e dei Socialisti. L'adesione di quella del Pd, i Giovani…"
+    }
+   ],
+   "section": "politica",
+   "score": 1.0413,
+   "headline": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
+   "teaser": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/2/8592b0188b291da56f3fac70a970368a.jpg",
+   "image_credit": "ANSA",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA"
+   ]
+  },
+  {
+   "id": "fc2507cd02",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Francia: pronti a valutare intercettazione missili russi in Ucraina. Cremlino: provocatori",
+     "summary": "Il generale Jerome Bellanger, capo di stato maggiore dell'aeronautica francese, in un'intervista a Le Figaro, ha detto che l'esercito francese non esclude più l'ipotesi di intercettare missili russi direttamente nello spazio aereo dell'Ucraina prima che raggiungano i confini dell'Alleanza Atlantica. Immediata la replica del Cremlino: \"Questa affermazione è di per sé molto provocatoria\"",
+     "url": "https://tg24.sky.it/mondo/2026/12/30/ucraina-francia-intercettazione-missili-russi",
+     "published": "2026-12-31T05:36:10.732525+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/11b2c5ff6f8bd617b5a6556dbc292321dfd3e259/skytg24/it/mondo/2023/08/15/russia-missili-zircon-cosa-sono/missile_russo_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Di fronte a un missile supersonico a qualche miglio dalla frontiera polacca, penso che dovremo sentirci autorizzati ad intercettarlo\", ha dichiarato il generale Jerome Bellanger, capo di stato maggiore dell'aeronautica francese, in un'intervista a Le Figaro, aprendo alla possibilità di intercettare missili russi nello spazio aereo ucraino. \"Quando la rotta è convergente verso un Paese - ha…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Abbattere missili russi in Ucraina: la Francia valuta, Cremlino minaccia",
+     "summary": "Parigi pronta a studiare l'intercettazione dei vettori di Mosca. Un'ipotesi già avanzata da Varsavia che divide la Nato",
+     "url": "https://www.rainews.it/video/2026/12/abbattere-missili-russi-in-ucraina-la-francia-valuta-cremlino-minaccia--2f317045-7e2c-41a2-b587-55205d2b3ce2.html",
+     "published": "2026-12-31T00:16:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "scudo",
+      "Missili"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798671763280_SON_Moretti_scudo_miss.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Abbattere i missili russi direttamente nei cieli dell'Ucraina. La Francia si dice pronta a studiare la fattibilità di un intervento che segnerebbe un salto di qualità nel coinvolgimento occidentale nel conflitto. Un'ipotesi già avanzata dalla Polonia, sulla quale la Nato resta divisa e Mosca minaccia ritorsioni. Da Parigi il corrispondente Gavino Moretti."
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+     "summary": "Ieri il presidente russo aveva parlato con quello cubano Diaz- Canel",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html",
+     "published": "2026-12-30T15:43:24+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/9f7504e504b06d6455a0e3c7fc722ba3.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nel colloquio telefonico di oggi, il\npresidente russo Vladimir Putin \"ha condiviso con Donald Trump\nle opinioni espresse dal presidente cubano Miguel Díaz-Canel\nsulle possibili soluzioni, con l'obiettivo di prevenire\nun'escalation del confronto tra Cuba e gli Stati Uniti\". Lo ha\ndetto il consigliere del Cremlino Yuri Ushakov, citato\ndall'agenzia Interfax. Ieri Putin e Diaz-Canel si erano…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Cremlino, Putin e Trump hanno concordato nuovi negoziati negli Emirati in gennaio",
+     "summary": "Saranno presenti Russia, Ucraina e una delegazione Usa",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_4ac0a6af-15d1-452c-b7fc-115dacc06772.html",
+     "published": "2026-12-30T15:22:23+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
+     "summary": "Capo di Stato maggiore Bellanger a Le Figaro, 'dovremo sentirci autorizzati a farlo'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
+     "published": "2026-12-30T11:42:38+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Cremlino, 'provocatoria la dichiarazione francese su abbattimento missili russi'",
+     "summary": "Capo delle forze aerospaziali Bellanger ne ha parlato in un'intervista a Figaro",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-provocatoria-la-dichiarazione-francese-su-abbattimento-missili-russi_79fd14f3-8c41-4a8c-81b2-8c1cd43f0944.html",
+     "published": "2026-12-30T11:42:30+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”",
+     "summary": "I due leader: “A gennaio round a Abu Dhabi”. Mosca però non vuole l’Italia Parigi: “Abbatteremo i missili sopra l’Ucraina”",
+     "url": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/",
+     "published": "2026-12-30T17:33:58+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    }
+   ],
+   "section": "esteri",
+   "score": 4.7211,
+   "headline": "Francia: pronti a valutare intercettazione missili russi in Ucraina. Cremlino: provocatori",
+   "teaser": "Il generale Jerome Bellanger, capo di stato maggiore dell'aeronautica francese, in un'intervista a Le Figaro, ha detto che l'esercito francese non esclude più l'ipotesi di intercettare missili russi direttamente nello spazio aereo dell'Ucraina prima che raggiungano i confini dell'Alleanza Atlantica. Immediata la replica del Cremlino: \"Questa affermazione è di per sé molto provocatoria\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/11b2c5ff6f8bd617b5a6556dbc292321dfd3e259/skytg24/it/mondo/2023/08/15/russia-missili-zircon-cosa-sono/missile_russo_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica"
+   ]
+  },
+  {
+   "id": "e734f9e4f1",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Gli auguri di buon anno di Putin, l'unico italiano è Romano Prodi",
+     "summary": "L'ex presidente del Consiglio è l’unico italiano tra i destinatari degli auguri dello zar ai leader mondiali . \"Spero siano un auspicio di pace\", ha commentato il Professore",
+     "url": "https://tg24.sky.it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi",
+     "published": "2026-12-31T05:36:10.732158+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/38543c6e7cef8ae346c4b6d1425645b372744070/skytg24/it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi/5884504146902192737.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente russo Vladimir Putin ha inviato messaggi di auguri per il nuovo anno al presidente degli Stati Uniti Donald Trump e, contemporaneamente, al presidente cubano Miguel Diaz-Canel e all'ex leader cubano Raul Castro. Nella lista, che è stata resa nota dal Cremlino, ci sono solo tre europei oltre all'alleato Alexander Lukashenko: il premier slovacco Robert Fico, l'ex cancelliere tedesco…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Putin invia gli auguri di Capodanno a Prodi. L'ex premier: \"Spero che nel 2027 torni la pace\"",
+     "summary": "È l'unico italiano e uno dei soli tre europei occidentali nella lista di Mosca, accanto a Fico e Schröder. Il gesto rimanda ai cordiali rapporti Ue-Russia degli anni alla Commissione. Messaggi anche a Trump, Xi Jinping e Papa Leone XIV",
+     "url": "https://www.rainews.it/articoli/2026/12/putin-invia-gli-auguri-di-capodanno-a-prodi-lex-premier-spero-che-nel-2027-torni-la-pace-0afbe002-6d23-4cec-8912-15c275cb8778.html",
+     "published": "2026-12-30T19:08:00+00:00",
+     "section": "roma",
+     "categories": [
+      "Relazioni internazionali",
+      "Auguri di Capodanno",
+      "Mosca",
+      "Russia",
+      "Ucraina",
+      "Roma",
+      "Europa",
+      "Romano Prodi",
+      "Xi Jinping",
+      "Papa Leone XIV",
+      "Commissione Europea",
+      "Vladimir Putin"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798657921608_large.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il nome di Romano Prodi spunta a sorpresa nella lista degli auguri di Natale e Capodanno inviati da Vladimir Putin ai leader stranieri. È l'unico italiano raggiunto dal messaggio del Cremlino e uno dei soli tre europei occidentali nell'elenco. Una scelta che affianca l'ex presidente del Consiglio a due figure considerate vicine a Mosca: il premier slovacco Robert Fico e l'ex cancelliere tedesco…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Putin, auguri di buon anno a Prodi. La replica del Professore: “Spero che nel 2027 torni la pace”",
+     "summary": "L’ex premier unico destinatario italiano del messaggio del presidente russo. Breve ricostruzione delle relazioni istituzionali e non tra i due leader",
+     "url": "https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/",
+     "published": "2026-12-30T12:23:57+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
+     "summary": "L'ex premier è l'unico italiano, Fico e Schroeder sono gli altri europei",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html",
+     "published": "2026-12-30T10:30:02+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/15da966fa588c111e8f6035976d0ca14.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il presidente russo Vladimir Putin\nha inviato messaggi di auguri per il nuovo anno al presidente\ndegli Stati Uniti Donald Trump e, contemporaneamente, al\npresidente cubano Miguel Diaz-Canel e all'ex leader cubano Raul\nCastro. Nella lista, che è stata resa nota dal Cremlino, ci sono\nsolo tre europei oltre all'alleato Alexander Lukashenko: il\npremier slovacco Robert Fico, l'ex cancelliere tedesco…"
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6,
+   "headline": "Putin, auguri di buon anno a Prodi. La replica del Professore: “Spero che nel 2027 torni la pace”",
+   "teaser": "L’ex premier unico destinatario italiano del messaggio del presidente russo. Breve ricostruzione delle relazioni istituzionali e non tra i due leader",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/38543c6e7cef8ae346c4b6d1425645b372744070/skytg24/it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi/5884504146902192737.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "18124a38f3",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Berlino, 32enne italiano ucciso da polizia: girava in stato confusionale con un coltello",
+     "summary": "Il giovane originario di Bossico, nella Bergamasca, viveva da due anni nella capitale tedesca. Secondo la ricostruzione della polizia, si sarebbe avvicinato agli agenti brandendo quella che sembrava un’arma da taglio. Sul caso indaga la Squadra omicidi. L'ambasciata italiana sta seguendo la vicenda",
+     "url": "https://tg24.sky.it/mondo/2026/12/30/berlino-italiano-ucciso-polizia",
+     "published": "2026-12-31T05:36:10.730131+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d5b8837b518f4ad61baac0b65917e1fb154cf640/skytg24/it/cronaca/2026/10/25/sassari-minorenne-accoltellato-arrestato-19enne/polizia_generiche.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un cittadino italiano di 32 anni, M.S., originario della provincia di Bergamo, è morto la sera del 29 dicembre in un ospedale di Berlino dopo essere stato raggiunto da alcuni colpi di arma da fuoco esplosi dalla polizia tedesca. Come appreso dalla famiglia, l'uomo si era trasferito due anni fa nella capitale tedesca, dove svolgeva lavori saltuari. La notizia della sua morte ha suscitato sgomento…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "\"Minacce nel condominio con coltello\", italiano ucciso dalla polizia a Berlino",
+     "summary": "Le forze dell'ordine come da prassi ha aperto un'indagine sull'accaduto. L'ambasciata italiana a Berlino sta seguendo il caso e si è attivata per fornire alla famiglia del connazionale l'assistenza necessaria",
+     "url": "https://www.rainews.it/articoli/2026/12/minacce-nel-condominio-con-coltello-italiano-ucciso-dalla-polizia-a-berlino-14ecf790-cb6c-46b6-992d-3ec64729c68e.html",
+     "published": "2026-12-31T03:14:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Polizia",
+      "Germania"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798686171302_ansa_berlino.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un ragazzo italiano di 32 anni, Matteo Schiavi, originario della provincia di Bergamo, è morto in ospedale a Berlino dopo essere stato ferito in un conflitto a fuoco con la polizia della capitale tedesca. La notizia è stata anticipata dai media online locali. Secondo quanto riferito dalla Polizia di Berlino, che non ha diffuso le generalità della vittima, ieri pomeriggio poco prima delle 15 una…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Italiano 32enne muore a Berlino dopo gli spari della polizia",
+     "summary": "'Brandiva un coltello rifiutandosi di gettarlo'. L'uomo era bergamasco",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/italiano-32enne-muore-a-berlino-dopo-gli-spari-della-polizia_062fcac2-52bf-4fbc-93f6-7b50b52ccf25.html",
+     "published": "2026-12-30T19:38:23+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/dfc4b736a0c88a7d8d971939f13c96ad.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un italiano di 32 anni è morto in ospedale ieri sera a Berlino, dopo essere stato colpito dalla polizia, intervenuta nel quartiere di Lichtenrade, a sud della capitale tedesca: gli agenti avrebbero esploso contro l'uomo due colpi con la loro arma di servizio per bloccare il trentaduenne che, stando a quanto riferito dalla stessa polizia tedesca, si era \"avvicinato in modo minaccioso, impugnando…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Berlino, media: \"Italiano armato di coltello muore dopo conflitto a fuoco con la polizia\"",
+     "summary": "(Adnkronos) - L'intervento nel quartiere di Lichtenrade, nella periferia meridionale della città. Per ora non si conosce l'identità del deceduto, ma dalle prime indiscrezioni potrebbe trattarsi di un uomo originario del Bergamasco, che lavorava nel Paese",
+     "url": "https://www.adnkronos.com/internazionale/esteri/germania-berlino-vittima-bergamasco-ipotesi_1U6YHgzgXAHmuypEa2Sc5p",
+     "published": "2026-12-30T19:16:19+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226eaf04b0d2-7ebddc5b6342-1000/format/medium/polizia_tedesca_ipa_fg.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.5,
+   "headline": "Berlino, 32enne italiano ucciso da polizia: girava in stato confusionale con un coltello",
+   "teaser": "Il giovane originario di Bossico, nella Bergamasca, viveva da due anni nella capitale tedesca. Secondo la ricostruzione della polizia, si sarebbe avvicinato agli agenti brandendo quella che sembrava un’arma da taglio. Sul caso indaga la Squadra omicidi. L'ambasciata italiana sta seguendo la vicenda",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/d5b8837b518f4ad61baac0b65917e1fb154cf640/skytg24/it/cronaca/2026/10/25/sassari-minorenne-accoltellato-arrestato-19enne/polizia_generiche.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "841c3c4808",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Lethicia Aline Willians, chi era la 22enne trovata morta a Bologna",
+     "summary": "Il padre della giovane aveva segnalato che la figlia era arrivata in Italia circa sette mesi fa, per fare la baby sitter. Ha spiegato anche che la sentiva ogni giorno, su WhatsApp, ma che dal 22 dicembre lei aveva smesso di rispondergli",
+     "url": "https://tg24.sky.it/cronaca/2026/12/30/lethicia-aline-willians-morta-bologna-chi-era",
+     "published": "2026-12-31T05:36:10.731426+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/c465feeca2a73c0ea5f9c80e62eaf6e190212b93/skytg24/it/cronaca/2026/12/30/lethicia-aline-willians-morta-bologna-chi-era/bologna3_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si chiamava Lethicia Aline Willians la 22enne brasiliana che è stata ritrovata senza vita in un appartamento di via San Vitale, a Bologna. La scomparsa della ragazza era stata denunciata dai familiari in Brasile proprio la mattina del giorno di Natale al commissariato della Policia Civil di Guaratuba, nello stato di Paranà. Il padre della giovane aveva segnalato che la figlia era andata in Italia…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ragazza morta Bologna, la vittima è Lethicia Willians. Indagato proprietario appartamento",
+     "summary": "All'obitorio della Certosa è stato effettuato il riconoscimento della salma della 22enne trovata morta ieri in un appartamento in centro. Si tratta della giovane brasiliana di cui la famiglia aveva perso le tracce dallo scorso 22 dicembre. Il suo corpo è stato rinvenuto con tumefazioni al volto e ustioni agli arti inferiori. Dalle prime ipotesi investigative trapela che probabilmente è stata picchiata a morte. L'uomo indagato è un 44enne bolognese e sarebbe il proprietario della casa dove è stata trovata la vittima",
+     "url": "https://tg24.sky.it/cronaca/2026/12/30/ragazza-morta-bologna-ultime-notizie",
+     "published": "2026-12-31T05:36:10.730054+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/98bfefb9bd1f7dcc204f712b52a361233d04b313/skytg24/it/cronaca/2026/12/30/ragazza-morta-bologna-ultime-notizie/femminicidio_bologna_vittima_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si è concluso all'obitorio della Certosa di Bologna il riconoscimento della salma della 22enne trovata morta ieri in un appartamento in centro città. Si tratta di Lethicia Aline Willians, giovane brasiliana di cui la famiglia aveva perso le tracce dallo scorso 22 dicembre. Il suo corpo è stato rinvenuto con tumefazioni al volto e ustioni agli arti inferiori. Hanno partecipato al riconoscimento un…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Bologna: Lethicia Willians uccisa a botte e bruciata, indagato il proprietario di casa",
+     "summary": "Lo strazio della famiglia in Brasile. Le indagini sulla prostituzione",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-probabilmente-e-stata-picchiata-a-morte_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html",
+     "published": "2026-12-30T19:55:52+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/756fb6bdd850e3fcb05d7c3720859eeb.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "E' stata uccisa a quasi diecimila chilometri da casa. Lethicia Aline Willians, 22 anni, era arrivata in Italia dalla città brasiliana di Guaratube a marzo e ha trovato la morte a Bologna, negli ultimi giorni dell'anno, su un letto di una camera di un appartamento in via San Vitale dove qualcuno l'ha massacrata di botte e ha tentato poi di bruciarne il cadavere. Si ipotizza che sia successo nei…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Morte della 22enne brasiliana, indagato il padrone di casa",
+     "summary": "Il corpo della giovane è stato rinvenuto nell'abitazione vicino alla quale era stata rilevata l'ultima posizione del cellulare. La vittima potrebbe essere stata picchiata e poi bruciata",
+     "url": "https://www.rainews.it/video/2026/12/morte-della-22enne-brasiliana-indagato-il-padrone-di-casa-97432e2a-09d2-4588-837f-d7ebf7e1721a.html",
+     "published": "2026-12-30T19:37:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "omicidio",
+      "Bologna"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798659494368_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "22enne brasiliana uccisa: \"Lethicia era sempre felice e sorridente\"",
+     "summary": "Sconcerto tra vicini e commercianti della zona. La giovane era in città da due settimane. A dare l'allarme è stato il padre",
+     "url": "https://www.rainews.it/articoli/2026/12/bologna-gli-inquirenti-lethicia-picchiata-a-morte-poi-tentativo-di-bruciare-il-corpo-ed241b2f-44df-4b00-af73-fbb946f319b8.html",
+     "published": "2026-12-30T19:15:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "omicidio",
+      "Bologna",
+      "Lethicia Aline Willians"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798632469104_omicidio_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Ragazza brasiliana uccisa a Bologna, picchiata a morte poi bruciata: c'è un indagato",
+     "summary": "AGI - Prima le botte e poi il tentativo di bruciarne completamente i l corpo . C'è un uomo indagato per l'omicidio di Lethicia Aline Willians , la ragazza brasiliana di 22 anni trovata senza vita ieri pomeriggio in un appartamento di via San Vitale a Bologna. La giovane, con ogni probabilità, è stata picchiata a morte : sul corpo e sul viso sono state rinvenute infatti diverse tumefazioni . Omicidio a Bologna, c'è un indagato Al momento non si conosce l'identità dell'indagato e, al momento, non si ha notizia di provvedimenti restrittivi. Dopo averla uccisa, l'assassino avrebbe bruciato il corpo che risulta in gran parte carbonizzato - così come il materasso su cui giaceva -, con gravi ustioni . La 22enne era quasi completamente svestita. Il riconoscimento della vittima Stamattina un'amica della ragazza si è recata all'obitorio di Bologna per il riconoscimento del corpo, accompagnata da Barbara Iannuccelli , legale della famiglia della vittima. Presente al cimitero della Certosa anche un funzionario del consolato brasiliano a Milano. È stato riconosciuto ufficialmente all'obitorio del cimitero della Certosa di Bologna il corpo della vittima, Lethicia Aline Willians. A confermarlo all'AGI è l'avvocata Iannuncelli. “A effettuare il riconoscimento – spiega – è stata una sua amica che l'aveva conosciuta mesi fa al suo arrivo in Italia e che vive a Milano”. L'amica della ragazza uccisa L'amica che si chiama Ketlen “si sta recando in Questura, dove riferirà come l'aveva conosciuta e quando aveva visto o sentito l'amica le ultime volte”, aggiunge. Iannuccelli ha accompagnato l'amica di Lethicia a effettuare il riconoscimento della salma insieme a un funzionario del consolato brasiliano a Milano”. “Purtroppo la sua amica l'ha riconosciuta: è proprio lei. È stato un momento veramente drammatico – spiega Iannuccelli –, il corpo era in condizioni terribili. Sarà importante verificare se era viva quando è stato appiccato l'incendio”. \"Sentiva i genitori tutti i giorni\" “A quanto hanno riferito dal Consolato del Brasile – sottolinea l'avvocata Iannuccelli – era la prima volta che la ragazza lasciava il suo Paese . E' una vicenda molto triste e la cosa che mi ha impressionato è che sentiva tutti i giorni genitori con cui aveva legami saldi, non era isolata come generalmente avviene in casi del genere\". \"La famiglia, infatti, ha potuto dare l'allarme nell'immediatezza. La certezza che abbiamo è che è dal 21 dicembre che questa ragazza non ha dato più notizie di sé”. Tra i vari interrogativi che dovranno sciogliere gli inquirenti è cosa abbia fatto la ragazza da quando ha interrotto le comunicazioni con i suoi genitori fino al giorno della sua morte, ipotizzato intorno al 26 dicembre . L'autopsia sul corpo della 22enne Domani, giovedì 31 dicembre, sarà conferito dell’ incarico per l’autopsia che sarà eseguita con ogni probabilità nella stessa giornata. L’inchiesta sull’omicidio della 22enne è coordinata dal pm della Procura di Bologna, Marco Imperato ed è condotta dalla squadra mobile della polizia . In mattinata nuovo sopralluogo degli investigatori: sono stati sentiti residenti, negozianti e il padrone dell'appartamento che sarebbe adibito a bed and breakfast . Della giovane non si avevano più notizie dallo scorso 21 dicembre. Chi indaga è al lavoro per ricostruire le attività e gli ultimi spostamenti della ragazza arrivata in Italia da alcuni mesi. Dalle prime verifiche è emerso che non aveva la residenza nel capoluogo emiliano, dove si trovava probabilmente di passaggio. Elementi utili alle indagini potrebbero emergere anche dall'analisi dei dati sul cellulare della 22enne sequestrato dagli investigatori nell'appartamento di via San Vitale. La scomparsa e l'appello dei parenti Sono stati i suoi familiari che vivono in Brasile a dare l’allarme alle autorità del posto che poi hanno allertato la polizia italiana. Un appello, sempre dei parenti, era stato anche pubblicato sui social con la foto della giovane. “ Aiutateci a ritrovarla , grazie di cuore”, avevano scritto. L'allarme partito dai vicini di casa Fondamentale per l’identificazione sono stati alcuni tatuaggi sul corpo della vittima. A dare l’allarme, nel pomeriggio di ieri, sono stati i vicini del condominio di via San Vitale, nel centro di Bologna, che hanno sentito l’odore di fumo. Successivamente è stato avvisato il proprietario dell’appartamento. Verifiche della polizia anche su chi era l’affittuario e se era stato stipulato, o meno, un regolare contratto di affitto.",
+     "url": "https://www.agi.it/cronaca/news/2026-12-30/bologna-omicidio-brasiliana-indagini-40733375/",
+     "published": "2026-12-30T14:05:02+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/30/123145520-daf11c2f-c222-4d2e-a49a-4a00d8ad5a10.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Giovane uccisa a Bologna, c'è un indagato",
+     "summary": "Al momento non risultano provvedimenti restrittivi",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-ce-un-indagato_3200237b-534b-4a25-90f5-433f0fa3b590.html",
+     "published": "2026-12-30T13:24:58+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Giovane uccisa, il tabaccaio 'lunedì uno è venuto a chiedere di lei'",
+     "summary": "Continuano i sopralluoghi della polizia, la casa era un b",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-il-tabaccaio-lunedi-uno-e-venuto-a-chiedere-di-lei_e2d487c7-abc0-454f-95ff-e492cb23a08e.html",
+     "published": "2026-12-30T10:40:57+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Lethicia e il suo sorriso",
+     "summary": "Lo strazio della famiglia in Brasile. Le indagini sulla prostituzione",
+     "url": "https://www.rainews.it/video/2026/12/la-22enne-brasiliana-uccisa-a-bologna-lethicia-e-il-suo-sorriso-f667821a-aaf6-44c2-8b3f-40e7a3596400.html",
+     "published": "2026-12-30T23:03:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "omicidio",
+      "Bologna",
+      "Lethicia Aline Willians"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798658719327_.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.7755,
+   "headline": "Bologna: Lethicia Willians uccisa a botte e bruciata, indagato il proprietario di casa",
+   "teaser": "Lo strazio della famiglia in Brasile. Le indagini sulla prostituzione",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/c465feeca2a73c0ea5f9c80e62eaf6e190212b93/skytg24/it/cronaca/2026/12/30/lethicia-aline-willians-morta-bologna-chi-era/bologna3_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews",
+    "AGI"
+   ]
+  },
+  {
+   "id": "febe75503c",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Crans-Montana, madre vittima: \"Togliere quei teli orrendi\"",
+     "summary": "A Crans-Montana si prepara la commemorazione della strage di Capodanno, causata dal rogo scoppiato nel locale La Constellation che provocò 41 morti e 115 feriti. I familiari delle vittime italiane non parteciperanno per protesta. Ascoltiamo la madre di uno dei ragazzi morti nell'incendio",
+     "url": "https://tg24.sky.it/cronaca/video/2026/12/30/crans-montana-madre-vittima-1150510",
+     "published": "2026-12-31T05:36:10.730377+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8abbcf4fe08aad9d75c96b98aa8c78bb8cc697c5/skytg24/it/cronaca/video/2026/12/30/1150510_1798655820064_thumb_494.0000001_1798656559128.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A Crans-Montana si prepara la commemorazione della strage di Capodanno, causata dal rogo scoppiato nel locale La Constellation che provocò 41 morti e 115 feriti. I familiari delle vittime italiane non parteciperanno per protesta. Ascoltiamo la madre di uno dei ragazzi morti nell'incendio"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco",
+     "summary": "Familiari delle vittime, 'una vergogna, rimuoverlo subito'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
+     "published": "2026-12-30T19:11:06+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/4/29/f59faf20caf14bffdf97331a3109b522.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il Comune di Crans-Montana ha\ncoperto e recintato il memoriale delle vittime de La\nConstellation, dove un anno fa morirono 41 ragazzi, con un telo\nbianco. \"E' una vergogna - dice l'avvocato Alessandro Vaccaro,\nche assiste i genitori di Emanuele Galeppini, la promessa del\ngolf di 16 anni morto nel rogo - l'amministrazione comunale lo\nha messo per non farlo vedere ai turisti\". Un comportamento…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Crans-Montana: alcune barriere davanti al memoriale dividono madri, sopravvissuti e turisti",
+     "summary": "Alcuni teli bianchi nascondono la vista del memoriale temporaneo a turisti e passanti, la critica dei parenti",
+     "url": "https://www.rainews.it/video/2026/12/crans-montana-barriere-sul-memoriale-dividono-madri-sopravvissuti-e-turisti-6195d8bd-541b-44ba-bf9a-9c64683da4df.html",
+     "published": "2026-12-30T18:41:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "memoriale",
+      "Crans - Montana",
+      "vittime"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798656247131_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Fiori, preghiere e un viavai silenzioso accompagnano il memoriale dedicato alle quaranta giovani vittime del rogo di Crans-Montana, destinato a restare due mesi. Una barriera bianca isola lo spazio dalle luci dei locali e dagli sguardi festosi.\nLetizia, madre del sedicenne Artus, contesta la chiusura e minaccia di rimuovere i pannelli se resteranno in piedi la sera, mentre si cerca un compromesso…"
+    }
+   ],
+   "section": "cronaca",
+   "score": 3.5377,
+   "headline": "Crans-Montana, il Comune copre il memoriale con un telo bianco",
+   "teaser": "Familiari delle vittime, 'una vergogna, rimuoverlo subito'",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/8abbcf4fe08aad9d75c96b98aa8c78bb8cc697c5/skytg24/it/cronaca/video/2026/12/30/1150510_1798655820064_thumb_494.0000001_1798656559128.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "d8d4a62a9b",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cenone di Capodanno, cosa mangiare per non appesantire lo stomaco: i consigli",
+     "summary": "Pesce azzurro, verdure di stagione e lenticchie: per il cenone di Capodanno si può portare in tavola un menu gustoso, equilibrato e amico del portafoglio senza affaticare la digestione. Dagli ingredienti alle cotture, fino ai falsi miti come l’amaro di fine pasto, e alla gestione degli avanzi, ecco le indicazioni dell’Aigo, l’Associazione italiana gastroenterologi ed endoscopisti digestivi ospedalieri",
+     "url": "https://tg24.sky.it/salute-e-benessere/2026/12/30/cenone-capodanno-cosa-mangiare-senza-appesantire-stomaco",
+     "published": "2026-12-31T05:36:10.733583+00:00",
+     "section": "scienza",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5a8e6f0023ff3b7761f11c7dc920ec14fbef00ce/skytg24/it/economia/2024/12/29/cenone-capodanno-prezzi-spesa/hero_cenone_capodanno_ipa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nPesce azzurro, verdure di stagione e lenticchie: per il cenone di Capodanno si può portare in tavola un menu gustoso, equilibrato e amico del portafoglio senza affaticare la digestione. Dagli ingredienti alle cotture, fino ai falsi miti come l’amaro di fine pasto, e alla gestione degli avanzi, ecco le indicazioni dell’Aigo, l’Associazione italiana gastroenterologi ed endoscopisti…"
+    }
+   ],
+   "section": "scienza",
+   "score": 1.0,
+   "headline": "Cenone di Capodanno, cosa mangiare per non appesantire lo stomaco: i consigli",
+   "teaser": "Pesce azzurro, verdure di stagione e lenticchie: per il cenone di Capodanno si può portare in tavola un menu gustoso, equilibrato e amico del portafoglio senza affaticare la digestione. Dagli ingredienti alle cotture, fino ai falsi miti come l’amaro di fine pasto, e alla gestione degli avanzi, ecco le indicazioni dell’Aigo, l’Associazione italiana gastroenterologi ed endoscopisti digestivi ospedalieri",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/5a8e6f0023ff3b7761f11c7dc920ec14fbef00ce/skytg24/it/economia/2024/12/29/cenone-capodanno-prezzi-spesa/hero_cenone_capodanno_ipa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "9c00d79eda",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "A Natale 100 cyberattacchi. Palazzo Chigi: \"Servono misure con massima urgenza\"",
+     "summary": "Ad analizzare gli sviluppi recenti di un'offensiva particolarmente evidente e che sottolinea un \"marcato aggravamento del quadro\", è stato il sottosegretario Alfredo Mantovano con i massimi rappresentanti dell'Agenzia per la cyber sicurezza nazionale, del Dipartimento delle informazioni per la sicurezza e delle agenzie di intelligence",
+     "url": "https://tg24.sky.it/tecnologia/2026/12/30/cyber-attacchi-natale-palazzo-chigi",
+     "published": "2026-12-31T05:36:10.730093+00:00",
+     "section": "tecnologia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d6bd1829bb7daec348546a7cf24c0c957e29998a/skytg24/it/tecnologia/2026/12/30/cyber-attacchi-natale-palazzo-chigi/cyber_attacchi_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Banche, infrastrutture dei settori energetici e delle telecomunicazioni sono sempre di più nel mirino degli hacker nell'ambito di quella che viene ormai sempre più spesso definita \"guerra ibrida\". Ad analizzare a Palazzo Chigi gli sviluppi di un'offensiva particolarmente evidente e che sottolinea un \"marcato aggravamento del quadro\", è stato il sottosegretario Alfredo Mantovano con i massimi…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Cyberattacchi in aumento, l'intelligenza artificiale alimenta la minaccia",
+     "summary": "Al 28 dicembre 2026 rilevati 1.422 episodi, rispetto ai 137 dello stesso periodo del 2025. Nel mirino settori strategici, da quello bancario alle telecomunicazioni. Il governo punta a rafforzare le difese",
+     "url": "https://www.rainews.it/video/2026/12/cyberattacchi-in-aumento-lintelligenza-artificiale-alimenta-la-minaccia-e8bc3c8d-df4a-47e0-a181-05eda07b69ab.html",
+     "published": "2026-12-30T19:34:00+00:00",
+     "section": null,
+     "categories": [
+      "Cybersicurezza",
+      "attacchi hacker",
+      "Italia"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798659332666_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Cyberattacchi in aumento, l'intelligenza artificiale alimenta la minaccia\nAl 28 dicembre 2026 rilevati 1.422 episodi, rispetto ai 137 dello stesso periodo del 2025. Nel mirino settori strategici, da quello bancario alle telecomunicazioni. Il governo punta a rafforzare le difese"
+    },
+    {
+     "outlet": "sole24ore",
+     "outlet_name": "Il Sole 24 Ore",
+     "title": "Cybersicurezza, l’allarme di Palazzo Chigi per banche, energia e Tlc: «Rafforzare le misure»",
+     "summary": "Riunione con l’Agenzia per la cybersicurezza nazionale e i servizi segreti: attivata una war room permanente",
+     "url": "https://www.ilsole24ore.com/art/cybersicurezza-l-allarme-palazzo-chigi-banche-energia-e-tlc-rafforzare-misure-AJtBQy0C",
+     "published": "2026-12-30T17:02:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Italia"
+     ],
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/2026-12-21T074558Z_1787667837_RC2L8OAGX2MT_RTRMADP_5_HONGKONG-CYBERSECURITY-HKMA-U54162374535Hvf-1440x752@IlSole24Ore-Web.JPG",
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "P.Chigi, quadro aggravato degli attacchi cyber, 101 solo nella settimana di Natale",
+     "summary": "Tra il 23 e il 28 dicembre, in tre mesi 1422 incidenti. Vertice con Mantovano",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_60f0ccc7-4e41-49c2-bb2e-8b0b8ded65b4.html",
+     "published": "2026-12-30T14:34:32+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/895e54d82115f4b12cc6983e4513f42a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si è tenuta questa mattina a Palazzo\nChigi una riunione presieduta dal sottosegretario Alfredo\nMantovano con i vertici dell'Agenzia per la cybersicurezza\nnazionale (Acn), del Dipartimento delle informazioni per la\nsicurezza (DIS) e delle Agenzie di intelligence. Lo comunica\nPalazzo Chigi. L'incontro ha riguardato gli sviluppi più recenti\ndegli attacchi cyber ai danni di soggetti pubblici e…"
+    }
+   ],
+   "section": "tecnologia",
+   "score": 4.7,
+   "headline": "A Natale 100 cyberattacchi. Palazzo Chigi: \"Servono misure con massima urgenza\"",
+   "teaser": "Ad analizzare gli sviluppi recenti di un'offensiva particolarmente evidente e che sottolinea un \"marcato aggravamento del quadro\", è stato il sottosegretario Alfredo Mantovano con i massimi rappresentanti dell'Agenzia per la cyber sicurezza nazionale, del Dipartimento delle informazioni per la sicurezza e delle agenzie di intelligence",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/d6bd1829bb7daec348546a7cf24c0c957e29998a/skytg24/it/tecnologia/2026/12/30/cyber-attacchi-natale-palazzo-chigi/cyber_attacchi_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "Il Sole 24 Ore",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "dcc1d3e836",
+   "articles": [
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Biondi: 'A 18 anni dal sisma oltre 500 cantieri attivi all'Aquila'",
+     "summary": "'Esaminato il 96% delle pratiche, la ricostruzione privata non è più un problema'",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/biondi-a-18-anni-dal-sisma-oltre-500-cantieri-attivi-allaquila_1506952e-179e-426b-ab70-390ef323be4b.html",
+     "published": "2026-12-30T15:43:35+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/4f0a27f3b543e0ad5a521442d28af90e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "A quasi diciotto anni dal terremoto del 6 aprile 2009, all'Aquila sono ancora attivi oltre 500 cantieri e la percentuale delle pratiche esaminate ha raggiunto il 96% circa. A fare il punto, in un'intervista esclusiva all'ANSA, è il sindaco Pierluigi Biondi.\nNel 2026 sono stati concessi contributi per 80 milioni di euro e avviati circa 170 nuovi cantieri. Sui tempi per la conclusione dei lavori,…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'Aquila Capitale italiana della Cultura, oltre 1.000 eventi in un anno",
+     "summary": "Boom di turisti tra mostre, esposizioni e riaperture storiche a 17 anni dal sisma",
+     "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/laquila-capitale-italiana-della-cultura-oltre-1.000-eventi-in-un-anno_11b4502e-2caa-44f2-a20d-d8ee226c7467.html",
+     "published": "2026-12-30T12:36:46+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/d8af559c875b65c7174b080d358047d4.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un anno cominciato il 17 gennaio\ncon il presidente della Repubblica, Sergio Mattarella, e segnato\ndal ritorno di tre luoghi simbolo, chiusi dal terremoto del\n2009: il Teatro San Filippo, il Comunale Nazzareno De Angelis e\nil Duomo, riaperto al culto al termine del cantiere del\nministero della Cultura. L'Aquila si prepara alla chiusura dei\n12 mesi di Capitale della Cultura dopo aver ospitato…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "L'Aquila chiude l'anno della cultura, 'la città è diventata un brand'",
+     "summary": "Intervista al sindaco, 'resta eredità immateriale, nessun contraccolpo per il 2027'",
+     "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/30/laquila-chiude-lanno-della-cultura-la-citta-e-diventata-un-brand_870987de-0e9b-4615-ae44-cf7c52cab12c.html",
+     "published": "2026-12-30T11:46:31+00:00",
+     "section": "cultura",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/7d13e5b221b40176b9f013e2e31a7258.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Oggi L'Aquila è un 'brand' e,\ncome si suol dire, il brand non lo cancelli perché finisce\nl'anno di Capitale italiana della cultura\". Il sindaco\ndell'Aquila, Pierluigi Biondi, non teme contraccolpi nel 2027 e\nricorda che già nel 2025 la crescita dei flussi turistici in\ncittà aveva fatto registrare punte doppie rispetto alla media\nregionale. Nel tracciare un bilancio dell'anno da Capitale,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Capitali culturali del Mediterraneo, sei città italiane nella Top 20. La classifica",
+     "summary": "Il rapporto dell’Osservatorio NextMed dal titolo Le capitali della cultura e dei musei del Mediterraneo ha stilato la classifica delle venti città dell’Europa meridionale, dei Balcani, della Turchia, di Israele e del Nord Africa. Sono stati messi a confronto non solo monumenti, musei e stratificazioni dell’antichità, ma anche fattori come la partecipazione dei residenti, gli investimenti , la produzione artistica contemporanea e la qualità dei servizi culturali. Il progetto nextMed del Gruppo Il Sole 24 Ore è stato lanciato nel 2026, affiancato dall'Osservatorio permanente “Al centro del Mediterraneo – Bahr al-Abyad” per far dialogare dati, imprese, istituzioni, università e fondazioni.",
+     "url": "https://tg24.sky.it/lifestyle/2026/12/30/capitali-culturali-mediterraneo-classifica",
+     "published": "2026-12-31T05:36:10.731226+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5c97bfa9505af7a02fe2f72497907b7b47991b3a/skytg24/it/cronaca/2026/09/11/roma-minaccia-pistola-fori-imperiali-arrestato/IPA73196158.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cultura",
+   "score": 2.5,
+   "headline": "L'Aquila Capitale italiana della Cultura, oltre 1.000 eventi in un anno",
+   "teaser": "Boom di turisti tra mostre, esposizioni e riaperture storiche a 17 anni dal sisma",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/5c97bfa9505af7a02fe2f72497907b7b47991b3a/skytg24/it/cronaca/2026/09/11/roma-minaccia-pistola-fori-imperiali-arrestato/IPA73196158.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "ANSA",
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "dbcb9ad341",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Six Kings Slam, Musetti batte Djokovic in finale e trionfa a Riad",
+     "summary": "Nell’ultimo atto del torneo esibizione in Arabia Saudita il carrarino ha sconfitto Nole in tre set (6-2, 5-7, 7-6) in quasi tre ore di match, conquistando il premio di 4,5 milioni di dollari e una racchetta d’oro. \"Quest'anno è stata una montagna russa per me, tante sfide e situazioni difficili. Non poteva esserci modo migliore per chiudere l'anno\"\", ha detto l'azzurro dopo la vittoria",
+     "url": "https://tg24.sky.it/sport/2026/12/30/musetti-djokovic-six-kings-slam-finale-risultato",
+     "published": "2026-12-31T05:36:10.729965+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4792b092150ba3c778631fd3bcb91a12de561a62/skytg24/it/sport/2026/12/30/musetti-djokovic-six-kings-slam-finale-risultato/musetti_six_kings_slam_getty.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lorenzo Musetti è il nuovo campione del Six Kings Slam. Il tennista italiano, a Riad, ha battuto Novak Djokovic in tre set durati quasi tre ore, con il punteggio di 6-2, 5-7, 7-6 (IL RACCONTO SU SKY SPORT). Il carrarino ha così conquistato il premio di 4,5 milioni di dollari (più una racchetta tutta d'oro) destinati al vincitore e un ulteriore bagno di fiducia dopo i trionfi da trascinatore in…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Il capolavoro di Musetti: il trionfo in Coppa Davis, il sigillo al Six Kings Slam e la consacrazione",
+     "summary": "Un percorso di maturazione tecnica e mentale che, unito alla stabilità della vita privata con la compagna Veronica Confalonieri e i figli Ludovico e Leandro, lo consacra stabilmente nell'élite del tennis mondiale",
+     "url": "https://www.rainews.it/articoli/2026/12/il-capolavoro-di-musetti-il-trionfo-in-coppa-davis-il-sigillo-al-six-kings-slam-e-la-consacrazione-fe8ce3e0-373f-4508-b9e3-bd259ce19790.html",
+     "published": "2026-12-31T01:23:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Tennis",
+      "Tennis",
+      "Riad",
+      "Bologna",
+      "Ludovico",
+      "Leandro",
+      "Lorenzo Musetti",
+      "Jannik Sinner",
+      "Novak Djokovic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798681864710_musetti_racchetta.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il tennis italiano continua a scrivere pagine leggendarie e a occupare i piani altissimi del ranking ATP. A firmare i successi più scintillanti del finale di stagione è Lorenzo Musetti, autore di un'annata indimenticabile culminata con il trionfo da leader indiscusso nella Coppa Davis a Bologna e la prestigiosa vittoria al Six Kings Slam 2026 a Riad. Sconfiggendo in una finale spettacolare e…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Six Kings Slam 2026: Lorenzo Musetti è il nuovo re di Riad, battuto in finale Djokovic",
+     "summary": "Il carrarino si prende la rivincita contro il serbo superandolo con il punteggio di 6-2, 5-7, 7-6 al tie-break. Premio di 6 milioni di dollari e Racchetta d'oro. Alcaraz la spunta su Zverev per il terzo posto (6-3, 6-1)",
+     "url": "https://www.rainews.it/articoli/2026/12/tennis-six-kings-slam-2026-esibizione-arabia-saudita-riad-finale-musetti-djokovic-087ff9f2-fc9c-4902-be58-ded12243bc6e.html",
+     "published": "2026-12-31T01:11:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Tennis",
+      "finale",
+      "Tennis",
+      "Six Kings Slam",
+      "Riad",
+      "Lorenzo Musetti",
+      "Novak Djokovic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798566587981_BeFunkycollage.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lorenzo Musetti è il nuovo re di Riad. L’azzurro batte Nole Djokovic 6-2, 5-7, 7-6 al tie-break\nProsegue la striscia di vittorie azzurre in terra saudita. Questa volta è il toscano Musetti che si aggiudica il trofeo e il ricchissimo assegno spettante al vincitore del Six Kings Slam edizione 2026, oltre alla racchetta d’oro.\nMusetti: \"Non faccio previsioni, devo crearmi mio futuro\"\n\"Quest'anno è…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Trionfo storico per Musetti: batte Djokovic e conquista il Six Kings Slam a Riad",
+     "summary": "L'azzurro si impone in una finale al cardiopalma contro il campione serbo (6-2, 5-7, 7-6) e succede a Jannik Sinner nell'albo d'oro del torneo, intascando un assegno da capogiro e la prestigiosa racchetta d'oro",
+     "url": "https://www.rainews.it/video/2026/12/trionfo-storico-per-musetti-batte-djokovic-e-conquista-il-six-kings-slam-a-riad-68f34710-3bca-48a0-8445-54be4d94156e.html",
+     "published": "2026-12-30T23:46:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Tennis",
+      "Six Kings Slam",
+      "Riad",
+      "Carrara",
+      "Daniil Medvedev",
+      "musetti",
+      "Lorenzo Musetti",
+      "Jannik Sinner",
+      "Carlos Alcaraz",
+      "Novak Djokovic"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/31/1798672112272_son_rizzo_Vittoria_Musetti.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
+     "summary": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
+     "published": "2026-12-30T23:13:42+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Il jackpot di Musetti, è lui il re d’Arabia: tie-break da 6 milioni di dollari, Djokovic si arrende",
+     "summary": "Lorenzo vince al terzo set il Six Kings Slam e conclude al meglio la stagione: “Sono stato un anno sulle montagne russe”",
+     "url": "https://www.repubblica.it/sport/tennis/2026/12/30/news/musetti_vince_six_kings_slam_battuto_djokovic_6_milioni-425837119/",
+     "published": "2026-12-30T21:58:49+00:00",
+     "section": "sport",
+     "categories": [
+      "Tennis"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Musetti batte Djokovic e vince il Six Kings Slam",
+     "summary": "L'italiano si impone in tre set per 6-2, 5-7, 7-6.",
+     "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
+     "published": "2026-12-30T21:19:12+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Musetti vince il Six Kings Slam, battuto Djokovic in tre set",
+     "summary": "(Adnkronos) - Il tennista azzurro ha battuto il serbo nell'ultimo atto del torneo-esibizione di Riad",
+     "url": "https://www.adnkronos.com/sport/diretta-musetti-djokovic-oggi-finale-six-kings-slam-risultato-live_43hyfa9F3zeAxhROqQbKVW",
+     "published": "2026-12-30T17:21:00+00:00",
+     "section": "sport",
+     "categories": [
+      "sport"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226ebf4e86e4-d3cdcb79a77a-1000/format/medium/musetti_afp_2_.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "sport",
+   "score": 3.955,
+   "headline": "Six Kings Slam, Musetti batte Djokovic in finale e trionfa a Riad",
+   "teaser": "Nell’ultimo atto del torneo esibizione in Arabia Saudita il carrarino ha sconfitto Nole in tre set (6-2, 5-7, 7-6) in quasi tre ore di match, conquistando il premio di 4,5 milioni di dollari e una racchetta d’oro. \"Quest'anno è stata una montagna russa per me, tante sfide e situazioni difficili. Non poteva esserci modo migliore per chiudere l'anno\"\", ha detto l'azzurro dopo la vittoria",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/4792b092150ba3c778631fd3bcb91a12de561a62/skytg24/it/sport/2026/12/30/musetti-djokovic-six-kings-slam-finale-risultato/musetti_six_kings_slam_getty.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "58438d1aba",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Usa Cuba, Diaz-Canel sfida Trump: \"Non ci piegheremo all'impero\"",
+     "summary": "Il presidente cubano ha giurato che il suo Paese non si \"inginocchierà\" mai davanti all'\"impero\" statunitense. E lo ha fatto mentre Washington preme perché l'attacco aereo su L'Avana di due giorni fa sia il primo passo verso la fine del governo comunista di Cuba. Papa Leone XIV: \"Urgente autorità cubane e Usa avviino dialogo\". Castro avrebbe detto alla famiglia di ucciderlo per non essere catturato vivo in caso di invasione. Gli Usa riaprono intanto alle compagnie americane lo spazio aereo su Cuba",
+     "url": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta",
+     "published": "2026-12-31T05:36:10.729744+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4a9d693aa89bd881f8b871e9e11d7e2f89e3d5ae/skytg24/it/mondo/2026/12/30/cuba-attacco-usa-news-diretta/cuba.jfif",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\n\"Rubio è stato inviato a presentare le nostre condizioni a Cuba\" e le discussioni \"stanno andando bene\", ma gli Usa lanceranno un altro \"attacco se necessario\": lo afferma Trump, finito nel mirino dell'Onu.\n\"Nessuno è stato ucciso nell'attacco a Cuba\", ha poi precisato Trump. \"Ci riserviamo ogni opzione per difendere il nostro Paese. Faremo tutto ciò che sarà necessario\",…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Cia i droni non potevano raggiungere Usa. Diaz-Canel sfida Trump, Cuba non si piegherà all'impero",
+     "summary": "I Paesi latini al vertice \"Scudo delle Americhe\". Il Papa: \"Urge dialogo\". Scontro al Consiglio di sicurezza Onu, Guterres: \"Attacco illegale\". Intelligence Usa sui droni cubani: la valutazione della CIA mette in dubbio i motivi dei raid di Trump",
+     "url": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
+     "published": "2026-12-31T05:24:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "F-35",
+      "attacco a cuba",
+      "Cuba",
+      "Missili",
+      "Russia",
+      "l'avana",
+      "Cuba",
+      "Antonio Tajani",
+      "Donald Trump",
+      "Marco Rubio",
+      "Trump"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/29/1798557662132_IPA.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Usa a cittadini americani, valutate di lasciare l'isola\nL'Ambasciata degli Stati Uniti all'Avana ha raccomandato ai propri cittadini di valutare la possibilità di lasciare Cuba alla luce della complessa situazione di sicurezza sull'isola. La raccomandazione è contenuta in un nuovo allarme in cui viene anche chiesto di limitare la propria presenza negli spazi pubblici e di rimanere in allerta a…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Cuba, 007 Usa: \"Il regime è saldo\". Diaz-Canel: \"Non mi inchino a Trump, droni non erano una minaccia\"",
+     "summary": "(Adnkronos) - Le analisi più recenti indicano che la leadership di L'Avana ritiene di poter resistere alla campagna di pressione di Washington.Il presidente cubano: \"Non siamo disposti a essere trattati di codardi\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-trump-attacco-regime_3vePKm87CAdEQmTH3wXA6z",
+     "published": "2026-12-30T23:10:33+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ac-226f02c985db-22bc68d0610d-1000/format/medium/cuba_11_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Le analisi più recenti indicano che la leadership di L'Avana ritiene di poter resistere alla campagna di pressione di Washington.Il presidente cubano: \"Non siamo disposti a essere trattati di codardi\"\nIl regime cubano resta saldamente al potere e non mostra segnali di un possibile collasso, nonostante le pressioni economiche e militari da parte dell'amministrazione Trump. È quanto emerge dalle…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Trump minaccia Cuba: \"Pazienza non illimitata\"",
+     "summary": "Il presidente USA sfida l'ONU a Mar-a-Lago: \"Vogliamo un'isola libera\", mentre a L'Havana cresce la paura di una nuova guerra",
+     "url": "https://www.rainews.it/video/2026/12/trump-minaccia-cuba-pazienza-non-illimitata-f0f5ba70-8ecd-4fdf-a4e5-93e662ccbd71.html",
+     "published": "2026-12-30T23:10:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Guerra",
+      "Cuba",
+      "arsenale",
+      "L'Havana",
+      "Stati Uniti",
+      "USA",
+      "Venezuela",
+      "Cuba",
+      "onu",
+      "Reuters",
+      "onu",
+      "Rubio",
+      "Trump"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/12/30/1798671459447_SON_Piro_UsaCuba.transferframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Diaz-Canel sfida Trump: \"Cuba non si piegherà all'impero\"",
+     "summary": "Il presidente cubano Miguel Díaz-Canel ha giurato che il suo Paese non si \"inginocchierà\" mai davanti all'\"impero\" statunitense. E lo ha fatto mentre Washington preme perché l'attacco aereo su L'Avana di due giorni fa sia il primo passo verso la fine del governo comunista di Cuba. Donald Trump ha annunciato che la sua amministrazione è in trattative con la leadership dell'isola, dopo il bombardamento di un cantiere navale militare che, secondo la Casa Bianca, ospitava droni e siluri che rappresentavano una minaccia per la sicurezza degli Stati Uniti. Díaz-Canel ha negato che gli armamenti cubani abbiano mai costituito una minaccia per gli Stati Uniti e ha giurato di difendere l'eredità della rivoluzione. \"Non siamo disposti a farci dare dei codardi, né tantomeno ad arrenderci e a inginocchiarci davanti all'impero\" , ha dichiarato all'emittente statale Radio Rebelde. Accedere alle richieste di Trump \"significherebbe consegnare il Paese a una potenza che umilierebbe la nazione, cancellando tutto ciò che è stato raggiunto e tutti i benefici della rivoluzione\", ha aggiunto. Durante un incontro in Florida con i leader latinoamericani, il segretario di Stato statunitense Marco Rubio ha affermato che l'obiettivo di Washington è arrivare a elezioni democratiche. \"Non vogliamo il dominio. Non vogliamo la supremazia\", ha detto Rubio. \"Ciò che sosteniamo è che il popolo cubano meriti la possibilità di decidere chi debba guidarlo e quale direzione debba intraprendere il proprio Paese\". I colloqui tra Washington e Cuba A due giorni dal bombardamento statunitense su L'Avana, la capitale appare calma. Tuttavia, a testimonianza dell'alta tensione, la polizia pattuglia le strade armata di fucili d'assalto. Dalla sua residenza di Mar-a-Lago, in Florida, dove ha ospitato i leader latinoamericani, Trump ha riferito che Rubio, di origini cubane, ha avuto \"colloqui estremamente positivi\" con esponenti (di cui non sono stati fatti i nomi) all'Avana: \"Ha parlato con loro quotidianamente, anzi, di ora in ora\". Il New York Times e la CNN hanno riferito che avrebbe parlato con Raúl Guillermo Rodríguez Castro, nipote dell'ex leader cubano Raúl Castro. Lo scontro sulle armi cubane Trump ha ribadito che Cuba stava producendo armi \"molto potenti\" nel cantiere navale, aggiungendo: \"Alcune erano basate su nuove tecnologie e stiamo cercando di capire da dove provengano; potrebbero arrivare dall'Iran\". Ma Díaz-Canel ha citato l'analisi di esperti internazionali, secondo i quali è \"ridicolo\" sostenere che tali attrezzature rappresentino una minaccia per gli Stati Uniti: \"Quei droni, molti dei quali di tipo commerciale, per peso, caratteristiche, dimensioni e raggio d'azione, non costituiscono in alcun modo una minaccia\". Ha poi sostenuto che alcune delle strutture colpite negli attacchi di lunedì erano stabilimenti destinati all'assemblaggio di elettrodomestici e altri beni per la casa. Il primo attacco militare diretto contro Cuba dopo il fallito tentativo di invasione della Baia dei Porci del 1961 ha intensificato la pressione esercitata da mesi dagli Stati Uniti per paralizzare l'economia dell'isola e rovesciarne il governo. Le reazioni all'Onu e i colloqui di Putin L'attacco ha suscitato critiche alle Nazioni Unite da parte di Cina e Russia, ma anche di alcuni alleati degli Stati Uniti, tra cui la Gran Bretagna. \"Tutte le parti coinvolte devono astenersi da ulteriori azioni militari, esercitare la massima moderazione e agire con estrema cautela per evitare errori di valutazione\", ha dichiarato il segretario generale dell'Onu, António Guterres, durante una riunione d'emergenza del Consiglio di Sicurezza. L'ambasciatore statunitense Mike Waltz ha mostrato una mappa che evidenzia la vicinanza di Cuba alla Florida, affermando che Trump \"ha fatto il suo dovere\" bombardando quello che ha definito uno \"Stato fallito, instabile e vacillante\". Il presidente russo Vladimir Putin ha avuto colloqui telefonici sia con Díaz-Canel che con Trump , come riferito da Yuri Ushakov, consigliere del Cremlino per la politica estera, che ha spiegato che Putin \" ha condiviso con Donald Trump le idee espresse da Miguel Díaz-Canel in merito a possibili soluzioni per prevenire un'escalation dello scontro tra Cuba e gli Stati Uniti\". Riaperto lo spazio aereo cubano La Federal Aviation Administration statunitense ha riaperto alle compagnie aeree americane gran parte dello spazio aereo sopra Cuba, inclusa l'area dell'Avana, dopo averlo temporaneamente chiuso a causa di \"attività militari\". La compagnia aerea panamense Copa Airlines e la colombiana Wingo hanno annunciato la ripresa dei voli verso Cuba. Gruppi cubani per i diritti umani hanno segnalato un'ulteriore stretta contro i dissidenti, riferendo che, dopo l'attentato, le autorità hanno arrestato almeno sette esponenti dell'opposizione. Amnesty International ne ha chiesto l'immediata e incondizionata liberazione.",
+     "url": "https://www.agi.it/estero/news/2026-12-30/cuba-diaz-canel-trump-40737731/",
+     "published": "2026-12-30T20:14:52+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2026/12/30/201138483-41757ac4-1d31-47a6-8571-990f5533993e.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.3483,
+   "headline": "Cia i droni non potevano raggiungere Usa. Diaz-Canel sfida Trump, Cuba non si piegherà all'impero",
+   "teaser": "I Paesi latini al vertice \"Scudo delle Americhe\". Il Papa: \"Urge dialogo\". Scontro al Consiglio di sicurezza Onu, Guterres: \"Attacco illegale\". Intelligence Usa sui droni cubani: la valutazione della CIA mette in dubbio i motivi dei raid di Trump",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/4a9d693aa89bd881f8b871e9e11d7e2f89e3d5ae/skytg24/it/mondo/2026/12/30/cuba-attacco-usa-news-diretta/cuba.jfif",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "Adnkronos",
+    "AGI"
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "label": "Gas",
+   "title": "Il prezzo del gas è in calo a 63,91 euro al megawattora",
+   "source": "ANSA",
+   "published": "2026-12-30T17:45:02+00:00"
+  },
+  {
+   "label": "Spread",
+   "title": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
+   "source": "ANSA",
+   "published": "2026-12-30T17:10:46+00:00"
+  },
+  {
+   "label": "Borse europee",
+   "title": "Borsa: l'Europa chiude positiva, Francoforte +0,35%",
+   "source": "ANSA",
+   "published": "2026-12-30T16:51:39+00:00"
+  },
+  {
+   "label": "Borsa Milano",
+   "title": "Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce",
+   "source": "ANSA",
+   "published": "2026-12-30T16:47:17+00:00"
+  },
+  {
+   "label": "Wall Street",
+   "title": "Borsa: l'Europa in cauto rialzo con Wall Street, focus su verbali Fed",
+   "source": "ANSA",
+   "published": "2026-12-30T14:46:11+00:00"
+  },
+  {
+   "label": "Petrolio",
+   "title": "Borsa: l'Europa resta cauta in attesa di Wall Street, giù il petrolio",
+   "source": "ANSA",
+   "published": "2026-12-30T13:10:54+00:00"
+  }
+ ],
+ "stats": {
+  "articles": 855,
+  "facts": 261,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (45)",
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (8)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (31)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (107)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (124)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (28)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (29)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (28)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
+ }
+}
