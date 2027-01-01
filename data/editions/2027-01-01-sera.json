@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2027-01-01",
  "generated_at": "2027-01-01T17:36:00.219220+00:00",
  "local_time": "18:36",
@@ -31,8 +31,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/43d642298b7065c1bba87448b229fb76bfd51163/skytg24/it/cronaca/2026/12/31/botti-capodanno-sequestri/bombe_100.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Secondo i dati forniti dal Dipartimento della Pubblica Sicurezza, sono circa 300 le persone rimaste ferite durante i festeggiamenti di Capodanno in Italia: lo scorso anno erano state 283. Le persone ferite da colpi d'arma da fuoco sono nove (12 lo scorso anno) e 54 quelle ricoverate. In particolare, 263 sono state le persone che hanno riportato lesioni con prognosi inferiore o uguale a 40 giorni…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -45,8 +44,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0c38e6c0eb255b23ae1ebe89537a2c39d41d05f2/skytg24/it/cronaca/video/2027/01/01/1150785_1798818659891_thumb_494.0000001_1798818876548.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Anche quest'anno bilancio pesante per i feriti da botti di Capodanno. Quasi 300 in tutta Italia, 56 a Napoli"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -64,8 +62,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/31/1798676879273_son_Aquili_botti_capodanno_breverender.transfer.transferframe.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La notte di San Silvestro lascia dietro di sé il consueto bilancio di esplosioni, corse al pronto soccorso e ferite più o meno irreversibili. Da Nord a Sud, mentre le piazze si svuotano e le città tornano alla normalità, nei pronto soccorso si contano le conseguenze dei festeggiamenti.\nSecondo i dati del Dipartimento di Pubblica Sicurezza se ne contano complessivamente 294 (di cui 57 minori), per…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -201,12 +198,12 @@
    ],
    "section": "cronaca",
    "score": 6.7377,
-   "headline": "Botti di Capodanno, 294 feriti in tutta Italia. Una bimba colpita da un proiettile vagante...",
-   "teaser": "AGI - Notte di festeggiamenti per il Capodanno , dal nord al sud Italia. Concerti, feste in piazza e una raffica di (immancabili) botti . Le persone rimaste ferite sono state complessivamente 294 (283 lo scorso anno), di cui 9 raggiunte da colpi d’arma da fuoco (12 lo scorso anno) e 54 ricoverate . Nessuna vittima (l'anno scorso era morto un uomo a Roma). E’ quanto emerge dal report elaborato dal Dipartimento della pubblica sicurezza . In particolare, 263 sono state le persone che hanno riportato lesioni con prognosi inferiore o uguale a 40 giorni (237 lo scorso anno) e 31 quelle che hanno riportato lesioni con prognosi superiore a 40 giorni (46 lo scorso anno). I minori feriti sono 57 (68 lo scorso anno) Capodanno a Napoli, una 11enne ferita da un proiettile vagante Il primo bilancio arriva dal Napoletano , dove ci sono stati 56 feriti per lo scoppio dei fuochi di artificio. Tra i ricoveri una 18enne in prognosi riservata per le ustioni causate dallo scoppio di una batteria di fuochi di artificio e una bimba di 11 ann i colpita alla schiena da un proiettile vagante ma senza gravi conseguenze . A Bari un 17enne è im gravi condizioni E' un 17enne italiano ricoverato in pericolo di vita ad Acquaviva delle Fonti (Bari) la più grave delle vittime dei botti di Capodanno refertati con prognosi superiore a 40 giorni. Il ragazzo ha una profonda ferita alla testa , provocata verosimilmente da un colpo d’arma da fuoco: i primi accertamenti indicano che potrebbe essere rimasto ferito mentre si trovava in compagnia di alcuni coetanei nel cortile di casa, dove sono state rinvenute tracce di sangue e residui di esplosioni di fuochi pirotecnici . Il report del dipartimento di pubblica sicurezza Numerosi gli episodi gravi segnalati da Nord a Sud nel tradizionale report del Dipartimento della pubblica sicurezza. A Costiglione d'Ast i un 21enne egiziano, accendendo un artifizio pirotecnico, ha riportato gravi ferite alla mano destra, poi amputata in ospedale. A BRESCIA un 12enne ha subito una lacerazione inguinale nell'esplosione di un petardo. Un 35enne di Caserta ha riportato una ferita lacero contusa al volto e una lesione al bulbo oculare: è ricoverato in prognosi riservata all’ospedale \"Pellegrini\" di Napoli. Sempre a Caserta, un 42enne, a causa dell’esplosione di artifizi pirotecnici, ha riportato un trauma al volto e all’occhio sinistro: anche per lui ricovero e prognosi riservata. Presso l’arenile del lido di Fermo, un 20enne italiano e un 19enne albanese nel corso dei festeggiamenti sono rimasti feriti dall’esplosione di una bomba carta. L'albanese ha perso due dita della mano mentre l'italiano ha riportato ustioni alla gamba. Nessuno dei due versa in pericolo di vita. A Firenze un 12enne, a causa dell’esplosione di un petardo, ha riportato una grave lesione all’occhio destro ed è stato trasportato al \"Meyer\". Un 48enne di Macerata ha riportato la parziale amputazione della mano sinistra nello scoppio di un petardo. A Napoli nel quartiere Ponticelli, un 29enne italiano incensurato è stato denunciato dalla Polizia di Stato per il reato di lesioni e danneggiamento . L’uomo, durante la notte, ha fatto esplodere all’interno dell'androne di un palazzo un artifizio pirotecnico provocando l’accensione di trenta batterie di fuochi e provocando una forte esplosione. La deflagrazione ha danneggiato il palazzo, alcuni negozi limitrofi e due lampioni. In via Langella, una ragazzina di 11 anni, mentre si trovava sulla terrazza della propria abitazione, è stata raggiunta alla schiena da un proiettile vagante: trasportata in ospedale, non è in pericolo di vita. Indagini in corso. Ancora a Napoli una 18enne , a seguito dello scoppio di una batteria di fuochi di artificio, ha riportato gravi ustioni ed è ricoverata in prognosi riservata. Ustioni al collo e ferite lacero contuse alla mano destra anche per un bambino di 11 anni di Novara mentre un 61enne di Palermo è rimasto seriamente ferito ad una mano. A Ropma, un 47enne, a seguito dell’esplosione di un petardo, ha riportato il distacco di tre falangi mentre un 22enne ha accusato un trauma alla mano destra con prognosi di 40 giorni. A Motefiore Conca ( Rimini ) ferite all'occhio e al volto per un 68enne italiano; a Cairo Montenotte (Savona), in zona Salita Sant’Anna, un 14enne è rimasto ustionato al volto e alla mano sinistra nella deflagrazione di più petardi che il giovane aveva unito in un unico blocco. Il ragazzo è stato trasportata presso l’ospedale di Genova in elisoccorso e in prognosi riservata, ma non versa in pericolo di vita. A Torino , infine, a causa dell’esplosione di alcuni artifici pirotecnici, due minori di 14 e 10 anni hanno riportato rispettivamente ferite ad un occhio e al volto In aumento gli interventi dei vigili del fuoco Sono stati 845 la scorsa notte gli interventi dei vigili del fuoco per incendi riconducibili ai festeggiamenti di Capodanno , il 9,7% in più rispetto ai 770 dello scorso anno. Il numero maggiore in Toscana (141). A seguire Emilia Romagna (124), Campania (102), Lombardia (99), Puglia (60), Veneto (51), Liguria (47), Piemonte (44), Marche (42), Sicilia (31), Sardegna (29), Friuli Venezia Giulia (24), Calabria (18), Abruzzo (13), Lazio (11), Basilicata (5), Molise (2) e Umbria (2)",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Botti di Capodanno: circa 294 feriti in Italia, nessun morto",
+   "teaser": "Il bilancio del Dipartimento della Pubblica Sicurezza conta 294 feriti, 57 minori, e nove colpiti da armi da fuoco. A Napoli una dodicenne ferita da un proiettile vagante.",
+   "body": "I festeggiamenti di Capodanno lasciano un bilancio pesante anche quest'anno. Secondo il report del Dipartimento della Pubblica Sicurezza i feriti in tutta Italia sono 294, contro i 283 dell'anno precedente; Sky TG24 arrotonda a circa 300. Tra loro ci sono 57 minori, nove persone raggiunte da colpi d'arma da fuoco (erano 12 un anno fa) e 54 ricoverati. Per 263 persone la prognosi non supera i 40 giorni. Non si registrano vittime, mentre lo scorso anno era morto un uomo a Roma.\n\nNapoli resta l'area più colpita: per la Questura i feriti sono 21 in città e 35 in provincia, 11 dei quali minorenni. I casi più gravi sono una ragazzina di 12 anni colpita da un proiettile vagante mentre era affacciata al balcone e una diciottenne con gravi ustioni causate dai petardi.\n\nAd Acquaviva delle Fonti, nel Barese, un diciassettenne è stato colpito alla testa da uno sparo ed è in pericolo di vita, riferisce Adnkronos. A Roma i feriti sono due: un 47enne ha perso tre falangi per lo scoppio di un petardo, un 22enne ha riportato un trauma a una mano. I vigili del fuoco hanno svolto 845 interventi per incendi.",
+   "why_it_matters": "Il dato, in lieve aumento, alimenta il confronto su divieti comunali, controlli sui fuochi illegali e costi per il sistema sanitario.",
+   "talking_point": "Ogni anno gli stessi numeri nonostante le ordinanze: secondo te servono più controlli sulla filiera dei botti illegali o campagne culturali diverse?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -233,8 +230,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2da072e2eaa50c4034a84fe318387c0a0449b7ce/skytg24/it/mondo/2027/01/01/migranti-sea-watch-naufragio-tunisia/5888525022270263739.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il 2026 si è chiuso al largo della Tunisia \"con un ultimo, terribile naufragio alla vigilia di Capodanno: almeno 25 morti, tra cui molti bambini\". Lo denuncia Sea Watch International su X. \"Secondo i sopravvissuti a bordo della Sea-Watch 5 - spiega il post - il bilancio delle vittime è ancora più alto. E ancora una volta, nessuno ne parla\".\nLa tragedia risale al 30 dicembre. I sopravvissuti a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -247,8 +243,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/8388f6b9952a897d92489cf434878c1dbb2e422b/skytg24/it/cronaca/video/2027/01/01/1150727_1798809240981_thumb_494.0000001_1798816228528.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Almeno 25 migranti, tra cui molte donne e bambini, sono morti in un naufragio avvenuto tra Tunisia e Libia contro la piattaforma dismessa \"Didon\" dopo che le onde alte hanno schiantato un gommone contro l'impianto"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -265,8 +260,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/01/1798808439419_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "I sopravvissuti vengono portati in salvo dopo due giorni sulla piattaforma petrolifera dismessa al largo della Tunisia, prima sul gommone, poi sull'imbarcazione della ONG Sea Watch. 80 persone stremate e terrorizzate da quello che hanno visto. Uomini, donne e bambini inghiottiti dalle onde nel buio della notte raccontano dell'ennesima strage in mare. Almeno 25 persone non ce l'hanno fatta. I loro…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -350,12 +344,12 @@
    ],
    "section": "cronaca",
    "score": 6.65,
-   "headline": "Strage di migranti tra Tunisia e Libia, almeno 25 morti tra cui donne e bambini",
-   "teaser": "Sea-Watch: un'imbarcazione si è schiantata contro una piattaforma petrolifera dismessa. Circa 80 persone soccorse, si teme un bilancio più grave",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Naufragio tra Tunisia e Libia: almeno 25 migranti morti",
+   "teaser": "Un gommone si è schiantato contro la piattaforma petrolifera dismessa \"Didon\". Circa 80 sopravvissuti soccorsi da Sea-Watch, che teme un bilancio più alto.",
+   "body": "Il 2026 si è chiuso con un nuovo naufragio nel Mediterraneo centrale. Secondo la Ong Sea-Watch International, che lo ha denunciato su X, almeno 25 persone sono morte, tra cui molti bambini e donne, in un incidente avvenuto il 30 dicembre in acque tra Tunisia e Libia.\n\nLe onde alte avrebbero spinto un gommone contro la piattaforma petrolifera dismessa \"Didon\". Molti naufraghi non sono riusciti ad aggrapparsi alla struttura. I superstiti, circa 80 persone descritte come stremate, sono rimasti sulla piattaforma per due giorni prima di essere recuperati dalla nave Sea-Watch 5. AGI riporta che più imbarcazioni avrebbero urtato l'impianto.\n\nLa Ong sostiene che, secondo i racconti dei sopravvissuti, il numero delle vittime sia più alto di quello finora accertato, e lamenta che \"nessuno ne parla\". Al momento le cifre provengono dalla stessa organizzazione e dalle testimonianze raccolte a bordo.",
+   "why_it_matters": "Riporta l'attenzione sulla rotta del Mediterraneo centrale e sul ruolo delle Ong nei soccorsi, tema ricorrente nel confronto politico europeo.",
+   "talking_point": "Le infrastrutture offshore dismesse diventano un rischio per la navigazione: chi dovrebbe occuparsi della loro rimozione e sicurezza?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/2da072e2eaa50c4034a84fe318387c0a0449b7ce/skytg24/it/mondo/2027/01/01/migranti-sea-watch-naufragio-tunisia/5888525022270263739.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -382,8 +376,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/dee9111815134f48ca4f27adf7913e9eead28c0f/skytg24/it/mondo/video/2027/01/01/1150688_1798782172002_thumb_494.0000001_1798783870053.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Crans-Montana, la commemorazione davanti al Constellation \nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -396,8 +389,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/38d3b0ef0dc5345ef2debca649643a3ab95e13df/skytg24/it/mondo/2027/01/01/crans-montana-veglia-constellation/duomo_concerto.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "All'1:27, a un anno esatto dal rogo, è iniziata la veglia commemorativa, a Crans-Montana, tra lacrime e dolore, per ricordare i 41 ragazzi morti e i 115 feriti nel giorno dell'anniversario della strage al Constellation. Le campane delle chiese della cittadina hanno suonato a lutto. La veglia, sotto una abbondante nevicata, è durata circa un'ora e mezza; hanno partecipato circa 200 persone, tra…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -410,8 +402,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/02372b27cbefa3c0183b705d1300ec206653c81b/skytg24/it/cronaca/2027/01/01/commemorazioni-strage-crans-montana-foto/00_hero_commemorazioni_strage_crans_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È passato un anno dal rogo al Constellation dove morirono 41 persone e 115 rimasero ferite. Per il primo anniversario si sono tenute diverse cerimonie di omaggio in ricordo delle vittime. Dalla veglia notturna a Crans con familiari e sopravvissuti fino al concerto in piazza Duomo a Milano\n- La giornata del ricordo nel primo anniversario della strage al Constellation, dove morirono 41 persone e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -570,12 +561,12 @@
    ],
    "section": "cronaca",
    "score": 5.8551,
-   "headline": "Crans-Montana. All'1:27 le campane a lutto, poi la cerimonia. A Milano il concerto per le vittime",
-   "teaser": "Un anno fa l'incendio causò 41 morti e 115 feriti. Concerto commemorativo in piazza Duomo a Milano alle 12. Ambasciatore italiano: \"Spero in una sentenza entro il 2028\". Presidente Svizzera: “Famiglie hanno diritto alla giustizia\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Crans-Montana, un anno dopo il rogo del Constellation",
+   "teaser": "Veglia notturna, cerimonia per i familiari e concerto a Milano per ricordare i 41 morti e i 115 feriti dell'incendio di Capodanno.",
+   "body": "A un anno dall'incendio del bar Le Constellation di Crans-Montana, in cui morirono 41 persone, in gran parte giovani, e 115 rimasero ferite, la giornata è stata segnata da diverse commemorazioni.\n\nAll'1:27, l'ora esatta del rogo, è iniziata davanti al locale una veglia durata circa un'ora e mezza sotto una forte nevicata, con circa 200 partecipanti tra familiari e sopravvissuti. Le campane delle chiese della località hanno suonato a lutto. Il Canton Vallese ha organizzato una cerimonia riservata ai familiari a Grône, mentre a Crans-Montana parenti e feriti sono tornati davanti al bar accompagnati da psicologi d'emergenza.\n\nA mezzogiorno, in piazza del Duomo a Milano, un concerto sinfonico gratuito ha ricordato le vittime alla presenza delle autorità e di alcune famiglie.\n\nSecondo ANSA, il presidente della Confederazione ha affermato che le famiglie \"hanno diritto a giustizia\" e che per i risarcimenti non si dovrebbe attendere la conclusione dei processi.",
+   "why_it_matters": "La questione dei risarcimenti separati dai processi tocca responsabilità di gestori, assicurazioni e norme di sicurezza nei locali pubblici.",
+   "talking_point": "L'idea di risarcire le vittime senza attendere le sentenze: quali implicazioni avrebbe per assicurazioni e gestori di locali?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/dee9111815134f48ca4f27adf7913e9eead28c0f/skytg24/it/mondo/video/2027/01/01/1150688_1798782172002_thumb_494.0000001_1798783870053.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -601,8 +592,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d137f5223e0196e306faa8a801467293b17663ab/skytg24/it/mondo/video/2027/01/01/1150679_1798762492204_thumb_494.0000001_1798782179724.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Ucraina-Russia, ultimo giorno della tregua di Capodanno\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -615,8 +605,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a1c985e353ea2dc5b9f1441a3e92be77dae3d464/skytg24/it/mondo/video/2027/01/01/1150706_1798801176364_thumb_494.0000001_1798802768465.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Capodanno al fronte per i soldati ucraini, che hanno accolto il 2027 in un comando sotterraneo vicino a Izjum, lontani dai propri cari. La tregua festiva non ha fermato le accuse reciproche tra Kiev e Mosca: l'Ucraina riferisce di sei civili uccisi e 15 feriti dall'inizio del cessate il fuoco, mentre la Russia accusa le forze ucraine di aver violato l'accordo."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -629,8 +618,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0c59ff98b845c3b2db702cdd7134827511751c4d/skytg24/it/mondo/video/2027/01/01/1150784_1798818150401_thumb_494.0000001_1798818305072.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sei civili uccisi e quindici feriti durante la tregua di Capodanno, secondo Kiev. Mosca nega e accusa a sua volta gli ucraini. Per Trump \"Putin vuole la pace\". Zelensky: \"Non è così\""
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -740,12 +728,12 @@
    ],
    "section": "esteri",
    "score": 5.7983,
-   "headline": "Ucraina Russia, Kiev: \"Violazione russa della tregua\". Mosca: \"La stiamo rispettando\" LIVE",
-   "teaser": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe hanno spiegato, invece, che continuano a rispettare \"rigorosamente\" il cessate il fuoco di Capodanno e che rimangono nelle posizioni precedentemente occupate",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Tregua di Capodanno in Ucraina: accuse reciproche di violazioni",
+   "teaser": "Kiev denuncia 5.726 violazioni russe con sei civili uccisi e 15 feriti; Mosca sostiene di rispettare il cessate il fuoco, in scadenza stasera.",
+   "body": "Il cessate il fuoco di Capodanno tra Russia e Ucraina arriva all'ultimo giorno tra accuse incrociate. Secondo lo Stato Maggiore delle forze armate ucraine, le violazioni attribuite alla Russia sono state 5.726, con un bilancio di sei civili uccisi e 15 feriti; ANSA riferisce di attacchi con droni e bombardamenti.\n\nMosca respinge le accuse: le forze russe dichiarano di rispettare \"rigorosamente\" la tregua e di restare sulle posizioni già occupate, e accusano a loro volta Kiev di aver violato l'accordo. La tregua dovrebbe concludersi stasera alle 22.01.\n\nSul piano politico le valutazioni divergono: secondo Trump \"Putin vuole la pace\", mentre Zelensky replica che non è così. Intanto i soldati ucraini hanno accolto il nuovo anno al fronte, in un comando sotterraneo vicino a Izjum.\n\nLa Repubblica, in un articolo a pagamento, si occupa delle pressioni sulla stampa ucraina denunciate da Ukrainska Pravda.",
+   "why_it_matters": "La tenuta delle tregue è un indicatore chiave per le prospettive di negoziato e per i mercati energetici e delle materie prime europei.",
+   "talking_point": "Se neanche una tregua breve regge, quanto sono realistici i piani di ricostruzione che molte aziende europee stanno già valutando?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/d137f5223e0196e306faa8a801467293b17663ab/skytg24/it/mondo/video/2027/01/01/1150679_1798762492204_thumb_494.0000001_1798782179724.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -771,8 +759,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/8774bf16209ec6e5fff920a8a258a6ec8db64182/skytg24/it/mondo/2027/01/01/cuba-usa-raul-castro-news-oggi/castro1_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'ex presidente cubano, Raul Castro, ha parlato per la prima volta dal raid americano che ha colpito Cuba e le installazioni militari a L'Avana. \"Andremo avanti e supereremo tutti gli ostacoli\", ha sottolineato femamente, in un messaggio che è stato affidato alla tv di stato. \"Con la convinzione che un 2027 migliore sia possibile, porgo i miei più sinceri auguri a tutti in occasione del nuovo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -800,8 +787,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/9/2/c0716868f4263ab28cbed2230e185a3e.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Andremo avanti e supereremo tutti\ngli ostacoli\". Con queste parole, l'ex presidente cubano Raul\nCastro ha rotto il suo silenzio dopo l'attacco militare degli\nUsa contro le installazioni militari a L'Avana. Il messaggio è\nstato affidato a un giornalista della tv di stato. \"Con la\nconvinzione che un 2027 migliore sia possibile, porgo i miei più\nsinceri auguri a tutti in occasione del nuovo anno e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -822,8 +808,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/01/1798815498183_large.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Fox News: per gli 007 Usa droni a Cuba grazie a Cina e asse con Nicaragua\nCuba ha sviluppato droni aerei e subacquei facendo affidamento sulla tecnologia cinese e ampliando la cooperazione militare con il Nicaragua per rafforzare le sue difese. E' quanto riportano documenti dell'intelligence americana declassificati e fornita a Fox News da un funzionario della Casa Bianca. In una lettera di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -876,12 +861,12 @@
    ],
    "section": "esteri",
    "score": 5.7211,
-   "headline": "Cuba, Raul Castro rompe il silenzio: \"Insieme supereremo ogni ostacolo\"",
-   "teaser": "AGI - Raul Castro, ex presidente di Cuba , rompe il silenzio. I cubani, \"insieme, supereranno tutti gli ostacoli\". E' l'augurio che il fratello minore di Fidel fa al suo \"caro ed eroico popolo\" in occasione del Capodanno. \"Nella convinzione che un 2027 migliore sia possibile\" scrive Castro in un messaggio pubblicato su Granma, l'organo ufficiale del Partito comunista cubano \"porgo a tutti i miei più sinceri auguri in occasione del nuovo anno e del 68esimo anniversario del trionfo della Rivoluzione. Sono certo che, uniti dal dovere e dai principi, andremo avanti e supereremo ogni ostacolo\". Raul Castro si firma semplicemente come \" Generale dell'Esercito \". E' la prima volta che Raul Castro parla dal bombardamento americano del porto dell' Avana . Il nuovo anno segna anche l'anniversario della rivoluzione che, nel 1959, portò al potere il defunto leader Fidel Castro. Raul, oggi 95enne, ha lasciato la presidenza nel 2018 e la guida del Partito Comunista nel 2021, ma rimane una figura influente sull'isola. A mezzanotte, una salva di 21 colpi di cannone è risuonata dalla fortezza di epoca coloniale che domina il porto dell'Avana : una tradizione annuale che celebra la rivoluzione del 1959.Stremati da un anno segnato da carenze, aggravate dagli embarghi commerciali e sui carburanti imposti dagli Stati Uniti, gli abitanti si sono procurati cibo e bevande, determinati a non perdersi la festa più importante dell'anno e hanno portato in strada casse di birra e dolci. Trump avverte Cuba: \"La famiglia Castro lasci l'isola\" Donald Trump si aspetta che la famiglia Castro lasci Cuba . “Immagino che se ne andranno”, ha affermato il presidente Usa , lasciando intendere che la famiglia, fulcro della longeva leadership comunista cubana, abbandonerà l'isola. Trump ha risposto alla domanda di un giornalista mentre faceva il suo ingresso a una festa di Capodanno presso la sua tenuta in Florida. Riguardo Cuba \" tutte le opzioni sono aperte \", dice Trump parlando con i giornalisti all'inizio della cena a Mar-a-Lago. Il presidente americano si è rifiutato di fornire dettagli su nuove azioni militari sull'isola ma ha affermato che \"tutte le opzioni sono aperte\" quando gli è stato chiesto se Washington potesse \"liberare\" Cuba senza truppe sul terreno. Rispolverata la legge anticomunista del 1954 Intanto, sul fronte interno, l'amministrazione Trump ha rispolverato una legge di 70 anni fa per colpire potenzialmente i sostenitori del governo cubano negli Stati Uniti. Il Communist Control Act , approvato nel 1954 durante i primi anni della Guerra Fredda, mise al bando il Partito Comunista degli Stati Uniti e criminalizzò l'appartenenza a organizzazioni di \"azione comunista\". Sebbene il memorandum presidenziale diffuso dalla Casa Bianca non specifichi chi sarà il bersaglio del provvedimento, potrebbe alimentare le preoccupazioni relative a persecuzioni a sfondo politico contro i dissidenti di sinistra . Cosa prevede la norma Il testo afferma che il Procuratore Generale, in consultazione con altri alti funzionari, \"determinerà se individui e organizzazioni legati al regime comunista cubano possano essere ritenuti responsabili ai sensi del Communist Control Act\". Le pene previste da tale legge, collegata all'Homeland Security Act del 1950, includevano condanne fino a cinque anni di reclusione e una multa di 10.000 dollari . Trump ha dichiarato sui social media di aver firmato l'ordine esecutivo \"per impedire a organizzazioni estremiste o sediziose operanti negli Stati Uniti, comprese quelle di origine straniera, di cospirare illegalmente con il regime comunista cubano o di tentare illegalmente di sostituire il sistema di governo statunitense con il comunismo\". I dem nel mirino L'annuncio è giunto dopo che un media locale aveva riportato la notizia che il governo stava valutando la possibilità di invocare la legge in risposta a una dichiarazione dei Democratic Socialists of America che definiva l'attacco di lunedì a Cuba \" un atto di guerra illegale \". Tra i membri dell'organizzazione figurano politici critici nei confronti di Trump, come il sindaco di New York Zohran Mamdani e la deputata democratica Alexandria Ocasio-Cortez .",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuba, Raúl Castro: \"Supereremo ogni ostacolo\". Trump non esclude nulla",
+   "teaser": "Primo messaggio dell'ex presidente dopo l'attacco Usa all'Avana, senza citarlo. Trump: \"tutte le opzioni sono sul tavolo\". L'isola celebra i 68 anni della Rivoluzione.",
+   "body": "L'ex presidente cubano Raúl Castro ha parlato per la prima volta dopo l'attacco militare statunitense contro installazioni militari all'Avana. In un messaggio di auguri per il nuovo anno affidato a un giornalista della tv di Stato ha detto: \"Andremo avanti e supereremo tutti gli ostacoli\", senza però riferirsi in modo esplicito ai raid.\n\nDa Washington, interpellato sulla possibilità di inviare truppe a Cuba, Trump ha risposto che \"tutte le opzioni sono sul tavolo\". Secondo RaiNews il presidente Usa ha anche ripreso una legge anticomunista del 1954 contro chi sostiene il castrismo. L'Avana fa sapere che al momento non c'è alcun dialogo né negoziato con gli Stati Uniti; il dissidente arrestato dopo l'attacco è stato posto ai domiciliari.\n\nFox News, citando documenti dell'intelligence americana declassificati forniti da un funzionario della Casa Bianca, riferisce che Cuba avrebbe sviluppato droni aerei e subacquei con tecnologia cinese e rafforzato la cooperazione militare con il Nicaragua.\n\nIntanto l'isola celebra il 68° anniversario della Rivoluzione, con una salva di 21 colpi a mezzanotte dalla fortezza del porto, tra razionamenti e blindati nelle strade.",
+   "why_it_matters": "L'escalation tra Stati Uniti e Cuba aggiunge incertezza geopolitica nei Caraibi, con possibili effetti su rotte, turismo e rapporti con Cina e America Latina.",
+   "talking_point": "Con Washington che evoca un intervento a Cuba e il ruolo della tecnologia cinese, come cambia il rischio-paese per chi opera in America Latina?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/8774bf16209ec6e5fff920a8a258a6ec8db64182/skytg24/it/mondo/2027/01/01/cuba-usa-raul-castro-news-oggi/castro1_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -925,5 +910,6 @@
   "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)"
- }
+ },
+ "written_at": "2027-01-01T17:37:27.075501+00:00"
 }
