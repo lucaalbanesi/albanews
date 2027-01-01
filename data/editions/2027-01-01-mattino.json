@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2027-01-01",
  "generated_at": "2027-01-01T05:36:30.559770+00:00",
  "local_time": "06:36",
@@ -52,8 +52,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/4f9cd5b3125e0c6fed6845334f824540.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente della Repubblica, Sergio Mattarella, ha emanato il decreto-legge che proroga fino al 31 dicembre 2027 i termini per la cessione di mezzi, materiali ed equipaggiamenti all'Ucraina e reca misure in materia di assistenza sanitaria agli sfollati. Il capo dello Stato ha inoltre autorizzato la presentazione alle Camere del relativo disegno di legge di conversione. Il decreto - approvato…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "sole24ore",
@@ -88,12 +87,12 @@
    ],
    "section": "economia",
    "score": 2.0383,
-   "headline": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mattarella firma il decreto Ucraina e il Milleproroghe: aiuti prorogati al 2027",
+   "teaser": "Il capo dello Stato ha emanato il decreto-legge che proroga fino a fine 2027 la cessione di mezzi all'Ucraina e l'assistenza sanitaria agli sfollati, insieme al Milleproroghe.",
+   "body": "Il presidente della Repubblica Sergio Mattarella ha emanato il decreto-legge che estende fino al 31 dicembre 2027 la possibilità di cedere mezzi, materiali ed equipaggiamenti alle autorità governative dell'Ucraina. Il provvedimento contiene anche misure sull'assistenza sanitaria agli sfollati ucraini. Mattarella ha inoltre autorizzato la presentazione alle Camere del disegno di legge di conversione.\n\nSecondo la sintesi del Sole 24 Ore, la priorità va ai materiali logistici, sanitari, a uso civile e a quelli per la protezione da attacchi aerei, missilistici, con droni e cibernetici. Lo stesso quotidiano indica che la copertura sanitaria per gli sfollati viene prorogata per il 2027 e il 2028.\n\nNella stessa giornata è arrivato in Gazzetta Ufficiale anche il decreto Milleproroghe, il provvedimento di fine anno che sposta in avanti una serie di scadenze. Tra le misure segnalate dal Sole 24 Ore c'è il rinvio di un anno per gli arretrati dei magistrati.\n\nOra entrambi i decreti passano al Parlamento, che dovrà convertirli in legge nei tempi previsti.",
+   "why_it_matters": "Conferma per tutto il 2027 il sostegno italiano a Kiev e avvia l'iter parlamentare del Milleproroghe, che tocca scadenze di enti e amministrazioni.",
+   "talking_point": "Il Milleproroghe sposta anche scadenze che riguardano la nostra attività? Vale la pena verificarne il testo prima della conversione in Parlamento.",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/4f9cd5b3125e0c6fed6845334f824540.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -131,18 +130,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/1555fbc37f87442a859a41c976916663.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"È una notizia bellissima che\naspettavamo da giorni, il Quirino riapre grazie al lavoro\nstraordinario messo in campo dal sindaco Gualtieri,\ndall'assessore Massimiliano Smeriglio, dall'architetto Cinzia\nEsposito, capo del dipartimento cultura, dalle lavoratorici e\nlavoratori del Comune di Roma che, nonostante le feste, hanno\nlavorato alacremente per garantire in sicurezza la riapertura di\nquesto…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 2.0331,
-   "headline": "Riapre il Quirino, Massimiliano Gallo 'Malinconico sbarca finalmente a Roma'",
-   "teaser": "Fino al 17 gennaio in scena la piece firmata con Diego De Silva, papà del personaggio",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Roma, riapre il Teatro Quirino con lo spettacolo di Massimiliano Gallo",
+   "teaser": "Il Teatro Quirino di Roma torna ad aprire le porte: in scena fino al 17 gennaio lo spettacolo su Malinconico firmato con Diego De Silva.",
+   "body": "Il Teatro Quirino di Roma ha riaperto. Ad annunciarlo con soddisfazione è l'attore Massimiliano Gallo, che porta in scena fino al 17 gennaio lo spettacolo dedicato a Malinconico, scritto insieme a Diego De Silva, creatore del personaggio.\n\nGallo ha parlato di “una notizia bellissima” attesa da giorni e ha ringraziato il sindaco Gualtieri, l'assessore Massimiliano Smeriglio, l'architetto Cinzia Esposito, a capo del dipartimento cultura, e i lavoratori del Comune di Roma, che nonostante le festività hanno lavorato per consentire la riapertura in sicurezza della sala.\n\nLo spettacolo può quindi debuttare a Roma come previsto, con repliche fino a metà gennaio.",
+   "why_it_matters": "La riapertura restituisce alla capitale una sala storica nel pieno della stagione delle feste e salva la programmazione prevista.",
+   "talking_point": "Quanto conta la collaborazione rapida tra enti pubblici e operatori culturali per non perdere un calendario già venduto?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/1555fbc37f87442a859a41c976916663.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -180,18 +178,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/12ed59c418a98b9ee07f1556e723c0aa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dopo la nevicata iniziata la scorsa\nnotte in Valle d'Aosta, per domani è previsto nuovamente il\npassaggio di un'intensa perturbazione che durerà fino alla\nmattinata di sabato 2 gennaio.\n                                    \n\"Si tratterà di una precipitazione un po' più intensa\nrispetto a quella di oggi - spiegano dall'ufficio meteo del\ncentro funzionale regionale - che sta riguardando soprattutto…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 1.9266,
-   "headline": "Neve in Valle d'Aosta, in arrivo una nuova perturbazione",
-   "teaser": "Durerà fino a sabato mattina",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Saldi invernali al via il 5 gennaio, Valle d'Aosta anticipa al 2",
+   "teaser": "Quasi tutte le regioni fanno partire i saldi il 5 gennaio; la Valle d'Aosta gioca d'anticipo e li avvia già il 2 gennaio.",
+   "body": "I saldi invernali partiranno il 5 gennaio in quasi tutta Italia. L'unica eccezione indicata dal Sole 24 Ore è la Valle d'Aosta, che anticipa di qualche giorno e fa scattare le vendite di fine stagione già dal 2 gennaio.\n\nLe date di avvio sono fissate dalle singole regioni, che quest'anno hanno scelto in larga parte lo stesso giorno.\n\nNello stesso periodo la Valle d'Aosta fa i conti con il maltempo: dopo la nevicata del 31 dicembre, il centro funzionale regionale prevede il passaggio di una nuova perturbazione, più intensa della precedente, che durerà fino alla mattinata di sabato 2 gennaio, proprio il giorno di partenza dei saldi nella regione.",
+   "why_it_matters": "L'avvio dei saldi è un banco di prova per i consumi dopo le feste e per i conti del commercio al dettaglio.",
+   "talking_point": "Che cosa ci diranno le prime settimane di saldi sulla propensione alla spesa delle famiglie a inizio 2027?",
+   "ai_written": true,
    "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/12ed59c418a98b9ee07f1556e723c0aa.jpg",
    "image_credit": "ANSA",
    "reader_outlet": "ANSA",
@@ -214,8 +211,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3905cfbcd9187cb4549ebfb8587d062d10ac5a0f/skytg24/it/politica/2025/12/31/mattarella-discorso-fine-anno-reazioni/meloni-mattarella-schlein-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nDopo il tradizionale messaggio di fine anno del presidente della Repubblica sono arrivate numerose reazioni da parte degli esponenti politici italiani. Dalla premier al ministro Tajani, passando per i leader dell’opposizione.\nQuello che devi sapere\nMeloni: “Lavoriamo a ordine mondiale basato su pace e diritto”\n\"Il presidente del Consiglio, Giorgia Meloni, ha telefonato al Presidente…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -230,8 +226,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ad-2271202cdde5-8ca629a61119-1000/format/medium/schlein_conte_renzi_ipa_fg.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dalla bussola, indicata dalla segretaria Pd ai richiami di M5S e Italia Viva: i commenti dopo il discorso del presidente della Repubblica Sergio Mattarella\nDopo il tradizionale messaggio di fine anno del presidente della Repubblica Sergio Mattarella non sono mancate le prese di posizione delle opposizioni che hanno commentato in particolare i passaggi sui diritti, lavoro, pace e tenuta…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -246,8 +241,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ad-22712890644a-29d47843081a-1000/format/medium/giorgiameloni_praga_ipa_fg.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Telefonata della premier al Capo dello Stato: \"Apprezzamento mio e del governo\". I messaggi di Tajani, La Russa, Donzelli e Fontana\nLa presidente del Consiglio, Giorgia Meloni, ha telefonato al Presidente della Repubblica, Sergio Mattarella, per esprimere l’apprezzamento, personale e del governo, per il messaggio di fine anno, rivolto agli italiani. Con una nota Palazzo Chigi ha spiegato che \"è…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -301,12 +295,12 @@
    ],
    "section": "politica",
    "score": 5.5877,
-   "headline": "Meloni chiama Mattarella: \"Lavoriamo a un ordine mondiale basato su pace e diritto\". Le reazioni al discorso di fine anno",
-   "teaser": "(Adnkronos) - Telefonata della premier al Capo dello Stato: \"Apprezzamento mio e del governo\". I messaggi di Tajani, La Russa, Donzelli e Fontana",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Discorso di Mattarella, plauso bipartisan: Meloni telefona al Quirinale",
+   "teaser": "Maggioranza e opposizione apprezzano il messaggio di fine anno. La premier chiama il presidente; Schlein parla di bussola, Conte e Renzi richiamano giovani e lavoro.",
+   "body": "Il messaggio di fine anno del presidente Sergio Mattarella ha raccolto apprezzamenti da tutto l'arco politico. La presidente del Consiglio Giorgia Meloni ha telefonato al capo dello Stato per esprimere l'apprezzamento suo e del governo; secondo Palazzo Chigi ha aggiunto: “Lavoriamo a un ordine mondiale basato su pace e diritto”. Repubblica riporta anche la frase “L'Italia farà la sua parte”.\n\nDalla maggioranza sono arrivati i messaggi del ministro Tajani, che ha parlato di “un alto richiamo”, di La Russa, Donzelli e Fontana. Crosetto ha detto di condividere il discorso.\n\nLe opposizioni hanno sottolineato soprattutto i passaggi su diritti, lavoro, pace e tenuta. La segretaria del Pd Schlein ha definito le parole del Colle una bussola; Conte ha insistito sul coraggio e la forza dei giovani come via d'uscita da una stagione difficile; sono arrivati anche i richiami di Italia Viva e di Renzi.\n\nSecondo ANSA i passaggi più apprezzati sono stati quelli sui giovani e l'allarme sull'intelligenza artificiale.",
+   "why_it_matters": "Il consenso trasversale rafforza il ruolo del Quirinale come punto di riferimento in un anno di tensioni internazionali.",
+   "talking_point": "Giovani e intelligenza artificiale uniscono maggioranza e opposizione: su quali temi concreti potrebbe nascere un'agenda condivisa nel 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/3905cfbcd9187cb4549ebfb8587d062d10ac5a0f/skytg24/it/politica/2025/12/31/mattarella-discorso-fine-anno-reazioni/meloni-mattarella-schlein-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -332,8 +326,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/7763b3bbda4f97a7e1ace7669705c9c6a8e09537/skytg24/it/politica/video/2026/12/31/il-discorso-di-fine-anno-del-presidente-mattarella-video-1150666/WhatsApp_Image_2026-12-31_at_20.47.121.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Giovani, fiducia e pace nel messaggio del presidente della Repubblica. Un pensiero alle vittime di Crans Montana e a chi soffre. E un appello ai giovani\nCare concittadine e cari concittadini,\nle ore che chiudono un anno e ne annunciano uno nuovo offrono una occasione di riflessione su ciò che ci lasciamo alle spalle e sulle attese e le speranze che affidiamo al futuro.\nSono momenti che…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -346,8 +339,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c620f5d1e8da79b8ad92d6b8dfbbe01b0732051b/skytg24/it/politica/video/2026/12/31/vitale-dal-presidente-mattarella-un-messaggio-di-speranza-1150664/Screenshot_2026-12-31_213520.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il direttore di Sky TG24 dopo il discorso di fine anno del presidente della Repubblica: “Non ha nascosto le fragilità e i problemi di questo Paese, ma ha voluto mandare ancora una volta un messaggio di fiducia e di speranza”"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -360,8 +352,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f043a48080e552765b4b5a9a71101aa54701506c/skytg24/it/politica/2026/12/31/mattarella-discorso-fine-anno-video/mattarella-discorso-fine-anno-2026.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il presidente della Repubblica Sergio Mattarella ha pronunciato a reti unificate il tradizionale discorso di fine anno. Nel suo dodicesimo messaggio di san Silvestro, il Capo dello Stato ha parlato agli italiani dalla Galleria dei Busti del Quirinale, in piedi come accade ormai da qualche anno. Una location che unisce il Salone delle Feste con il Salone dei Corazzieri ed è stata recentemente…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -515,12 +506,12 @@
    ],
    "section": "politica",
    "score": 5.5377,
-   "headline": "Mattarella, il discorso di fine anno: \"Stagione difficile, no alle cannoniere\". L'appello ai giovani: \"Abbiamo bisogno di voi\"",
-   "teaser": "(Adnkronos) - Da Crans Montana ai rischi correlati all'Intelligenza artificiale: i temi del messaggio di Capodanno del Capo dello Stato",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mattarella: no alle cannoniere, i Paesi forti non si spartiscano i continenti",
+   "teaser": "Nel dodicesimo messaggio di fine anno il presidente denuncia un ordine internazionale in frantumi, richiama la Costituzione, ricorda Crans-Montana e si rivolge ai giovani.",
+   "body": "Sergio Mattarella ha pronunciato il suo dodicesimo discorso di fine anno, trasmesso a reti unificate dalla Galleria dei Busti del Quirinale, in piedi come negli ultimi anni.\n\nAl centro del messaggio la situazione internazionale: il capo dello Stato ha parlato di un ordine mondiale “in frantumi” e del ritorno delle cannoniere, respingendo guerre e neocolonialismo. “Non accettiamo che Paesi forti si spartiscano i continenti”, ha detto, ricordando che la libertà “non si riceve in dono”. Ha richiamato anche la Costituzione, che “ci dice chi siamo e cosa non vogliamo”.\n\nAmpio spazio ai giovani, con un appello diretto: “Abbiamo bisogno di voi, dei vostri sogni e dei vostri errori”. Nel discorso anche passaggi sull'intelligenza artificiale e sulle guerre, un pensiero alle vittime di Crans-Montana e a chi soffre.\n\nPer il direttore di Sky TG24 Vitale, il presidente non ha nascosto fragilità e problemi del Paese, ma ha voluto mandare un messaggio di fiducia e di speranza.",
+   "why_it_matters": "La linea del Quirinale su guerre e ordine internazionale orienta il dibattito politico e la postura dell'Italia nel 2027.",
+   "talking_point": "Se l'ordine internazionale è davvero “in frantumi”, come stiamo ripensando rischi geopolitici e catene di fornitura per il 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/0ee55e4f7542e1c5f70e90e26275bbb7c51b10e9/skytg24/it/politica/video/2026/12/31/1150656_1798745763623_thumb_494.0000001_1798746815968.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -546,8 +537,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6f8fa24f94e1d240a93a8e13b8ab6a735bcab33a/skytg24/it/mondo/2026/12/31/crans-montana-dimissioni-capo-pompieri/vocat-capo-vigili-crans-montana-getty.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A un anno dalla tragedia del Constellation di Crans-Montana, nella quale persero la vita 41 persone (L'INCHIESTA), David Vocat, comandante del Centro di soccorso antincendio, si è dimesso dall’incarico. Tra i primi a intervenire quella notte (COS’È SUCCESSO), Vocat si trova attualmente in congedo per malattia. “Tante cose mi fanno male”, ha raccontato in un’intervista pubblicata su…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -562,8 +552,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ac-2270a32813a2-f42771afe9ec-1000/format/medium/cransmontana_zonasequestrata_ipa_fg.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Uno dei simboli dei soccorsi al Le Constellation annuncia le sue dimissioni: \"Non voglio più vedere la morte, voglio vedere la vita\"\n“Ho preso la decisione in questi giorni. Ancora tre mesi e poi ho finito. Non farò più il vigile del fuoco, anche se è la mia passione, la mia vita: da 38 anni faccio questo mestiere. Sempre per aiutare gli altri, per essere tra le persone. Ma è stato un anno molto…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -580,8 +569,7 @@
      ],
      "image": "https://images.agi.it/pictures/agi/agi/2026/12/31/181911478-6a7cd576-3dc4-4b57-a3f1-4dd0db1cbc9d.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Crans-Montana, il dolore e la rabbia a un anno dalla strage. Si dimette il capo dei vigili del fuoco David Vocat\nLe famiglie e i sopravvissuti commemorano le 41 vittime dell'incendio di Capodanno. Nuove polemiche sul memoriale. Meloni ai parenti delle vittime: \"Non siete soli\"\nQuesto articolo è disponibile in versione audio grazie a un sistema di intelligenza artificiale\n41 vittime, tra cui 6…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -655,12 +643,12 @@
    ],
    "section": "esteri",
    "score": 5.4211,
-   "headline": "Crans Montana, si dimette il capo dei vigili del fuoco a un anno dalla strage: \"Troppo dolore\"",
-   "teaser": "(Adnkronos) - Uno dei simboli dei soccorsi al Le Constellation annuncia le sue dimissioni: \"Non voglio più vedere la morte, voglio vedere la vita\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Crans-Montana, un anno dopo la strage si dimette il capo dei pompieri",
+   "teaser": "David Vocat, volto simbolo dei soccorsi al Constellation, lascia l'incarico. Veglia e commemorazioni per le 41 vittime, tra polemiche sul memoriale.",
+   "body": "A un anno dall'incendio del locale Le Constellation di Crans-Montana, in cui morirono 41 persone, tra cui sei italiani, il comandante dei vigili del fuoco David Vocat ha annunciato le dimissioni. Vocat, tra i primi a intervenire quella notte e oggi in congedo per malattia, ha spiegato di voler lasciare dopo 38 anni di mestiere: “Non voglio più vedere la morte, voglio vedere la vita”. Resterà in servizio ancora tre mesi.\n\nSecondo l'emittente svizzera Rts, i rapporti tra Vocat e il Comune si sarebbero deteriorati con l'avvicinarsi delle commemorazioni.\n\nNella notte giovani e famiglie si sono ritrovati davanti al locale all'1:26, l'ora in cui era scoppiato il rogo. Poche ore prima è nata una polemica sulle barriere che coprivano il memoriale: la madre di una delle giovani vittime ha strappato un telo e il Comune ha rimosso il resto. Per oggi è prevista una cerimonia ufficiale.\n\nLa premier Giorgia Meloni ha scritto ai familiari: “Non siete soli”.",
+   "why_it_matters": "L'anniversario riaccende le critiche alla gestione svizzera della tragedia, che coinvolge direttamente famiglie italiane.",
+   "talking_point": "Dopo Crans-Montana, come verifichiamo la sicurezza dei luoghi dove organizziamo eventi aziendali o mandiamo i nostri dipendenti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/d4d1fc1cd371d5c347101ae22e49a77ae8debace/skytg24/it/cronaca/video/2026/12/28/1147872_1798420657198_thumb_494_1798420928777.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "AGI",
@@ -686,8 +674,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/8f7590202e23dfacdaf296fdd520cff6290c6378/skytg24/it/mondo/video/2026/12/31/1150591_1798713255975_thumb_494.0000001_1798713599229.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Regge, per ora, la tregua di Capodanno tra Russia e Ucraina. Oggi in Bielorussia la seconda parte dello scambio di prigionieri. Ma Mosca accusa Kiev per l'attacco a Lgov, poche ore prima del cessate il fuoco: 19 morti e 40 feriti, secondo le autorità russe."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -700,8 +687,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d4a6d20f7e98106058c5a860791e3d68d1cf37e4/skytg24/it/mondo/video/2026/12/31/1150619_1798727142237_thumb_494.0000001_1798727396235.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuovo scambio di prigionieri tra Ucraina e Russia: 350 militari per parte sono stati liberati giovedì 31 dicembre. Con l'operazione salgono a 1.400 i prigionieri scambiati nel corso della settimana. L'intesa è stata mediata da Stati Uniti ed Emirati Arabi Uniti, nel primo giorno della tregua di Capodanno."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -714,8 +700,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/03c92f463987a5426cd95d18ce3b3235efea91e4/skytg24/it/mondo/video/2026/12/31/1150647_1798734842790_thumb_494.0000001_1798735235277.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un bambino ucciso a Kharkiv da un drone russo, il padre e il fratello feriti: lo denuncia il sindaco. È il primo giorno della tregua di Capodanno. Mosca accusa Kiev per l'attacco a Lgov, poco prima del cessate il fuoco: 21 morti, secondo le autorità russe. Oggi, intanto, la seconda parte dello scambio di prigionieri"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -858,12 +843,12 @@
    ],
    "section": "esteri",
    "score": 4.8377,
-   "headline": "Guerra Ucraina, Kiev: \"Tregua violata, 3 morti a Kharkiv\". Putin: \"Vinceremo\"",
-   "teaser": "Le autorità ucraine denunciano un attacco con drone, tra le vittime anche un bambino. Il presidente russo parla nel suo messaggio di Capodanno ringraziando i concittadini per il fatto di \"rimanere uniti\". Trump intanto ha sentito lo stesso Putin: nuovi negoziati tra Russia e Ucraina sono in programma a gennaio negli Emirati, con la mediazione Usa. Effettuato scambio di prigionieri di guerra presso il valico di frontiera di Novaja Guta, in Bielorussia",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, tregua di Capodanno tra violazioni e scambio di prigionieri",
+   "teaser": "La tregua regge a fatica: Kiev denuncia morti a Kharkiv, Mosca accusa l'Ucraina per Lgov. Completato lo scambio di prigionieri, nuovi negoziati a gennaio negli Emirati.",
+   "body": "È partita la tregua di Capodanno tra Russia e Ucraina, ma entrambe le parti denunciano violazioni. Secondo le forze armate ucraine, attacchi con droni e artiglieria hanno causato tre morti e 11 feriti; a Kharkiv, riferisce il sindaco, un bambino è stato ucciso da un drone russo e il padre e il fratello sono rimasti feriti.\n\nMosca accusa Kiev per un attacco a Lgov avvenuto poche ore prima del cessate il fuoco: le autorità russe parlano di 19 morti e 40 feriti, in un successivo aggiornamento di 21 morti.\n\nIntanto prosegue lo scambio di prigionieri mediato da Stati Uniti ed Emirati Arabi Uniti: il 31 dicembre sono stati liberati 350 militari per parte, portando a 1.400 il totale della settimana. La seconda parte si è svolta al valico di Novaja Guta, in Bielorussia, e il presidente Zelensky ha annunciato che è stata completata.\n\nNel messaggio di Capodanno il presidente russo Putin ha detto “Vinceremo”. Donald Trump ha sentito Putin: nuovi negoziati sono in programma a gennaio negli Emirati, con la mediazione americana.",
+   "why_it_matters": "L'andamento della tregua e dei negoziati di gennaio pesa su energia, sanzioni e prospettive di ricostruzione.",
+   "talking_point": "Se i negoziati di gennaio negli Emirati producessero un accordo, quali settori europei ne beneficerebbero per primi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/8f7590202e23dfacdaf296fdd520cff6290c6378/skytg24/it/mondo/video/2026/12/31/1150591_1798713255975_thumb_494.0000001_1798713599229.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -888,8 +873,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d18b5248101c9ef235eb9212f939f6cb3bd7927c/skytg24/it/mondo/video/2026/12/31/1150653_1798742014145_thumb_494.0000001_1798742099750.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Aumenta la presenza militare nelle strade dell'Avana dopo gli attacchi statunitensi del 28 dicembre contro installazioni militari cubane. Soldati armati e mezzi militari presidiano diversi punti strategici della capitale. Il presidente Miguel Díaz-Canel ha ribadito la volontà di evitare un'escalation, rivendicando però il diritto di Cuba a difendersi."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -902,8 +886,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/158255e0afdb550d1275b6f1b13c8e68b01186a0/skytg24/it/mondo/2026/12/31/usa-cuba-trump-news-diretta/militari-cuba-GettyImages-2311751903.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nDonald Trump ha affermato che la sua amministrazione si sta adoperando per far evacuare da Cuba gli americani rimasti bloccati. \"Stiamo lavorando per farli uscire\", ha detto il presidente Usa in un'intervista a Nbc News, senza però fornire dettagli.\nIntanto in diversi punti strategici della capitale L'Avana sono stati avvistati veicoli militari armati e soldati, pochi giorni dopo il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -929,8 +912,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/29/1798557662132_IPA.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Trump nomina Zeldin ambasciatore ad interim all'ONU dopo la nomina di Waltz a portavoce della Casa Bianca\nDonald Trump ha annunciato giovedì che l’amministratore dell’Agenzia per la protezione dell’ambiente (EPA) Lee Zeldin ricoprirà anche la carica di ambasciatore ad interim degli Stati Uniti presso le Nazioni Unite, occupando un posto rimasto vacante dopo che Trump aveva scelto Mike Waltz come…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -987,12 +969,12 @@
    ],
    "section": "esteri",
    "score": 3.7211,
-   "headline": "Cuba, Trump: \"Lavoriamo a evacuazione americani\". Soldati cubani in strada all'Avana",
-   "teaser": "Il presidente Usa ha annunciato la sua amministrazione si sta adoperando per far evacuare da Cuba gli americani rimasti bloccati, mentre nella capitale L'Avana sono stati avvistati soldati e mezzi militari. Il presidente cubano Díaz-Canel auspica un dialogo \"rispettoso e serio\" con gli Stati Uniti e giura che il suo Paese non si \"inginocchierà\" mai davanti all'\"impero\" statunitense",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cuba, soldati all'Avana dopo i raid Usa; Trump prepara evacuazione",
+   "teaser": "Dopo gli attacchi statunitensi del 28 dicembre, mezzi militari presidiano la capitale cubana. Trump lavora a evacuare gli americani; Díaz-Canel esclude per ora negoziati.",
+   "body": "All'Avana cresce la presenza militare dopo gli attacchi statunitensi del 28 dicembre contro installazioni militari cubane. Soldati armati e veicoli presidiano diversi punti strategici della capitale; alcuni testimoni dicono di non aver mai visto carri armati per strada dalla rivoluzione del 1959.\n\nIn un'intervista a Nbc News, Donald Trump ha detto che la sua amministrazione sta lavorando per far evacuare gli americani rimasti bloccati sull'isola, senza fornire dettagli. Il presidente Usa ha aggiunto di aspettarsi che i Castro lascino Cuba e che non fallirà “come Kennedy”.\n\nIl presidente cubano Miguel Díaz-Canel dice di voler evitare un'escalation ma rivendica il diritto a difendersi; auspica un dialogo “rispettoso e serio” e assicura che Cuba non si inginocchierà. Secondo RaiNews, L'Avana definisce gli Stati Uniti una minaccia internazionale e afferma che al momento non ci sono dialogo né negoziati. La Cia ha sostenuto che i droni cubani non potevano raggiungere le coste statunitensi. È stato liberato l'oppositore Manuel Cuesta.\n\nSul fronte diplomatico, Trump ha nominato Lee Zeldin ambasciatore ad interim all'Onu.",
+   "why_it_matters": "Una crisi armata a poche miglia dagli Stati Uniti aumenta il rischio geopolitico nei Caraibi e pesa su viaggi, rotte e mercati.",
+   "talking_point": "Abbiamo persone, fornitori o clienti esposti su Cuba o nei Caraibi? La crisi con Washington cambia il nostro profilo di rischio?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4eeeb61c557998adbcb96d2ec6e49610a8095e80/skytg24/it/mondo/video/2026/12/31/1150582_1798705101434_thumb_494.0000001_1798705923073.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1016,8 +998,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/efa0594fae8567a19b524b2845af4b3cd6ba983b/skytg24/it/cronaca/2026/03/31/linea-alta-velocita-roma-firenze-sospesa-11-12-aprile/SKYPAOLINI_20260331123648771_9bc611cd79aaeec6eda0f8a679170324.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La circolazione ferroviaria sull'Alta Velocità Roma-Napoli dalle 14.10 è tornata regolare e non si registrano altri problemi. E' quanto fa sapere Rfi. La circolazione dalle 13 aveva subito rallentamenti per la presenza di persone non autorizzate in prossimità della sede ferroviaria nei pressi di Salone, alla periferia della Capitale. Durante l'intervento delle autorità, diversi convogli sono…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1030,8 +1011,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2024/10/2/b0897a3e779feee66b0f4a35a2b69a34.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La circolazione ferroviaria sull'Alta Velocità Roma-Napoli dalle 14.10 è tornata regolare e non si registrano altri problemi. E' quanto fa sapere Rfi. La circolazione dalle 13 aveva subito rallentamenti per la presenza di persone non autorizzate in prossimità della sede ferroviaria nei pressi di Salone, alla periferia della Capitale.\nI disagi hanno determinato ritardi fino a 70…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1044,8 +1024,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2024/10/2/b0897a3e779feee66b0f4a35a2b69a34.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Disagi sull'Alta velocità Roma-Napoli\nper la presenza, intorno alle 13, di persone non autorizzate in\nprossimità della sede ferroviaria nei pressi di Salone, alla\nperiferia della Capitale. La circolazione ferroviaria, in\nprecedenza rallentata, dalle ore 14.10 è tornata regolare, fa\nsapere il sito di Rfi. I treni subiranno ritardi fino a 70\nminuti. \n                                   …"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1099,12 +1078,12 @@
    ],
    "section": "cronaca",
    "score": 5.7877,
-   "headline": "Treni, disagi sull’Alta Velocità Roma-Napoli: ritardi fino a 70 minuti",
-   "teaser": "AGI - Disagi sull’Alta velocità tra Roma e Napoli . Intorno alle 13 di giovedì 31 dicembre la circolazione dei treni è stata rallentata per la presenza di persone non autorizzate vicino ai binari nei pressi di Salone nella periferia est di Roma. Il traffico è tornato regolare dalle 14.10, informa Rfi, ma i treni “potranno comunque subire ritardi fino a 70 minuti ”.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Alta Velocità Roma-Napoli: persone vicino ai binari, ritardi fino a 70 minuti",
+   "teaser": "Il 31 dicembre la circolazione è stata rallentata per un'ora a Salone, alla periferia di Roma. Rfi: tutto regolare dalle 14.10, rallentamenti anche sulla Roma-Firenze.",
+   "body": "Giornata di disagi per chi viaggiava in treno sull'Alta Velocità il 31 dicembre. Intorno alle 13 la circolazione sulla linea Roma-Napoli è stata rallentata per la presenza di persone non autorizzate vicino alla sede ferroviaria nei pressi di Salone, alla periferia est della capitale. Durante l'intervento delle autorità diversi convogli hanno accumulato ritardo.\n\nSecondo Rfi, dalle 14.10 la circolazione è tornata regolare, ma i treni hanno registrato ritardi fino a 70 minuti.\n\nRallentamenti sono stati segnalati anche sulla linea AV Roma-Firenze, tra Orte e Capena, per un inconveniente tecnico, con ripercussioni a catena sulla rete. In seguito Rfi ha comunicato che non si registravano altri problemi.",
+   "why_it_matters": "Anche un'interruzione breve su una tratta chiave si propaga a tutta la rete nei giorni di massimo traffico delle feste.",
+   "talking_point": "Quanto è resiliente la rete ferroviaria ai piccoli imprevisti, e che peso ha sulla scelta tra treno e aereo per le trasferte?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/efa0594fae8567a19b524b2845af4b3cd6ba983b/skytg24/it/cronaca/2026/03/31/linea-alta-velocita-roma-firenze-sospesa-11-12-aprile/SKYPAOLINI_20260331123648771_9bc611cd79aaeec6eda0f8a679170324.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1130,8 +1109,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/28b92d679935c44cd9aa160d43289292a3469ffe/social-cards/skytg24/2026/12/11/original-967f95d1-9c7a-496a-aa31-28f206dae16c.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una donna di 80 anni, Vincenza Luiso, è stata uccisa a martellate questa mattina nella sua abitazione di Cassano delle Murge, in provincia di Bari. Sospettato del delitto è il marito, di 82 anni, affetto - si apprende da fondi inquirenti - da disturbi psichici. L'uomo, che ha confessato il delitto, è stato portato in caserma. Da una prima ricostruzione della dinamica, l'anziano avrebbe colpito la…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1147,8 +1125,7 @@
      ],
      "image": "https://images.agi.it/pictures/agi/agi/2025/05/19/145957157-acac05b7-ad7a-4c50-91f8-b7ce9a015aad.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "80 anni, Vincenza Luiso, è stata uccisa questa mattina nella propria abitazione a Cassano delle Murge, nel Barese. A colpirla è stato il marito di 82 anni, che ha confessato il delitto ed è stato accompagnato nella locale caserma dei carabinieri.\nFemminicidio nel Barese, arrestato un 82enne\nmilitari della stazione di Cassano delle Murge. L’uomo soffrirebbe di disturbi psichici, circostanza ancora…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1161,8 +1138,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2024/1/22/99c588e006ad2bcce275cf7407da88c9.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una donna di 80 anni, Vincenza Luiso,\nè stata uccisa a martellate questa mattina nella sua abitazione\ndi Cassano delle Murge, in provincia di Bari. Sospettato del\ndelitto è il marito, di 82 anni, affetto - si apprende da fonti\ninquirenti - da disturbi psichici. L'uomo, che ha confessato il\ndelitto, è stato portato in caserma.\n                                    \nDa una prima ricostruzione della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1213,12 +1189,12 @@
    ],
    "section": "cronaca",
    "score": 5.5877,
-   "headline": "Donna di 80 anni uccisa a martellate nel Barese, marito ha confessato",
-   "teaser": "Il delitto si è consumato a Cassano delle Murge. Da una prima ricostruzione della dinamica, l'anziano avrebbe colpito la donna al capo mentre si trovava seduta in cucina con un martello, poi rinvenuto di fianco al cadavere",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cassano delle Murge, donna di 80 anni uccisa: il marito confessa",
+   "teaser": "Vincenza Luiso è stata uccisa a colpi di martello nella sua casa in provincia di Bari. Il marito di 82 anni, che avrebbe disturbi psichici, ha confessato.",
+   "body": "Una donna di 80 anni, Vincenza Luiso, è stata uccisa il 31 dicembre mattina nella sua abitazione di Cassano delle Murge, in provincia di Bari. RaiNews indica invece un'età di 81 anni.\n\nSecondo una prima ricostruzione, il marito di 82 anni l'avrebbe colpita alla testa con un martello mentre era seduta in cucina; l'arma è stata trovata accanto al corpo. L'uomo ha confessato ed è stato accompagnato nella caserma dei carabinieri; AGI riferisce che è stato arrestato.\n\nFonti investigative riferiscono che l'uomo soffrirebbe di disturbi psichici, circostanza ancora da verificare. Sul caso indagano i carabinieri della stazione locale.",
+   "why_it_matters": "Il caso si aggiunge ai femminicidi dell'anno e riporta l'attenzione sul sostegno alle famiglie che assistono anziani fragili.",
+   "talking_point": "Che strumenti esistono, anche in azienda, per sostenere chi si prende cura di familiari anziani con problemi di salute mentale?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/28b92d679935c44cd9aa160d43289292a3469ffe/social-cards/skytg24/2026/12/11/original-967f95d1-9c7a-496a-aa31-28f206dae16c.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1244,18 +1220,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fda4d6d47e8d33c83b8265687a322c48bf99e8e5/skytg24/it/salute-e-benessere/2026/12/31/camminare-quando-massimo-beneficio/camminare_getty_1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nSpesso e volentieri la scienza si è concentrata nel suggerire per quanto tempo al giorno sia utile camminare per un buono stato di salute, ma mai in quale fascia oraria della giornata. Di recente, invece, uno studio coordinato dall’Agenzia internazionale per la ricerca sul cancro (Iarc) e pubblicato sulla rivista \"Communications Medicine\", ha fatto chiarezza anche su questo…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 1.0,
-   "headline": "A che ora del giorno camminare fornisce il massimo beneficio alla salute? Lo studio",
-   "teaser": "Spesso e volentieri la scienza si è concentrata nel suggerire per quanto tempo al giorno sia utile camminare per un buono stato di salute, ma mai in quale fascia oraria della giornata . Di recente, invece, uno studio coordinato dall’Agenzia internazionale per la ricerca sul cancro (Iarc) e pubblicato sulla rivista \" Communications Medicine \", ha fatto chiarezza anche su questo aspetto.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Camminare fa bene, ma conta anche l'orario: uno studio Iarc",
+   "teaser": "Una ricerca coordinata dall'Agenzia internazionale per la ricerca sul cancro e pubblicata su Communications Medicine indaga in quale fascia oraria camminare porti più benefici.",
+   "body": "Finora la ricerca scientifica si è concentrata soprattutto su quanto camminare ogni giorno per stare bene, molto meno su quando farlo.\n\nUno studio coordinato dall'Agenzia internazionale per la ricerca sul cancro (Iarc) e pubblicato sulla rivista Communications Medicine ha affrontato proprio questo aspetto, analizzando il legame tra la fascia oraria della camminata e i benefici per la salute.\n\nLe fonti disponibili non riportano nel dettaglio i risultati; Sky TG24, che ne dà notizia, presenta lo studio come un passo avanti per chiarire il momento della giornata più favorevole.",
+   "why_it_matters": "Indicazioni semplici su quando muoversi possono rendere più efficaci le abitudini quotidiane e i programmi di benessere.",
+   "talking_point": "Nei nostri programmi di welfare aziendale teniamo conto anche dei tempi e dei ritmi della giornata, oltre che della quantità di attività fisica?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/fda4d6d47e8d33c83b8265687a322c48bf99e8e5/skytg24/it/salute-e-benessere/2026/12/31/camminare-quando-massimo-beneficio/camminare_getty_1.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1277,8 +1252,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5e850dd810aec3ff327eb65deceaf221bf8f9915/skytg24/it/tecnologia/2026/11/14/attacchi-hacker-dispositivi-domestici-case-italia/hacker-ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nNell'ultimo periodo anche il nostro Paese è stato vittima di un'escalation di cyberattacchi. Proprio nelle scorse ore il governo e l'intelligence hanno lanciato l'allarme facendo il punto della situazione.Tra il primo ottobre e il 28 dicembre scorsi sono stati rilevati, in Italia, 1.422 attacchi informatici, oltre dieci volte in più dello stesso periodo del 2025, quando erano stati…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -1306,18 +1280,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/13/951021d2ce2150dbbe423cedfa8be6cd.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "I principali avvenimenti previsti per il primo gennaio 2027\nBRUXELLES - Ue, la Lituania assume la presidenza di turno del Consiglio dell'Unione, succedendo all'Irlanda\nGRÔNE (SVIZZERA) - ore 10.00 Cerimonia commemorativa per le vittime dell'incendio a Crans Montana\nMILANO - Piazza Duomo ore 12.00 Concerto sinfonico di LaFil diretta da Diego Ceretta in memoria delle vittime di Crans-Montana\nCITTÀ…"
+     "fulltext_allowed": true
     }
    ],
    "section": "tecnologia",
    "score": 3.4377,
-   "headline": "Attacchi informatici in Italia, cosa è successo e cosa può accadere a breve",
-   "teaser": "Nell'ultimo periodo anche il nostro Paese è stato vittima di un'escalation di cyberattacchi. Proprio nelle scorse ore il governo e l'intelligence hanno lanciato l'allarme facendo il punto della situazione.Tra il primo ottobre e il 28 dicembre scorsi sono stati rilevati, in Italia, 1.422 attacchi informatici, oltre dieci volte in più dello stesso periodo del 2025, quando erano stati 137. E solo nel periodo di Natale, dal 23 al 28 dicembre, le violazioni sono state 101 a fronte delle 6 di dodici mesi prima. Ma chi c'è dietro questi attacchi e cosa potrebbe accadere ancora?",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cyberattacchi in Italia decuplicati: 1.422 in meno di tre mesi",
+   "teaser": "Tra ottobre e il 28 dicembre gli attacchi informatici rilevati sono stati 1.422, contro 137 un anno prima. Governo e intelligence lanciano l'allarme.",
+   "body": "L'Italia è al centro di un'escalation di attacchi informatici. Governo e intelligence hanno fatto il punto e lanciato l'allarme: tra il primo ottobre e il 28 dicembre sono stati rilevati 1.422 attacchi, più di dieci volte i 137 dello stesso periodo del 2025.\n\nL'accelerazione è evidente anche nelle festività: solo tra il 23 e il 28 dicembre le violazioni sono state 101, contro le 6 di dodici mesi prima.\n\nSky TG24 ricostruisce cosa è successo e cosa potrebbe accadere nelle prossime settimane, sottolineando che il fenomeno riguarda l'intero Paese.",
+   "why_it_matters": "Un'ondata di attacchi di questa scala espone aziende, enti pubblici e servizi essenziali a interruzioni e furti di dati.",
+   "talking_point": "Con attacchi decuplicati in un anno, il nostro piano di risposta agli incidenti informatici è stato testato di recente?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5e850dd810aec3ff327eb65deceaf221bf8f9915/skytg24/it/tecnologia/2026/11/14/attacchi-hacker-dispositivi-domestici-case-italia/hacker-ipa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1341,8 +1314,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/fbbad7db476bcc6455ed2c1cfc09b3337d05c87f/skytg24/it/spettacolo/2026/09/17/vasco-rossi-ricoverato/34-vasco-rossi-ipa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Saluto il 2026, un anno Supervissuto… Il bilancio è… Vado al massimo, vado a gonfie vele!\". Con queste parole affidate ai propri profili social, Vasco Rossi archivia l'anno che sta per concludersi e lancia un 2027 che si preannuncia già trionfale. Tra l'uscita di un nuovo singolo l'8 gennaio, un raduno segreto con i fan nella Capitale e il 'Giubileo Rock' che lo vedrà protagonista allo Stadio…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1360,8 +1332,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/25/1798221518775_videoframe.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Saluto il 2026, un anno Supervissuto Il bilancio è Vado al massimo, vado a gonfie vele! Il Tour è stato semplicemente strepitoso\". Vasco Rossi sui\nsuoi profili social saluta l'anno e con i suoi traccia un bilancio anche della tournée: \"Grazie a voi, alla fine della quinta edizione siamo arrivati a oltre 3 milioni di spettatori e il Vasco Live è diventato uno dei più importanti progetti di musica…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1374,8 +1345,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/6/5/2276c821f86c6622df029bb74236f130.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Saluto il 2026, un anno Supervissuto… Il bilancio è… Vado al massimo, vado a gonfie vele! Il Tour è stato semplicemente strepitoso\". Vasco Rossi sui suoi profili social saluta l'anno e con il suoi fan e il suo pubblico traccia un bilancio anche della tournée: \"Grazie a voi, alla fine della quinta edizione siamo arrivati a oltre 3 milioni di spettatori e il Vasco Live è diventato uno dei più…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1393,12 +1363,12 @@
    ],
    "section": "cultura",
    "score": 3.6,
-   "headline": "Vasco Rossi saluta il 2026 \"sopravvissuto\": l'8 gennaio prima folata di musica",
-   "teaser": "Il rocker archivia sui social un 2026 di successi e imprevisti e lancia il nuovo inedito scritto con Gaetano Curreri, verso i 10 show all'Olimpico",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Vasco Rossi chiude il 2026: oltre 3 milioni di spettatori",
+   "teaser": "Il rocker saluta sui social un anno “supervissuto” e annuncia il nuovo singolo, scritto con Gaetano Curreri, in uscita l'8 gennaio, verso i concerti all'Olimpico.",
+   "body": "Vasco Rossi archivia il 2026 con un messaggio sui social: “Saluto il 2026, un anno Supervissuto… Vado al massimo, vado a gonfie vele!”. Il cantante definisce il tour “semplicemente strepitoso” e ringrazia i fan: alla fine della quinta edizione, il Vasco Live ha superato i 3 milioni di spettatori.\n\nPer il 2027 il calendario è già fitto. L'8 gennaio uscirà un nuovo brano inedito, scritto con Gaetano Curreri, presentato come la prima “folata di musica” dell'anno. Sono previsti anche un raduno segreto con i fan a Roma e il cosiddetto Giubileo Rock, con dieci concerti allo Stadio Olimpico.\n\nRaiNews ricorda che l'anno appena chiuso è stato fatto di successi ma anche di imprevisti.",
+   "why_it_matters": "I grandi tour restano uno dei motori dell'industria musicale e dell'indotto turistico delle città che li ospitano.",
+   "talking_point": "Dieci date all'Olimpico per un solo artista: che impatto hanno questi eventi sull'economia di una città come Roma?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/090c9313d590a1a3396eb62273ec42dc36708f3a/skytg24/it/mondo/video/2026/12/31/1150643_1798730192193_thumb_494.0000001_1798730394861.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1422,8 +1392,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/889a98f1114acc1a850720641b9e1f798e199104/skytg24/it/sport/2026/12/31/tennis-lorenzo-musetti-six-kings-slam-quanto-ha-vinto/43CF98BC204ACC6DB0F80EA5466FF915.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Incasso astronomico per Lorenzo Musetti, fresco vincitore del torneo/esibizione a inviti Six Kings Slam, in Arabia Saudita. Il tennista azzurro, sconfiggendo Djokovic in finale, ha ricevuto infatti un premio complessivo di 6 milioni di dollari (circa 5,6 milioni di euro), cifra che comprende la quota di partecipazione da 1,5 milioni riservata a tutti i sei protagonisti.\nSi tratta di una somma…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1436,8 +1405,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/82e6e4e2c85d8d5b549594435c0168f2.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Il pubblico che mi ha sostenuto tanto. Spero che si sia divertito, abbiamo giocato quasi tre ore. Abbiamo lottato entrambi, complimenti a Lorenzo per aver giocato del tennis incredibile, soprattutto quando contava\". Così Novak Djokovic dopo la finale del Six Kings Slam 2026 vinta da Lorenzo Musetti al tie break del terzo set.\n\"Sembrava una vittoria facile per lui ma ho trovato il modo di…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1455,8 +1423,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/12/31/1798722132771_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Lorenzo il Magnifico\", \"Muso\" e ora \"Ragazzo d'oro\", fresco vincitore del trofeo Six Kings e della racchetta d'oro."
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1474,12 +1441,12 @@
    ],
    "section": "sport",
    "score": 2.52,
-   "headline": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
-   "teaser": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Musetti batte Djokovic e vince il Six Kings Slam di Riad",
+   "teaser": "L'azzurro conquista il torneo a inviti in Arabia Saudita dopo quasi tre ore e incassa 6 milioni di dollari, succedendo a Jannik Sinner nell'albo d'oro.",
+   "body": "Lorenzo Musetti ha vinto il Six Kings Slam di Riad, torneo-esibizione a inviti in Arabia Saudita, battendo in finale Novak Djokovic al tie-break del terzo set dopo quasi tre ore di gioco. Il tennista di Carrara raccoglie così il testimone di Jannik Sinner.\n\nIl successo vale un premio complessivo di 6 milioni di dollari, circa 5,6 milioni di euro, comprensivo della quota di partecipazione da 1,5 milioni riconosciuta a tutti e sei i giocatori: secondo Sky TG24 è il montepremi più ricco mai assegnato in un singolo torneo nella storia del tennis.\n\n“Gran finale di anno per me”, ha commentato Musetti. Djokovic ha riconosciuto i meriti dell'avversario: “Complimenti a Lorenzo per aver giocato del tennis incredibile, soprattutto quando contava”. Il serbo ha detto di voler tornare il prossimo anno.",
+   "why_it_matters": "I montepremi record degli eventi sauditi stanno ridisegnando l'economia del tennis e il calendario dei top player.",
+   "talking_point": "I grandi investimenti sauditi nello sport sono un'opportunità di sponsorizzazione o un rischio reputazionale per i brand?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/889a98f1114acc1a850720641b9e1f798e199104/skytg24/it/sport/2026/12/31/tennis-lorenzo-musetti-six-kings-slam-quanto-ha-vinto/43CF98BC204ACC6DB0F80EA5466FF915.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1503,8 +1470,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/6ef4c3a48f70a4f4c2864357bdfa7b0d920367c3/skytg24/it/cronaca/video/2026/12/31/1150611_1798720469022_thumb_494.0000001_1798720558050.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Tensioni e scontri all'ex Stamoto, caserma abbandonata alla periferia di Bologna, durante lo sgombero di un rave illegale cui hanno partecipato diverse centinaia di persone. Dopo l'abbattimento di una cancellata d'ingresso, ci sono stati tafferugli tra agenti in tenuta antisommossa e partecipanti barricati all'interno. Le forze dell'ordine hanno impiegato anche l'idrante. Nel corso delle proteste…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1517,8 +1483,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/c2b4c936d7839f61569dee7d72682214c4e1dbf9/skytg24/it/cronaca/video/2026/12/31/1150645_1798730993080_thumb_494.0000001_1798731236243.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "A Bologna le forze dell'ordine sono intervenute per sgomberare un rave party in un' ex caserma. Ci sono stati dei momenti di tensione"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1531,8 +1496,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/f4595a95d7c2afd39bd953c9afb9cabe6bd68b89/skytg24/it/cronaca/2026/12/31/sgombero-rave-party-tensioni-bologna/bologna_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Momenti di tensione si sono registrati nel corso di un intervento della polizia presso l'area della ex caserma Stamoto, in periferia a Bologna. Secondo quanto emerso, all'interno della struttura era stato organizzato un rave party abusivo. Sono circa 200 finora le persone identificate dalla Polizia. Da una stima provvisoria della Questura invece gli agenti rimasti feriti sono 26. \"La mia…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1611,12 +1575,12 @@
    ],
    "section": "cronaca",
    "score": 4.7211,
-   "headline": "Tensioni a Bologna durante lo sgombero di un rave party, circa 200 identificati e 26 agenti feriti",
-   "teaser": "La polizia entra nell'area dell'ex caserma Stamoto, utilizzati lacrimogeni e idrante. All'interno restano centinaia di persone",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Bologna, scontri allo sgombero del rave all'ex caserma Stamoto",
+   "teaser": "Tensioni durante lo sgombero di un rave con centinaia di partecipanti: idranti e lacrimogeni, circa 200 identificati. Sul numero degli agenti feriti le fonti divergono.",
+   "body": "Scontri a Bologna durante lo sgombero di un rave party non autorizzato all'ex caserma Stamoto, in zona Massarenti, alla periferia della città. Al raduno, replica di quello dell'anno scorso nello stesso luogo, hanno partecipato diverse centinaia di persone.\n\nPer aprire un varco la polizia ha abbattuto la cancellata d'ingresso con una ruspa, i cui vetri sono stati danneggiati durante le proteste. Ci sono stati tafferugli tra agenti in tenuta antisommossa e partecipanti barricati all'interno, con lancio di bottiglie; le forze dell'ordine hanno usato idranti e lacrimogeni.\n\nSul bilancio dei feriti le fonti divergono: una stima provvisoria della Questura parla di 26 agenti feriti, mentre AGI ne indicava cinque e Sky TG24 in un primo momento quattro. Circa 200 persone sono state identificate e alcune accompagnate in questura; i reati ipotizzati sono invasione di terreni, resistenza a pubblico ufficiale e rifiuto di fornire le generalità.\n\nIl sindaco Lepore ha condannato gli scontri. Le operazioni di sgombero erano destinate a durare diverse ore.",
+   "why_it_matters": "L'episodio riapre il confronto su ordine pubblico e raduni abusivi, un tema ricorrente nel dibattito politico.",
+   "talking_point": "Come si bilanciano sicurezza e gestione dei grandi raduni spontanei quando lo stesso evento si ripete ogni anno nello stesso luogo?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/6ef4c3a48f70a4f4c2864357bdfa7b0d920367c3/skytg24/it/cronaca/video/2026/12/31/1150611_1798720469022_thumb_494.0000001_1798720558050.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1672,5 +1636,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)"
- }
+ },
+ "written_at": "2027-01-01T05:38:48.974931+00:00"
 }
