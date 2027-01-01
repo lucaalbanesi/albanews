@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Venerdì 1 gennaio 2027 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Venerdì 1 gennaio 2027 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="7624428177">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/3905cfbcd9187cb4549ebfb8587d062d10ac5a0f/skytg24/it/politica/2025/12/31/mattarella-discorso-fine-anno-reazioni/meloni-mattarella-schlein-ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Discorso di Mattarella, plauso bipartisan: Meloni telefona al Quirinale</h3>
+            <p class="teaser">Maggioranza e opposizione apprezzano il messaggio di fine anno. La premier chiama il presidente; Schlein parla di bussola, Conte e Renzi richiamano giovani e lavoro.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Il messaggio di fine anno del presidente Sergio Mattarella ha raccolto apprezzamenti da tutto l&#39;arco politico. La presidente del Consiglio Giorgia Meloni ha telefonato al capo dello Stato per esprimere l&#39;apprezzamento suo e del governo; secondo Palazzo Chigi ha aggiunto: “Lavoriamo a un ordine mondiale basato su pace e diritto”. Repubblica riporta anche la frase “L&#39;Italia farà la sua parte”.</p><p>Dalla maggioranza sono arrivati i messaggi del ministro Tajani, che ha parlato di “un alto richiamo”, di La Russa, Donzelli e Fontana. Crosetto ha detto di condividere il discorso.</p><p>Le opposizioni hanno sottolineato soprattutto i passaggi su diritti, lavoro, pace e tenuta. La segretaria del Pd Schlein ha definito le parole del Colle una bussola; Conte ha insistito sul coraggio e la forza dei giovani come via d&#39;uscita da una stagione difficile; sono arrivati anche i richiami di Italia Viva e di Renzi.</p><p>Secondo ANSA i passaggi più apprezzati sono stati quelli sui giovani e l&#39;allarme sull&#39;intelligenza artificiale.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il consenso trasversale rafforza il ruolo del Quirinale come punto di riferimento in un anno di tensioni internazionali.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Giovani e intelligenza artificiale uniscono maggioranza e opposizione: su quali temi concreti potrebbe nascere un&#39;agenda condivisa nel 2027?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/2026/12/31/discorso-fine-anno-mattarella-reazioni" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2026/12/31/discorso-fine-anno-mattarella-reazioni" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/politica/schlein-conte-renzi-oggi-reazioni-discorso-mattarella_1JalPXhNUWOxPQWopDFP9J" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/politica/giorgia-meloni-discorso-sergio-mattarella_2p4Foxb83oHAgdL0RKdoUw" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/messaggio-di-fine-anno-agli-italiani-del-capo-dello-stato-meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto-3f626aa5-a84a-410e-a109-617b098cb36b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/politica/2026/12/31/news/reazioni_discorso_mattarella_fine_2026-425838910/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="71abcc879a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/0ee55e4f7542e1c5f70e90e26275bbb7c51b10e9/skytg24/it/politica/video/2026/12/31/1150656_1798745763623_thumb_494.0000001_1798746815968.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Mattarella: no alle cannoniere, i Paesi forti non si spartiscano i continenti</h3>
+            <p class="teaser">Nel dodicesimo messaggio di fine anno il presidente denuncia un ordine internazionale in frantumi, richiama la Costituzione, ricorda Crans-Montana e si rivolge ai giovani.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sergio Mattarella ha pronunciato il suo dodicesimo discorso di fine anno, trasmesso a reti unificate dalla Galleria dei Busti del Quirinale, in piedi come negli ultimi anni.</p><p>Al centro del messaggio la situazione internazionale: il capo dello Stato ha parlato di un ordine mondiale “in frantumi” e del ritorno delle cannoniere, respingendo guerre e neocolonialismo. “Non accettiamo che Paesi forti si spartiscano i continenti”, ha detto, ricordando che la libertà “non si riceve in dono”. Ha richiamato anche la Costituzione, che “ci dice chi siamo e cosa non vogliamo”.</p><p>Ampio spazio ai giovani, con un appello diretto: “Abbiamo bisogno di voi, dei vostri sogni e dei vostri errori”. Nel discorso anche passaggi sull&#39;intelligenza artificiale e sulle guerre, un pensiero alle vittime di Crans-Montana e a chi soffre.</p><p>Per il direttore di Sky TG24 Vitale, il presidente non ha nascosto fragilità e problemi del Paese, ma ha voluto mandare un messaggio di fiducia e di speranza.</p>
+      
+      <div class="box why"><b>Perché conta</b>La linea del Quirinale su guerre e ordine internazionale orienta il dibattito politico e la postura dell&#39;Italia nel 2027.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se l&#39;ordine internazionale è davvero “in frantumi”, come stiamo ripensando rischi geopolitici e catene di fornitura per il 2027?</div>
+      <a class="readmore" href="https://tg24.sky.it/politica/video/2026/12/31/il-discorso-di-fine-anno-del-presidente-mattarella-video-1150666" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/video/2026/12/31/il-discorso-di-fine-anno-del-presidente-mattarella-video-1150666" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/31/vitale-dal-presidente-mattarella-un-messaggio-di-speranza-1150664" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/2026/12/31/mattarella-discorso-fine-anno-video" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/31/discorso-fine-anno-mattarella-no-a-paesi-forti-che-si-dividono-i-continenti-1150673" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/politica/sergio-mattarella-discorso-fine-anno-integrale_2e1KZ6kqMITRLALhT1LjL9" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2026/12/mattarella-discorso-integrale-fine-anno-2026-71b5a136-8ee7-4962-b6e0-2e3ba73df36e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/politica/sergio-mattarella-discorso-quirinale-oggi_6prcF20yosBttdGH5N5BQQ" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.repubblica.it/politica/2026/12/31/news/testo_discorso_mattarella_presidente-425838858/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2026/12/auguri-di-fine-anno-mattarella-invita-a-pace-e-speranza-in-un-tempo-difficile-529ff6d3-48b6-432e-b8dc-847a8f540ff6.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://tg24.sky.it/politica/video/2026/12/31/mattarella-stagione-difficile-ma-dopo-buio-arriva-luce-1150656" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2026/12/31/mattarella-lappello-ai-giovani-abbiamo-bisogno-di-voi-1150667" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2026-12-31/mattarella-messaggio-fine-anno-40756859/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="16f663034b">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/d4d1fc1cd371d5c347101ae22e49a77ae8debace/skytg24/it/cronaca/video/2026/12/28/1147872_1798420657198_thumb_494_1798420928777.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Crans-Montana, un anno dopo la strage si dimette il capo dei pompieri</h3>
+            <p class="teaser">David Vocat, volto simbolo dei soccorsi al Constellation, lascia l&#39;incarico. Veglia e commemorazioni per le 41 vittime, tra polemiche sul memoriale.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>A un anno dall&#39;incendio del locale Le Constellation di Crans-Montana, in cui morirono 41 persone, tra cui sei italiani, il comandante dei vigili del fuoco David Vocat ha annunciato le dimissioni. Vocat, tra i primi a intervenire quella notte e oggi in congedo per malattia, ha spiegato di voler lasciare dopo 38 anni di mestiere: “Non voglio più vedere la morte, voglio vedere la vita”. Resterà in servizio ancora tre mesi.</p><p>Secondo l&#39;emittente svizzera Rts, i rapporti tra Vocat e il Comune si sarebbero deteriorati con l&#39;avvicinarsi delle commemorazioni.</p><p>Nella notte giovani e famiglie si sono ritrovati davanti al locale all&#39;1:26, l&#39;ora in cui era scoppiato il rogo. Poche ore prima è nata una polemica sulle barriere che coprivano il memoriale: la madre di una delle giovani vittime ha strappato un telo e il Comune ha rimosso il resto. Per oggi è prevista una cerimonia ufficiale.</p><p>La premier Giorgia Meloni ha scritto ai familiari: “Non siete soli”.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;anniversario riaccende le critiche alla gestione svizzera della tragedia, che coinvolge direttamente famiglie italiane.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Dopo Crans-Montana, come verifichiamo la sicurezza dei luoghi dove organizziamo eventi aziendali o mandiamo i nostri dipendenti?</div>
+      <a class="readmore" href="https://www.agi.it/estero/news/2026-12-31/crans-mntana-memoriale-strage-rabbia-40749742/" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su AGI →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2026/12/31/crans-montana-dimissioni-capo-pompieri" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/internazionale/esteri/strage-crans-montana-dimissioni-vigili-del-fuoco-strage_1UEXFN2LbgAjwgxb3h0dhC" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2026-12-31/crans-mntana-memoriale-strage-rabbia-40749742/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://milano.repubblica.it/cronaca/2026/12/31/news/crans_david_vocat_comandante_vigili_fuoco_intervista-425838695/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/crans-montana-marcia-indietro-del-comune-rimosso-il-telo-bianco-davanti-al-memoriale--e588f600-8bed-4b86-b4ec-e3db112b1f3f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://tg24.sky.it/cronaca/video/2026/12/31/crans-montana-giovanni-tamburi-valentina-intervista-1147872" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/video/2026-12-31/crans-montana-memoriale-vittime-40759077/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="4eb3ea0014">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/8f7590202e23dfacdaf296fdd520cff6290c6378/skytg24/it/mondo/video/2026/12/31/1150591_1798713255975_thumb_494.0000001_1798713599229.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, tregua di Capodanno tra violazioni e scambio di prigionieri</h3>
+            <p class="teaser">La tregua regge a fatica: Kiev denuncia morti a Kharkiv, Mosca accusa l&#39;Ucraina per Lgov. Completato lo scambio di prigionieri, nuovi negoziati a gennaio negli Emirati.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È partita la tregua di Capodanno tra Russia e Ucraina, ma entrambe le parti denunciano violazioni. Secondo le forze armate ucraine, attacchi con droni e artiglieria hanno causato tre morti e 11 feriti; a Kharkiv, riferisce il sindaco, un bambino è stato ucciso da un drone russo e il padre e il fratello sono rimasti feriti.</p><p>Mosca accusa Kiev per un attacco a Lgov avvenuto poche ore prima del cessate il fuoco: le autorità russe parlano di 19 morti e 40 feriti, in un successivo aggiornamento di 21 morti.</p><p>Intanto prosegue lo scambio di prigionieri mediato da Stati Uniti ed Emirati Arabi Uniti: il 31 dicembre sono stati liberati 350 militari per parte, portando a 1.400 il totale della settimana. La seconda parte si è svolta al valico di Novaja Guta, in Bielorussia, e il presidente Zelensky ha annunciato che è stata completata.</p><p>Nel messaggio di Capodanno il presidente russo Putin ha detto “Vinceremo”. Donald Trump ha sentito Putin: nuovi negoziati sono in programma a gennaio negli Emirati, con la mediazione americana.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;andamento della tregua e dei negoziati di gennaio pesa su energia, sanzioni e prospettive di ricostruzione.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Se i negoziati di gennaio negli Emirati producessero un accordo, quali settori europei ne beneficerebbero per primi?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-al-via-tregua-e-scambio-prigionieri-1150591" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-al-via-tregua-e-scambio-prigionieri-1150591" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/31/ucraina-russia-scambio-prigionieri-1150619" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-tregua-violata-kharkiv-1150647" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/a-kharkiv-e-stata-violata-la-tregua-un-bambino-e-morto-per-droni-russi-due-i-feriti-e95ef717-ab91-46f3-9a6e-a71b764f4307.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_c25e6a4f-1f60-4280-8064-e8fb7eaeddd8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2026/12/i-video-dello-scambio-di-prigionieri-di-san-silvestro-tra-russia-e-ucraina-d697731c-3f62-4c73-bf6c-0fc0c54c7c49.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2026-12-30/russi-ucraina-tregua-capodanno-attacchi-40738090/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://tg24.sky.it/mondo/2026/12/31/putin-messaggio-capodanno" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2026/12/putin-alla-russia-insieme-vinceremo-rilanciata-la-retorica-bellicista-caf1c5c2-8a2e-4058-a2ba-e59b89cdd57b.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="1d01914763">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4eeeb61c557998adbcb96d2ec6e49610a8095e80/skytg24/it/mondo/video/2026/12/31/1150582_1798705101434_thumb_494.0000001_1798705923073.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, soldati all&#39;Avana dopo i raid Usa; Trump prepara evacuazione</h3>
+            <p class="teaser">Dopo gli attacchi statunitensi del 28 dicembre, mezzi militari presidiano la capitale cubana. Trump lavora a evacuare gli americani; Díaz-Canel esclude per ora negoziati.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>All&#39;Avana cresce la presenza militare dopo gli attacchi statunitensi del 28 dicembre contro installazioni militari cubane. Soldati armati e veicoli presidiano diversi punti strategici della capitale; alcuni testimoni dicono di non aver mai visto carri armati per strada dalla rivoluzione del 1959.</p><p>In un&#39;intervista a Nbc News, Donald Trump ha detto che la sua amministrazione sta lavorando per far evacuare gli americani rimasti bloccati sull&#39;isola, senza fornire dettagli. Il presidente Usa ha aggiunto di aspettarsi che i Castro lascino Cuba e che non fallirà “come Kennedy”.</p><p>Il presidente cubano Miguel Díaz-Canel dice di voler evitare un&#39;escalation ma rivendica il diritto a difendersi; auspica un dialogo “rispettoso e serio” e assicura che Cuba non si inginocchierà. Secondo RaiNews, L&#39;Avana definisce gli Stati Uniti una minaccia internazionale e afferma che al momento non ci sono dialogo né negoziati. La Cia ha sostenuto che i droni cubani non potevano raggiungere le coste statunitensi. È stato liberato l&#39;oppositore Manuel Cuesta.</p><p>Sul fronte diplomatico, Trump ha nominato Lee Zeldin ambasciatore ad interim all&#39;Onu.</p>
+      
+      <div class="box why"><b>Perché conta</b>Una crisi armata a poche miglia dagli Stati Uniti aumenta il rischio geopolitico nei Caraibi e pesa su viaggi, rotte e mercati.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Abbiamo persone, fornitori o clienti esposti su Cuba o nei Caraibi? La crisi con Washington cambia il nostro profilo di rischio?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2026/12/31/l-avana-soldati-mezzi-militari-attacchi-usa-1150653" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2026/12/31/l-avana-soldati-mezzi-militari-attacchi-usa-1150653" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_8f6afbb9-a129-4b37-9ad7-2fb02cb83b87.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_271a2393-a0c5-491a-b115-fe235bb383e9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/31/usa-protesta-mar-a-lago-attacchi-cuba-1150582" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="3048658f76">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/efa0594fae8567a19b524b2845af4b3cd6ba983b/skytg24/it/cronaca/2026/03/31/linea-alta-velocita-roma-firenze-sospesa-11-12-aprile/SKYPAOLINI_20260331123648771_9bc611cd79aaeec6eda0f8a679170324.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Alta Velocità Roma-Napoli: persone vicino ai binari, ritardi fino a 70 minuti</h3>
+            <p class="teaser">Il 31 dicembre la circolazione è stata rallentata per un&#39;ora a Salone, alla periferia di Roma. Rfi: tutto regolare dalle 14.10, rallentamenti anche sulla Roma-Firenze.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Giornata di disagi per chi viaggiava in treno sull&#39;Alta Velocità il 31 dicembre. Intorno alle 13 la circolazione sulla linea Roma-Napoli è stata rallentata per la presenza di persone non autorizzate vicino alla sede ferroviaria nei pressi di Salone, alla periferia est della capitale. Durante l&#39;intervento delle autorità diversi convogli hanno accumulato ritardo.</p><p>Secondo Rfi, dalle 14.10 la circolazione è tornata regolare, ma i treni hanno registrato ritardi fino a 70 minuti.</p><p>Rallentamenti sono stati segnalati anche sulla linea AV Roma-Firenze, tra Orte e Capena, per un inconveniente tecnico, con ripercussioni a catena sulla rete. In seguito Rfi ha comunicato che non si registravano altri problemi.</p>
+      
+      <div class="box why"><b>Perché conta</b>Anche un&#39;interruzione breve su una tratta chiave si propaga a tutta la rete nei giorni di massimo traffico delle feste.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Quanto è resiliente la rete ferroviaria ai piccoli imprevisti, e che peso ha sulla scelta tra treno e aereo per le trasferte?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2026/12/31/disagi-alta-velocita-roma-napoli" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/31/disagi-alta-velocita-roma-napoli" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/31/disagi-sullalta-velocita-roma-napoli-ritardi-fino-a-70-minuti_43f8803d-c21e-44d4-a45d-292dc923ab37.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/lazio/notizie/2026/12/31/disagi-sullalta-velocita-roma-napoli-ritardi-fino-a-70-minuti_aca6e7fb-5967-49a1-a937-f86b15e66beb.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2026-12-31/treni-roma-napoli-40752884/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ilsole24ore.com/art/ritardi-fino-70-minuti-linea-alta-velocita-roma-napoli-AJDBxl1C" rel="noopener noreferrer" target="_blank">Il Sole 24 Ore</a> (titolo), <a href="https://www.rainews.it/articoli/2026/12/alta-velocita-roma-napoli-circolazione-rallentata-ritardi--def0fa2e-a126-401c-899d-3d00c200cd39.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="1871bc4fee">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/28b92d679935c44cd9aa160d43289292a3469ffe/social-cards/skytg24/2026/12/11/original-967f95d1-9c7a-496a-aa31-28f206dae16c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cassano delle Murge, donna di 80 anni uccisa: il marito confessa</h3>
+            <p class="teaser">Vincenza Luiso è stata uccisa a colpi di martello nella sua casa in provincia di Bari. Il marito di 82 anni, che avrebbe disturbi psichici, ha confessato.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Una donna di 80 anni, Vincenza Luiso, è stata uccisa il 31 dicembre mattina nella sua abitazione di Cassano delle Murge, in provincia di Bari. RaiNews indica invece un&#39;età di 81 anni.</p><p>Secondo una prima ricostruzione, il marito di 82 anni l&#39;avrebbe colpita alla testa con un martello mentre era seduta in cucina; l&#39;arma è stata trovata accanto al corpo. L&#39;uomo ha confessato ed è stato accompagnato nella caserma dei carabinieri; AGI riferisce che è stato arrestato.</p><p>Fonti investigative riferiscono che l&#39;uomo soffrirebbe di disturbi psichici, circostanza ancora da verificare. Sul caso indagano i carabinieri della stazione locale.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il caso si aggiunge ai femminicidi dell&#39;anno e riporta l&#39;attenzione sul sostegno alle famiglie che assistono anziani fragili.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Che strumenti esistono, anche in azienda, per sostenere chi si prende cura di familiari anziani con problemi di salute mentale?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/cronaca/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_31d9c8d3-5990-4713-b2a2-ee3d801a2b38.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2026/12/31/cassano-delle-murge-uccisa-a-martellate" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/cronaca/news/2026-12-31/femminicidio-bari-arrestato-40753994/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_31d9c8d3-5990-4713-b2a2-ee3d801a2b38.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/31/donna-di-80-anni-uccisa-a-martellate-il-marito-ha-confessato_141ee824-8ba0-46c5-9038-e887b28eac87.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/cronaca/bari-uccisa-donna-di-80-anni_3eqEJ399Q9e0kYl5ulaWTK" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/articoli/2026/12/82enne-uccide-moglie-tragedia-a-cassano-murge-0ee90330-0536-4526-9955-8856958490b9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="3c424548bb">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5e850dd810aec3ff327eb65deceaf221bf8f9915/skytg24/it/tecnologia/2026/11/14/attacchi-hacker-dispositivi-domestici-case-italia/hacker-ipa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cyberattacchi in Italia decuplicati: 1.422 in meno di tre mesi</h3>
+            <p class="teaser">Tra ottobre e il 28 dicembre gli attacchi informatici rilevati sono stati 1.422, contro 137 un anno prima. Governo e intelligence lanciano l&#39;allarme.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 1/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>L&#39;Italia è al centro di un&#39;escalation di attacchi informatici. Governo e intelligence hanno fatto il punto e lanciato l&#39;allarme: tra il primo ottobre e il 28 dicembre sono stati rilevati 1.422 attacchi, più di dieci volte i 137 dello stesso periodo del 2025.</p><p>L&#39;accelerazione è evidente anche nelle festività: solo tra il 23 e il 28 dicembre le violazioni sono state 101, contro le 6 di dodici mesi prima.</p><p>Sky TG24 ricostruisce cosa è successo e cosa potrebbe accadere nelle prossime settimane, sottolineando che il fenomeno riguarda l&#39;intero Paese.</p>
+      
+      <div class="box why"><b>Perché conta</b>Un&#39;ondata di attacchi di questa scala espone aziende, enti pubblici e servizi essenziali a interruzioni e furti di dati.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con attacchi decuplicati in un anno, il nostro piano di risposta agli incidenti informatici è stato testato di recente?</div>
+      <a class="readmore" href="https://tg24.sky.it/tecnologia/2026/12/31/attacchi-informatici-banche-italia" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/tecnologia/2026/12/31/attacchi-informatici-banche-italia" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/sport/2027/01/01/news/sport_2027_eventi_calendario-425838837/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/31/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="de83f5956d">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/d137f5223e0196e306faa8a801467293b17663ab/skytg24/it/mondo/video/2027/01/01/1150679_1798762492204_thumb_494.0000001_1798782179724.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina Russia, Kiev: &#34;Violazione russa della tregua&#34;. Mosca: &#34;La stiamo rispettando&#34; LIVE</h3>
+            <p class="teaser">Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall&#39;Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe hanno spiegato, invece, che continuano a rispettare &#34;rigorosamente&#34; il cessate il fuoco di Capodanno e che rimangono nelle posizioni precedentemente occupate</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Capodanno al fronte per i soldati ucraini, che hanno accolto il 2027 in un comando sotterraneo vicino a Izjum, lontani dai propri cari. La tregua festiva non ha fermato le accuse reciproche tra Kiev e Mosca: l&#39;Ucraina riferisce di sei civili uccisi e 15 feriti dall&#39;inizio del…</p><p>Sky TG24: Sei civili uccisi e quindici feriti durante la tregua di Capodanno, secondo Kiev. Mosca nega e accusa a sua volta gli ucraini. Per Trump &#34;Putin vuole la pace&#34;. Zelensky: &#34;Non è così&#34;</p><p>Sky TG24: Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall&#39;Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe…</p><p>ANSA: Le forze armate ucraine riportano di diversi attacchi con droni e bombardamenti</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2027/01/01/ucraina-russia-ultimo-giorno-della-tregua-di-capodanno-1150679" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2027/01/01/ucraina-russia-ultimo-giorno-della-tregua-di-capodanno-1150679" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/01/ucraina-capodanno-fronte-soldati-1150706" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/01/guerra-ucraina-accuse-incrociate-mosca-kiev-1150784" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-sei-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/mosca-le-forze-russe-continuano-a-rispettare-rigorosamente-la-tregua_63382414-0f38-4899-ba28-c1ca53c6a0c3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2027-01-01/russia-ucraina-tregua-40764157/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2027/01/russia-e-ucraina-lo-scambio-dei-prigionieri-il-piu-grande-di-questo-conflitto-c30c0343-0462-46ec-b6a8-a31889ea70da.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/venerdi/2027/01/01/news/guerriere_rojava_unita_protezione_donne_siria-425835808/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="f2860a4673">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/8774bf16209ec6e5fff920a8a258a6ec8db64182/skytg24/it/mondo/2027/01/01/cuba-usa-raul-castro-news-oggi/castro1_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Cuba, Raul Castro rompe il silenzio: &#34;Insieme supereremo ogni ostacolo&#34;</h3>
+            <p class="teaser">AGI - Raul Castro, ex presidente di Cuba , rompe il silenzio. I cubani, &#34;insieme, supereranno tutti gli ostacoli&#34;. E&#39; l&#39;augurio che il fratello minore di Fidel fa al suo &#34;caro ed eroico popolo&#34; in occasione del Capodanno. &#34;Nella convinzione che un 2027 migliore sia possibile&#34; scrive Castro in un messaggio pubblicato su Granma, l&#39;organo ufficiale del Partito comunista cubano &#34;porgo a tutti i miei più sinceri auguri in occasione del nuovo anno e del 68esimo anniversario del trionfo della Rivoluzione. Sono certo che, uniti dal dovere e dai principi, andremo avanti e supereremo ogni ostacolo&#34;. Raul Castro si firma semplicemente come &#34; Generale dell&#39;Esercito &#34;. E&#39; la prima volta che Raul Castro parla dal bombardamento americano del porto dell&#39; Avana . Il nuovo anno segna anche l&#39;anniversario della rivoluzione che, nel 1959, portò al potere il defunto leader Fidel Castro. Raul, oggi 95enne, ha lasciato la presidenza nel 2018 e la guida del Partito Comunista nel 2021, ma rimane una figura influente sull&#39;isola. A mezzanotte, una salva di 21 colpi di cannone è risuonata dalla fortezza di epoca coloniale che domina il porto dell&#39;Avana : una tradizione annuale che celebra la rivoluzione del 1959.Stremati da un anno segnato da carenze, aggravate dagli embarghi commerciali e sui carburanti imposti dagli Stati Uniti, gli abitanti si sono procurati cibo e bevande, determinati a non perdersi la festa più importante dell&#39;anno e hanno portato in strada casse di birra e dolci. Trump avverte Cuba: &#34;La famiglia Castro lasci l&#39;isola&#34; Donald Trump si aspetta che la famiglia Castro lasci Cuba . “Immagino che se ne andranno”, ha affermato il presidente Usa , lasciando intendere che la famiglia, fulcro della longeva leadership comunista cubana, abbandonerà l&#39;isola. Trump ha risposto alla domanda di un giornalista mentre faceva il suo ingresso a una festa di Capodanno presso la sua tenuta in Florida. Riguardo Cuba &#34; tutte le opzioni sono aperte &#34;, dice Trump parlando con i giornalisti all&#39;inizio della cena a Mar-a-Lago. Il presidente americano si è rifiutato di fornire dettagli su nuove azioni militari sull&#39;isola ma ha affermato che &#34;tutte le opzioni sono aperte&#34; quando gli è stato chiesto se Washington potesse &#34;liberare&#34; Cuba senza truppe sul terreno. Rispolverata la legge anticomunista del 1954 Intanto, sul fronte interno, l&#39;amministrazione Trump ha rispolverato una legge di 70 anni fa per colpire potenzialmente i sostenitori del governo cubano negli Stati Uniti. Il Communist Control Act , approvato nel 1954 durante i primi anni della Guerra Fredda, mise al bando il Partito Comunista degli Stati Uniti e criminalizzò l&#39;appartenenza a organizzazioni di &#34;azione comunista&#34;. Sebbene il memorandum presidenziale diffuso dalla Casa Bianca non specifichi chi sarà il bersaglio del provvedimento, potrebbe alimentare le preoccupazioni relative a persecuzioni a sfondo politico contro i dissidenti di sinistra . Cosa prevede la norma Il testo afferma che il Procuratore Generale, in consultazione con altri alti funzionari, &#34;determinerà se individui e organizzazioni legati al regime comunista cubano possano essere ritenuti responsabili ai sensi del Communist Control Act&#34;. Le pene previste da tale legge, collegata all&#39;Homeland Security Act del 1950, includevano condanne fino a cinque anni di reclusione e una multa di 10.000 dollari . Trump ha dichiarato sui social media di aver firmato l&#39;ordine esecutivo &#34;per impedire a organizzazioni estremiste o sediziose operanti negli Stati Uniti, comprese quelle di origine straniera, di cospirare illegalmente con il regime comunista cubano o di tentare illegalmente di sostituire il sistema di governo statunitense con il comunismo&#34;. I dem nel mirino L&#39;annuncio è giunto dopo che un media locale aveva riportato la notizia che il governo stava valutando la possibilità di invocare la legge in risposta a una dichiarazione dei Democratic Socialists of America che definiva l&#39;attacco di lunedì a Cuba &#34; un atto di guerra illegale &#34;. Tra i membri dell&#39;organizzazione figurano politici critici nei confronti di Trump, come il sindaco di New York Zohran Mamdani e la deputata democratica Alexandria Ocasio-Cortez .</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Pur non facendo riferimento esplicto ai raid americani su Cuba, l&#39;ex presidente cubano, ha parlato alla nazione in un messaggio che è stato affidato alla tv di stato</p><p>la Repubblica: Il messaggio è stato affidato a un giornalista della tv di stato. Trump sulla possibilità di inviare truppe sul territorio cubano: “Tutte le opzioni sono aperte”</p><p>ANSA: Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all&#39;attacco Usa</p><p>RaiNews: L&#39;Avana: al momento nessun dialogo o negoziato con gli Usa. Ai domiciliari il dissidente arrestato dopo l&#39;attacco americano. Trump riesuma una legge anticomunista del 1954 contro chi sostiene il castrismo</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/maratona/2027/01/attacco-americano-a-cuba-droni-avana--acefe7f2-4d73-4003-9f9e-7bb81c430e0f.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2027/01/01/cuba-usa-raul-castro-news-oggi" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_676de1b7-9539-44a8-a1ef-f31365d84918.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/maratona/2027/01/attacco-americano-a-cuba-droni-avana--acefe7f2-4d73-4003-9f9e-7bb81c430e0f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2027/01/cuba-celebra-i-68-anni-dalla-rivoluzione-tra-razionamenti-e-blindati-in-strada-608c2f70-c04a-4439-abb3-6ca8d1c79561.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2027/01/01/oggi-cuba-celebra-il-68mo-anniversario-della-rivoluzione_762fb46d-63e3-4e08-b380-4acba55f6050.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2027-01-01/cuba-trump-castro-40762195/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="0abb08e5a1">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Botti di Capodanno, 294 feriti in tutta Italia. Una bimba colpita da un proiettile vagante...</h3>
+            <p class="teaser">AGI - Notte di festeggiamenti per il Capodanno , dal nord al sud Italia. Concerti, feste in piazza e una raffica di (immancabili) botti . Le persone rimaste ferite sono state complessivamente 294 (283 lo scorso anno), di cui 9 raggiunte da colpi d’arma da fuoco (12 lo scorso anno) e 54 ricoverate . Nessuna vittima (l&#39;anno scorso era morto un uomo a Roma). E’ quanto emerge dal report elaborato dal Dipartimento della pubblica sicurezza . In particolare, 263 sono state le persone che hanno riportato lesioni con prognosi inferiore o uguale a 40 giorni (237 lo scorso anno) e 31 quelle che hanno riportato lesioni con prognosi superiore a 40 giorni (46 lo scorso anno). I minori feriti sono 57 (68 lo scorso anno) Capodanno a Napoli, una 11enne ferita da un proiettile vagante Il primo bilancio arriva dal Napoletano , dove ci sono stati 56 feriti per lo scoppio dei fuochi di artificio. Tra i ricoveri una 18enne in prognosi riservata per le ustioni causate dallo scoppio di una batteria di fuochi di artificio e una bimba di 11 ann i colpita alla schiena da un proiettile vagante ma senza gravi conseguenze . A Bari un 17enne è im gravi condizioni E&#39; un 17enne italiano ricoverato in pericolo di vita ad Acquaviva delle Fonti (Bari) la più grave delle vittime dei botti di Capodanno refertati con prognosi superiore a 40 giorni. Il ragazzo ha una profonda ferita alla testa , provocata verosimilmente da un colpo d’arma da fuoco: i primi accertamenti indicano che potrebbe essere rimasto ferito mentre si trovava in compagnia di alcuni coetanei nel cortile di casa, dove sono state rinvenute tracce di sangue e residui di esplosioni di fuochi pirotecnici . Il report del dipartimento di pubblica sicurezza Numerosi gli episodi gravi segnalati da Nord a Sud nel tradizionale report del Dipartimento della pubblica sicurezza. A Costiglione d&#39;Ast i un 21enne egiziano, accendendo un artifizio pirotecnico, ha riportato gravi ferite alla mano destra, poi amputata in ospedale. A BRESCIA un 12enne ha subito una lacerazione inguinale nell&#39;esplosione di un petardo. Un 35enne di Caserta ha riportato una ferita lacero contusa al volto e una lesione al bulbo oculare: è ricoverato in prognosi riservata all’ospedale &#34;Pellegrini&#34; di Napoli. Sempre a Caserta, un 42enne, a causa dell’esplosione di artifizi pirotecnici, ha riportato un trauma al volto e all’occhio sinistro: anche per lui ricovero e prognosi riservata. Presso l’arenile del lido di Fermo, un 20enne italiano e un 19enne albanese nel corso dei festeggiamenti sono rimasti feriti dall’esplosione di una bomba carta. L&#39;albanese ha perso due dita della mano mentre l&#39;italiano ha riportato ustioni alla gamba. Nessuno dei due versa in pericolo di vita. A Firenze un 12enne, a causa dell’esplosione di un petardo, ha riportato una grave lesione all’occhio destro ed è stato trasportato al &#34;Meyer&#34;. Un 48enne di Macerata ha riportato la parziale amputazione della mano sinistra nello scoppio di un petardo. A Napoli nel quartiere Ponticelli, un 29enne italiano incensurato è stato denunciato dalla Polizia di Stato per il reato di lesioni e danneggiamento . L’uomo, durante la notte, ha fatto esplodere all’interno dell&#39;androne di un palazzo un artifizio pirotecnico provocando l’accensione di trenta batterie di fuochi e provocando una forte esplosione. La deflagrazione ha danneggiato il palazzo, alcuni negozi limitrofi e due lampioni. In via Langella, una ragazzina di 11 anni, mentre si trovava sulla terrazza della propria abitazione, è stata raggiunta alla schiena da un proiettile vagante: trasportata in ospedale, non è in pericolo di vita. Indagini in corso. Ancora a Napoli una 18enne , a seguito dello scoppio di una batteria di fuochi di artificio, ha riportato gravi ustioni ed è ricoverata in prognosi riservata. Ustioni al collo e ferite lacero contuse alla mano destra anche per un bambino di 11 anni di Novara mentre un 61enne di Palermo è rimasto seriamente ferito ad una mano. A Ropma, un 47enne, a seguito dell’esplosione di un petardo, ha riportato il distacco di tre falangi mentre un 22enne ha accusato un trauma alla mano destra con prognosi di 40 giorni. A Motefiore Conca ( Rimini ) ferite all&#39;occhio e al volto per un 68enne italiano; a Cairo Montenotte (Savona), in zona Salita Sant’Anna, un 14enne è rimasto ustionato al volto e alla mano sinistra nella deflagrazione di più petardi che il giovane aveva unito in un unico blocco. Il ragazzo è stato trasportata presso l’ospedale di Genova in elisoccorso e in prognosi riservata, ma non versa in pericolo di vita. A Torino , infine, a causa dell’esplosione di alcuni artifici pirotecnici, due minori di 14 e 10 anni hanno riportato rispettivamente ferite ad un occhio e al volto In aumento gli interventi dei vigili del fuoco Sono stati 845 la scorsa notte gli interventi dei vigili del fuoco per incendi riconducibili ai festeggiamenti di Capodanno , il 9,7% in più rispetto ai 770 dello scorso anno. Il numero maggiore in Toscana (141). A seguire Emilia Romagna (124), Campania (102), Lombardia (99), Puglia (60), Veneto (51), Liguria (47), Piemonte (44), Marche (42), Sicilia (31), Sardegna (29), Friuli Venezia Giulia (24), Calabria (18), Abruzzo (13), Lazio (11), Basilicata (5), Molise (2) e Umbria (2)</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Secondo la Questura di Napoli sono 21 le persone ferite in città, 35 quelle in provincia e 11 in totale i minorenni. I due casi più gravi sono quelli di una 12enne colpita da un proiettile vagante mentre era affacciata al balcone di casa e di una 18enne gravemente ustionata…</p><p>Sky TG24: Anche quest&#39;anno bilancio pesante per i feriti da botti di Capodanno. Quasi 300 in tutta Italia, 56 a Napoli</p><p>RaiNews: Non c&#39;è latitudine che tenga, tantomeno l&#39;età anagrafica: coinvolte persone di ogni età da nord a sud. Nove le persone raggiunte da colpi d&#39;arma da fuoco</p><p>ANSA: Uno ha perso tre falangi per l&#39;esplosione di un petardo, l&#39;altro ha trauma ad una mano</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2027/01/01/botti-feriti-napoli-italia-news" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2027/01/01/botti-feriti-napoli-italia-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2027/01/01/capodanno-2027-300-feriti-per-botti-56-a-napoli-1150785" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2027/01/capodanno-esplosivo-294-i-feriti-a-causa-di-botti-e-petardi-57-sono-minori-84d06d9c-3234-40c9-aa58-8ea066ba624f.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/lazio/notizie/2027/01/01/a-roma-due-feriti-per-i-botti-di-capodanno-un-47enne-e-un-22enne_bafaf3e5-3122-4bfc-a85a-38e963a9cca3.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/cronaca/news/2027-01-01/capodanno-botti-bilancio-feriti-40763318/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/cronaca/capodanno-botti-feriti-incidenti-bilancio_43MnzR1q1Tc0GteskojP8b" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/capodanno-due-minorenni-feriti-dai-botti-nel-reggiano_8a7d2349-c9ae-4e0d-a622-cc72465df334.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/tra-napoli-e-provincia-56-feriti-per-i-botti_b8d54d76-fe55-49f7-9d15-bb9fb53ccca1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/cronaca/2027/01/01/news/botti_di_capodanno_feriti_ustionati_proiettili_napoli_italia_bilancio-425839068/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/articoli/2027/01/botti-notte-capodanno-fuochi-feriti-proiettile-vagante--2ffa2d17-f9b5-42b1-8c50-a565371300db.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/bambina-di-12-anni-ferita-da-proiettile-vagante-non-e-in-pericolo-di-vita_9004bc6e-4c2f-4f06-81ea-0e0be3322889.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/2027/01/01/germania-morti-botti-capodanno" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="930da7e4b0">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/2da072e2eaa50c4034a84fe318387c0a0449b7ce/skytg24/it/mondo/2027/01/01/migranti-sea-watch-naufragio-tunisia/5888525022270263739.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Strage di migranti tra Tunisia e Libia, almeno 25 morti tra cui donne e bambini</h3>
+            <p class="teaser">Sea-Watch: un&#39;imbarcazione si è schiantata contro una piattaforma petrolifera dismessa. Circa 80 persone soccorse, si teme un bilancio più grave</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Secondo i sopravvissuti a bordo della Sea-Watch 5 - spiega un post della Ong su X - il bilancio delle vittime è ancora più alto. E ancora una volta, nessuno ne parla&#34;</p><p>Sky TG24: Almeno 25 migranti, tra cui molte donne e bambini, sono morti in un naufragio avvenuto tra Tunisia e Libia contro la piattaforma dismessa &#34;Didon&#34; dopo che le onde alte hanno schiantato un gommone contro l&#39;impianto</p><p>RaiNews: Uomini, donne e bambini inghiottiti dalle onde nel buio della notte. Tanti non sono riusciti ad aggrapparsi alla struttura. Almeno 25 persone non ce l&#39;hanno fatta</p><p>AGI: AGI - Nuova strage di migranti in mare. Il 2026 si è chiuso al largo della Tunisia &#34;con un ultimo, terribile naufragio alla vigilia di Capodanno: almeno 25 morti , tra cui molti bambini &#34;. Lo denuncia Sea Watch International su X. &#34;Secondo i sopravvissuti a bordo della Sea-Watch…</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2027/01/01/migranti-sea-watch-naufragio-tunisia" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2027/01/01/migranti-sea-watch-naufragio-tunisia" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2027/01/01/nuova-strage-di-migranti-in-mare-i-superstiti-salvati-da-sea-watch-1150727" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2027/01/ennesima-strage-di-migranti-in-mare-limbarcazione-si-e-scontrata-con-una-piattaforma-petrolifera-2487df21-564a-41f9-a25d-2afcef9767ed.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/cronaca/news/2027-01-01/migranti-tunisia-naufragio-morti-40767907/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/articoli/2027/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti-780f35bf-fca4-4c50-9c00-c84a5c5354ce.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/cronaca/migranti-altro-naufragio-vittime_ghZ0g4gDR3ANdT6DaM17V" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/africa/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_2d90bdab-6199-498e-aefa-a99cb9e5077e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo)
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="6bcc53a177">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/dee9111815134f48ca4f27adf7913e9eead28c0f/skytg24/it/mondo/video/2027/01/01/1150688_1798782172002_thumb_494.0000001_1798783870053.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Crans-Montana. All&#39;1:27 le campane a lutto, poi la cerimonia. A Milano il concerto per le vittime</h3>
+            <p class="teaser">Un anno fa l&#39;incendio causò 41 morti e 115 feriti. Concerto commemorativo in piazza Duomo a Milano alle 12. Ambasciatore italiano: &#34;Spero in una sentenza entro il 2028&#34;. Presidente Svizzera: “Famiglie hanno diritto alla giustizia&#34;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Alla veglia commemorativa a Crans-Montana, davanti al Constellation, hanno partecipato circa 200 persone, per l&#39;anniversario della strage dove morirono 41 ragazzi e 115 rimasero feriti. A mezzogiorno si è tenuto in piazza del Duomo, a Milano, un concerto sinfonico gratuito per…</p><p>Sky TG24: È passato un anno dal rogo al Constellation dove morirono 41 persone e 115 rimasero ferite. Per il primo anniversario si sono tenute diverse cerimonie di omaggio in ricordo delle vittime. Dalla veglia notturna a Crans con familiari e sopravvissuti fino al concerto in piazza…</p><p>Sky TG24: A un anno dall&#39;incendio del bar Le Constellation, i familiari delle vittime si sono ritrovati per una commemorazione organizzata dal Canton Vallese. La cerimonia si è svolta a Grône, mentre a Crans-Montana parenti e feriti sono tornati davanti al locale teatro della tragedia,…</p><p>Sky TG24: A Milano questa mattina con un concerto sinfonico sono state ricordate le 41 vittime della strage di Crans-Montana. Presenti le autorità e alcune famiglie dei sopravvissuti</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2027/01/01/crans-montana-la-commemorazione-davanti-al-constellation-1150688" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2027/01/01/crans-montana-la-commemorazione-davanti-al-constellation-1150688" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/01/crans-montana-veglia-constellation" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/2027/01/01/commemorazioni-strage-crans-montana-foto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/01/crans-montana-familiari-commemorazione-vittime-1150757" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2027/01/01/strage-svizzera-a-milano-il-concerto-sinfonico-per-le-vittime-1150783" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2027/01/01/crans-montana-presidente-svizzera-famiglie-hanno-diritto-a-giustizia_25e3ecc5-d659-40a3-8200-12043f4d98c8.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/articoli/2027/01/crans-montana-il-ricordo-silenzioso-sotto-la-neve-all127-le-campane-oggi-la-cerimonia-805f3266-85c5-4cba-addc-fe5997d02c79.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2027/01/commemorazione-crans-montana-a-un-anno-incendio-al-costellation-i-parenti-il-presidente-svizzero-avete-diritto-alla-verita-fe881bd2-14b5-40bb-b7ca-65e8ced182af.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2027/01/crans-montana-un-anno-dopo-strage-campane-lutto-lacrime-sotto-neve-01446c10-ac78-45b2-b669-d6b0d630d40e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-veglia-al-constellation-a-un-anno-esatto-dalla-strage_8ce89b96-8792-4df7-9f48-5364a5822181.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/milano-ricorda-vittime-di-crans-montana-vite-calpestate-da-piedi-stolti_a90484f7-f26f-45f5-bb98-1e6fea232100.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2027-01-01/crans-montana-anniversario-strage-40763736/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 166 · 790 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2027-01-01-sera.html">01/01 sera</a><a href="../edizioni/2027-01-01-mattino.html">01/01 mattino</a><a href="../edizioni/2026-12-31-sera.html">31/12 sera</a><a href="../edizioni/2026-12-31-mattino.html">31/12 mattino</a><a href="../edizioni/2026-12-30-sera.html">30/12 sera</a><a href="../edizioni/2026-12-30-mattino.html">30/12 mattino</a><a href="../edizioni/2026-12-29-sera.html">29/12 sera</a><a href="../edizioni/2026-12-29-mattino.html">29/12 mattino</a><a href="../edizioni/2026-12-28-sera.html">28/12 sera</a><a href="../edizioni/2026-12-28-mattino.html">28/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
