@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AlbaNews">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__albanewsInstall=e;});</script>
+<title>AlbaNews · Sabato 2 gennaio 2027 · sera</title>
+<style>
+  :root {
+    --bg: #f7f4ee; --paper: #fffdf9; --ink: #1b1b1f; --muted: #6b6760; --rule: #e4ded3;
+    --accent: #1d2b4f; --accent-soft: #e8ecf5; --gold: #b8873b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --paper: #1a1c22; --ink: #ecebe7; --muted: #9a978f; --rule: #2c2f37;
+            --accent: #a9bce8; --accent-soft: #232a3b; --gold: #d6a75c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+  header.mast { padding: 28px 0 14px; border-bottom: 3px double var(--rule); text-align: center; }
+  .brand { font-family: var(--serif); font-size: 40px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .dateline { margin-top: 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.2px; }
+  .dateline b { color: var(--accent); }
+  .markets { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; border-bottom: 1px solid var(--rule);
+             scrollbar-width: none; }
+  .markets::-webkit-scrollbar { display: none; }
+  .tick { flex: 0 0 auto; max-width: 260px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+          padding: 8px 10px; font-size: 12.5px; }
+  .tick b { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  h2.sec { font-family: var(--sans); font-size: 12px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent);
+           margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  details.story { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; margin: 12px 0;
+                  overflow: hidden; }
+  details.story > summary { list-style: none; cursor: pointer; }
+  details.story > summary::-webkit-details-marker { display: none; }
+  .hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--rule); }
+  .row { display: flex; gap: 12px; padding: 14px; align-items: flex-start; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: var(--rule); }
+  .head { padding: 14px 16px 16px; }
+  .row .head { padding: 0; }
+  .meta { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+  .meta .cov { color: var(--gold); font-weight: 600; }
+  h3 { font-family: var(--sans); font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -0.2px; margin: 4px 0 6px; }
+  .row h3 { font-size: 16px; line-height: 1.3; }
+  .teaser { margin: 0; color: var(--muted); font-size: 15px; }
+  .row .teaser { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  details[open] .row .teaser { -webkit-line-clamp: unset; }
+  .body { padding: 0 16px 18px; border-top: 1px solid var(--rule); }
+  .body p { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; margin: 14px 0; }
+  .box { border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 15px; }
+  .box b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .why { background: var(--accent-soft); }
+  .why b { color: var(--accent); }
+  .talk { border: 1px dashed var(--gold); }
+  .talk b { color: var(--gold); }
+  .readmore { display: block; margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .sources { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .credit { font-size: 11px; color: var(--muted); padding: 4px 16px 0; }
+  .note { font-size: 12px; color: var(--muted); font-style: italic; }
+  .done { text-align: center; margin: 40px 0 10px; font-family: var(--serif); font-size: 22px; }
+  .done small { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .who { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+         padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .who[hidden] { display: none; }
+  .who button, .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+  .badge { display: none; font-size: 11px; font-weight: 600; color: var(--muted); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  .story.read .badge { display: inline; }
+  .story.read h3 { color: var(--muted); }
+  .catchup { display: none; background: var(--accent-soft); border-radius: 16px; padding: 4px 12px 8px; margin-top: 22px; }
+  .catchup h2.sec { margin-top: 14px; border-bottom: 0; }
+  .catchup .from { font-size: 11px; color: var(--muted); padding: 0 14px 10px; }
+  .overlay { position: fixed; inset: 0; background: rgba(10, 12, 20, .55); display: none; align-items: center;
+             justify-content: center; z-index: 10; padding: 20px; }
+  .overlay.show { display: flex; }
+  .dialog { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 24px; width: 100%; max-width: 360px; text-align: center; }
+  .dialog h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 26px; }
+  .dialog p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  .dialog .choice { display: block; width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 1px solid var(--rule);
+                    background: var(--bg); color: var(--ink); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .dialog .choice.add { font-weight: 400; color: var(--accent); }
+  .dialog [hidden] { display: none !important; }
+  .dialog input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); font-size: 17px;
+                  background: var(--bg); color: var(--ink); margin: 8px 0; }
+  .tour .dialog { max-width: 380px; text-align: left; padding: 26px 24px 20px; }
+  .tour .step { display: none; }
+  .tour .step.on { display: block; }
+  .tour .ico { font-size: 40px; line-height: 1; margin-bottom: 10px; }
+  .tour h2 { font-size: 24px; margin-bottom: 8px; }
+  .tour p, .tour li { color: var(--ink); font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; }
+  .tour ul, .tour ol { padding-left: 20px; margin: 0 0 10px; }
+  .tour .hint { color: var(--muted); font-size: 13.5px; }
+  .tour .dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 12px; }
+  .tour .dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .tour .dots span.on { background: var(--accent); }
+  .tour .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tour .nav .skip { background: none; border: 0; color: var(--muted); font-size: 14px; cursor: pointer; padding: 8px 0; }
+  .tour .next { background: var(--accent); color: var(--paper); border: 0; border-radius: 12px; padding: 12px 22px;
+                font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tour .install { display: none; width: 100%; margin: 6px 0 4px; }
+  .tour .os { display: none; }
+  footer { font-size: 12.5px; color: var(--muted); text-align: center; border-top: 1px solid var(--rule); padding-top: 14px; }
+  footer a { color: var(--accent); margin: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1 class="brand">Alba<span>News</span></h1>
+    <div class="dateline">Sabato 2 gennaio 2027 · <b>edizione della sera</b> · ore 18:36</div>
+  </header>
+  <div class="who" id="who" hidden>
+    <span><span id="who-hello"></span> <button type="button" id="who-change"></button></span>
+    <span id="who-count"></span>
+  </div>
+
+  
+  <nav class="markets" aria-label="Mercati">
+    <div class="tick"><b>Petrolio · 18:26</b>Petrolio già a 100 dollari, timori per bollette e carburanti</div>
+  </nav>
+  
+
+  
+
+  
+  <section class="catchup" id="catchup">
+    <h2 class="sec">Ti sei perso</h2>
+    
+  <details class="story" data-id="b09b0d0553">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/335f34d2b6d9dc17fbb6c092429ae7424229fdbf/skytg24/it/economia/video/2027/01/01/1150718_1798804647529_thumb_494.0000001_1798806624710.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>L&#39;euro compie 25 anni tra integrazione e nuove sfide</h3>
+            <p class="teaser">Un quarto di secolo di moneta unica: per i più giovani è la normalità, per gli osservatori resta il pilastro più solido dell&#39;integrazione europea.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>L&#39;euro ha raggiunto i 25 anni di circolazione nelle tasche degli europei. Le testate dedicano all&#39;anniversario ricostruzioni storiche e riflessioni sul ruolo della valuta comune.</p><p>RaiNews dà voce a una generazione che non ha mai usato lire o marchi: per questi giovani viaggiare tra Paesi diversi con la stessa moneta è scontato. Tra i vantaggi citati ci sono la stabilità della valuta, un potere d&#39;acquisto più elevato e maggiori opportunità. Sullo sfondo, ricorda la testata, c&#39;è l&#39;invito del presidente Mattarella a trasformare la paura in forza.</p><p>ANSA inquadra la ricorrenza in quello che definisce l&#39;anno più pericoloso per il futuro comune dei Ventisette. Secondo l&#39;agenzia, l&#39;Unione, pur criticata, resiste, e in alcuni ambiti, a partire dall&#39;economia, è molto più integrata di quanto immaginino cittadini e governi più scettici: dal nord al sud del continente si paga con la stessa moneta.</p><p>Sky TG24 propone a sua volta una ricostruzione della storia della moneta unica.</p>
+      
+      <div class="box why"><b>Perché conta</b>La moneta unica resta la base di prezzi, risparmi e commerci in Europa: il suo stato di salute pesa su mercati e imprese.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>A 25 anni dall&#39;euro, quali vantaggi concreti vede la tua azienda dalla moneta unica, e quali rischi per l&#39;integrazione europea ti preoccupano di più?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/video/2027/01/01/la-storia-delleuro-che-usiamo-da-25-anni-1150718" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="a3f381ef00">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/4f6f453be22f93373f499101cfa0d2fbb78075e9/skytg24/it/motori/2025/12/30/autostrade-pedaggi-aumenti/autostrade_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Autostrade, dal primo gennaio pedaggi più cari del 2,1%</h3>
+            <p class="teaser">Il ministero delle Infrastrutture ha confermato un rincaro medio del 2,1% dei pedaggi, allineato all&#39;inflazione programmata per il 2027. Le opposizioni protestano.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Dal primo gennaio è scattato l&#39;aumento dei pedaggi autostradali. Secondo il ministero delle Infrastrutture e dei Trasporti, che ha deciso d&#39;intesa con il ministero dell&#39;Economia, l&#39;adeguamento è del 2,1%.</p><p>Il Mit lo definisce un rincaro &#34;contenuto&#34;, in linea con l&#39;indice di inflazione programmata per il 2027. La variazione si applica alle società concessionarie con contratto in vigore.</p><p>la Repubblica segnala che su alcune tratte, come la Pedemontana, gli aumenti delle tariffe sono più alti della media, e riferisce delle proteste delle opposizioni.</p><p>Per chi viaggia spesso in autostrada, pendolari e aziende di trasporto, il rincaro si aggiunge agli altri costi di inizio anno.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il rincaro pesa su pendolari, logistica e autotrasporto, e quindi indirettamente sui costi delle merci.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con pedaggi su del 2,1% e tratte come la Pedemontana ancora più care, quanto incide il costo autostradale sulla logistica e sulle trasferte aziendali?</div>
+      <a class="readmore" href="https://tg24.sky.it/motori/2027/01/01/autostrade-aumento-pedaggi-2027" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/motori/2027/01/01/autostrade-aumento-pedaggi-2027" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/economia/2027/01/02/news/autostrade_pedaggi_rincari_primo_gennaio-425840528/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="2bacb35182">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/8004a868156f77331d49584658309e6b37df756c/skytg24/it/economia/2026/04/02/caro-carburanti-misure-ue/01_ipa_misure_ue_smart_working.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Attacchi hacker alle banche, home banking sospeso fino al 4 gennaio</h3>
+            <p class="teaser">Diverse banche collegate al Consorzio servizi bancari hanno sospeso home banking e app fino al 4 gennaio, per manutenzione dopo gli attacchi informatici delle feste.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non possono accedere all&#39;home banking né all&#39;app del proprio istituto fino alle 7 del 4 gennaio. Non sono possibili bonifici e altre operazioni online.</p><p>La sospensione è scattata alle 18 del 31 dicembre ed è stata decisa in via precauzionale, spiegano ANSA e Sky TG24, per consentire una manutenzione straordinaria dopo le numerose offensive hacker del periodo natalizio.</p><p>Secondo la Repubblica, l&#39;allarme riguarda anche altri istituti: Mediolanum e Ifis avrebbero subito intrusioni e avvertito i clienti della sottrazione di dati personali, Poste sta verificando, mentre Mediobanca Premier ha bloccato i bonifici istantanei.</p><p>Lo stop dovrebbe terminare il 4 gennaio mattina; resta da capire la portata complessiva degli attacchi.</p>
+      
+      <div class="box why"><b>Perché conta</b>Lo stop blocca pagamenti e operazioni per famiglie e imprese e riaccende il tema della sicurezza informatica nel settore bancario.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Dopo lo stop all&#39;home banking per attacchi hacker, quanto è pronta la nostra organizzazione a gestire un fermo prolungato dei servizi digitali di un fornitore critico?</div>
+      <a class="readmore" href="https://tg24.sky.it/economia/2027/01/01/home-banking-sospeso-perche" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/economia/2027/01/01/home-banking-sospeso-perche" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="0fd9b6ae5a">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/1270a8318d7139f83c83330cc25b367af7e433f7/skytg24/it/cronaca/2026/12/20/papa-leone-sergio-mattarella-parioli-roma/MXW6S123Z2TBFU45XKR.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Mattarella al Papa: conflitti drammatici, minacce nucleari e rischi dell&#39;IA</h3>
+            <p class="teaser">Nel messaggio a Leone XIV per la Giornata mondiale della pace, il Capo dello Stato denuncia guerre senza precedenti e un&#39;intelligenza artificiale priva di limiti.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Per la Giornata mondiale della pace il presidente della Repubblica Sergio Mattarella ha inviato un messaggio a papa Leone XIV. I conflitti armati, scrive, hanno raggiunto &#34;soglie di inusitata drammaticità&#34;, con un tributo immane di vittime militari e civili e di distruzioni, pagato soprattutto dalle categorie più fragili.</p><p>Secondo ANSA, il Capo dello Stato avverte che l&#39;ordine internazionale rischia di andare in frantumi, critica chi torna alle &#34;cannoniere&#34; contro Stati più piccoli e minaccia il nucleare, e mette in guardia dall&#39;illusione che un algoritmo possa governare le escalation. AGI sottolinea il richiamo alla centralità della persona, con la sua coscienza e responsabilità, contro un&#39;intelligenza artificiale senza controlli. Il messaggio riprende i temi del discorso di fine anno, con un appello ai giovani e contro l&#39;odio politico.</p><p>Le reazioni sono state bipartisan. La premier Meloni ha risposto che il governo lavora a un ordine mondiale basato su pace e diritto. ANSA nota però che, all&#39;inizio dell&#39;anno elettorale, i leader hanno già messo l&#39;accento su aspetti diversi del discorso.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il richiamo del Quirinale su guerre e IA orienta il dibattito politico italiano all&#39;avvio di un anno elettorale.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Mattarella lega pace e limiti etici dell&#39;IA: nella nostra azienda chi decide come usare l&#39;intelligenza artificiale, e con quali regole di controllo umano?</div>
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2027/01/01/mattarella-papa-leone-xiv-lettera" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2027-01-01/mattarella-ia-centralita-persona-40775094/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_0346cb36-5e6f-454d-a14a-ad7bf6ffc644.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="c71d0b4941">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/29584842d48c7e26c144bdd81beafa896b6be3a4/skytg24/it/cronaca/2027/01/01/ettore-salvini-morto/Screenshot_2027-01-01_121353.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">3 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Morto Ettore Salvini, padre del leader della Lega</h3>
+            <p class="teaser">È morto al Policlinico di Milano Ettore Salvini, padre del vicepremier Matteo. Messaggi di cordoglio da tutta la politica, a partire da Meloni.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È morto Ettore Salvini, padre del vicepremier e leader della Lega Matteo Salvini. Secondo AGI aveva 81 anni e si è spento al Policlinico di Milano; Sky TG24 precisa che ne avrebbe compiuti 82 a marzo.</p><p>Matteo Salvini lo ha salutato sui social con una foto che lo ritrae bambino in braccio al padre: &#34;Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni&#34;. Nel messaggio ringrazia il padre per gentilezza, simpatia, coraggio e generosità.</p><p>Sono arrivati numerosi messaggi di vicinanza dal mondo politico, tra cui quelli della premier Meloni, che si è detta vicina a Matteo &#34;in queste ore di grande dolore&#34;, del presidente del Senato La Russa, di Fontana e del ministro Giuli.</p>
+      
+      <div class="box why"><b>Perché conta</b>È un lutto privato per uno dei principali leader di governo, accompagnato da un cordoglio trasversale delle istituzioni.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Un lutto che ha unito la politica in un messaggio di vicinanza: in che modo la dimensione personale dei leader pesa sulla percezione pubblica?</div>
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2027/01/01/ettore-salvini-morto" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2027/01/01/ettore-salvini-morto" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/politica/news/2027-01-01/matteo-salvini-morte-padre-40775588/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-padre-del-leader-della-lega_469c7615-bed1-4457-8ef9-dd3a10b4e89f.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="9abab39748">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/72b13615d540c8a7fd80520a7496c90e10a594f6/skytg24/it/mondo/2026/04/04/guerra-iran-usa-israele-diretta/caccia_ansa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">6 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Usa e Israele lanciano nuovo attacco su larga scala contro l&#39;Iran</h3>
+            <p class="teaser">Nuova offensiva congiunta di Stati Uniti e Israele sull&#39;Iran; Teheran risponde con ondate di missili su Israele e Golfo. Notizie non confermate sull&#39;uccisione di Mojtaba Khamenei.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Stati Uniti e Israele hanno lanciato nella notte un nuovo attacco su larga scala contro l&#39;Iran, con missili, aerei e droni. Secondo il New York Post l&#39;ordine è arrivato da Donald Trump; l&#39;operazione sarebbe stata chiamata &#34;Vera alleanza&#34; e, secondo la Cnn, potrebbe durare da tre a sette giorni.</p><p>Esplosioni sono state segnalate a est di Teheran e a Mashhad, nel nord-est, città dove è sepolto Ali Khamenei e dove è nato il figlio Mojtaba. Secondo al Arabiya sarebbe stato lui l&#39;obiettivo; Axios e fonti israeliane parlano della sua uccisione, notizia che le fonti non riportano come confermata. La Mezzaluna Rossa iraniana segnala raid su almeno 27 province su 31.</p><p>Teheran ha risposto con almeno cinque ondate di missili balistici verso Israele, con esplosioni a Tel Aviv e Gerusalemme; Israele ha dichiarato lo stato d&#39;emergenza e invitato la popolazione nei rifugi. Missili anche verso i Paesi del Golfo: a Dubai un morto e due feriti per la caduta di detriti. Trump ha ribadito che Teheran &#34;non avrà mai un&#39;arma nucleare&#34;, mentre l&#39;iraniano Rezaei promette una &#34;lezione indimenticabile&#34;.</p>
+      
+      <div class="box why"><b>Perché conta</b>L&#39;escalation mette a rischio la stabilità del Golfo, con possibili effetti su petrolio, rotte commerciali e mercati.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>Con una nuova guerra tra Usa, Israele e Iran e rischi su Hormuz, quanto siamo esposti a shock su energia e catene di fornitura?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/attacco-alliran-le-foto-dei-missili-su-israele" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/02/missili-iran-israele-1150825" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/02/guerra-iran-usa-e-israele-attaccano-la-rassegna-stampa-1150827" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/maratona/2027/01/axios-usa-e-israele-hanno-lanciato-attacco-iran-esplosioni-in-diverse-citta-969bb766-9b52-46d9-bc86-df1e4b85bed5.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-trump-guerra-news-2-gennaio_3VQjQeMrZLvalk1RHf2hZu" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-nel-mirino-i-vertici-di-teheran-e-il-nucleare-17bf1618-1991-4c29-a828-b8d57025a4fe.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-raid-su-teheran-e-mashhad-nel-mirino-khamenei--5611e42e-ba62-4531-b297-e00bd8007d1e.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_2dbd8566-aee2-4a41-a9ec-c9981410c105.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_88d92ed7-110a-4209-ae28-55b1fd4d895f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/usa-iran-oggi-guerra-attacco-teheran-ultime-notizie_1KAepqKdNAP3by3p8dEkIw" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_f3f75093-8233-4500-af6d-a9609b3de39d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/attacco-usa-iran-obiettivo-mojtaba-khamenei" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/internazionale/esteri/chi-e-mojtaba-khamenei-iran-raid-usa-israele_6MzIJunXhHTJjbt4Zk2OiQ" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_8850c5ab-b825-4361-a7d5-6cb795c52200.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/esteri/2027/01/02/news/mojtaba_khamenei_ritratto_della_guida_suprema_iraniana_operazione_usa_israele_iran-425840670/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.rainews.it/video/2027/01/attacco-alliran-sirene-di-allarme-a-tel-aviv-la-gente-corre-nei-rifugi-israele-dc780ebf-6252-4c58-8f79-7a54457402c0.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/video/2027/01/missili-dalliran-su-israele-sirene-in-tutto-il-paese-popolazione-nei-rifugi-0e523bdd-0947-4754-a591-e0931dd2a856.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/02/iran-attacco-usa-teheran-foto-1150823" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/attacco-iran-teheran" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-israele-news-oggi-2-gennaio_6pNlF2fpPhoxWk2QumMDa7" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-guerra-news-oggi-diretta_6xwILCwQQ372aUOiPRzhby" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.agi.it/estero/news/2027-01-01/cuba-sito-colpito-usa-droni-40772904/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="d63885c896">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/a1c985e353ea2dc5b9f1441a3e92be77dae3d464/skytg24/it/mondo/video/2027/01/01/1150706_1798801176364_thumb_494.0000001_1798802768465.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Ucraina, finita la tregua di Capodanno tra accuse incrociate</h3>
+            <p class="teaser">La tregua di Capodanno si è chiusa con sirene a Kiev. Kiev denuncia 5.726 violazioni russe, sei civili uccisi e 15 feriti; Mosca respinge le accuse.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Si è conclusa alle 22.01 italiane la tregua di Capodanno tra Russia e Ucraina, e subito le sirene antimissile sono tornate a suonare su Kiev e nell&#39;Ucraina centrale e settentrionale.</p><p>Secondo lo Stato maggiore delle forze armate ucraine, la Russia avrebbe violato il cessate il fuoco 5.726 volte, con un bilancio di sei civili uccisi e 15 feriti. ANSA parla di una tregua solo parziale: Kiev denuncia assalti russi nonostante lo stop ai missili. Mosca sostiene invece di aver rispettato &#34;rigorosamente&#34; l&#39;accordo, restando sulle posizioni occupate, e accusa a sua volta le forze ucraine.</p><p>Le valutazioni politiche divergono: per Trump &#34;Putin vuole la pace&#34;, mentre Zelensky replica che non è così.</p><p>Sky TG24 racconta anche il Capodanno dei soldati ucraini, passato in un comando sotterraneo vicino a Izjum. Secondo Adnkronos il prossimo cessate il fuoco concordato è previsto per il Natale ortodosso, dal 6 all&#39;8 gennaio.</p>
+      
+      <div class="box why"><b>Perché conta</b>La fragilità delle tregue indica che una soluzione negoziata resta lontana, con effetti su sicurezza europea ed energia.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>La tregua di Capodanno è stata violata secondo entrambe le parti: quali segnali servirebbero per credere davvero in un negoziato di pace?</div>
+      <a class="readmore" href="https://tg24.sky.it/mondo/video/2027/01/01/ucraina-capodanno-fronte-soldati-1150706" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2027/01/01/ucraina-capodanno-fronte-soldati-1150706" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/01/guerra-ucraina-accuse-incrociate-mosca-kiev-1150784" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/video/2027/01/ucraina-scaduta-la-tregua-di-capodanno-accuse-reciproche-mosca-kyiv-c77dc3bf-f73c-4a7a-96d8-51d5251e7af1.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-finita_23o6F207ZZ8jB4YFA65u35" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2027/01/capodanno-di-guerra-in-ucraina-la-voglia-di-festeggiare-sfida-gli-allarmi-a66a240d-0ddc-415b-84c8-32a07a828173.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.rainews.it/maratona/2027/01/fine-tregua-capodanno-zelensky-trump-capisca-che-putin-non-vuole-fine-guerra-08c5d51c-b527-4b4c-9420-72c1fa09f2c9.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/mosca-le-forze-russe-continuano-a-rispettare-rigorosamente-la-tregua_63382414-0f38-4899-ba28-c1ca53c6a0c3.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="185321b41e">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/086d5c5aeeb58b4a463fed4a9e2629262676793d/skytg24/it/mondo/video/2027/01/01/1150803_1798828389335_thumb_494.0000001_1798829574933.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">06:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Valanghe nel Kashmir indiano: 72 morti e 10 dispersi</h3>
+            <p class="teaser">Due villaggi montani del Kashmir indiano travolti dalle valanghe durante la peggiore tempesta invernale da decenni. Soccorsi ostacolati dal maltempo e rabbia degli abitanti.</p>
+          </div>
+        </div>
+      
+    </summary>
+    <div class="from">Dall'edizione mattino del 2/1</div>
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>È salito a 72 morti e 10 dispersi il bilancio delle valanghe che hanno travolto due villaggi montani nel Kashmir indiano, nelle zone di Gurez e Tulail. Il giorno prima ANSA parlava di oltre 40 vittime, avvertendo che il conto poteva crescere.</p><p>Secondo le autorità locali citate da AGI, la regione himalayana affronta la peggiore tempesta invernale degli ultimi cinquant&#39;anni, con nevicate e piogge abbondanti da una settimana. I soccorritori continuano a cercare sopravvissuti, ma RaiNews riferisce che le operazioni sono state sospese a causa del maltempo; l&#39;esercito indiano ha evacuato 120 civili.</p><p>Sky TG24 riporta testimonianze secondo cui i soccorsi sarebbero arrivati solo dopo quattro giorni sotto la neve: la tragedia ha scatenato la rabbia degli abitanti.</p>
+      
+      <div class="box why"><b>Perché conta</b>Il disastro evidenzia la vulnerabilità delle aree montane agli eventi meteo estremi e la difficoltà dei soccorsi.</div>
+      <div class="box talk"><b>Spunto di conversazione</b>In Kashmir i soccorsi sono arrivati dopo giorni: i nostri piani di continuità tengono conto di eventi climatici estremi che isolano siti o fornitori?</div>
+      <a class="readmore" href="https://www.rainews.it/articoli/2027/01/valanghe-in-kashmir-almeno-72-vittime-soccorsi-sospesi-per-il-maltempo-a1cf6a95-65f2-4b3b-838f-a6aebe14504c.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2027/01/01/valanga-kashmir-soccorsi-1150803" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2027-01-01/india-valanghe-kashmir-40772993/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/articoli/2027/01/valanghe-in-kashmir-almeno-72-vittime-soccorsi-sospesi-per-il-maltempo-a1cf6a95-65f2-4b3b-838f-a6aebe14504c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/mondo/asia/2027/01/01/oltre-40-morti-e-decine-di-dispersi-nella-valanga-su-un-villaggio-nel-kashmir_18b182d0-1432-4141-b22c-45a41bf9cbb3.html" rel="noopener noreferrer" target="_blank">ANSA</a>
+      </div>
+    </div>
+  </details>
+  
+  </section>
+  
+
+  
+
+  
+  <h2 class="sec">Politica</h2>
+  
+  <details class="story" data-id="6885bb5583">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/ad140827f1813d069be0b86f195211dfe45e6f38/skytg24/it/mondo/video/2027/01/02/1150829_1798861458059_thumb_494.0000001_1798862422892.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Guerra Iran, Meloni rientra in anticipo in Italia e chiede vertice leader Ue</h3>
+            <p class="teaser">La premier sta rientrando a Roma, dopo alcuni giorni di vacanza a Istanbul, alla luce dell&#39;evolversi della situazione in Iran. Proposta al presidente del Consiglio europeo Antonio Costa una riunione straordinaria per discutere anche della crisi a Cuba. Tajani: &#34;Pronto a riferire in Parlamento fin da oggi pomeriggio&#34;</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: La premier sta rientrando a Roma, dopo alcuni giorni di vacanza a Istanbul, alla luce dell&#39;evolversi della situazione in Iran. Proposta al presidente del Consiglio europeo Antonio Costa una riunione straordinaria per discutere anche della crisi a Cuba. Tajani: &#34;Pronto a riferire…</p><p>RaiNews: La premier sente Antonio Costa e anticipa il rientro in Italia. Il ministro degli Esteri Tajani: &#34;Pronto a riferire in Parlamento&#34;. Tutte le opposizioni chiedono all&#39;esecutivo di condannare l&#39;ennesimo attacco unilaterale di Trump</p><p>ANSA: In mattinata riunione alla Farnesina, l&#39;unità di crisi monitora la situazione. Sale il livello di allerta per i militari italiani. Le opposizioni: &#39;La premier condanni&#39;</p><p>AGI: AGI - Giorgia Meloni , dopo aver trascorso alcuni giorni di vacanza a Istanbul, sta rientrando in Italia in anticipo rispetto a quanto inizialmente previsto, secondo quanto si apprende, a causa dell&#39;evolversi della situazione in Iran . La premier “segue l&#39;evolversi della…</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2027/01/meloni-chiede-una-riunione-straordinaria-dei-leader-ue-priorita-e-la-sicurezza-degli-italiani-f30d4de4-8949-47d9-8abb-f050e7d228ae.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/politica/2027/01/02/iran-meloni-vertice-leader-ue" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2027/01/meloni-chiede-una-riunione-straordinaria-dei-leader-ue-priorita-e-la-sicurezza-degli-italiani-f30d4de4-8949-47d9-8abb-f050e7d228ae.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/politica/news/2027-01-02/iran-meloni-governo-40786168/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/02/meloni-chiede-a-costa-una-riunione-straordinaria-dei-leader-ue-sulliran_b6d34635-9383-4fd1-bbf6-8ad797f1dcfe.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2027/01/02/news/meloni_istanbul_capodanno_rientro_anticipo_italia_usa_iran-425841373/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/politica/2027/01/02/meloni-rientra-in-anticipo-in-italia-per-la-crisi-in-iran_3ac18245-45ae-4a38-bb36-810065843b5e.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-sente-meloni-dopo-i-primi-attacchi-in-iran_d17d256a-190a-4103-92ca-b6a06f6e2655.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.repubblica.it/politica/2027/01/02/diretta/tajani_meloni_schlein_attacco_usa_iran_reazioni-425841029/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/sito/notizie/mondo/europa/2027/01/02/anticipato-a-domani-il-consiglio-ue-affari-esteri_f33f1c81-b941-4b77-acf2-d70657b67a0a.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/politica/2027/01/02/schlein-sulliran-litalia-ripudia-la-guerra-meloni-esca-dal-silenzio-e-condanni_2f548cd2-9472-4d12-a412-8068334058c1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/02/guerra-iran-il-commento-del-giornalista-giuseppe-sarcina-1150829" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/02/iran-come-e-cambiata-la-leadership-dopo-i-primi-attacchi-usa-israele-1150868" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2027/01/02/guerra-iran-colucci-1150883" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/politica/video/2027/01/02/guerra-iran-provenzano-1150884" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/video/2027/01/02/guerra-iran-turisti-italiani-giordania-1150886" rel="noopener noreferrer" target="_blank">Sky TG24</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Esteri</h2>
+  
+  <details class="story" data-id="d0a86e680f">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/5b74417c991ed2520fd1a32a9a1e1bea6ff6b3cd/skytg24/it/mondo/2027/01/02/guerra-iran-italiani-medio-oriente/voli_iran_ansa.JPG" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">5 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Attacco all&#39;Iran, caos nei cieli tra ritardi e voli cancellati. Turisti italiani bloccati in Kenya</h3>
+            <p class="teaser">Ripercussioni in tutto il mondo, le compagnie aeree invitano i passeggeri in partenza a verificare lo stato del volo prima di recarsi in aeroporto. Solo a Fiumicino 17 voli cancellati da e per per il Medio Oriente</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: &#34;Nell&#39;area complessivamente gli italiani coinvolti sono circa 100.000&#34;, ha fatto sapere il ministro degli Esteri Antonio Tajani. Diverse compagnie aeree hanno cancellato alcuni voli, mentre Iran e Iraq hanno chiuso lo spazio aereo. La Farnesina sconsiglia in maniera chiara nuove…</p><p>RaiNews: Ripercussioni in tutto il mondo, le compagnie aeree invitano i passeggeri in partenza a verificare lo stato del volo prima di recarsi in aeroporto. Solo a Fiumicino 17 voli cancellati da e per per il Medio Oriente</p><p>la Repubblica: La ripresa della guerra in Medio Oriente coglie di sorpresa i turisti che hanno trascorso le vacanze tra Maldive, Thailandia, Kenya. Speculazioni sui prezzi per una stanza e su rotte alternative</p><p>ANSA: Otto i voli in partenza e nove in arrivo. Nessun disagio in aeroporto</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/mondo/2027/01/02/guerra-iran-italiani-medio-oriente" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/2027/01/02/guerra-iran-italiani-medio-oriente" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2027/01/attacco-iran-voli-cancellati-fiumicino-scali-internazionali-israele-dubai-compagnie-aeree-36f3138e-ee68-4525-9e16-5db495de073c.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.repubblica.it/cronaca/2027/01/02/news/caos_nel_rientro_dalle_vacanze_migliaia_di_italiani_in_coda_negli_scali_di_dubai_e_abu_dhabi-425841748/" rel="noopener noreferrer" target="_blank">la Repubblica</a> (titolo), <a href="https://www.ansa.it/lazio/notizie/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_def566b5-6274-4cea-85f0-518166461c15.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/caos-voli-in-molti-scali-nel-golfo-ritardi-e-cancellazioni_6800ff24-6c42-4285-bc67-05432efc6f34.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.adnkronos.com/internazionale/esteri/israele-italiani-bloccati-voli-aeroporti_2RWwXMS424hl5bjT2nYFWE" rel="noopener noreferrer" target="_blank">Adnkronos</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="d67f66f5e3">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cfbac08135bdf9959a8f2a6ff1ebad616453f4b8/skytg24/it/mondo/video/2027/01/02/1150833_1798865831870_thumb_494.0000001_1798870134356.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Dai missili con armi chimiche al fentanyl e i piani per uccidere Trump, le accuse Usa all&#39;Iran</h3>
+            <p class="teaser">AGI - &#34;Dal novembre 2026 l&#39;Iran ha accelerato lo sviluppo di testate caricate con armi chimiche per il rilascio di agenti chimici, con l&#39;obiettivo di dotarsi nel giro di pochi mesi di missili in grado di impiegarle&#34;. È quanto affermano il direttore dell&#39;Intelligence nazionale americana, Jay Clayton, e il direttore della Cia, John Ratcliffe, in una dichiarazione congiunta riportata su X dal giornalista di Axios Barak Ravid. Le altre accuse degli Usa all&#39;Iran Piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati e per assassinare il presidente americano Donald Trump con droni armati, esplosivi e armi chimiche. &#34;L&#39;Iran vuole uccidere Trump&#34; Sono alcune delle accuse mosse dagli Stati Uniti all&#39;Iran per giustificare la nuova offensiva militare contro la Repubblica islamica. Nella dichiarazione con cui ha annunciato i raid, Trump ha denunciato la &#34;condotta sempre più sfrontata&#34; di Teheran negli ultimi mesi, accusandola di aver accelerato lo sviluppo di armi chimiche, &#34;compresi piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati&#34;, e di aver orchestrato una &#34;vasta campagna di complotti e omicidi mirati&#34; contro di lui, i membri del suo governo, i parlamentari americani, le loro famiglie e il personale militare . &#34;Non solo il presidente nel mirino&#34; A fornire ulteriori dettagli è stato l&#39;ambasciatore americano all&#39;Onu, Mike Waltz, prossimo portavoce della Casa Bianca. &#34;L&#39;intelligence americana mostra che i complotti dei Guardiani della rivoluzione per compiere omicidi mirati si sono intensificati per portata e dimensioni&#34;, ha scritto su X. Nel mirino dei Pasdaran, secondo il diplomatico, ci sarebbero, oltre al presidente, i membri della sua famiglia, il vicepresidente, i segretari di Stato, al Tesoro e alla Guerra, il capo di Stato maggiore congiunto, il comandante del Centcom, diversi ambasciatori e membri del Congresso, militari americani e le loro famiglie, oltre a ex funzionari statunitensi. Come, secondo gli Usa, l&#39;Iran vuole uccidere Trump &#34;Nello specifico, i piani in corso per assassinare il presidente Trump prevedono l&#39;impiego di ordigni esplosivi improvvisati , droni armati e armi chimiche letali&#34;, ha precisato Waltz. &#34;Non permetteremo mai a un regime terroristico jihadista radicale di assassinare la sua famiglia, i membri del suo governo e i suoi concittadini&#34;, ha aggiunto.Trump ha inoltre accusato Teheran di aver pianificato attentati attraverso cellule jihadiste in tutto l&#39;Occidente, di cercare di dotarsi di missili a più lunga gittata in grado di colpire le capitali occidentali e di sviluppare droni d&#39;attacco da far arrivare clandestinamente ai terroristi in tutto il mondo. Tra le altre accuse figurano la ripresa della corsa all&#39;atomica, il posizionamento di mine e la chiusura dello Stretto di Hormuz per provocare una carenza mondiale di petrolio ed energia, oltre all&#39;uccisione di 75mila manifestanti iraniani. &#34;Esorto il Congresso e il mondo a esaminare le specifiche informazioni di intelligence che ho recentemente desecretato. Così facendo, sarà chiaro a tutti che avevo il dovere assoluto di intervenire&#34;, ha sostenuto Trump, definendo i pasdaran &#34;la fonte mondiale del terrorismo islamico&#34; e un &#34;cancro&#34; che &#34;deve essere estirpato&#34;.</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati e per assassinare il presidente americano Donald Trump con droni armati, esplosivi e armi chimiche. Sono alcune delle accuse mosse dagli Stati Uniti all&#39;Iran per giustificare la nuova offensiva…</p><p>Sky TG24: Piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati e complotti per assassinare il presidente Donald Trump con droni armati, esplosivi e armi chimiche: sono queste le accuse con cui gli Stati Uniti hanno motivato la nuova offensiva militare assieme a…</p><p>RaiNews: Il presidente Usa elenca le minacce all&#39;occidente di Teheran: armi chimiche, mine nello Stretto di Hormuz, attentati terroristici, attacchi alle capitali: &#34;I Pasdaran sono un cancro da estirpare&#34;. I dem: il presidente è fuori controllo, va fermato</p><p>AGI: AGI - &#34;Dal novembre 2026 l&#39;Iran ha accelerato lo sviluppo di testate caricate con armi chimiche per il rilascio di agenti chimici, con l&#39;obiettivo di dotarsi nel giro di pochi mesi di missili in grado di impiegarle&#34;. È quanto affermano il direttore dell&#39;Intelligence nazionale…</p>
+      
+      
+      
+      <a class="readmore" href="https://www.rainews.it/articoli/2027/01/trump-mio-dovere-agire-hanno-ripreso-la-corsa-allatomica-e79aa40e-2d95-4dc3-8fcc-7c3a350cbea4.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su RaiNews →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2027/01/02/usa-e-israele-attaccano-liran-il-fronte-dellintelligence-1150833" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-fentanyl-uccisione-trump" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.rainews.it/articoli/2027/01/trump-mio-dovere-agire-hanno-ripreso-la-corsa-allatomica-e79aa40e-2d95-4dc3-8fcc-7c3a350cbea4.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2027-01-02/iran-intelligence-missili-armi-chimiche-40781325/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-smentisce-gli-usa-false-accuse-su-armi-chimiche-e-complotti_4aacd561-91e9-4eb2-a342-929074cd596f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-israele-reazioni-mondo" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.agi.it/estero/news/2027-01-02/armi-chimiche-file-iran-007-usa-40797262/" rel="noopener noreferrer" target="_blank">AGI</a>, <a href="https://www.rainews.it/video/2027/01/iran-sotto-attacco-di-usa-e-israele-nel-mirino-centri-di-produzione-armi-chimiche-e-nucleari-3b5529d4-d5c1-4f51-a424-e4e579e8d8c2.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2027-01-02/iran-attacco-israele-trump-40782920/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  <details class="story" data-id="12c60b78ed">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/cefb6da6f96ce2992a8e1543f4602ae07519fc77/skytg24/it/mondo/video/2027/01/01/1150812_1798837774473_thumb_494.0000001_1798840217283.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Teheran, almeno 161 morti e 765 feriti in attacchi aerei</h3>
+            <p class="teaser">Lo riferisce il capo dei servizi di emergenza dell&#39;Iran</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: È salito a venti morti, tra cui due bambini e sette membri della stessa famiglia, il bilancio degli attacchi sferrati nelle ultime ore dalle truppe israeliane sulla Striscia di Gaza, il numero più alto in un solo giorno da quando si è insediato al governo Gadi Eisenkot. Raid…</p><p>ANSA: Lo riferisce il capo dei servizi di emergenza dell&#39;Iran</p><p>ANSA: Lo ha dichiarato il portavoce del ministero della Salute</p><p>ANSA: Ultimo bilancio degli attacchi</p>
+      
+      
+      
+      <a class="readmore" href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-almeno-161-morti-e-765-feriti-in-attacchi-aerei_429b2a36-fe1c-4032-8c62-5a22c021f002.html" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su ANSA →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/mondo/video/2027/01/01/gaza-attacchi-israele-1150812" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-almeno-161-morti-e-765-feriti-in-attacchi-aerei_429b2a36-fe1c-4032-8c62-5a22c021f002.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-97-morti-e-389-feriti-anche-donne-e-bambini_9be11091-3c0e-4a45-a738-5546f5b4267d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/iraq-28-morti-e-120-feriti-negli-attacchi-di-oggi_f0eed653-b687-4a0d-8c99-e356e4a5a18d.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/kuwait-tre-cittadini-egiziani-morti-negli-attacchi-iraniani_5d70ee42-9694-496c-8825-cdf8b817c74f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-8-morti-e-68-feriti-in-attacco-a-mashhad_b3f736d6-bc2c-4465-9854-19e369e2111f.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.rainews.it/video/2027/01/fumo-nero-sopra-la-citta-iraniana-di-mashhad-dopo-il-presunto-attacco-statunitense-israeliano-video-6fbc2ecf-a0f5-4f0f-958e-c6cc7e9701e5.html" rel="noopener noreferrer" target="_blank">RaiNews</a>, <a href="https://www.agi.it/estero/news/2027-01-02/iran-aerei-attacco-voli-40784654/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+  <h2 class="sec">Cronaca</h2>
+  
+  <details class="story" data-id="780d971755">
+    <summary>
+      
+        <div class="row">
+          <img src="https://tg24.sky.it/assets/images/43d642298b7065c1bba87448b229fb76bfd51163/skytg24/it/cronaca/2026/12/31/botti-capodanno-sequestri/bombe_100.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.hero') ? this.closest('.hero').remove() : this.remove()">
+          <div class="head">
+            <div class="meta">18:36 · <span class="cov">4 testate</span><span class="badge">✓ letta</span></div>
+            <h3>Morto Attilio Fini, il più longevo ct di scherma italiana: aveva 96 anni</h3>
+            <p class="teaser">(Adnkronos) - A darne notizia la Federazione Italiana Scherma</p>
+          </div>
+        </div>
+      
+    </summary>
+    
+    <div class="credit">Foto: Sky TG24</div>
+    <div class="body">
+      
+        <p>Sky TG24: Secondo la Questura di Napoli sono 21 le persone ferite in città, 35 quelle in provincia e 11 in totale i minorenni. I due casi più gravi sono quelli di una 12enne colpita da un proiettile vagante mentre era affacciata al balcone di casa e di una 18enne gravemente ustionata…</p><p>Sky TG24: Un giovane di 28 anni ha perso la vita a causa dell&#39;esplosione di un petardo. A Pompei si indaga per risalire alla provenienza: probabilmente era un botto illegale</p><p>Adnkronos: (Adnkronos) - Una seconda stagione della sua vita professionale è stata dedicata alla saggistica storica, pubblicata da Mondadori</p><p>Adnkronos: (Adnkronos) - A darne notizia la Federazione Italiana Scherma</p>
+      
+      
+      
+      <a class="readmore" href="https://tg24.sky.it/cronaca/2027/01/01/botti-feriti-napoli-italia-news" rel="noopener noreferrer" target="_blank">Leggi l'articolo completo su Sky TG24 →</a>
+      <div class="sources">Fonti:
+        <a href="https://tg24.sky.it/cronaca/2027/01/01/botti-feriti-napoli-italia-news" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://tg24.sky.it/cronaca/video/2027/01/02/pompei-morto-petardo-indagini-1150880" rel="noopener noreferrer" target="_blank">Sky TG24</a>, <a href="https://www.adnkronos.com/cultura/morto-giornalista-carlo-maria-lomartire_ViofGaMiJ8QU6yMADUEiY" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.adnkronos.com/sport/morto-attilio-fini-scherma-italiana-96-anni_3lzzGwE91rKTneqhMnjnvV" rel="noopener noreferrer" target="_blank">Adnkronos</a>, <a href="https://www.ansa.it/sito/notizie/sport/altrisport/2027/01/02/morto-attilio-fini-il-ct-piu-longevo-e-vincente-della-scherma-italiana_83316863-a340-4745-936d-878673f8d2f1.html" rel="noopener noreferrer" target="_blank">ANSA</a>, <a href="https://www.agi.it/estero/news/2027-01-02/scherma-attilio-fini-40783982/" rel="noopener noreferrer" target="_blank">AGI</a>
+      </div>
+    </div>
+  </details>
+  
+  
+
+  <div class="done">Sei aggiornato.<small>5 fatti scelti tra 209 · 816 articoli da 22/23 feed</small></div>
+
+  <footer>
+    Archivio:
+    <a href="../edizioni/2027-01-02-sera.html">02/01 sera</a><a href="../edizioni/2027-01-02-mattino.html">02/01 mattino</a><a href="../edizioni/2027-01-01-sera.html">01/01 sera</a><a href="../edizioni/2027-01-01-mattino.html">01/01 mattino</a><a href="../edizioni/2026-12-31-sera.html">31/12 sera</a><a href="../edizioni/2026-12-31-mattino.html">31/12 mattino</a><a href="../edizioni/2026-12-30-sera.html">30/12 sera</a><a href="../edizioni/2026-12-30-mattino.html">30/12 mattino</a><a href="../edizioni/2026-12-29-sera.html">29/12 sera</a><a href="../edizioni/2026-12-29-mattino.html">29/12 mattino</a>
+    <p><button type="button" class="linkbtn" id="tour-open">Guida di AlbaNews</button></p>
+    <p>Rassegna privata per uso personale. I testi sono sintesi originali; i diritti di foto e articoli restano alle testate.</p>
+  </footer>
+</div>
+
+<div class="overlay tour" id="tour" role="dialog" aria-modal="true" aria-label="Guida di AlbaNews">
+  <div class="dialog">
+    <div class="step on">
+      <div class="ico">☀️</div>
+      <h2>Benvenuti in AlbaNews</h2>
+      <p>La vostra rassegna stampa: i fatti che contano, senza inseguire i click.</p>
+      <ul>
+        <li><b>Alle 7:00</b> l'edizione del mattino: 15 notizie.</li>
+        <li><b>Alle 19:00</b> l'edizione della sera: 5 novità.</li>
+      </ul>
+      <p class="hint">Le notizie sono scelte in base a quante testate ne parlano, non in base a quello che leggete. Chi la usa vede la stessa edizione.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📰</div>
+      <h2>Come si legge</h2>
+      <ol>
+        <li><b>Tocca una notizia</b> per aprirla e leggerla qui.</li>
+        <li><b>Perché conta</b>: l'impatto in una frase.</li>
+        <li><b>Spunto di conversazione</b>: un'idea da usare in riunione o a cena.</li>
+        <li>In fondo, il link all'articolo originale.</li>
+      </ol>
+      <p class="hint">In alto scorre la striscia Mercati: spread, Borsa, petrolio, gas.</p>
+    </div>
+    <div class="step">
+      <div class="ico">✓</div>
+      <h2>Non perdi niente</h2>
+      <p>Le notizie che apri vengono segnate come <b>lette</b>.</p>
+      <p>Le notizie importanti che salti ricompaiono in <b>“Ti sei perso”</b>, in cima all'edizione successiva, per 48 ore.</p>
+      <p class="hint">L'elenco è legato a questo telefono: niente account, niente registrazione. Ogni telefono ha il suo.</p>
+    </div>
+    <div class="step">
+      <div class="ico">📲</div>
+      <h2>Mettila sul telefono</h2>
+      <div class="os" data-os="installed"><p>AlbaNews è già installata su questo telefono. 👍</p></div>
+      <div class="os" data-os="ios">
+        <p>Su iPhone, da <b>Safari</b>:</p>
+        <ol><li>tocca <b>Condividi</b> (il quadrato con la freccia in su);</li><li>scegli <b>Aggiungi alla schermata Home</b>;</li><li>conferma con <b>Aggiungi</b>.</li></ol>
+      </div>
+      <div class="os" data-os="android">
+        <p>Su Android, da <b>Chrome</b>:</p>
+        <button type="button" class="next install" id="tour-install">Installa AlbaNews</button>
+        <ol><li>apri il menu <b>⋮</b> in alto a destra;</li><li>scegli <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.</li></ol>
+      </div>
+      <div class="os" data-os="other"><p>Apri questo indirizzo dal telefono: su iPhone con Safari, su Android con Chrome. Poi aggiungila alla schermata Home dal menu del browser.</p></div>
+      <p class="hint">Avrai l'icona di AlbaNews come un'app, a schermo intero, e l'ultima edizione resta leggibile anche senza rete.</p>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="nav">
+      <button type="button" class="skip" id="tour-skip">Salta</button>
+      <button type="button" class="next" id="tour-next">Avanti</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="who-dialog" role="dialog" aria-modal="true" aria-labelledby="who-title">
+  <div class="dialog">
+    <h2 id="who-title">Il tuo nome</h2>
+    <p>Facoltativo: serve solo per salutarti. Resta su questo telefono.</p>
+    <form id="who-form">
+      <input id="who-input" maxlength="30" placeholder="Inserisci il tuo nome" autocomplete="given-name">
+      <button type="submit" class="choice">Salva</button>
+    </form>
+    <button type="button" class="choice add" id="who-cancel">Annulla</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Il dispositivo è l'identità: notizie lette e "Ti sei perso" restano su questo telefono (localStorage).
+  // Il nome è facoltativo e serve solo per il saluto.
+  var mem = {};
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return k in mem ? mem[k] : d; } }
+  function set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function del(k) { delete mem[k]; try { localStorage.removeItem(k); } catch (e) {} }
+
+  var READ_KEY = "albanews.read";
+  var name = get("albanews.name", null);
+  // chi aveva scelto un profilo nella versione precedente non perde le notizie lette
+  var oldMe = get("albanews.me", null);
+  if (oldMe) {
+    if (get(READ_KEY, null) === null) set(READ_KEY, get("albanews.read." + String(oldMe).toLowerCase(), {}));
+    if (!name) { name = oldMe; set("albanews.name", name); }
+    del("albanews.me"); del("albanews.users");
+  }
+
+  var dialog = document.getElementById("who-dialog");
+  var form = document.getElementById("who-form");
+  var input = document.getElementById("who-input");
+
+  function readSet() { return get(READ_KEY, {}); }
+
+  function paint() {
+    var read = readSet();
+    var cards = document.querySelectorAll(".story");
+    var main = 0, mainRead = 0;
+    cards.forEach(function (c) {
+      var isRead = !!read[c.dataset.id];
+      c.classList.toggle("read", isRead);
+      if (!c.closest("#catchup")) { main++; if (isRead) mainRead++; }
+    });
+    var box = document.getElementById("catchup");
+    if (box) {
+      var pending = 0;
+      box.querySelectorAll(".story").forEach(function (c) {
+        // resta visibile finché è aperta, poi sparisce alla prossima visita
+        var hide = !!read[c.dataset.id] && !c.open;
+        c.style.display = hide ? "none" : "";
+        if (!hide) pending++;
+      });
+      box.style.display = pending ? "block" : "none";
+    }
+    document.getElementById("who").hidden = false;
+    document.getElementById("who-hello").textContent = name ? "Ciao " + name + " ·" : "";
+    document.getElementById("who-change").textContent = name ? "cambia nome" : "aggiungi il tuo nome";
+    document.getElementById("who-count").textContent = "Lette " + mainRead + " di " + main;
+  }
+
+  function openDialog() {
+    input.value = name || "";
+    dialog.classList.add("show");
+    input.focus();
+  }
+  form.onsubmit = function (e) {
+    e.preventDefault();
+    var n = input.value.trim().replace(/\s+/g, " ");
+    if (n) { name = n.charAt(0).toUpperCase() + n.slice(1); set("albanews.name", name); }
+    else { name = null; del("albanews.name"); }
+    dialog.classList.remove("show");
+    paint();
+  };
+  document.getElementById("who-cancel").onclick = function () { dialog.classList.remove("show"); };
+  document.getElementById("who-change").onclick = openDialog;
+
+  document.querySelectorAll(".story").forEach(function (c) {
+    c.addEventListener("toggle", function () {
+      if (!c.open) return;
+      var read = readSet();
+      if (!read[c.dataset.id]) { read[c.dataset.id] = Date.now(); set(READ_KEY, read); }
+      paint();
+    });
+  });
+
+  // --- Guida alla prima apertura ---
+  var tour = document.getElementById("tour");
+  var steps = tour.querySelectorAll(".step");
+  var dots = tour.querySelectorAll(".dots span");
+  var nextBtn = document.getElementById("tour-next");
+  var cur = 0;
+  var afterTour = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var ua = navigator.userAgent || "";
+  var os = standalone ? "installed" : /iphone|ipad|ipod/i.test(ua) ? "ios" : /android/i.test(ua) ? "android" : "other";
+  tour.querySelectorAll(".os").forEach(function (el) { el.style.display = el.dataset.os === os ? "block" : "none"; });
+
+  function showStep(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    nextBtn.textContent = i === steps.length - 1 ? "Inizia" : "Avanti";
+  }
+  function closeTour() {
+    tour.classList.remove("show");
+    set("albanews.tour", 1);
+    var cb = afterTour; afterTour = null;
+    if (cb) cb();
+  }
+  function openTour(cb) { afterTour = cb || null; showStep(0); tour.classList.add("show"); }
+  nextBtn.onclick = function () { if (cur < steps.length - 1) showStep(cur + 1); else closeTour(); };
+  document.getElementById("tour-skip").onclick = closeTour;
+  document.getElementById("tour-open").onclick = function () { openTour(null); };
+
+  // pulsante "Installa" su Android (quando il browser lo permette)
+  var deferred = window.__albanewsInstall || null;
+  var installBtn = document.getElementById("tour-install");
+  function showInstall() { if (deferred) installBtn.style.display = "block"; }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; showInstall(); });
+  showInstall();
+  installBtn.onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; installBtn.style.display = "none"; });
+  };
+
+  // lettura anche senza rete
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js").catch(function () {});
+  }
+
+  paint();
+  if (!get("albanews.tour", 0)) openTour(null);
+})();
+</script>
+</body>
+</html>
