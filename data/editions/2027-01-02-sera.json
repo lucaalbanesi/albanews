@@ -1,6 +1,6 @@
 {
  "edition": "sera",
- "status": "draft",
+ "status": "final",
  "date": "2027-01-02",
  "generated_at": "2027-01-02T17:36:01.164725+00:00",
  "local_time": "18:36",
@@ -33,8 +33,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/3d8b9dee8e1e050a93def1623c521f0edbfd8427/skytg24/it/politica/2027/01/02/iran-meloni-vertice-leader-ue/MELONI_IRAN.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La presidente del Consiglio, Giorgia Meloni, sta rientrando in Italia in anticipo rispetto a quanto inizialmente previsto, dopo aver trascorso alcuni giorni di vacanza a Istanbul. Secondo quanto si apprende, la decisione è legata all'evolversi della situazione in Iran. La premier ha inoltre proposto al presidente del Consiglio europeo, Antonio Costa, di convocare una riunione straordinaria dei…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -54,8 +53,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/02/1798851637673_AFPETEEXvHighResTopshotIsraelIranUsWar.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La presidente del Consiglio Giorgia Meloni ha proposto al presidente Antonio Costa la convocazione di una riunione straordinaria dei leader Ue in videoconferenza per discutere della situazione tanto in Iran quanto a Cuba. Lo riferisce una nota di Palazzo Chigi. Meloni, a quanto si apprende, sta rientrando anticipatamente in Italia a causa dell'evoluzione della situazione bellica in Medioriente.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -68,8 +66,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/c869dd5738c96fdfe3b483515f85d471.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Su proposta del ministro della Difesa, Guido Crosetto, la presidente del Consiglio, Giorgia Meloni, ha autorizzato l'invio della fregata della Marina militare 'Carabiniere' in prossimità di Cipro. Il ministro Crosetto ne ha disposto l'impiego, in coordinamento con il capo di Stato Maggiore della Difesa, Luciano Portolano, per contribuire alla sicurezza dell'isola e del Mediterraneo orientale.\nLa…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -250,12 +247,12 @@
    ],
    "section": "politica",
    "score": 5.9,
-   "headline": "Guerra Iran, Meloni rientra in anticipo in Italia e chiede vertice leader Ue",
-   "teaser": "La premier sta rientrando a Roma, dopo alcuni giorni di vacanza a Istanbul, alla luce dell'evolversi della situazione in Iran. Proposta al presidente del Consiglio europeo Antonio Costa una riunione straordinaria per discutere anche della crisi a Cuba. Tajani: \"Pronto a riferire in Parlamento fin da oggi pomeriggio\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Iran, Meloni anticipa il rientro e chiede un vertice Ue straordinario",
+   "teaser": "Dopo l'attacco di Stati Uniti e Israele all'Iran, la premier lascia Istanbul prima del previsto e propone a Costa una videoconferenza dei leader europei su Iran e Cuba.",
+   "body": "Giorgia Meloni ha interrotto in anticipo alcuni giorni di vacanza a Istanbul e sta tornando a Roma. La scelta, secondo quanto riportano le agenzie, è legata all'evoluzione della situazione in Iran dopo l'attacco condotto nella notte da Stati Uniti e Israele contro obiettivi nel Paese.\n\nUna nota di Palazzo Chigi riferisce che la premier ha proposto al presidente del Consiglio europeo, Antonio Costa, una riunione straordinaria dei leader dell'Unione in videoconferenza, dedicata sia all'Iran sia alla crisi a Cuba. Dal governo la linea indicata è che la priorità resta \"la sicurezza degli italiani\".\n\nSul fronte operativo, il ministro degli Esteri Antonio Tajani ha riunito in mattinata la Farnesina, sentito gli ambasciatori e attivato l'Unità di crisi; si è detto pronto a riferire in Parlamento già nel pomeriggio. Su proposta del ministro della Difesa Guido Crosetto, Meloni ha autorizzato l'invio della fregata della Marina 'Carabiniere' nei pressi di Cipro, per contribuire alla sicurezza dell'isola e del Mediterraneo orientale. Secondo l'ANSA sale anche il livello di allerta per i militari italiani.\n\nLe opposizioni, compatte, chiedono all'esecutivo di condannare quello che definiscono l'ennesimo attacco unilaterale di Trump. Palazzo Chigi, in una nota, ha espresso profonda preoccupazione per la ripresa delle ostilità e invitato tutte le parti alla moderazione. Resta da vedere se e quando Costa convocherà il vertice.",
+   "why_it_matters": "L'Italia si muove su diplomazia, tutela dei connazionali e presenza militare nel Mediterraneo orientale, mentre la pressione politica interna sul governo cresce.",
+   "talking_point": "Se la crisi in Iran si allunga, quanto è pronta la nostra azienda a gestire rischi su personale in trasferta, forniture ed energia?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/ad140827f1813d069be0b86f195211dfe45e6f38/skytg24/it/mondo/video/2027/01/02/1150829_1798861458059_thumb_494.0000001_1798862422892.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -281,8 +278,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/5b74417c991ed2520fd1a32a9a1e1bea6ff6b3cd/skytg24/it/mondo/2027/01/02/guerra-iran-italiani-medio-oriente/voli_iran_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Secondo quanto riferito da diversi media, fra cui Associated Press, gli attacchi di Stati Uniti e Israele contro l’Iran potrebbero durare per giorni (GLI AGGIORNAMENTI LIVE). Una circostanza che sta già avendo delle ripercussioni sul traffico aereo e, di conseguenza, sugli spostamenti degli italiani che sono partiti per il Medio Oriente per trascorrere le vacanze. A questi, si aggiungono le…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -306,8 +302,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2026/10/16/1792148281581_rainewsaefeababaceffee.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "L'attacco congiunto di Stati Uniti e Israele e all'Iran si ripercuote anche in alta quota con numerosi voli cancellati. Sono 17 i voli cancellati all'aeroporto di Roma Fiumicino da e per il Medio Oriente. A saltare otto voli in arrivo provenienti da Tel Aviv, uno dall'aeroporto internazionale Zayed di Abu Dhabi, uno da Dubai e uno da Doha, e di nove in partenza con le stesse destinazioni. “A…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -335,8 +330,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2023/9/8/27cfc3e7675512a06ff5f6b8618ef871.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono 17 i voli cancellati per\nla giornata di oggi da e per lo scalo di Roma Fiumicino, a\nseguito del riesplodere delle tensioni in tutto il medio\noriente. Si tratta di 8 voli in arrivo, 5 provenienti da Tel\nAviv, uno dall'aeroporto internazionale Zayed di Abu Dhabi, uno\nda Dubai e uno da Doha, e di 9 in partenza con sempre le stesse\ndestinazioni. Le compagnie coinvolte al momento…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -369,12 +363,12 @@
    ],
    "section": "esteri",
    "score": 5.5877,
-   "headline": "Attacco all'Iran, caos nei cieli tra ritardi e voli cancellati. Turisti italiani bloccati in Kenya",
-   "teaser": "Ripercussioni in tutto il mondo, le compagnie aeree invitano i passeggeri in partenza a verificare lo stato del volo prima di recarsi in aeroporto. Solo a Fiumicino 17 voli cancellati da e per per il Medio Oriente",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attacco all'Iran: voli cancellati e italiani bloccati in Medio Oriente",
+   "teaser": "Spazi aerei chiusi in Iran e Iraq, disagi negli scali del Golfo e 17 voli cancellati a Fiumicino. Tajani: circa 100.000 italiani nell'area.",
+   "body": "L'offensiva di Stati Uniti e Israele contro l'Iran si sta riflettendo sul traffico aereo. Iran e Iraq hanno chiuso il proprio spazio aereo e diverse compagnie hanno cancellato o rinviato voli; secondo l'ANSA i disagi riguardano molti aeroporti del Golfo, con vettori come Emirates ed Etihad coinvolti. Associated Press, citata da Sky TG24, riporta che gli attacchi potrebbero durare giorni.\n\nA Roma Fiumicino sono stati cancellati 17 collegamenti da e per il Medio Oriente: 8 in arrivo (5 da Tel Aviv, uno ciascuno da Abu Dhabi, Dubai e Doha) e 9 in partenza verso le stesse destinazioni. Lo scalo non segnala però disagi nei terminal. Le compagnie invitano i passeggeri a verificare lo stato del volo prima di andare in aeroporto.\n\nIl ministro degli Esteri Antonio Tajani ha indicato in circa 100.000 gli italiani presenti nell'area, e la Farnesina sconsiglia esplicitamente nuove partenze verso i Paesi della regione. Molti sono turisti di rientro dalle vacanze: RaiNews segnala italiani bloccati in Kenya, mentre la Repubblica parla di migliaia di persone in coda negli scali di Dubai e Abu Dhabi e di rincari su alberghi e rotte alternative.\n\nMeghnagi, presidente della comunità ebraica di Milano, riferisce di molti italiani fermi in Israele, dove gli aeroporti resterebbero chiusi fino a martedì sera, e chiede all'Unità di crisi di organizzare il rientro.",
+   "why_it_matters": "Il blocco degli hub del Golfo colpisce viaggiatori, trasferte di lavoro e logistica aerea, con possibili effetti a catena su costi e tempi dei collegamenti verso l'Asia.",
+   "talking_point": "Con gli hub del Golfo in difficoltà, abbiamo un piano per trasferte e spedizioni che oggi passano da Dubai, Doha o Abu Dhabi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/5b74417c991ed2520fd1a32a9a1e1bea6ff6b3cd/skytg24/it/mondo/2027/01/02/guerra-iran-italiani-medio-oriente/voli_iran_ansa.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -400,8 +394,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cfbac08135bdf9959a8f2a6ff1ebad616453f4b8/skytg24/it/mondo/video/2027/01/02/1150833_1798865831870_thumb_494.0000001_1798870134356.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati e per assassinare il presidente americano Donald Trump con droni armati, esplosivi e armi chimiche. Sono alcune delle accuse mosse dagli Stati Uniti all'Iran per giustificare la nuova offensiva militare contro la Repubblica islamica"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -414,8 +407,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/2cab8283a03a99cefe7b34d690bbe22c4b530c9f/skytg24/it/mondo/2027/01/02/guerra-iran-usa-fentanyl-uccisione-trump/Trump.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nPiani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati e complotti per assassinare il presidente Donald Trump con droni armati, esplosivi e armi chimiche: sono queste le accuse con cui gli Stati Uniti hanno motivato la nuova offensiva militare assieme a Israele contro l'Iran (SEGUI GLI AGGIORNAMENTI IN DIRETTA).\nQuello che devi sapere\nL'annuncio dei raid e…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -435,8 +427,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/02/1798901346331_AFPEUXTLvHighResUsIsraelIranPoliticsTrump.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Donald Trump ha minacciato di distruggere le infrastrutture energetiche ed economiche dell'Iran qualora Teheran dovesse rispondere alla nuova offensiva militare statunitense, colpendo gli impianti energetici dei Paesi della regione. “Che questa dichiarazione serva a mettere in chiaro che, se l'Iran attaccherà in qualsiasi modo o forma le infrastrutture energetiche regionali, le sue infrastrutture…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -546,12 +537,12 @@
    ],
    "section": "esteri",
    "score": 4.7983,
-   "headline": "Dai missili con armi chimiche al fentanyl e i piani per uccidere Trump, le accuse Usa all'Iran",
-   "teaser": "AGI - \"Dal novembre 2026 l'Iran ha accelerato lo sviluppo di testate caricate con armi chimiche per il rilascio di agenti chimici, con l'obiettivo di dotarsi nel giro di pochi mesi di missili in grado di impiegarle\". È quanto affermano il direttore dell'Intelligence nazionale americana, Jay Clayton, e il direttore della Cia, John Ratcliffe, in una dichiarazione congiunta riportata su X dal giornalista di Axios Barak Ravid. Le altre accuse degli Usa all'Iran Piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati e per assassinare il presidente americano Donald Trump con droni armati, esplosivi e armi chimiche. \"L'Iran vuole uccidere Trump\" Sono alcune delle accuse mosse dagli Stati Uniti all'Iran per giustificare la nuova offensiva militare contro la Repubblica islamica. Nella dichiarazione con cui ha annunciato i raid, Trump ha denunciato la \"condotta sempre più sfrontata\" di Teheran negli ultimi mesi, accusandola di aver accelerato lo sviluppo di armi chimiche, \"compresi piani per disperdere fentanyl sotto forma di aerosol su grandi centri abitati\", e di aver orchestrato una \"vasta campagna di complotti e omicidi mirati\" contro di lui, i membri del suo governo, i parlamentari americani, le loro famiglie e il personale militare . \"Non solo il presidente nel mirino\" A fornire ulteriori dettagli è stato l'ambasciatore americano all'Onu, Mike Waltz, prossimo portavoce della Casa Bianca. \"L'intelligence americana mostra che i complotti dei Guardiani della rivoluzione per compiere omicidi mirati si sono intensificati per portata e dimensioni\", ha scritto su X. Nel mirino dei Pasdaran, secondo il diplomatico, ci sarebbero, oltre al presidente, i membri della sua famiglia, il vicepresidente, i segretari di Stato, al Tesoro e alla Guerra, il capo di Stato maggiore congiunto, il comandante del Centcom, diversi ambasciatori e membri del Congresso, militari americani e le loro famiglie, oltre a ex funzionari statunitensi. Come, secondo gli Usa, l'Iran vuole uccidere Trump \"Nello specifico, i piani in corso per assassinare il presidente Trump prevedono l'impiego di ordigni esplosivi improvvisati , droni armati e armi chimiche letali\", ha precisato Waltz. \"Non permetteremo mai a un regime terroristico jihadista radicale di assassinare la sua famiglia, i membri del suo governo e i suoi concittadini\", ha aggiunto.Trump ha inoltre accusato Teheran di aver pianificato attentati attraverso cellule jihadiste in tutto l'Occidente, di cercare di dotarsi di missili a più lunga gittata in grado di colpire le capitali occidentali e di sviluppare droni d'attacco da far arrivare clandestinamente ai terroristi in tutto il mondo. Tra le altre accuse figurano la ripresa della corsa all'atomica, il posizionamento di mine e la chiusura dello Stretto di Hormuz per provocare una carenza mondiale di petrolio ed energia, oltre all'uccisione di 75mila manifestanti iraniani. \"Esorto il Congresso e il mondo a esaminare le specifiche informazioni di intelligence che ho recentemente desecretato. Così facendo, sarà chiaro a tutti che avevo il dovere assoluto di intervenire\", ha sostenuto Trump, definendo i pasdaran \"la fonte mondiale del terrorismo islamico\" e un \"cancro\" che \"deve essere estirpato\".",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Le accuse Usa all'Iran per giustificare i raid, Teheran smentisce",
+   "teaser": "Washington parla di armi chimiche, fentanyl aerosolizzato e piani per uccidere Trump. I Pasdaran negano tutto; Cina e Ue condannano gli attacchi.",
+   "body": "Per motivare la nuova offensiva militare condotta insieme a Israele, gli Stati Uniti hanno elencato una serie di accuse contro l'Iran. In una dichiarazione congiunta diffusa su X dal giornalista di Axios Barak Ravid, il direttore dell'Intelligence nazionale Jay Clayton e il direttore della Cia John Ratcliffe sostengono che da novembre 2026 Teheran abbia accelerato lo sviluppo di testate con agenti chimici, puntando ad avere in pochi mesi missili in grado di usarle.\n\nTra le altre accuse: piani per disperdere fentanyl sotto forma di aerosol su grandi città e complotti per assassinare Donald Trump con droni armati, esplosivi e armi chimiche. Trump ha aggiunto la ripresa della corsa all'atomica, la minaccia di mine nello Stretto di Hormuz e di attentati, definendo i Pasdaran \"un cancro da estirpare\". Ha inoltre avvertito che, se l'Iran colpirà gli impianti energetici dei Paesi vicini, gli Usa distruggeranno le infrastrutture energetiche ed economiche iraniane.\n\nLa Guardia Rivoluzionaria respinge tutto come \"menzogne\". Negli Stati Uniti i democratici accusano il presidente di essere fuori controllo.\n\nLe reazioni internazionali sono critiche: Cina e Unione europea condannano gli attacchi e Pechino chiede l'immediata fine delle operazioni. Libano e Pakistan invitano alla moderazione, mentre in Israele sono arrivate critiche al premier Gadi Eisenkot.",
+   "why_it_matters": "Il richiamo a Hormuz e alle infrastrutture energetiche tocca direttamente petrolio e gas: un'escalation su questo fronte avrebbe effetti immediati su prezzi e mercati.",
+   "talking_point": "Quanto pesa sui nostri costi un'eventuale tensione nello Stretto di Hormuz, e abbiamo coperture sul prezzo dell'energia?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/cfbac08135bdf9959a8f2a6ff1ebad616453f4b8/skytg24/it/mondo/video/2027/01/02/1150833_1798865831870_thumb_494.0000001_1798870134356.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -576,8 +567,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/cefb6da6f96ce2992a8e1543f4602ae07519fc77/skytg24/it/mondo/video/2027/01/01/1150812_1798837774473_thumb_494.0000001_1798840217283.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È salito a venti morti, tra cui due bambini e sette membri della stessa famiglia, il bilancio degli attacchi sferrati nelle ultime ore dalle truppe israeliane sulla Striscia di Gaza, il numero più alto in un solo giorno da quando si è insediato al governo Gadi Eisenkot. Raid dell'esercito israeliano contro militanti palestinesi nella Striscia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -590,8 +580,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/2/c0713aa2d79d2d8f4efc4b88cabf3e73.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Almeno 161 morti e 765 feriti in\nattacchi aerei che hanno colpito 28 province iraniane: lo\nriferisce il capo dei servizi di emergenza dell'Iran e lo\nriporta Anadolu. \n                                    \nRiproduzione riservata © Copyright ANSA"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -604,8 +593,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/2/0319a3b591efe9a088e8dd038a137dca.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il ministero della Salute iraniano\nha dichiarato che i nuovi attacchi condotti da Stati Uniti e\nIsraele hanno finora causato 97 vittime e il ferimento di\ncentinaia di altre persone. In un post su X, il portavoce del\nministero, Hossein Kermanpour, ha riferito di un bilancio di 97\nmorti e 389 feriti, aggiungendo che tra le vittime figurano\ndonne e bambini. \n                                   …"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -682,12 +670,12 @@
    ],
    "section": "esteri",
    "score": 4.75,
-   "headline": "Teheran, almeno 161 morti e 765 feriti in attacchi aerei",
-   "teaser": "Lo riferisce il capo dei servizi di emergenza dell'Iran",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Iran, sale il bilancio dei raid: almeno 161 morti",
+   "teaser": "Secondo i servizi di emergenza iraniani i feriti sono 765 in 28 province. Vittime anche in Iraq e Kuwait.",
+   "body": "Il bilancio degli attacchi aerei di Stati Uniti e Israele sull'Iran continua a salire nel corso della giornata. L'ultimo dato, riportato da Anadolu al capo dei servizi di emergenza iraniani e ripreso dall'ANSA, parla di almeno 161 morti e 765 feriti, con raid che hanno colpito 28 province.\n\nPoche ore prima il portavoce del ministero della Salute, Hossein Kermanpour, aveva indicato su X 97 morti e 389 feriti, sottolineando che tra le vittime ci sono donne e bambini. Media iraniani hanno riferito in mattinata di 8 morti e 68 feriti in un attacco a Mashhad.\n\nIl conflitto produce vittime anche fuori dai confini iraniani. In Iraq l'ultimo bilancio citato dall'ANSA è di 28 morti e 120 feriti negli attacchi della giornata. In Kuwait tre cittadini egiziani sono morti e altre tre persone sono rimaste ferite negli attacchi attribuiti all'Iran.\n\nI numeri sono destinati a essere aggiornati nelle prossime ore.",
+   "why_it_matters": "L'estensione delle vittime a Iraq e Kuwait indica un conflitto che si allarga al Golfo, con rischi per la stabilità regionale e per le rotte energetiche.",
+   "talking_point": "Se il conflitto si estende ai Paesi del Golfo, quali nostri clienti o fornitori nella regione sarebbero più esposti?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/cefb6da6f96ce2992a8e1543f4602ae07519fc77/skytg24/it/mondo/video/2027/01/01/1150812_1798837774473_thumb_494.0000001_1798840217283.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -712,8 +700,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/43d642298b7065c1bba87448b229fb76bfd51163/skytg24/it/cronaca/2026/12/31/botti-capodanno-sequestri/bombe_100.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un uomo di 28 anni è morto a Pompei (Napoli) per l'esplosione di un petardo di Capodanno. La vittima si trovava nel proprio appezzamento di terreno, quando, secondo una prima ricostruzione dei fatti, ha fatto esplodere un artificio pirotecnico che gli è deflagrato tra le mani, provocandone il decesso. A intervenire, nel rione Fontanelle, la polizia.\nCirca 300 feriti in tutta Italia\nSecondo i dati…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -726,8 +713,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9e07931c46f9705813fe1dcb11936bccd896e825/skytg24/it/cronaca/video/2027/01/02/1150880_1798896545224_thumb_494.0000001_1798896795789.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un giovane di 28 anni ha perso la vita a causa dell'esplosione di un petardo. A Pompei si indaga per risalire alla provenienza: probabilmente era un botto illegale"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -742,8 +728,7 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ad-22747126b23d-576bf61cb041-1000/format/medium/lomartire_ipa.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una seconda stagione della sua vita professionale è stata dedicata alla saggistica storica, pubblicata da Mondadori\nCarlo Maria Lomartire, giornalista e scrittore, autore di numerose biografie e saggi dedicati alla storia politica e sociale italiana, è morto a Milano all'età di 83 anni. I funerali, come riporta l'Adnkronos, saranno celebrati martedì 5 gennaio, alle ore 11, nella chiesa del…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -792,12 +777,12 @@
    ],
    "section": "cronaca",
    "score": 4.4877,
-   "headline": "Morto Attilio Fini, il più longevo ct di scherma italiana: aveva 96 anni",
-   "teaser": "(Adnkronos) - A darne notizia la Federazione Italiana Scherma",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Botti di Capodanno: un morto a Pompei, circa 300 feriti in Italia",
+   "teaser": "Un 28enne ucciso da un petardo probabilmente illegale. Nel Napoletano 56 feriti, tra cui una 12enne colpita da un proiettile vagante sul balcone di casa.",
+   "body": "Il bilancio dei festeggiamenti di Capodanno registra una vittima e circa 300 feriti in tutta Italia. A Pompei un uomo di 28 anni è morto nel rione Fontanelle: secondo una prima ricostruzione si trovava nel suo terreno quando un artificio pirotecnico gli è esploso tra le mani. Sul posto è intervenuta la polizia, che indaga sulla provenienza del petardo, con ogni probabilità illegale.\n\nLa Questura di Napoli conta 21 feriti in città e 35 in provincia; 11 sono minorenni. I casi più gravi riguardano una ragazza di 12 anni raggiunta da un proiettile vagante mentre era affacciata al balcone e una 18enne con ustioni gravi causate dallo scoppio di petardi. Feriti sono segnalati anche nel resto del Paese, dal Nord al Sud.\n\nA Pompei, intanto, prosegue l'inchiesta per capire da dove arrivasse il petardo che ha ucciso il 28enne.",
+   "why_it_matters": "Il bilancio riapre il tema di controlli e sanzioni su fuochi d'artificio illegali e armi, con costi per sanità e ordine pubblico.",
+   "talking_point": "Ogni anno gli stessi numeri: divieti locali e controlli funzionano davvero, o serve un approccio diverso sulla filiera dei botti illegali?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/43d642298b7065c1bba87448b229fb76bfd51163/skytg24/it/cronaca/2026/12/31/botti-capodanno-sequestri/bombe_100.jpeg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -847,5 +832,6 @@
   "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2027-01-02T17:37:37.364947+00:00"
 }
