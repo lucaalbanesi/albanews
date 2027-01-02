@@ -1,0 +1,1764 @@
+{
+ "edition": "mattino",
+ "status": "draft",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T05:36:05.864329+00:00",
+ "local_time": "06:36",
+ "top": [
+  "9abab39748",
+  "684baf8752",
+  "2e30df2785",
+  "d63885c896",
+  "185321b41e"
+ ],
+ "sections": {
+  "economia": [
+   "b09b0d0553",
+   "a3f381ef00",
+   "2bacb35182"
+  ],
+  "politica": [
+   "0fd9b6ae5a",
+   "c71d0b4941"
+  ],
+  "esteri": [
+   "d0f3a9e973",
+   "0c81364d6f"
+  ],
+  "scienza": [
+   "98bff30b1f"
+  ],
+  "cultura": [
+   "d71e2a5c98"
+  ],
+  "sport": [
+   "8112dd5fcb"
+  ]
+ },
+ "stories": [
+  {
+   "id": "b09b0d0553",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "La storia dell'euro che usiamo da 25 anni",
+     "summary": "",
+     "url": "https://tg24.sky.it/economia/video/2027/01/01/la-storia-delleuro-che-usiamo-da-25-anni-1150718",
+     "published": "2027-01-02T05:36:07.773089+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/335f34d2b6d9dc17fbb6c092429ae7424229fdbf/skytg24/it/economia/video/2027/01/01/1150718_1798804647529_thumb_494.0000001_1798806624710.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La storia dell'euro che usiamo da 25 anni\nEconomia"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "L'euro compie 25 anni, la moneta unica vista dai giovani",
+     "summary": "Una generazione cresciuta senza conoscere le lire racconta i vantaggi della valuta europea: stabilità, maggiore potere d'acquisto e nuove opportunità. Sullo sfondo, l'invito di Mattarella a trasformare la paura in forza",
+     "url": "https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html",
+     "published": "2027-01-01T18:27:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia e finanza",
+      "euro",
+      "Valuta",
+      "Europa",
+      "rainews"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/01/1798828016628_.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Per chi è nato e cresciuto con l'euro, è difficile immaginare un'Europa in cui attraversare un confine significava anche cambiare valuta. Le nuove generazioni non hanno conosciuto lire e marchi e considerano ormai naturale utilizzare la stessa moneta in Paesi diversi.\nMa l'euro non è soltanto una comodità. È una valuta forte e stabile, che garantisce un potere d'acquisto superiore rispetto a…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+     "summary": "Un quarto di secolo nell'anno più pericoloso per il futuro comune dei Ventisette",
+     "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+     "published": "2027-01-01T12:49:03+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/4/2/189b10145ad766c5294380bdaa0a0d17.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un quarto di secolo nelle tasche degli europei a simboleggiare un'Unione che, sebbene bistrattata, esiste e resiste e in certi campi, economia per prima, è ormai molto più integrata ed indissolubile di quanto pensi il più sovranista dei cittadini e dei governi Ue. Perché, se la casa degli italiani si è rivalutata espressa in euro e se da Helsinki ad Atene, da Lisbona al Baltico si paga il conto…"
+    }
+   ],
+   "section": "economia",
+   "score": 3.5377,
+   "headline": "La storia dell'euro che usiamo da 25 anni",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/335f34d2b6d9dc17fbb6c092429ae7424229fdbf/skytg24/it/economia/video/2027/01/01/1150718_1798804647529_thumb_494.0000001_1798806624710.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "a3f381ef00",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Autostrade, dal 1° gennaio 2027 aumento dei pedaggi del 2,1%",
+     "summary": "Lo ha segnalato in una nota il Mit, parlando di un \"adeguamento dei pedaggi autostradali contenuto, in linea con l’indice di inflazione programmata per il 2027\"",
+     "url": "https://tg24.sky.it/motori/2027/01/01/autostrade-aumento-pedaggi-2027",
+     "published": "2027-01-02T05:36:07.773808+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/4f6f453be22f93373f499101cfa0d2fbb78075e9/skytg24/it/motori/2025/12/30/autostrade-pedaggi-aumenti/autostrade_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Con l'arrivo del 2007 viene registrato anche un aumento, in media, dei pedaggi autostradali. Lo conferma il Ministero delle Infrastrutture e dei Trasporti in una nota. Il Mit, viene spiegato, conferma un \"adeguamento dei pedaggi autostradali contenuto al 2,10%, in linea con l’indice di inflazione programmata per il 2027, per le società concessionarie con contratto in vigore e con Piani…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Autostrade più care, scattano gli aumenti. Pedaggi su del 2,1%",
+     "summary": "Il Mit dà il via libera. Su alcune tratte, come la Pedemontana, la crescita delle tariffe è anche più alta. Protestano le opposizioni",
+     "url": "https://www.repubblica.it/economia/2027/01/02/news/autostrade_pedaggi_rincari_primo_gennaio-425840528/",
+     "published": "2027-01-02T00:00:00+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+     "summary": "Mit, rincaro 'contenuto e in linea con l'inflazione programmata'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html",
+     "published": "2027-01-01T10:54:30+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/ca55ce10b27c88d6395faae34c29435a.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Scatta da oggi l'adeguamento dei\npedaggi autostradali. Il rincaro stabilito dal ministero delle\nInfrastrutture e dei Trasporti, d'intesa con il ministero\ndell'Economia e delle Finanze è del 2,1%. Si stratta, sottolinea\nil Mit, di un aumento \"contenuto\" e in linea con l'indice di\ninflazione programmata per il 2027. La variazione riguarda le\nsocietà concessionarie con contratto in vigore e con…"
+    }
+   ],
+   "section": "economia",
+   "score": 3.4377,
+   "headline": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+   "teaser": "Mit, rincaro 'contenuto e in linea con l'inflazione programmata'",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/4f6f453be22f93373f499101cfa0d2fbb78075e9/skytg24/it/motori/2025/12/30/autostrade-pedaggi-aumenti/autostrade_ansa.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "2bacb35182",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Home banking sospeso fino al 4 gennaio, cosa sta succedendo alle banche e perché",
+     "summary": "I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio . La sospensione, scattata alle 18 del 31 dicembre, è stata stabilita in via precauzionale per consentire la manutenzione straordinaria legata alle numerose offensive hacker del periodo natalizio.",
+     "url": "https://tg24.sky.it/economia/2027/01/01/home-banking-sospeso-perche",
+     "published": "2027-01-02T05:36:07.773338+00:00",
+     "section": "economia",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8004a868156f77331d49584658309e6b37df756c/skytg24/it/economia/2026/04/02/caro-carburanti-misure-ue/01_ipa_misure_ue_smart_working.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nI clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio. La sospensione, scattata alle 18 del 31 dicembre, è stata stabilita in via precauzionale per consentire la manutenzione straordinaria legata alle numerose offensive hacker del periodo…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
+     "summary": "Il gruppo postale: stiamo verificando. Intrusioni hacker di fine anno negli altri due istituti che avvertono i clienti: sottratti i dati personali. Mediobanca Premier blocca i bonifici istantanei",
+     "url": "https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219/",
+     "published": "2027-01-01T19:15:33+00:00",
+     "section": "economia",
+     "categories": [
+      "Economia"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
+     "summary": "Sospensione dal Cse per precauzione, clienti non possono fare bonifici e operazioni online",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+     "published": "2027-01-01T13:10:30+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/56aa8f4d685f0fa33377594a75003212.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio.\nLa sospensione, scattata alle 18 del 31 dicembre, è stata decisa in via precauzionale per consentire la manutenzione straordinaria successiva ai numerose offensive hacker del periodo natalizio. Sui rischi e le…"
+    }
+   ],
+   "section": "economia",
+   "score": 3.4377,
+   "headline": "Home banking sospeso fino al 4 gennaio, cosa sta succedendo alle banche e perché",
+   "teaser": "I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio . La sospensione, scattata alle 18 del 31 dicembre, è stata stabilita in via precauzionale per consentire la manutenzione straordinaria legata alle numerose offensive hacker del periodo natalizio.",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/8004a868156f77331d49584658309e6b37df756c/skytg24/it/economia/2026/04/02/caro-carburanti-misure-ue/01_ipa_misure_ue_smart_working.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "la Repubblica",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "0fd9b6ae5a",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Mattarella al Papa: \"Conflitti di inusitata drammaticità e minacce nucleari\"",
+     "summary": "Lo ha scritto il Presidente della Repubblica, in un messaggio inviato a Leone XIV, in occasione della Giornata Mondiale della Pace. \"A soffrirne le più brutali e intollerabili conseguenze sono anzitutto le categorie più fragili e meritevoli di protezione speciale\", ha sottolineato il Capo dello Stato",
+     "url": "https://tg24.sky.it/politica/2027/01/01/mattarella-papa-leone-xiv-lettera",
+     "published": "2027-01-02T05:36:07.773776+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/1270a8318d7139f83c83330cc25b367af7e433f7/skytg24/it/cronaca/2026/12/20/papa-leone-sergio-mattarella-parioli-roma/MXW6S123Z2TBFU45XKR.JPG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "In occasione della Giornata Mondiale della Pace, il Presidente della Repubblica, Sergio Mattarella, ha inviato un messaggio a Papa Leone XIV. \"Ai nostri giorni, i conflitti armati hanno raggiunto soglie di inusitata drammaticità. Il tributo pagato in termini di vittime, militari e civili, come di devastazioni materiali, è immane. A soffrirne le più brutali e intollerabili conseguenze sono…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Allarme di Mattarella: 'Tornano cannoniere e minacce nucleari. L'Ia aiuta gli attacchi'",
+     "summary": "Messaggio ai giovani, abbiamo bisogno di voi e di più umanità. Basta odio politico",
+     "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+     "published": "2027-01-01T19:35:35+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/ad7f8ac4d8eaee3efbc04cd29bb2ca65.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"L'ordine internazionale rischia di andare in frantumi\": bisogna tornare all'umanità, stemperare l'odio dilagante, ma soprattutto fermare chi rispolvera \"cannoniere\" per attaccare Stati più piccoli e minaccia l'uso del nucleare. Mezzi di distruzione di massa che sono per di più guidati da un'intelligenza artificiale senza coscienza e limiti etici. E' duro il monito del presidente della…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'",
+     "summary": "Applauso bipartisan al Colle. Apprezzati il passaggio sui giovani e l'allarme sull'Ia",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
+     "published": "2027-01-01T19:18:15+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/1a1ef45fed4c41afcb82a35c21489e35.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "La politica italiana si congeda dal 2026 raccogliendosi con un plauso bipartisan attorno alle parole di Sergio Mattarella. Ma, sulla soglia dell'anno elettorale, nelle diverse sottolineature dei leader affiora già la trama del confronto destinato ad animare i prossimi mesi. A cominciare dal legame inscindibile che il capo dello Stato stabilisce tra la pace - da non confondere con il…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Il monito di Mattarella: \"La centralità dell'uomo contro le guerre e l'IA senza controlli\"",
+     "summary": "AGI - La centralità della persona umana, con la sua \"coscienza\" e la sua \"responsabilità\", come argine ai rischi connessi a una intelligenza artificiale priva di controlli e al dilagare di \"conflitti armati di inusitata drammaticità\". Il messaggio del Presidente della Repubblica a Papa Leone XIV , in occasione della Giornata della Pace, riprende il cuore del messaggio di fine anno agli italiani. Nel messaggio a reti unificate, Mattarella aveva citato e ringraziato il Papa per l'enciclica 'Magnifica Humanitas', una costante negli interventi pubblici del Capo dello Stato che hanno ad oggetto l'intelligenza artificiale. La pace nella giustizia e nella ragione E immediatamente dopo: \" La pace è il primo diritto dei popoli \". Oggi, Mattarella ribadisce il concetto aggiungendo che, ben lungi dal costituire una \"ingenua suggestione irenistica\", la pace è possibile. \"Pace nella giustizia e pace nella ragione\", sottolinea il Presidente. Rispetto al discorso agli italiani - un discorso intimo, in cui si è rivolto direttamente alle famiglie - Mattarella chiama in causa la politica: \"Chi ha a cuore le sorti dell'umanità, pur nel coraggio di affrontare realtà talvolta ostili, preparandosi a sopportare e fronteggiare aggressioni e minacce, non può che anelare a una comunità degli Stati che interagisca pacificamente e cooperi, ricercando tenacemente ciò che ci accomuna\". L'appello alla politica per una guida etica delle scelte Il riferimento alle realtà ostili così come alle aggressioni e alle minacce sembra guardare all'Ucraina e al dibattito sull'invio di aiuti in armi. La pace, ha detto Mattarella nel discorso di fine anno, \"non è un concetto astratto. Non va confusa con il vassallaggio\", ma \"è fatta di vita e di libertà delle persone. E bisogna saperla costruire e difendere. La libertà non si riceve in dono\". Da qui l'appello alla politica, \"a quanti hanno responsabilità nella gestione della cosa pubblica\" perché si adoperino \"per garantire una guida etica delle scelte politiche\". Intelligenza artificiale e guerre, il rischio della spersonalizzazione Conflitti armati e intelligenza artificiale sono temi sempre più intrecciati tra loro e il Presidente della Repubblica non manca di segnalarlo quando nel messaggio al Pontefice scrive che \"il ricorso alla forza nei rapporti internazionali sembra oggi perfino incentivato, anche a causa della 'spersonalizzazione' che consegue all'utilizzo sempre più diffuso dell'intelligenza artificiale nei teatri di guerra. Scelte da cui dipende la vita e la morte possono essere assunte al di fuori di ogni limite di coscienza e di responsabilità\". L'odio online e i rischi degli algoritmi Oltre al piano dei rapporti internazionali, c'è poi quello interno. L'intelligenza artificiale è spesso lo strumento per diffondere odio, un concetto che il Capo dello Stato vorrebbe lasciare indietro, all'anno appena concluso. \"C'è una parola - e la realtà che raffigura - che vorrei che il nuovo anno lasciasse alle proprie spalle, rimuovendola: odio\". Odio che spesso, aggiunge Mattarella, \"non ha neppure un volto: si nasconde dietro un profilo falso, un algoritmo; i suoi messaggi vengono persino generati artificialmente. Un insulto sui social può pesare per anni sulla vita di un ragazzo. Le parole spesso diventano gesti: medici e infermieri aggrediti, donne assassinate da chi diceva di amarle, adolescenti con i coltelli, l'odio politico, anche da parte di chi cerca di inquinare con la violenza le manifestazioni\". Parole particolarmente significative alla vigilia di un anno elettorale e della lunga campagna elettorale che sembra già partita. L'appello del Papa a disarmare l'intelligenza artificiale Guerre che si affastellano l'una sull'altra, intelligenza artificiale incontrollata, odio diffuso: uno scenario che suscita \"interrogativi\" e \"inquietudine\" e di fronte al quale l'appello del Papa a \"disarmare l'intelligenza artificiale\" rappresenta un \"riparo\" e una \"speranza\" per \"uomini e donne di buona volontà\", sottolinea ancora il Presidente Mattarella.",
+     "url": "https://www.agi.it/politica/news/2027-01-01/mattarella-ia-centralita-persona-40775094/",
+     "published": "2027-01-01T19:16:33+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/191538581-2cd0a39d-36a8-4880-aae7-9325638a3a45.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mattarella, conflitti di inusitata drammaticità e minacce nucleari",
+     "summary": "\"C'è l'illusione che un algoritmo consenta di dominare dinamiche escalatorie\"",
+     "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_0346cb36-5e6f-454d-a14a-ad7bf6ffc644.html",
+     "published": "2027-01-01T10:10:48+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 3.5483,
+   "headline": "Mattarella al Papa: \"Conflitti di inusitata drammaticità e minacce nucleari\"",
+   "teaser": "Lo ha scritto il Presidente della Repubblica, in un messaggio inviato a Leone XIV, in occasione della Giornata Mondiale della Pace. \"A soffrirne le più brutali e intollerabili conseguenze sono anzitutto le categorie più fragili e meritevoli di protezione speciale\", ha sottolineato il Capo dello Stato",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/1270a8318d7139f83c83330cc25b367af7e433f7/skytg24/it/cronaca/2026/12/20/papa-leone-sergio-mattarella-parioli-roma/MXW6S123Z2TBFU45XKR.JPG",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "AGI"
+   ]
+  },
+  {
+   "id": "c71d0b4941",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "E' morto Ettore, il padre del leader della Lega Matteo Salvini",
+     "summary": "\"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni\", ha scritto il vicepremier sui social. Diversi i messaggi di vicinanza espressi dalle personalità politica, da Meloni a La Russa, da Fontana a Giuli",
+     "url": "https://tg24.sky.it/cronaca/2027/01/01/ettore-salvini-morto",
+     "published": "2027-01-02T05:36:07.773190+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/29584842d48c7e26c144bdd81beafa896b6be3a4/skytg24/it/cronaca/2027/01/01/ettore-salvini-morto/Screenshot_2027-01-01_121353.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Lutto nella famiglia del leader della Lega, Matteo Salvini. Si è spento ieri il padre Ettore, che avrebbe compiuto 82 anni il prossimo marzo. Lo stesso vicepremier ha lasciato un ultimo messaggio al padre sui social. \"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni\". E, poi, ancora: \"Grazie per la tua gentilezza, la tua…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Lutto per Matteo Salvini, morto il padre Ettore: \"Ci mancherai\"",
+     "summary": "AGI - È morto Ettore Salvini , padre del vicepremier e leader della Lega Matteo. Aveva 81 anni. Si è spento al Policlinico di Milano. \"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni. Grazie per la tua gentilezza, la tua simpatia, il tuo coraggio e la tua generosità. Grazie di tutto, papà. Insieme alla mamma, alla tua adorata Barbara, ai tuoi stupendi nipoti, ai parenti e ai tuoi amici di una vita, ti abbracciamo forte. Ci mancherai. A Dio, papà. Porta il nostro abbraccio ai nonni\", ha scritto sui social il leader della Lega Matteo Salvini. Il cordoglio del mondo politico e la vicinanza di Meloni Vicinanza a Salvini è stata espressa dal mondo politico ed esponenti del governo. \"Sono vicina, in queste ore di grande dolore, al mio amico Matteo Salvini per la scomparsa del caro papà Ettore. Mi stringo con affetto a lui e alla sua famiglia. A tutti loro mando un abbraccio forte e sincero\". Lo scrive in un post su X, la presidente del Consiglio Giorgia Meloni.",
+     "url": "https://www.agi.it/politica/news/2027-01-01/matteo-salvini-morte-padre-40775588/",
+     "published": "2027-01-01T19:28:10+00:00",
+     "section": "politica",
+     "categories": [
+      "Politica",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/192708001-62190878-7b20-4419-a12a-1b748ace70fe.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Muore il padre di Salvini, il cordoglio della politica",
+     "summary": "Il leader della Lega posta una foto da bambino: 'Ti voglio bene papà, ci mancherai'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
+     "published": "2027-01-01T18:54:15+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/103e1ea7bba7a7f3c7dce93f86265b50.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "\"Ciao papà. Ti voglio bene\". Matteo Salvini sceglie una fotografia che lo ritrae ancora bambino, tra le braccia del padre Ettore, per dirgli addio. Ad accompagnarla, parole di gratitudine per un affetto che le parole forse non sono mai riuscite a esprimere appieno \"in questi 53 anni\".\nNel congedo affidato ai social c'è il lessico familiare del vicepremier - dalla mamma Silvana alla sorella…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "E' morto Ettore Salvini, padre del leader della Lega",
+     "summary": "Meloni, vicina a Matteo in queste ore di grande dolore",
+     "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-padre-del-leader-della-lega_469c7615-bed1-4457-8ef9-dd3a10b4e89f.html",
+     "published": "2027-01-01T11:40:48+00:00",
+     "section": "politica",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "politica",
+   "score": 3.5,
+   "headline": "E' morto Ettore, il padre del leader della Lega Matteo Salvini",
+   "teaser": "\"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni\", ha scritto il vicepremier sui social. Diversi i messaggi di vicinanza espressi dalle personalità politica, da Meloni a La Russa, da Fontana a Giuli",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/29584842d48c7e26c144bdd81beafa896b6be3a4/skytg24/it/cronaca/2027/01/01/ettore-salvini-morto/Screenshot_2027-01-01_121353.png",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "9abab39748",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Iran, Usa e Israele lanciano nuovo attacco su larga scala. Rappresaglia di Teheran",
+     "summary": "Esplosioni segnalate in molte città, compresa Mashhad, nel Nord Est del Paese: qui l'obiettivo sarebbe stato Mojtaba Khamenei. Il regime degli ayatollah risponde con lancio di missili verso Israele: esplosioni a Tel Aviv, sirene e stato d'emergenza in tutto il Paese. Sale a 20 morti, tra cui 7 membri della stessa famiglia, il bilancio dei bombardamenti e colpi d'arma da fuoco dell'esercito israeliano che dall'alba hanno la Striscia di Gaza",
+     "url": "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta",
+     "published": "2027-01-02T05:36:07.771456+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/72b13615d540c8a7fd80520a7496c90e10a594f6/skytg24/it/mondo/2026/04/04/guerra-iran-usa-israele-diretta/caccia_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nSecondo il New York Post, Donald Trump ha ordinato un nuovo attacco sull'Iran. Insieme agli Usa partecipa all'operazione, che è stata chiamata \"Vera alleanza\". Forti esplosioni sono state udite a est di Teheran e nella città di Mashhad, nel Nord Est dell'Iran, luogo di sepoltura di Alì Khamenei e di nascita del figlio Mojtaba, che stando ad al Arabiya sarebbe stato l'obiettivo del…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Iran, Usa e Israele attaccano. Axios: ucciso Mojtaba Khamenei. DIRETTA",
+     "summary": "Esplosioni segnalate in molte città, compresa Mashhad, nel Nord Est del Paese: qui l'obiettivo sarebbe stato Mojtaba Khamenei che secondo gli israeliani sarebbe stato ucciso. Il regime degli ayatollah risponde con lancio di missili \"in direzione del nemico\". Sirene e stato d'emergenza dichiarato in Israele. Trump: \"Teheran non avrà mai un'arma nucleare\"",
+     "url": "https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta",
+     "published": "2027-01-02T05:36:07.771167+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/46f3e3cd0354bc2de4f1ec8bd3bd2d653966e7b4/skytg24/it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta/GettyImages-2310973841.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nGli Stati Uniti hanno lanciato insieme a Israele un nuovo attacco su larga scala contro l'Iran. Secondo quanto riferito dalla Cnn, l'operazione dovrebbe durare dai tre ai sette giorni. \"Questa sera gli Stati Uniti hanno colpito la Repubblica Islamica dell'Iran con un attacco missilistico, aereo e tramite droni, di una portata raramente riscontrabile nell'era militare moderna\", ha…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco all'Iran, le foto dei missili lanciati da Teheran su Israele",
+     "summary": "Dopo l'attacco congiunto di Usa e Israele, Teheran ha risposto con almeno cinque ondate di missili che hanno raggiunto i cieli israeliani",
+     "url": "https://tg24.sky.it/mondo/2027/01/02/attacco-alliran-le-foto-dei-missili-su-israele",
+     "published": "2027-01-02T05:36:07.771126+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/d5767e84b21302b112a9e27d37771758a7d83e89/skytg24/it/mondo/2027/01/02/attacco-alliran-le-foto-dei-missili-su-israele/GettyImages-2311924808.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Dopo l'attacco congiunto di Usa e Israele, Teheran ha risposto con almeno cinque ondate di missili che hanno raggiunto i cieli israeliani\nDal tuffo nel Tevere ai riti simili diffusi in molte parti del pianeta. Fare un bagno in acqua...\nÈ passato un anno dal rogo al Constellation dove morirono 41 persone e 115 rimasero ferite. Per...\nLa mezzanotte che ha aperto il 2027 è scattata già ieri nelle…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Missili su Israele dopo l'attacco all'Iran",
+     "summary": "Dopo l'attacco congiunto di Usa e Israele, l'Iran ha risposto con lanci di missili balistici contro Tel Aviv e Gerusalemme. Le difese israeliane sono state impegnate nel respingere gli attacchi, mentre il governo ha dichiarato lo stato d'emergenza e le sirene hanno risuonato in tutto il Paese",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/02/missili-iran-israele-1150825",
+     "published": "2027-01-02T05:36:07.771094+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/f5b9dd2ac256ca98fe49618a45921ec3ecadadf8/skytg24/it/mondo/video/2027/01/02/1150825_1798852983335_thumb_494.0000001_1798854522792.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Iran, Usa e Israele attaccano: la rassegna stampa",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/02/guerra-iran-usa-e-israele-attaccano-la-rassegna-stampa-1150827",
+     "published": "2027-01-02T05:36:07.771013+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a6c357e0d78a1e9fdf18908da1dd14d63c563a24/skytg24/it/mondo/video/2027/01/02/1150827_1798859447409_thumb_494.0000001_1798862422317.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Usa e Israele tornano a colpire l'Iran. Missili di Teheran su Israele e paesi del Golfo",
+     "summary": "Nel mirino Khamenei. Mezzaluna Rossa iraniana: raid su almeno 27 province su 31. Israele, appello a raggiungere i rifugi. Un morto e due feriti a Dubai per la caduta di detriti aerei. Rezaei: \"Daremo a Usa e Israele una lezione indimenticabile\"",
+     "url": "https://www.rainews.it/maratona/2027/01/axios-usa-e-israele-hanno-lanciato-attacco-iran-esplosioni-in-diverse-citta-969bb766-9b52-46d9-bc86-df1e4b85bed5.html",
+     "published": "2027-01-02T04:27:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "Negoziati",
+      "tregua",
+      "attacco all'iran",
+      "stragi",
+      "bombardamenti",
+      "bombe al fosforo",
+      "genocidio",
+      "Guerra Iran-Usa",
+      "Guerra Iran-Stati Uniti",
+      "Guerra Iran-Israele-Usa",
+      "Stati Uniti",
+      "Teheran",
+      "Siria",
+      "Libano",
+      "Palestina",
+      "Stretto di Hormuz",
+      "Gaza",
+      "Iran",
+      "Tel Aviv",
+      "Yemen",
+      "hormuz",
+      "USA",
+      "Israele",
+      "Bahrein",
+      "Qatar",
+      "Hamas",
+      "Iran",
+      "Donald Trump",
+      "Abbas Araghchi",
+      "Pierbattista Pizzaballa",
+      "Knesset",
+      "Benjamin Netanyahu",
+      "Israele",
+      "Yashar",
+      "Masoud Pezeshkian",
+      "Gadi Eisenkot"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798845005767_vlcsnaphms.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+     "summary": "Obiettivo meeting con capo pasdaran. Per Trump possibilità morte sono '50-50 o 70-30'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html",
+     "published": "2027-01-02T03:29:12+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Usa e Israele attaccano l'Iran, scatta operazione 'Vera Alleanza': nel mirino i leader e gli impianti nucleari",
+     "summary": "(Adnkronos) - Trump: \"Dovevo agire\". Teheran risponde con lancio di missili contro Israele",
+     "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-trump-guerra-news-2-gennaio_3VQjQeMrZLvalk1RHf2hZu",
+     "published": "2027-01-02T01:49:08+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-227341764907-4c31f4afb17f-1000/format/medium/trump_eisenkot_fg_020127.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Attacco Usa-Israele all'Iran: nel mirino i vertici di Teheran e il nucleare",
+     "summary": "Raid Usa-Israele su nucleare e vertici iraniani dopo lo stallo su Hormuz. Trump avverte: \"Tornate a trattare o colpiremo la vostra energia\"",
+     "url": "https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-nel-mirino-i-vertici-di-teheran-e-il-nucleare-17bf1618-1991-4c29-a828-b8d57025a4fe.html",
+     "published": "2027-01-02T01:20:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Conflitto",
+      "attacchi",
+      "Iran",
+      "Teheran",
+      "USA"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798850792667_vlcsnaphms.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Attacco Usa-Israele all'Iran: raid su Teheran e Mashhad, nel mirino Khamenei",
+     "summary": "In serata vertici d'emergenza alla Casa Bianca e a Londra con il premier Burnham, dopo l'evacuazione dell'ambasciata britannica a Teheran",
+     "url": "https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-raid-su-teheran-e-mashhad-nel-mirino-khamenei--5611e42e-ba62-4531-b297-e00bd8007d1e.html",
+     "published": "2027-01-02T00:18:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "Guerre",
+      "Iran",
+      "USA",
+      "Cuba"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798847801155_ranframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Axios, Usa e Israele hanno lanciato attacco a Iran",
+     "summary": "",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_2dbd8566-aee2-4a41-a9ec-c9981410c105.html",
+     "published": "2027-01-01T23:02:22+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare",
+     "summary": "Raid con aerei, missili e droni, nel mirino Khamenei. Trump: fanatici, mio dovere reagire. La Cnn: durerà giorni. Scatta la rappresaglia, forti esplosioni a Tel Aviv e Gerusalemme",
+     "url": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/",
+     "published": "2027-01-01T22:12:58+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Medio Oriente, le news. Usa e Israele lanciano l'attacco all'Iran, esplosioni in tutto il Paese. Dubbi sulla sorte di Khamenei",
+     "summary": "Trump: “Era mio dovere agire, pasdaran cancro da estirpare. Volevano spargere fentanyl nei cieli delle grandi città”. Teheran lancia missili, esplosioni a Tel Aviv, Gerusalemme, Baghdad e nei Paesi del Golfo",
+     "url": "https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/",
+     "published": "2027-01-01T21:24:16+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Channel 12, 'Israele in massima allerta per un possibile attacco Usa a Iran'",
+     "summary": "",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_88d92ed7-110a-4209-ae28-55b1fd4d895f.html",
+     "published": "2027-01-01T19:26:58+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Usa e Israele attaccano l'Iran, raid per uccidere Khamenei. Teheran lancia missili, esplosioni a Tel Aviv",
+     "summary": "(Adnkronos) - Trump: \"Iran voleva disperdere fentanyl aerosolizzato su grandi città\"",
+     "url": "https://www.adnkronos.com/internazionale/esteri/usa-iran-oggi-guerra-attacco-teheran-ultime-notizie_1KAepqKdNAP3by3p8dEkIw",
+     "published": "2027-01-01T18:40:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-22733db1addc-6b2e6e3f37d9-1000/format/medium/israele_missili_afp_0201.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
+     "summary": "Declassificata lettera al Capitol, 'l'Avana rafforza legami con avversari Stati Uniti'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_f3f75093-8233-4500-af6d-a9609b3de39d.html",
+     "published": "2027-01-01T16:58:50+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco all'Iran, media: \"Colpito edifico con Mojtaba Khamenei\"",
+     "summary": "Alcuni degli attacchi sferrati da Stati Uniti e Israele nella città di Mashhad avrebbero colpito la zona in cui sarebbe nascosta la guida suprema dell'Iran. Al momento non c'è una conferma ufficiale anche se secondo Axios Israele avrebbe assicurato agli Usa che il leader supremo sia stato ucciso",
+     "url": "https://tg24.sky.it/mondo/2027/01/02/attacco-usa-iran-obiettivo-mojtaba-khamenei",
+     "published": "2027-01-02T05:36:07.771366+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/af54b8ff6d938947f6e400d1439253a2983406e1/skytg24/it/mondo/2026/04/18/iran-mojtaba-khamenei/mojtaba_khamenei_ansa.JPG",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Chi è Mojtaba Khamenei, la Guida suprema dell'Iran nel mirino del nuovo attacco Usa-Israele",
+     "summary": "(Adnkronos) - Figlio dell'ex leader Ali Khamenei, ucciso lo scorso anno dai raid israeliani e statunitensi, nelle scorse ore sarebbe stato colpito il suo bunker a Mashhad",
+     "url": "https://www.adnkronos.com/internazionale/esteri/chi-e-mojtaba-khamenei-iran-raid-usa-israele_6MzIJunXhHTJjbt4Zk2OiQ",
+     "published": "2027-01-02T05:25:50+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-22738ef7171c-79cc16684f48-1000/format/medium/mojtaba_khamenei.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'",
+     "summary": "La tv iraniana, colpito in casa insieme alla moglie",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_8850c5ab-b825-4361-a7d5-6cb795c52200.html",
+     "published": "2027-01-02T03:26:12+00:00",
+     "section": null,
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Chi è Mojtaba Khamenei, l’ispiratore di brogli e repressione cresciuto nelle stanze del potere",
+     "summary": "Ripubblichiamo questo articolo dell’8 marzo 2026. Il ritratto del nuovo leader iraniano quasi mai apparso in pubblico. Ma al centro dell’intreccio tra religiosi e pasdaran. Dopo l’attacco di Usa e Israele non sono ancora note le sue condizioni",
+     "url": "https://www.repubblica.it/esteri/2027/01/02/news/mojtaba_khamenei_ritratto_della_guida_suprema_iraniana_operazione_usa_israele_iran-425840670/",
+     "published": "2027-01-01T23:53:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Attacco all'Iran, sirene di allarme a Tel Aviv: la gente corre nei rifugi",
+     "summary": "La popolazione corre a cercare riparo mentre risuonano le sirene e i missili vengono intercettati nei cieli",
+     "url": "https://www.rainews.it/video/2027/01/attacco-alliran-sirene-di-allarme-a-tel-aviv-la-gente-corre-nei-rifugi-israele-dc780ebf-6252-4c58-8f79-7a54457402c0.html",
+     "published": "2027-01-02T04:44:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "attacco all'iran",
+      "Israele"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798865052998_vlcsnap.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Missili dall'Iran su Israele: sirene in tutto il Paese, popolazione nei rifugi",
+     "summary": "Attacco Usa-Israele in Iran: ripartono le ostilità dopo mesi di negoziati in stallo sullo Stretto di Hormuz e sul nucleare di Teheran",
+     "url": "https://www.rainews.it/video/2027/01/missili-dalliran-su-israele-sirene-in-tutto-il-paese-popolazione-nei-rifugi-0e523bdd-0947-4754-a591-e0931dd2a856.html",
+     "published": "2027-01-02T01:05:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "attacco Iran",
+      "Tel Aviv",
+      "USA",
+      "Israele"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798851349927_vlcsnaphms.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Iran, le prime immagini dell'attacco a Teheran",
+     "summary": "La notte tra l'1 e il 2 gennaio, Stati Uniti e Israele hanno lanciato un nuovo attacco su vasta scala contro l'Iran. Ecco le prime immagini della capitale iraniana diffuse da Reuters",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/02/iran-attacco-usa-teheran-foto-1150823",
+     "published": "2027-01-02T05:36:07.771330+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/7f85dd5b49ffbcbf16c6f6695d3a3cdf1d21c03d/skytg24/it/mondo/video/2027/01/02/1150823_1798850079383_thumb_494.0000001_1798850169884.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco all'Iran, Teheran: metteremo in ginocchio Usa e Israele",
+     "summary": "\"I combattenti coraggiosi e pronti al sacrificio del Paese metteranno in ginocchio l'America bellicista, il regime sionista assassino di bambini e i loro sostenitori, e daranno loro una lezione storica e indimenticabile\", ha affermato in un comunicato la massima autorità di sicurezza dell'Iran, il Consiglio Supremo di Sicurezza Nazionale",
+     "url": "https://tg24.sky.it/mondo/2027/01/02/attacco-iran-teheran",
+     "published": "2027-01-02T05:36:07.771228+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/5231fbf77742307739c9084702d0907ffc283079/skytg24/it/mondo/video/2026/12/31/1150676_1798756410547_thumb_494.0000001_1798756688050.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Attacchi di Usa e Israele contro l'Iran: esplosioni in diverse città. Trump: \"Risposta a c...",
+     "summary": "AGI - Il presidente americano, Donald Trump , ha ordinato un nuovo attacco all'Iran. Lo riporta il New York Post, dopo le prime notizie di esplosioni a Mashaad e Teheran . Notizia confermata anche da Axios che ha riferito che Stati Uniti e ISraele hanno lanciato attacchi su più obbiettivi in Iran. Esplosioni sono state segnalate nelle province iraniane del Khuzestan e di Kermanshah e nelle città di Karaj e Qom , rispettivamente a ovest e a sud di Teheran. Decine di aerei da guerra israeliani sono decollati dalle loro basi nel nord di Israele. Lo riferisce al Jazeera. Secondo l'emittente israeliana Kan aerei da combattimento americani sono stati avvistati vicino alla città irachena di Erbil , nella regione curda. Esplosioni sono state udite anche a Tel Aviv, altre segnalate a Dubai mentre sono entrate in azione le difese aeree degli Emirati Arabi Uniti. Sirene di allarme risuonano anche nella base aerea Prince Sultan, in Arabia Saudita. Lo riportano i media regionali. I raid militari congiunti di Stati Uniti e Israele contro l'Iran sono destinati a proseguire per diversi giorni. Lo fa riferimento alla Cnn, citando cinque fonti a conoscenza della questione. Una delle fonti ha descritto l'operazione come una ripresa \"su larga scala\" delle ostilita'. Secondo una fonte israeliana a conoscenza della pianificazione, l'operazione dovrebbe durare dai tre ai sette giorni. Media, Mojtaba Khamenei era in edificio colpito La guida suprema iraniana Mojtaba Khamenei era nell'edificio colpito da un bombardamento a Mashhad. Lo riporta al Arabiya citando fonti israeliane. Sul raid circolano numerose voci non confermate in rete. Il corrispondente diplomatico di i24 Guy Azriel ha scritto su X di avere appreso da fonte statunitense \"che si presume che l'eliminazione a Mashhad sia riuscita\". I raid aerei su Teheran avevano come obbiettivo le abitazioni di alcuni dei massimi leader iraniani, oltre alla guida suprema Mojtaba Khamenei . Lo scrive il New York Times citando fonti iraniane. Le case prese di mira sono state quelle del primo vicepresidente Mohammad Reza Aref , del presidente del Parlamento Mohammad Bagher Ghalibafm, del ministro della giustizia Gholam-Hossein Mohseni-Ejei e del ministro dell'Interno Eskandar Momeni . A Mashaad, nel bunker con Khameni, c'era anche il comandante in capo delle Guardie della Rivoluzione, il generale Ahmad Vahidi . Le Forze di difesa israeliane (Idf) hanno confermato il lancio dell'operazione \"True Alliance\" (Vera Alleanza), un'operazione militare congiunta di Israele e Stati Uniti \"contro il regime del terrore iraniano\".\"I raid iniziali hanno preso di mira obiettivi militari in tutto l'Iran, tra cui comandanti militari, siti di lancio di missili e sistemi di difesa aerea nell'Iran centrale e occidentale\", hanno precisato le Idf.\"L'operazione mira a indebolire il programma nucleare iraniano, ostacolare gli sforzi per ricostituirlo e indebolire ulteriormente il regime del terrore iraniano, che continua a perseguire il suo obiettivo di distruggere Israele\", hanno aggiunto. Pasdaran, daremo lezione dolorosa e indimenticabile I Guardiani della rivoluzione hanno promesso di impartire a Stati Uniti e Israele una lezione che non dimenticheranno. \"Combattenti islamici, giovani ufficiali ed esperti della Guardia Rivoluzionaria forniranno lezioni dure e dolorose agli aggressori, al punto che i ricordi amari di quel dolore rimarranno per molti anni nella memoria dei nemici di questo popolo\", si legge in una nota dei Pasdaran diffusa dai media iraniani. \"Vi assicuriamo che rimarremo fedeli al patto che abbiamo stretto con Dio Onnipotente, con i due Imam rivoluzionari, con gli eroici martiri e con il grande popolo dell'Iran, e non permetteremo che il nemico aggressore sfugga alla distruzione che lui stesso ha causato\", insiste il comunicato. Il corpo delle Guardie Rivoluzionarie iraniane ha annunciato la prima ondata dell' Operazione Fath al-Mobin (Chiara vittoria) . Sono stati \"scatenati pesanti attacchi missilistici e con droni contro obiettivi di Usa e Israele in risposta alla rinnovata aggressione contro l'Iran\", si legge in una nota diffusa dai media iraniani. Trump, risposta a condotta di Teheran sempre più sfrontata Donald Trump ha rivendicato la legittimià della sua decisione di attaccare l'Iran. \"Questa sera, gli Stati Uniti hanno colpito la Repubblica islamica dell'Iran con un attacco missilistico, aereo e condotto con droni, di proporzioni raramente viste nell'era militare moderna. Avrebbero dovuto farlo molto tempo fa i presidenti che mi hanno preceduto, ma nessuno di loro ha avuto il coraggio o la volontà di farlo!\", ha scritto sul social Truth. Il presidente degli Stati Uniti Donald Trump ha accusato Teheran di \" condotta sfrontata \". \"La condotta sempre più sfrontata dell'Iran negli ultimi mesi comprende: una vasta e letale campagna di complotti e assassinii mirati contro il presidente, i membri del suo governo, i parlamentari americani, le loro famiglie e il personale militare statunitense\", ha scritto sul social Truth. \"Il rapido sviluppo di armi chimiche - ha aggiunto - compresi piani per disperdere fentanyl sotto forma di aerosol su vaste aree densamente popolate; Attacchi sempre più intensi contro il trasporto marittimo internazionale e il commercio mondiale, compreso il minamento e la chiusura dello Stretto di Hormuz, allo scopo di provocare una carenza globale di petrolio ed energia; una nuova accelerazione del programma volto a dotarsi di un'arma nucleare\". Trump ha parlato anche di \"attacchi terroristici pianificati attraverso l'utilizzo di cellule jihadiste in tutto l'Occidente\". Donald Trump, nel suo post pubblicato sul social Truth in cui ha confermato la ripresa dei bombardamenti in Iran, ha accusato Teheran di aver ricercato \"missili a maggiore gittata, in grado di colpire le capitali occidentali; lo sviluppo di droni d'attacco che possono essere introdotti clandestinamente nelle mani di terroristi in ogni parte del mondo\". \"E, più recentemente - ha aggiunto - l'uccisione di 75 mila manifestanti iraniani , mentre molti altri sono stati brutalmente e ingiustamente incarcerati. Invito il Congresso e il mondo intero a esaminare specifiche informazioni di intelligence che ho recentemente declassificato. Facendolo, sarà chiaro a tutti che avevo il dovere assoluto di intervenire\". Tra le accuse rivolte dal presidente degli Stati Uniti Donald Trump all'Iran c'è anche quello di un presunto piano iraniano per ucciderlo. Nel post pubblicato sul social Truth con cui ha annunciato la ripresa dei bombardamenti, Trump ha citato documenti dell'intelligence che mostrerebbero una \"vasta e letale campagna di complotti e assassinii mirati contro il presidente , i membri del suo governo, i parlamentari americani, le loro famiglie e il personale militare\". Eisenkot, eliminare minaccia nucleare per cambiamento Il premier israeliano Gadi Eisenkot ha spiegato la nuova offensiva in Iran con la necessita' di eliminare una minaccia nucleare e portare al cambiamento. \"Il regime ha intensificato i propri sforzi per dotarsi di capacita' nucleari e di distruzione di massa che costituirebbero una minaccia per Israele, per gli Stati Uniti e per il mondo libero. È una situazione che non possiamo accettare\", ha scritto in un comunicato. \"È giunto il momento di creare una nuova realtà in Medio Oriente, in cui non aleggi sopra le nostre teste una minaccia nucleare e non convenzionale, sotto un regime estremista e senza freni\", ha proseguito. \"Il nostro obiettivo è eliminare una grave minaccia e aprire la strada a un cambiamento strategico positivo. Potrebbe trattarsi di uno sforzo prolungato, ma siamo determinati\", ha assicurato. Trump aveva informato i leader del Golfo Il presidente americano Donald Trump ha parlato al telefono con diversi leader del Golfo poche ore prima dell'attacco all'Iran. Lo riferisce Fox News. Tra gli altri, Trump aveva sentito il principe ereditario dell'Arabia Saudita Mohammad bin Salman intorno alle 16 di oggi. Tajani sente Meloni, domani vertice con ambasciatori M.O. Dopo i primi attacchi militari in Iran il ministro degli Esteri Antonio Tajani ha sentito questa sera la presidente del Consiglio Giorgia Meloni per una prima valutazione a seguito dei contatti avuti con le ambasciate d'Italia a Teheran e Tel Aviv. Lo rende noto la Farnesina. Domani alle 9.30 alla Farnesina è stata convocata una riunione in video conferenza con tutti gli ambasciatori d'Italia nella regione mediorientale, prosegue la nota. Farnesina, l'unità di crisi è operativa Il ministro degli Esteri Antonio Tajani è in contatto con l'Ambasciata d'Italia a Teheran a seguito degli attacchi di questa sera. La sede conferma di aver udito le esplosioni e di essere in contatto con gli italiani registrati. L'Unita' di Crisi della Farnesina è al lavoro per monitorare costantemente la situazione. Lo rende noto la Farnesina. Per segnalazioni, è possibile contattare l'Ambasciata d'Italia a Teheran al 00989121035062 e l'Unita' di crisi al +39 0636225 o via mail a unita.crisi@esteri.it. Usa, preparativi per una possibile seconda ondata di raid contro Cuba Intanto gli Stati Uniti stanno schierando mezzi militari offensivi in vista di una possibile seconda ondata di raid contro Cuba, qualora il presidente Donald Trump dovesse ordinarla. Lo riferisce il Wall Street Journal, citando funzionari americani. I preparativi arrivano mentre l'amministrazione Trump ha avanzato una serie di ampie richieste ai vertici dell'isola dopo l'attacco di lunedì. Trump non ha ancora deciso sui nuovi raid contro Cuba Alcuni funzionari hanno tuttavia precisato che Trump non ha ancora preso una decisione definitiva su eventuali nuovi raid e intende lasciare spazio alla diplomazia. Il tentativo della sua amministrazione di sfruttare i raid contro una struttura cubana per i droni per accelerare l'avvio di negoziati formali con il regime si è finora arenato, scrive il quotidiano americano. Trump ha sentito Eisenkot Donald Trump ha sentito al telefono ieri il primo ministro israeliano Gadi Eisenkot e oggi ha in programma un'altra riunione con il suo team di sicurezza nazionale sull'Iran. Lo ha riferito Axios. La conversazione con Eisenkot è arrivata mentre si intensificano le voci di un nuovo possibile e imminente attacco americano. Israele in stato di massima allerta Ieri Trump ha detto sempre ad Axios di non avere ancora deciso ma sta discutendo con i suoi consiglieri sull'opportunità di riprendere gli attacchi cui, nel caso, si unirebbe Israele. Fonti israeliane hanno riferito oggi che l'esercito israeliano è in stato di massima allerta e pronto in caso di attacco. L'appello del Qatar a privilegiare la diplomazia La chiamata di Trump con Eisenkot è avvenuta dopo che il presidente ha parlato con l'emiro del Qatar, Sheikh Tamim bin Hamad Al Thani, da cui è arrivato un appello a non ricorrere alle armi. \"L'Emiro ha sottolineato l'importanza di dare priorità al dialogo e ai mezzi diplomatici per risolvere le controversie e risparmiare ai popoli della regione le ripercussioni di un'escalation militare\", si legge in una nota dell'ufficio dell'emiro. Media, esplosioni a Mashhad I residenti di Mashhad, nel nord-est dell'Iran, hanno riferito di aver sentito diverse forti esplosioni. Lo riporta Iran International. Le deflagrazioni sono state due o tre esplosioni in rapida successione intorno all'1:30 di notte, ora locale, anche nei pressi della stazione ferroviaria e nel centro della città. La città di Khamenei A Mashhad è sepolto Ali Khamenei, l'ex guida suprema iraniana, ucciso il 28 febbraio del 2026 nel primo giorno dell'operazione Epic Fury. Nella città è nato anche il figlio e suo successore, Mojtaba, che vive nascosto dall'assassinio del padre, in un raid in cui era rimasto anch'egli ferito.",
+     "url": "https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/",
+     "published": "2027-01-02T01:14:18+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/235455698-eaf2cbbf-01f0-48aa-be10-ca6d68d25bb5.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Iran, Trump: \"Nuovi attacchi potrebbero aver colpito la Guida Suprema\". Teheran reagisce, un morto a Dubai - Diretta",
+     "summary": "(Adnkronos) - Il presidente degli Stati Uniti: \"Presa di mira una riunione a cui partecipavano la Guida Suprema del Paese e il capo del Corpo delle Guardie della Rivoluzione Islamica\". Teheran risponde con attacchi missilistici balistici contro Israele e altri Paesi del Medio Oriente",
+     "url": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-israele-news-oggi-2-gennaio_6pNlF2fpPhoxWk2QumMDa7",
+     "published": "2027-01-02T05:07:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-2273893bd46f-9a03e04b7ffb-1000/format/medium/teheran_attacco_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Iran, l'attacco di Stati Uniti e Israele. Tutte le news in diretta",
+     "summary": "(Adnkronos) - Nella notte tra l'1 e il 2 gennaio via all'offensiva",
+     "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-guerra-news-oggi-diretta_6xwILCwQQ372aUOiPRzhby",
+     "published": "2027-01-02T00:03:16+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-22731b9ace5c-ed8bede838aa-1000/format/medium/iran_esplosioni.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Cuba conferma la produzione di droni nel sito colpito dagli Usa",
+     "summary": "Le autorità cubane hanno ammesso che nell' impianto portuale bombardato lunedì scorso dagli Stati Uniti venivano prodotti droni , sia pure \"a scopo difensivo\". \"Si trattava di circa 20-30 droni aerei - sui quali stiamo lavorando attualmente - e di circa 50 droni navali\", ha riferito il capitano Lazaro Hernandez Gomez, direttore dell'Impresa industriale militare Granma, situata nel quartiere Casablanca dell'Avana, durante una visita riservata alla stampa all'infrastruttura attaccata. \"Si tratta di attività che abbiamo appena iniziato a intraprendere; stiamo impiegando e organizzando nuove tecnologie per la difesa del Paese\", ha aggiunto Hernandez Gomez. In uno dei capannoni sono ancora visibili le macerie, racconta il cronista dell'Afp, e alcune pareti sono rimaste in piedi ma appaiono pesantemente danneggiate, crivellate di fori e con le superfici annerite. Tra i resti si possono notare frammenti di elettrodomestici che venivano fabbricati nel sito e macchinari industriali, aggiunge l'agenzia. La posizione di Washington e dell'Avana Gli Stati Uniti hanno dichiarato di aver preso di mira il programma cubano di droni e missili nel timore che possa colpire il territorio statunitense. \"In nessuna circostanza ciò può essere considerato offensivo. Non lavoriamo con armamenti offensivi\", ha ribadito il capitano, che non ha contestato l'autenticità delle fotografie presentate da Washington per giustificare l'attacco. \"È possibile osservare i piccoli motori elettrici utilizzati da questi droni, sia quelli navali che quelli aerei\", ha anzi spiegato Hernandez Gomez, secondo il quale i droni erano in fase di valutazione per un impiego in supporto all'artiglieria terrestre, con funzioni di osservazione. Gli apparecchi \"non avranno mai un raggio d'azione superiore ai 10 chilometri\", ha concluso il funzionario cubano. Il rapporto dell'intelligence americana Secondo documenti declassificati dell'intelligence americana, forniti a Fox News da un funzionario della Casa Bianca, Cuba avrebbe sviluppato droni aerei e subacquei avvalendosi della tecnologia cinese e ampliando la cooperazione militare con il Nicaragua. In una lettera datata 31 dicembre e indirizzata ai vertici delle commissioni di intelligence del Congresso, quattro alti funzionari hanno ipotizzato che l'Avana, qualora percepisse una minaccia alla stabilità del regime, potrebbe mettere a rischio gli interessi e i cittadini statunitensi. Secondo le agenzie americane, Cuba avrebbe intensificato gli sforzi per acquisire droni stranieri all'inizio del 2026, almeno in parte in risposta alla cattura del presidente venezuelano Nicolas Maduro da parte degli Stati Uniti. Il documento, tuttavia, non precisa se l'Avana stesse pianificando un attacco imminente contro gli Stati Uniti, né fornisce indicazioni sulle dimensioni o sulla portata dell'arsenale cubano. Il Capodanno all'Avana e le tensioni con Washington I cubani hanno festeggiato il Capodanno in un clima di tensione, a pochi giorni dal bombardamento statunitense, con veicoli corazzati e postazioni di artiglieria contraerea dispiegati nelle strade dell'Avana. Nonostante le difficoltà economiche e la carenza di generi alimentari e carburante, la popolazione non ha rinunciato ai tradizionali festeggiamenti. A mezzanotte, dalla fortezza che domina il porto della capitale, è risuonata la consueta salva di 21 colpi di cannone per commemorare la rivoluzione del 1959. Il presidente americano Donald Trump ha riferito che sono in corso colloqui con l'Avana, pronosticando la fuga della famiglia Castro dall'isola e prospettando ulteriori azioni statunitensi in caso di fallimento delle trattative. Il presidente cubano Miguel Díaz-Canel ha replicato che Cuba non si \"inginocchierà\" mai davanti all'\"impero\", sottolineando che le divergenze tra i due Paesi potranno essere affrontate soltanto attraverso un \"dialogo rispettoso, serio e responsabile\".",
+     "url": "https://www.agi.it/estero/news/2027-01-01/cuba-sito-colpito-usa-droni-40772904/",
+     "published": "2027-01-01T17:20:31+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/171845771-2601d105-a50d-42ee-a983-c63f8564c25c.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 6.9211,
+   "headline": "Usa e Israele attaccano l'Iran, raid per uccidere Khamenei. Teheran lancia missili, esplosioni a Tel Aviv",
+   "teaser": "(Adnkronos) - Trump: \"Iran voleva disperdere fentanyl aerosolizzato su grandi città\"",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/72b13615d540c8a7fd80520a7496c90e10a594f6/skytg24/it/mondo/2026/04/04/guerra-iran-usa-israele-diretta/caccia_ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA",
+    "Adnkronos",
+    "la Repubblica",
+    "AGI"
+   ]
+  },
+  {
+   "id": "d63885c896",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina, Capodanno al fronte per i soldati lontani da casa",
+     "summary": "Capodanno al fronte per i soldati ucraini, che hanno accolto il 2027 in un comando sotterraneo vicino a Izjum, lontani dai propri cari. La tregua festiva non ha fermato le accuse reciproche tra Kiev e Mosca: l'Ucraina riferisce di sei civili uccisi e 15 feriti dall'inizio del cessate il fuoco, mentre la Russia accusa le forze ucraine di aver violato l'accordo.",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/01/ucraina-capodanno-fronte-soldati-1150706",
+     "published": "2027-01-02T05:36:07.773508+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a1c985e353ea2dc5b9f1441a3e92be77dae3d464/skytg24/it/mondo/video/2027/01/01/1150706_1798801176364_thumb_494.0000001_1798802768465.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Capodanno al fronte per i soldati ucraini, che hanno accolto il 2027 in un comando sotterraneo vicino a Izjum, lontani dai propri cari. La tregua festiva non ha fermato le accuse reciproche tra Kiev e Mosca: l'Ucraina riferisce di sei civili uccisi e 15 feriti dall'inizio del cessate il fuoco, mentre la Russia accusa le forze ucraine di aver violato l'accordo."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Guerra Ucraina, accuse incrociate Mosca-Kiev",
+     "summary": "Sei civili uccisi e quindici feriti durante la tregua di Capodanno, secondo Kiev. Mosca nega e accusa a sua volta gli ucraini. Per Trump \"Putin vuole la pace\". Zelensky: \"Non è così\"",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/01/guerra-ucraina-accuse-incrociate-mosca-kiev-1150784",
+     "published": "2027-01-02T05:36:07.772409+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0c59ff98b845c3b2db702cdd7134827511751c4d/skytg24/it/mondo/video/2027/01/01/1150784_1798818150401_thumb_494.0000001_1798818305072.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sei civili uccisi e quindici feriti durante la tregua di Capodanno, secondo Kiev. Mosca nega e accusa a sua volta gli ucraini. Per Trump \"Putin vuole la pace\". Zelensky: \"Non è così\""
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Ucraina Russia, tregua di Capodanno conclusa. Sirene anti-missile suonano a Kiev",
+     "summary": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - conclusasi alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe hanno spiegato, invece, che continuano a rispettare \"rigorosamente\" il cessate il fuoco di Capodanno e che rimangono nelle posizioni precedentemente occupate",
+     "url": "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta",
+     "published": "2027-01-02T05:36:07.771535+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/9c3d0e35d53f0da4c49e97af693cbb8d514e1d85/skytg24/it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta/kiev_ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "in evidenza\nSi è chiusa alle 22:01 italiane la tregua di Capodanno. E subito le sirene anti-missile sono tornate a suonare su Kiev e nell'Ucraina centrale e settentrionale.\nSarebbero 5.726 le violazioni del cessate il fuoco attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine, secondo quanto riferito…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Ucraina, scaduta la tregua di Capodanno: accuse reciproche Mosca-Kyiv",
+     "summary": "Fine del cessate il fuoco di Capodanno alle 22 in Ucraina: Mosca e Kyiv si accusano a vicenda di aver violato i termini della tregua",
+     "url": "https://www.rainews.it/video/2027/01/ucraina-scaduta-la-tregua-di-capodanno-accuse-reciproche-mosca-kyiv-c77dc3bf-f73c-4a7a-96d8-51d5251e7af1.html",
+     "published": "2027-01-02T01:53:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "guerre e conflitti",
+      "Mosca",
+      "Russia",
+      "Ucraina",
+      "Kiev",
+      "Giuseppe Solinas"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798847974554_ranframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Ucraina-Russia, tregua finita: sirene anti-missile suonano a Kiev",
+     "summary": "(Adnkronos) - Scambio di accuse tra Kiev e Mosca di violazioni dell'accordo. Il prossimo cessate il fuoco concordato è previsto per il Natale secondo il calendario ortodosso dal 6 all'8 gennaio",
+     "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-finita_23o6F207ZZ8jB4YFA65u35",
+     "published": "2027-01-01T23:48:33+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-22731659925b-750c31c8ebe0-1000/format/medium/ucraina_palazzodistrutto_afp.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+     "summary": "Kiev denuncia assalti russi nonostante lo stop ai missili, cessate il fuoco solo parziale",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+     "published": "2027-01-01T18:39:30+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Capodanno di guerra in Ucraina, la voglia di festeggiare sfida gli allarmi",
+     "summary": "La tregua vacilla tra reciproche accuse di violazioni. Da Kiev alle zone occupate dai russi, i cittadini cercano una pausa dai combattimenti. Zelensky: «Putin non vuole la pace»",
+     "url": "https://www.rainews.it/video/2027/01/capodanno-di-guerra-in-ucraina-la-voglia-di-festeggiare-sfida-gli-allarmi-a66a240d-0ddc-415b-84c8-32a07a828173.html",
+     "published": "2027-01-01T18:19:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "Capodanno",
+      "Guerra",
+      "Russia",
+      "Ucraina",
+      "Volodmyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/01/1798799499215_videoframe.png",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Scaduta tregua Capodanno. Zelensky, Trump capisca che Putin non vuole fine guerra",
+     "summary": "Kiev, 761 raid russi durante le 48 ore di cessate il fuoco. Due civili uccisi in attacco a Belgorod",
+     "url": "https://www.rainews.it/maratona/2027/01/fine-tregua-capodanno-zelensky-trump-capisca-che-putin-non-vuole-fine-guerra-08c5d51c-b527-4b4c-9420-72c1fa09f2c9.html",
+     "published": "2027-01-01T16:00:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "armi",
+      "tregua",
+      "aiuti",
+      "bombardamenti",
+      "Guerra Russia-Ucraina",
+      "Guerra in Ucraina",
+      "droni",
+      "Mosca",
+      "Stati Uniti",
+      "Russia",
+      "USA",
+      "Ucraina",
+      "Europa",
+      "Kiev",
+      "Donald Trump",
+      "Unione Europea",
+      "Ucraina",
+      "NATO",
+      "Vladimir Putin",
+      "Commissione Europea",
+      "onu",
+      "Volodymyr Zelensky"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/15/1794721521349_vlcsnap.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Mosca, le forze russe continuano a rispettare rigorosamente la tregua",
+     "summary": "'Hanno risposto in modo appropriato a ogni violazione da parte dell'esercito ucraino'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/mosca-le-forze-russe-continuano-a-rispettare-rigorosamente-la-tregua_63382414-0f38-4899-ba28-c1ca53c6a0c3.html",
+     "published": "2027-01-01T10:27:47+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6755,
+   "headline": "Ucraina Russia, tregua di Capodanno conclusa. Sirene anti-missile suonano a Kiev",
+   "teaser": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - conclusasi alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe hanno spiegato, invece, che continuano a rispettare \"rigorosamente\" il cessate il fuoco di Capodanno e che rimangono nelle posizioni precedentemente occupate",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a1c985e353ea2dc5b9f1441a3e92be77dae3d464/skytg24/it/mondo/video/2027/01/01/1150706_1798801176364_thumb_494.0000001_1798802768465.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "Adnkronos",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "185321b41e",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Kashmir, villaggio sotto valanga: soccorsi dopo 4 giorni",
+     "summary": "Quattro giorni sotto la neve prima che arrivassero i soccorsi: è quanto emerge dalle testimonianze sulla valanga che ha travolto un villaggio del Kashmir. La situazione resta drammatica: il bilancio è salito a 72 morti e 10 dispersi, mentre il maltempo ostacola i soccorsi. La tragedia ha scatenato anche la rabbia degli abitanti",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/01/valanga-kashmir-soccorsi-1150803",
+     "published": "2027-01-02T05:36:07.771899+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/086d5c5aeeb58b4a463fed4a9e2629262676793d/skytg24/it/mondo/video/2027/01/01/1150803_1798828389335_thumb_494.0000001_1798829574933.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Quattro giorni sotto la neve prima che arrivassero i soccorsi: è quanto emerge dalle testimonianze sulla valanga che ha travolto un villaggio del Kashmir. La situazione resta drammatica: il bilancio è salito a 72 morti e 10 dispersi, mentre il maltempo ostacola i soccorsi. La tragedia ha scatenato anche la rabbia degli abitanti"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Valanghe nel Kashmir indiano, il bilancio è di 72 morti e 10 dispersi",
+     "summary": "AGI - È salito a 72 morti e 10 dispersi il bilancio delle valanghe che hanno investito due remoti villaggi montani nel Kashmir indiano , dove i soccorritori proseguono la ricerca di sopravvissuti. Lo riferiscono le autorità locali. La regione himalayana sta affrontando la peggiore tempesta invernale degli ultimi cinquant'anni, con abbondanti nevicate e piogge che si susseguono in tutta l'area dalla scorsa settimana. \"Si tratta forse della nevicata più intensa dal 1990; non avremmo mai immaginato un numero così elevato di vittime\", ha dichiarato ai giornalisti Omar Abdullah, capo del governo del Jammu e Kashmir. Due villaggi travolti dalle valanghe La scorsa domenica una gigantesca valanga ha travolto la località di GG Sheikh, situata vicino al confine conteso tra India e Pakistan, e la ha isolata del tutto. La notizia del disastro ha quindi raggiunto le autorità solo dopo diversi giorni. In questo villaggio sono stati recuperati 31 corpi e restano 26 persone da rintracciare, fanno sapere i soccorritori. Una seconda valanga ha poi colpito il villaggio di Abdulahan, a circa 30 chilometri da GG Sheikh, dove sono stati recuperati \"13 corpi\". Mobilitato l'esercito, neve alta quasi quattro metri Il ministero della Difesa indiano ha dichiarato che, per le operazioni di soccorso, sono state mobilitate truppe aviotrasportate, con l'impiego di elicotteri e velivoli ad ala fissa. Lo spessore della neve ha raggiunto quasi i quattro metri in alcune zone del Kashmir dove, prima delle recenti valanghe, le tempeste invernali avevano già causato 30 vittime.",
+     "url": "https://www.agi.it/estero/news/2027-01-01/india-valanghe-kashmir-40772993/",
+     "published": "2027-01-01T18:24:39+00:00",
+     "section": "esteri",
+     "categories": [
+      "Estero",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/173710091-69eb2e1a-b2fc-4c86-8317-317527a39978.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Valanghe in Kashmir, almeno 72 vittime: soccorsi sospesi per il maltempo",
+     "summary": "Due villaggi montani sono stati travolti. Recuperati numerosi corpi sotto la neve, mentre una decina di persone risulta ancora dispersa. L'esercito indiano ha evacuato 120 civili dalle zone colpite",
+     "url": "https://www.rainews.it/articoli/2027/01/valanghe-in-kashmir-almeno-72-vittime-soccorsi-sospesi-per-il-maltempo-a1cf6a95-65f2-4b3b-838f-a6aebe14504c.html",
+     "published": "2027-01-01T17:01:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri",
+      "Valanghe",
+      "India",
+      "kashmir"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/01/1798823128495_AFPERPTvHighResIndiaKashmirAvalanche.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "È salito ad almeno 72 morti accertati il bilancio delle valanghe che si sono abbattute sul Kashmir indiano, travolgendo due villaggi montani nelle zone di Gurez e Tulail. Secondo quanto riportato dal Times of India, sono numerosi i corpi recuperati dai soccorritori sotto la neve, mentre una decina di persone risulta ancora dispersa. Le condizioni meteorologiche avverse, le intense nevicate e le…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir",
+     "summary": "Riprendono le operazioni di soccorso. Il bilancio delle vittime potrebbe aumentare",
+     "url": "https://www.ansa.it/sito/notizie/mondo/asia/2027/01/01/oltre-40-morti-e-decine-di-dispersi-nella-valanga-su-un-villaggio-nel-kashmir_18b182d0-1432-4141-b22c-45a41bf9cbb3.html",
+     "published": "2027-01-01T10:44:27+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 4.6,
+   "headline": "Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir",
+   "teaser": "Riprendono le operazioni di soccorso. Il bilancio delle vittime potrebbe aumentare",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/086d5c5aeeb58b4a463fed4a9e2629262676793d/skytg24/it/mondo/video/2027/01/01/1150803_1798828389335_thumb_494.0000001_1798829574933.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "RaiNews",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "RaiNews",
+    "ANSA"
+   ]
+  },
+  {
+   "id": "684baf8752",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Cagliari, uomo chiama il 112 e confessa di aver ucciso la moglie",
+     "summary": "Le volanti della polizia sono intervenute in via Madre Anna di Gesù, nel quartiere Genneruxi, dove è stato rinvenuto il corpo della donna",
+     "url": "https://tg24.sky.it/cronaca/2027/01/01/uomo-uccide-moglie-cagliari",
+     "published": "2027-01-02T05:36:07.771565+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/395b332bba3a245e765c156ea9264e4649630b20/skytg24/it/cronaca/2027/01/01/uomo-uccide-moglie-cagliari/polizia-cagliari-donna-uccisa-ansa.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Avrebbe ucciso la moglie 48enne all'interno della propria abitazione al culmine di una lite. È quanto ha raccontato un uomo, 48 anni di Cagliari, agli operatori del 112 in una telefonata alle 20.30 di questa sera. Le volanti della Polizia, giunte in via Madre Anna di Gesù nel quartiere Genneruxi, hanno rinvenuto il corpo della moglie. L'uomo è stato fermato e portato in questura. Sul posto, oltre…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Femminicidio a Cagliari, strangola la moglie e poi chiama il 112",
+     "summary": "AGI - Ha ucciso la moglie e poi ha chiamato il 112. Accade a Cagliari, nel quartiere di Genneruxi, in una palazzina a tre piani in via madre Anna del Gesù. L'uomo, 48 anni, maresciallo dell'Aeronautica, secondo una prima ricostruzione, ha strangolato la moglie di 46 anni. La coppia non aveva figli. La telefonata al 112 dopo il delitto Secondo quanto riportano Unione Sarda e Nuova Sardegna, l'uomo ha contattato il numero unico di emergenza poco dopo le 20.30, dicendo di avere ucciso la moglie nella propria abitazione al culmine di una lite. Le volanti arrivate sul posto hanno poi rinvenuto il corpo della donna. Le indagini e l'interrogatorio Sul posto la Polizia scientifica, il pubblico ministero Diana Lecca, il pool omicidi della Squadra mobile della questura di Cagliari e il medico legale. L'uomo è in questura dove a breve verrà interrogato dal pm. Non risultano al momento episodi di violenza o denunce della donna.",
+     "url": "https://www.agi.it/cronaca/news/2027-01-01/femminicidio-cagliari-40777868/",
+     "published": "2027-01-01T22:35:21+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer",
+      "Agi Desk"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/223427954-58a5f7ed-e1b7-4696-91eb-767ecf61d908.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Uomo chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+     "summary": "Fermato e portato in questura",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_5c1e1f13-3337-4b2c-9746-ad8ca76480f6.html",
+     "published": "2027-01-01T22:15:00+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/c17bf47aac46a5bf8412efd851e67226.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Avrebbe ucciso la moglie 48enne all'interno della propria abitazione al culmine di una lite. E' quanto ha raccontato un uomo, 48 anni di Cagliari, agli operatori del 112 in una telefonata alle 20.30 di questa sera. Le volanti della Polizia, giunte in via Madre Anna di Gesù nel quartiere Genneruxi, hanno rinvenuto il corpo della moglie. L'uomo è stato fermato e portato in questura.\nSul posto,…"
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "Femminicidio a Cagliari, uccide la moglie e chiama il 112: \"Sono stato io\"",
+     "summary": "(Adnkronos) - Il dramma nella loro casa nel quartiere di Genneruxi a Cagliari, durante una lite. Non risulta alcuna denuncia o querela pregressa a carico del 48enne",
+     "url": "https://www.adnkronos.com/cronaca/femminicidio-cagliari-oggi-marito-moglie_A5CAtlzWrv2wMOilRa0Gz",
+     "published": "2027-01-01T22:11:00+00:00",
+     "section": "cronaca",
+     "categories": [
+      "cronaca"
+     ],
+     "image": "https://www.adnkronos.com/resources/02aa-21db4eadf46e-a934f501fc54-1000/format/medium/ragazzo_accoltellato_nella_notte_ai_giardinetti_in_stazione_centrale.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Cagliari, chiama il 112 e confessa: \"Ho ucciso mia moglie\"",
+     "summary": "Un 48enne è stato fermato dalla polizia dopo il ritrovamento del corpo della donna nell'abitazione coniugale, nel quartiere Genneruxi. Secondo il racconto dell'uomo, il delitto sarebbe avvenuto al culmine di una lite",
+     "url": "https://www.rainews.it/articoli/2027/01/cagliari-chiama-il-112-e-confessa-ho-ucciso-mia-moglie-cef76dee-e8a3-4562-982d-cbf80959a3f4.html",
+     "published": "2027-01-01T21:53:12+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "femminicidio",
+      "Cagliari"
+     ],
+     "image": "https://www.rainews.it/dl/img/2026/11/06/1793975391837_dbccbaecfaebbcf.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 5.5483,
+   "headline": "Cagliari, uomo chiama il 112 e confessa di aver ucciso la moglie",
+   "teaser": "Le volanti della polizia sono intervenute in via Madre Anna di Gesù, nel quartiere Genneruxi, dove è stato rinvenuto il corpo della donna",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/395b332bba3a245e765c156ea9264e4649630b20/skytg24/it/cronaca/2027/01/01/uomo-uccide-moglie-cagliari/polizia-cagliari-donna-uccisa-ansa.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "Adnkronos",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "2e30df2785",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Germania, due morti per i botti di Capodanno",
+     "summary": "Un uomo di 39 anni è deceduto a Saterland, nel nord del Paese, a causa di lesioni mortali alla testa mentre un altro giovane, di 31 anni, ha perso la vita a Karstaedt, nel nord-est",
+     "url": "https://tg24.sky.it/mondo/2027/01/01/germania-morti-botti-capodanno",
+     "published": "2027-01-02T05:36:07.773572+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Sono almeno due le vittime dei festeggiamenti per il nuovo anno in Germania a causa di incidenti legati ai fuochi d'artificio. Secondo quanto riportato dai media locali, che citano fonti della polizia, un uomo di 39 anni è deceduto a Saterland, nel nord della Germania, a causa di lesioni mortali alla testa mentre un altro giovane, di 31 anni, ha perso la vita a Karstaedt, nel nord-est del Paese.…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Capodanno 2027, 300 feriti per botti",
+     "summary": "Anche quest'anno bilancio pesante per i feriti da botti di Capodanno. Quasi 300 in tutta Italia, 56 a Napoli",
+     "url": "https://tg24.sky.it/cronaca/video/2027/01/01/capodanno-2027-300-feriti-per-botti-56-a-napoli-1150785",
+     "published": "2027-01-02T05:36:07.772379+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/0c38e6c0eb255b23ae1ebe89537a2c39d41d05f2/skytg24/it/cronaca/video/2027/01/01/1150785_1798818659891_thumb_494.0000001_1798818876548.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Anche quest'anno bilancio pesante per i feriti da botti di Capodanno. Quasi 300 in tutta Italia, 56 a Napoli"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Botti, un morto a Pompei. Circa 300 feriti in Italia, tra cui bimba colpita da proiettile",
+     "summary": "Secondo la Questura di Napoli sono 21 le persone ferite in città, 35 quelle in provincia e 11 in totale i minorenni. I due casi più gravi sono quelli di una 12enne colpita da un proiettile vagante mentre era affacciata al balcone di casa e di una 18enne gravemente ustionata dall'esplosione di petardi. Feriti anche nel resto d'Italia, da Nord a Sud",
+     "url": "https://tg24.sky.it/cronaca/2027/01/01/botti-feriti-napoli-italia-news",
+     "published": "2027-01-02T05:36:07.771788+00:00",
+     "section": "cronaca",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/43d642298b7065c1bba87448b229fb76bfd51163/skytg24/it/cronaca/2026/12/31/botti-capodanno-sequestri/bombe_100.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Un uomo di 28 anni è morto a Pompei (Napoli) per l'esplosione di un petardo di Capodanno. La vittima si trovava nel proprio appezzamento di terreno, quando, secondo una prima ricostruzione dei fatti, ha fatto esplodere un artificio pirotecnico che gli è deflagrato tra le mani, provocandone il decesso. A intervenire, nel rione Fontanelle, la polizia.\nCirca 300 feriti in tutta Italia\nSecondo i dati…"
+    },
+    {
+     "outlet": "agi",
+     "outlet_name": "AGI",
+     "title": "Botti di Capodanno, un morto e 294 feriti in tutta Italia. Una bimba colpita da un proiett...",
+     "summary": "AGI - Notte di festeggiamenti per il Capodanno , dal nord al sud Italia. Concerti, feste in piazza e una raffica di (immancabili) botti . Il bilancio conclusivo è di un morto e 294 feriti (283 lo scorso anno), di cui 9 raggiunte da colpi d’arma da fuoco (12 lo scorso anno) e 54 ricoverate . E’ quanto emerge dal report elaborato dal Dipartimento della pubblica sicurezza . In particolare, 263 sono state le persone che hanno riportato lesioni con prognosi inferiore o uguale a 40 giorni (237 lo scorso anno) e 31 quelle che hanno riportato lesioni con prognosi superiore a 40 giorni (46 lo scorso anno). I minori feriti sono 57 (68 lo scorso anno). La vittima è un uomo di 28 anni morto nel Napoletano per l'esplosione di un petardo . Il fatto è accaduto a Pompei. Nel pomeriggio di oggi, la polizia è intervenuta nel rione Fontanelle. Il ventottenne si trovava nel proprio appezzamento di terreno, quando, secondo una prima ricostruzione dei fatti, ha fatto esplodere un artificio pirotecnico che gli è deflagrato tra le mani, provocandone il decesso. Capodanno a Napoli, una 11enne ferita da un proiettile vagante Il primo bilancio arriva dal Napoletano , dove ci sono stati 56 feriti per lo scoppio dei fuochi di artificio. Tra i ricoveri una 18enne in prognosi riservata per le ustioni causate dallo scoppio di una batteria di fuochi di artificio e una bimba di 11 ann i colpita alla schiena da un proiettile vagante ma senza gravi conseguenze . A Bari un 17enne è im gravi condizioni E' un 17enne italiano ricoverato in pericolo di vita ad Acquaviva delle Fonti (Bari) la più grave delle vittime dei botti di Capodanno refertati con prognosi superiore a 40 giorni. Il ragazzo ha una profonda ferita alla testa , provocata verosimilmente da un colpo d’arma da fuoco: i primi accertamenti indicano che potrebbe essere rimasto ferito mentre si trovava in compagnia di alcuni coetanei nel cortile di casa, dove sono state rinvenute tracce di sangue e residui di esplosioni di fuochi pirotecnici . Il report del dipartimento di pubblica sicurezza Numerosi gli episodi gravi segnalati da Nord a Sud nel tradizionale report del Dipartimento della pubblica sicurezza. A Costiglione d'Ast i un 21enne egiziano, accendendo un artifizio pirotecnico, ha riportato gravi ferite alla mano destra, poi amputata in ospedale. A BRESCIA un 12enne ha subito una lacerazione inguinale nell'esplosione di un petardo. Un 35enne di Caserta ha riportato una ferita lacero contusa al volto e una lesione al bulbo oculare: è ricoverato in prognosi riservata all’ospedale \"Pellegrini\" di Napoli. Sempre a Caserta, un 42enne, a causa dell’esplosione di artifizi pirotecnici, ha riportato un trauma al volto e all’occhio sinistro: anche per lui ricovero e prognosi riservata. Presso l’arenile del lido di Fermo, un 20enne italiano e un 19enne albanese nel corso dei festeggiamenti sono rimasti feriti dall’esplosione di una bomba carta. L'albanese ha perso due dita della mano mentre l'italiano ha riportato ustioni alla gamba. Nessuno dei due versa in pericolo di vita. A Firenze un 12enne, a causa dell’esplosione di un petardo, ha riportato una grave lesione all’occhio destro ed è stato trasportato al \"Meyer\". Un 48enne di Macerata ha riportato la parziale amputazione della mano sinistra nello scoppio di un petardo. A Napoli nel quartiere Ponticelli, un 29enne italiano incensurato è stato denunciato dalla Polizia di Stato per il reato di lesioni e danneggiamento . L’uomo, durante la notte, ha fatto esplodere all’interno dell'androne di un palazzo un artifizio pirotecnico provocando l’accensione di trenta batterie di fuochi e provocando una forte esplosione. La deflagrazione ha danneggiato il palazzo, alcuni negozi limitrofi e due lampioni. In via Langella, una ragazzina di 11 anni, mentre si trovava sulla terrazza della propria abitazione, è stata raggiunta alla schiena da un proiettile vagante: trasportata in ospedale, non è in pericolo di vita. Indagini in corso. Ancora a Napoli una 18enne , a seguito dello scoppio di una batteria di fuochi di artificio, ha riportato gravi ustioni ed è ricoverata in prognosi riservata. Ustioni al collo e ferite lacero contuse alla mano destra anche per un bambino di 11 anni di Novara mentre un 61enne di Palermo è rimasto seriamente ferito ad una mano. A Roma , un 47enne, a seguito dell’esplosione di un petardo, ha riportato il distacco di tre falangi mentre un 22enne ha accusato un trauma alla mano destra con prognosi di 40 giorni. A Motefiore Conca ( Rimini ) ferite all'occhio e al volto per un 68enne italiano; a Cairo Montenotte (Savona), in zona Salita Sant’Anna, un 14enne è rimasto ustionato al volto e alla mano sinistra nella deflagrazione di più petardi che il giovane aveva unito in un unico blocco. Il ragazzo è stato trasportata presso l’ospedale di Genova in elisoccorso e in prognosi riservata, ma non versa in pericolo di vita. A Torino , infine, a causa dell’esplosione di alcuni artifici pirotecnici, due minori di 14 e 10 anni hanno riportato rispettivamente ferite ad un occhio e al volto In aumento gli interventi dei vigili del fuoco Sono stati 845 la scorsa notte gli interventi dei vigili del fuoco per incendi riconducibili ai festeggiamenti di Capodanno , il 9,7% in più rispetto ai 770 dello scorso anno. Il numero maggiore in Toscana (141). A seguire Emilia Romagna (124), Campania (102), Lombardia (99), Puglia (60), Veneto (51), Liguria (47), Piemonte (44), Marche (42), Sicilia (31), Sardegna (29), Friuli Venezia Giulia (24), Calabria (18), Abruzzo (13), Lazio (11), Basilicata (5), Molise (2) e Umbria (2)",
+     "url": "https://www.agi.it/cronaca/news/2027-01-01/capodanno-botti-bilancio-feriti-40763318/",
+     "published": "2027-01-01T20:39:19+00:00",
+     "section": "cronaca",
+     "categories": [
+      "Cronaca",
+      "Komposer"
+     ],
+     "image": "https://images.agi.it/pictures/agi/agi/2027/01/01/071432473-cdfcc5b5-d99b-4204-ba80-a9e4e7b35941.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "A Roma due feriti per i botti di Capodanno, un 47enne e un 22enne",
+     "summary": "Uno ha perso tre falangi per l'esplosione di un petardo, l'altro ha trauma ad una mano",
+     "url": "https://www.ansa.it/lazio/notizie/2027/01/01/a-roma-due-feriti-per-i-botti-di-capodanno-un-47enne-e-un-22enne_bafaf3e5-3122-4bfc-a85a-38e963a9cca3.html",
+     "published": "2027-01-01T13:22:32+00:00",
+     "section": "roma",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "AR del 02/01/2027",
+     "summary": "",
+     "url": "https://www.rainews.it/rubriche/ar/video/2027/01/AR-del-02012027-be8e909f-ff2e-4f7c-9648-bd99f08704e2.html",
+     "published": "2027-01-02T04:44:06+00:00",
+     "section": null,
+     "categories": [
+      "Rubriche"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/5248_ar_ONLINE_02012027_0530.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "cronaca",
+   "score": 4.6877,
+   "headline": "Botti di Capodanno, un morto e 294 feriti in tutta Italia. Una bimba colpita da un proiett...",
+   "teaser": "AGI - Notte di festeggiamenti per il Capodanno , dal nord al sud Italia. Concerti, feste in piazza e una raffica di (immancabili) botti . Il bilancio conclusivo è di un morto e 294 feriti (283 lo scorso anno), di cui 9 raggiunte da colpi d’arma da fuoco (12 lo scorso anno) e 54 ricoverate . E’ quanto emerge dal report elaborato dal Dipartimento della pubblica sicurezza . In particolare, 263 sono state le persone che hanno riportato lesioni con prognosi inferiore o uguale a 40 giorni (237 lo scorso anno) e 31 quelle che hanno riportato lesioni con prognosi superiore a 40 giorni (46 lo scorso anno). I minori feriti sono 57 (68 lo scorso anno). La vittima è un uomo di 28 anni morto nel Napoletano per l'esplosione di un petardo . Il fatto è accaduto a Pompei. Nel pomeriggio di oggi, la polizia è intervenuta nel rione Fontanelle. Il ventottenne si trovava nel proprio appezzamento di terreno, quando, secondo una prima ricostruzione dei fatti, ha fatto esplodere un artificio pirotecnico che gli è deflagrato tra le mani, provocandone il decesso. Capodanno a Napoli, una 11enne ferita da un proiettile vagante Il primo bilancio arriva dal Napoletano , dove ci sono stati 56 feriti per lo scoppio dei fuochi di artificio. Tra i ricoveri una 18enne in prognosi riservata per le ustioni causate dallo scoppio di una batteria di fuochi di artificio e una bimba di 11 ann i colpita alla schiena da un proiettile vagante ma senza gravi conseguenze . A Bari un 17enne è im gravi condizioni E' un 17enne italiano ricoverato in pericolo di vita ad Acquaviva delle Fonti (Bari) la più grave delle vittime dei botti di Capodanno refertati con prognosi superiore a 40 giorni. Il ragazzo ha una profonda ferita alla testa , provocata verosimilmente da un colpo d’arma da fuoco: i primi accertamenti indicano che potrebbe essere rimasto ferito mentre si trovava in compagnia di alcuni coetanei nel cortile di casa, dove sono state rinvenute tracce di sangue e residui di esplosioni di fuochi pirotecnici . Il report del dipartimento di pubblica sicurezza Numerosi gli episodi gravi segnalati da Nord a Sud nel tradizionale report del Dipartimento della pubblica sicurezza. A Costiglione d'Ast i un 21enne egiziano, accendendo un artifizio pirotecnico, ha riportato gravi ferite alla mano destra, poi amputata in ospedale. A BRESCIA un 12enne ha subito una lacerazione inguinale nell'esplosione di un petardo. Un 35enne di Caserta ha riportato una ferita lacero contusa al volto e una lesione al bulbo oculare: è ricoverato in prognosi riservata all’ospedale \"Pellegrini\" di Napoli. Sempre a Caserta, un 42enne, a causa dell’esplosione di artifizi pirotecnici, ha riportato un trauma al volto e all’occhio sinistro: anche per lui ricovero e prognosi riservata. Presso l’arenile del lido di Fermo, un 20enne italiano e un 19enne albanese nel corso dei festeggiamenti sono rimasti feriti dall’esplosione di una bomba carta. L'albanese ha perso due dita della mano mentre l'italiano ha riportato ustioni alla gamba. Nessuno dei due versa in pericolo di vita. A Firenze un 12enne, a causa dell’esplosione di un petardo, ha riportato una grave lesione all’occhio destro ed è stato trasportato al \"Meyer\". Un 48enne di Macerata ha riportato la parziale amputazione della mano sinistra nello scoppio di un petardo. A Napoli nel quartiere Ponticelli, un 29enne italiano incensurato è stato denunciato dalla Polizia di Stato per il reato di lesioni e danneggiamento . L’uomo, durante la notte, ha fatto esplodere all’interno dell'androne di un palazzo un artifizio pirotecnico provocando l’accensione di trenta batterie di fuochi e provocando una forte esplosione. La deflagrazione ha danneggiato il palazzo, alcuni negozi limitrofi e due lampioni. In via Langella, una ragazzina di 11 anni, mentre si trovava sulla terrazza della propria abitazione, è stata raggiunta alla schiena da un proiettile vagante: trasportata in ospedale, non è in pericolo di vita. Indagini in corso. Ancora a Napoli una 18enne , a seguito dello scoppio di una batteria di fuochi di artificio, ha riportato gravi ustioni ed è ricoverata in prognosi riservata. Ustioni al collo e ferite lacero contuse alla mano destra anche per un bambino di 11 anni di Novara mentre un 61enne di Palermo è rimasto seriamente ferito ad una mano. A Roma , un 47enne, a seguito dell’esplosione di un petardo, ha riportato il distacco di tre falangi mentre un 22enne ha accusato un trauma alla mano destra con prognosi di 40 giorni. A Motefiore Conca ( Rimini ) ferite all'occhio e al volto per un 68enne italiano; a Cairo Montenotte (Savona), in zona Salita Sant’Anna, un 14enne è rimasto ustionato al volto e alla mano sinistra nella deflagrazione di più petardi che il giovane aveva unito in un unico blocco. Il ragazzo è stato trasportata presso l’ospedale di Genova in elisoccorso e in prognosi riservata, ma non versa in pericolo di vita. A Torino , infine, a causa dell’esplosione di alcuni artifici pirotecnici, due minori di 14 e 10 anni hanno riportato rispettivamente ferite ad un occhio e al volto In aumento gli interventi dei vigili del fuoco Sono stati 845 la scorsa notte gli interventi dei vigili del fuoco per incendi riconducibili ai festeggiamenti di Capodanno , il 9,7% in più rispetto ai 770 dello scorso anno. Il numero maggiore in Toscana (141). A seguire Emilia Romagna (124), Campania (102), Lombardia (99), Puglia (60), Veneto (51), Liguria (47), Piemonte (44), Marche (42), Sicilia (31), Sardegna (29), Friuli Venezia Giulia (24), Calabria (18), Abruzzo (13), Lazio (11), Basilicata (5), Molise (2) e Umbria (2)",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "AGI",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "98bff30b1f",
+   "articles": [
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "\"Ho 37.2 di febbre, sto malissimo\": l'uomo con l'influenza dice la verità, uno studio lo assolve",
+     "summary": "(Adnkronos) - Una ricerca della McMaster University, in Canada, spezza una lancia a favore di mariti e fidanzati 'devastati' da una lieve alterazione",
+     "url": "https://www.adnkronos.com/salute/influenza-sintomi-uomo-studio-febbre_658JpY6EC9NiZT5wUuN520",
+     "published": "2027-01-01T19:15:59+00:00",
+     "section": "scienza",
+     "categories": [
+      "salute"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-2272b4e1491d-c7fbe84de179-1000/format/medium/uomo_influenza_123rf.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Una ricerca della McMaster University, in Canada, spezza una lancia a favore di mariti e fidanzati 'devastati' da una lieve alterazione\n\"Ho 37.2 di febbre, sto malissimo\". Un uomo che si lamenta per una semplice alterazione potrebbe dire la verità. Almeno, secondo i ricercatori della McMaster University di Hamilton, in Canada, che hanno pubblicato un paper sul Journal of Infectious Diseases. Lo…"
+    }
+   ],
+   "section": "scienza",
+   "score": 0.7427,
+   "headline": "\"Ho 37.2 di febbre, sto malissimo\": l'uomo con l'influenza dice la verità, uno studio lo assolve",
+   "teaser": "(Adnkronos) - Una ricerca della McMaster University, in Canada, spezza una lancia a favore di mariti e fidanzati 'devastati' da una lieve alterazione",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://www.adnkronos.com/resources/02ad-2272b4e1491d-c7fbe84de179-1000/format/medium/uomo_influenza_123rf.jpeg",
+   "image_credit": "Adnkronos",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "d71e2a5c98",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "16 film da vedere al cinema a gennaio: da Werwulf a Elsinore e The Debut . FOTO",
+     "summary": "Come sempre, la programmazione delle sale cinematografiche nazionali di gennaio vede tra i titoli proposti alcuni dei film chiave della stagione, importanti da vedere per arrivare pronti alla Awards Season che parte il 3 gennaio con i Critics Choice e prosegue con l'appuntamento con i Golden Globes (il 10). Molti i film d'autore, tra cui l'ultima opera di Eggers e di Martone. Arrivano in Italia anche gli acclamati \"La Bola Negra\", Elsinore\" e \"The Debut\" A cura di Vittoria Romagnuolo",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/30/gennaio-film-cinema",
+     "published": "2027-01-02T05:36:07.774470+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/a15a29a6cd470bbaf1fa61baef380f3a77cea291/skytg24/it/spettacolo/cinema/2026/12/30/gennaio-film-cinema/film-cinema-gennaio-2027-webphoto-lucky-red1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Come sempre, la programmazione delle sale cinematografiche nazionali di gennaio vede tra i titoli proposti alcuni dei film chiave della stagione, importanti da vedere per arrivare pronti alla Awards Season che parte il 3 gennaio con i Critics Choice e prosegue con l'appuntamento con i Golden Globes (il 10). Molti i film d'autore, tra cui l'ultima opera di Eggers e di Martone. Arrivano in Italia…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Werwulf, la recensione: l'horror di Robert Eggers morde e non molla più la presa",
+     "summary": "Con Werwulf , al cinema dal 1° gennaio 2027, Robert Eggers riporta il lupo mannaro alle origini: Inghilterra, 1305, niente proiettili d'argento e niente morsi, soltanto un patto con il diavolo. Aaron Taylor-Johnson è il contadino che si trasforma a ogni luna piena, Lily-Rose Depp la donna che lo ama, Willem Dafoe il cacciatore mandato dal re a sterminare i lupi. In quello stesso anno, a Padova, un banchiere si faceva dipingere da Giotto un cielo blu. Nel Medioevo di Eggers, invece, il colore è un lusso che nessuno può permettersi. Dopo The Witch e Nosferatu , il regista firma un film horror feroce, ferino, spietato, che azzanna alla prima inquadratura. Poche parole, brume alla Bruegel il Vecchio, denti marci, volti scavati dalla fame e nessun divo tirato a lucido. La recensione, con la trama, il cast, la colonna sonora, il perché del divieto ai minori di 14 anni e un drink inedito ispirato al film",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2027/01/01/werwulf-recensione",
+     "published": "2027-01-02T05:36:07.774335+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/e3df38cd5f46985a90826d7bc7d7e4ad4428deba/skytg24/it/spettacolo/cinema/2027/01/01/werwulf-recensione/Webphoto_Werwulf_078298_11_1.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nCon Werwulf, al cinema dal 1° gennaio 2027, Robert Eggers riporta il lupo mannaro alle origini: Inghilterra, 1305, niente proiettili d'argento e niente morsi, soltanto un patto con il diavolo. Aaron Taylor-Johnson è il contadino che si trasforma a ogni luna piena, Lily-Rose Depp la donna che lo ama, Willem Dafoe il cacciatore mandato dal re a sterminare i lupi. In quello stesso anno,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "The Debut, recensione del film con Julianne Moore su teatro, ossessioni e libertà",
+     "summary": "Una commedia musicale che diventa progressivamente il ritratto irriverente di una donna pronta a stravolgere la propria esistenza pur di sentirsi finalmente protagonista. Jesse Eisenberg dirige Julianne Moore in una storia che alterna comicità, disagio e momenti surreali, mettendo al centro il bisogno di essere riconosciuti. The Debut – La grande occasione arriva nelle sale italiane il 1° gennaio 2027, distribuito da I Wonder Pictures in collaborazione con Unipol Biografilm Collection. Presentato in anteprima ad ottobre durante la 21esima edizione della Festa del Cinema di Roma , nella sezione Grand Public, il film ha accompagnato anche la consegna a Julianne Moore del Premio alla Carriera.",
+     "url": "https://tg24.sky.it/spettacolo/cinema/2027/01/the-debut-la-grande-occasione-julianne-moore-recensione",
+     "published": "2027-01-02T05:36:07.773740+00:00",
+     "section": null,
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/8993849e8d998103c0871c5e3bfbca800f24b64a/skytg24/it/spettacolo/2026/10/21/the-debut-la-grande-occasione-recensione-film-julianne-moore/moore_hero.png",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Introduzione\nUna commedia musicale che diventa progressivamente il ritratto irriverente di una donna pronta a stravolgere la propria esistenza pur di sentirsi finalmente protagonista. Jesse Eisenberg dirige Julianne Moore in una storia che alterna comicità, disagio e momenti surreali, mettendo al centro il bisogno di essere riconosciuti.\nThe Debut – La grande occasione arriva nelle sale italiane…"
+    }
+   ],
+   "section": "cultura",
+   "score": 1.2377,
+   "headline": "16 film da vedere al cinema a gennaio: da Werwulf a Elsinore e The Debut . FOTO",
+   "teaser": "Come sempre, la programmazione delle sale cinematografiche nazionali di gennaio vede tra i titoli proposti alcuni dei film chiave della stagione, importanti da vedere per arrivare pronti alla Awards Season che parte il 3 gennaio con i Critics Choice e prosegue con l'appuntamento con i Golden Globes (il 10). Molti i film d'autore, tra cui l'ultima opera di Eggers e di Martone. Arrivano in Italia anche gli acclamati \"La Bola Negra\", Elsinore\" e \"The Debut\" A cura di Vittoria Romagnuolo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/a15a29a6cd470bbaf1fa61baef380f3a77cea291/skytg24/it/spettacolo/cinema/2026/12/30/gennaio-film-cinema/film-cinema-gennaio-2027-webphoto-lucky-red1.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24"
+   ]
+  },
+  {
+   "id": "8112dd5fcb",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Sudafrica, muore a 24 anni l'attaccante del Mamelodi Arthur Sales",
+     "summary": "Il giocatore brasiliano si era infortunato gravemente in allenamento il 19 dicembre scorso. Il giovane, che aveva subito un grave trauma cranico ed era stato operato d'urgenza, è morto dopo due settimane di ricovero a Città del Capo",
+     "url": "https://tg24.sky.it/sport/2027/01/01/sudafrica-calciatore-arthur-sales-morto",
+     "published": "2027-01-02T05:36:07.772051+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/bd318c84755fd9b027bed2fa5da9948455eba1b3/skytg24/it/sport/2027/01/01/sudafrica-calciatore-arthur-sales-morto/Arthur_Sales.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Non ce l'ha fatta Arthur Sales, il 24enne attaccante brasiliano della squadra sudafricana del Mamelodi Sundowns infortunatosi gravemente in allenamento il 19 dicembre scorso. Il giocatore, che aveva subito un grave trauma cranico ed era stato operato d'urgenza, è morto dopo due settimane di ricovero a Città del Capo. La sua ultima partita era stata la finale della Coppa Intercontinentale contro…"
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Altra tragedia nel calcio, muore a 24 anni il brasiliano Sales",
+     "summary": "La punta del Mamelodi aveva sfidato il Psg, poi lo scontro in allenamento risultato fatale",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html",
+     "published": "2027-01-01T20:16:07+00:00",
+     "section": "sport",
+     "categories": [],
+     "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/12/432c4dfef391b4a1ff09ad63082edff0.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il nuovo anno si apre con un altro dramma nel mondo del calcio. A due giorni dal tragico incidente in mare che ha coinvolto il 25enne portiere del Santos Diógenes Vinícius - con lui hanno perso la vita la madre, il figlioletto e la sua baby sitter - e a meno di due mesi da quella dell'attaccante del Tenerife, Jesus de Miguel, vittima di uno scontro in campo col portiere avversario, dal Sudafrica…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "E' morto il calciatore Arthur Sales. Aveva riportato un grave trauma cranico durante un allenamento",
+     "summary": "Il 24enne brasiliano giocava in Sudafrica nel Mamelodi Sundowns. Il 19 dicembre era rimasto coinvolto in una collisione mentre la squadra si preparava per la partita di campionato contro lo Stellenbosch",
+     "url": "https://www.rainews.it/articoli/2027/01/e-morto-arthur-sales-il-calciatore-brasiliano-aveva-riportato-grave-trauma-cranico-in-allenamento-23064b64-0ce9-4b31-bb0d-7e85e51988c3.html",
+     "published": "2027-01-01T18:38:00+00:00",
+     "section": "sport",
+     "categories": [
+      "Calcio",
+      "Morti nel calcio",
+      "Sudafrica",
+      "Città del capo",
+      "Arthur Sales"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/01/1798829546363_AtacanteArthurSales.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Il nuovo anno si apre con un altro dramma nel mondo del calcio. A due giorni dal tragico incidente in mare che ha coinvolto il 25enne portiere del Santos Diógenes Vinícius - con lui hanno perso la vita la madre, il figlioletto e la sua baby sitter - e a meno di due mesi da quella dell'attaccante del Tenerife, Jesus de Miguel, vittima di uno scontro in campo col portiere avversario, dal Sudafrica…"
+    }
+   ],
+   "section": "sport",
+   "score": 2.4764,
+   "headline": "Sudafrica, muore a 24 anni l'attaccante del Mamelodi Arthur Sales",
+   "teaser": "Il giocatore brasiliano si era infortunato gravemente in allenamento il 19 dicembre scorso. Il giovane, che aveva subito un grave trauma cranico ed era stato operato d'urgenza, è morto dopo due settimane di ricovero a Città del Capo",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/bd318c84755fd9b027bed2fa5da9948455eba1b3/skytg24/it/sport/2027/01/01/sudafrica-calciatore-arthur-sales-morto/Arthur_Sales.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "ANSA",
+   "outlets": [
+    "Sky TG24",
+    "ANSA",
+    "RaiNews"
+   ]
+  },
+  {
+   "id": "d0f3a9e973",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Attacco Iran. Usa sganciano anche ' Madre di tutte le bombe'",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/02/attacco-iran-usa-sganciano-anche-madre-di-tutte-le-bombe-1150834",
+     "published": "2027-01-02T05:36:07.770938+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/97e812b3334c39dea484920c4c8ac6fd99f49648/skytg24/it/mondo/video/2027/01/02/1150834_1798865882634_thumb_494.0000001_1798866362696.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Si tratta della GBU-43 Massive Ordnance Air Blast su un'isola iraniana usata dal Corpo delle Guardie della Rivoluzione per minacciare i vicini e le navi comemrciali che transitano nello Streetto di Hormuz\"\n\"Durante le ore iniziali della ripresa delle operazioni, le forze americane hanno sganciato una GBU-43 Massive Ordnance Air Blast su un'isola iraniana usata dal Corpo delle Guardie della…"
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Nube nera gigante dal satellite: Usa sganciano la \"madre di tutte le bombe\" sull'isola di Farsi",
+     "summary": "Le forze statunitensi hanno sganciato un ordigno GBU-43/B, noto anche come \"madre di tutte le bombe\" (MOAB), su un'isola iraniana utilizzata dal Corpo delle Guardie della Rivoluzione Islamica",
+     "url": "https://www.rainews.it/video/2027/01/nube-nera-gigante-dal-satellite-usa-sganciano-la-madre-di-tutte-le-bombe-sullisola-di-farsi-lattacco-alliran-c73b6ef1-ff1d-4ac5-9143-d2c7b6b22538.html",
+     "published": "2027-01-02T04:50:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre e conflitti",
+      "bombe",
+      "Guerra",
+      "Missili",
+      "USA",
+      "Cuba"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798865653811_Cattura.PNG",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Le forze statunitensi hanno sganciato un ordigno GBU-43/B, noto anche come \"madre di tutte le bombe\" (MOAB), su un'isola iraniana utilizzata dal Corpo delle Guardie della Rivoluzione Islamica (IRGC). Lo ha reso noto l'esercito statunitense in un post su X venerdì (1° gennaio), precisando che \"l'attacco ha preso di mira la presenza dell'IRGC sull'isola\".\nSecondo quanto riportato dai media…"
+    },
+    {
+     "outlet": "repubblica",
+     "outlet_name": "la Repubblica",
+     "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
+     "summary": "L’emergenza immediata, prima delle armi atomiche, è però quella degli arsenali missilistici iraniani: gli Stati Uniti devono fermarli prima che le rappresaglie colpiscano Israele e le monarchie arabe del Golfo",
+     "url": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
+     "published": "2027-01-02T02:54:02+00:00",
+     "section": "esteri",
+     "categories": [
+      "Esteri"
+     ],
+     "image": null,
+     "paywall": true,
+     "fulltext_allowed": false
+    },
+    {
+     "outlet": "adnkronos",
+     "outlet_name": "Adnkronos",
+     "title": "La 'madre di tutte le bombe' contro l'Iran, gli Usa lanciano la Gbu-43",
+     "summary": "(Adnkronos) - Pesa quasi 10 tonnellate, esplode prima di toccare terra e provoca una devastante onda d'urto",
+     "url": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-madre-di-tutte-le-bombe_5wuS2yS5se7ziSs8v9ucac",
+     "published": "2027-01-02T01:47:55+00:00",
+     "section": "esteri",
+     "categories": [
+      "internazionale/esteri"
+     ],
+     "image": "https://www.adnkronos.com/resources/02ad-2273410731b8-6215a5b83d9b-1000/format/medium/c_130_usnavy.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Pesa quasi 10 tonnellate, esplode prima di toccare terra e provoca una devastante onda d'urto\nGli Stati Uniti hanno utilizzato la 'madre di tutte le bombe' nell'attacco contro l'Iran. Nell'offensiva scattata nella notte italiana tra l'1 e il 2 gennaio, come riferisce Axios, è stata utilizzata anche la Gbu-43 Massive Ordnance Air Blast (Moab). L'acronimo viene interpretato, vista la potenza della…"
+    }
+   ],
+   "section": "esteri",
+   "score": 4.3,
+   "headline": "Attacco Iran. Usa sganciano anche ' Madre di tutte le bombe'",
+   "teaser": "",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/97e812b3334c39dea484920c4c8ac6fd99f49648/skytg24/it/mondo/video/2027/01/02/1150834_1798865882634_thumb_494.0000001_1798866362696.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Adnkronos",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "la Repubblica",
+    "Adnkronos"
+   ]
+  },
+  {
+   "id": "0c81364d6f",
+   "articles": [
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Gaza, nuovi raid israeliani nel giorno di Capodanno",
+     "summary": "Nuovi raid israeliani sulla Striscia di Gaza all'alba del primo gennaio. Tra le zone colpite Nuseirat, dove un attacco contro un veicolo ha provocato vittime. Le operazioni militari proseguono nonostante il cessate il fuoco in vigore dall'ottobre 2025.",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/01/gaza-nuovi-raid-israeliani-capodanno-1150725",
+     "published": "2027-01-02T05:36:07.773037+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b3bd19eb3cb2aa8d211ae827a1cfd36ba8a4688a/skytg24/it/mondo/video/2027/01/01/1150725_1798807748088_thumb_494.0000001_1798808690006.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nuovi raid israeliani sulla Striscia di Gaza all'alba del primo gennaio. Tra le zone colpite Nuseirat, dove un attacco contro un veicolo ha provocato vittime. Le operazioni militari proseguono nonostante il cessate il fuoco in vigore dall'ottobre 2025."
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Nuovo raid israeliano su Gaza, almeno 15 vittime",
+     "summary": "",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/01/nuovo-raid-israeliano-su-gaza-almeno-15-vittime-1150742",
+     "published": "2027-01-02T05:36:07.772879+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b48565dc7ed03d88a324aaf5eceda5e7aa92d111/skytg24/it/mondo/video/2027/01/01/1150742_1798811704001_thumb_494.0000001_1798811831840.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Nuovo raid israeliano su Gaza, almeno 15 vittime\nMondo"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Gaza, almeno 20 morti nei raid israeliani a Capodanno",
+     "summary": "Bombardamenti dell'Idf su diverse località: tra le vittime anche 7 membri della stessa famiglia, compresi due minori. I miliziani della Striscia denunciano la violazione del cessate il fuoco e invoca l'intervento delle Nazioni Unite, mentre Israele sostiene di aver colpito obiettivi legati ad Hamas",
+     "url": "https://tg24.sky.it/mondo/2027/01/01/capodanno-gaza-attacchi-israele",
+     "published": "2027-01-02T05:36:07.772018+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/b48565dc7ed03d88a324aaf5eceda5e7aa92d111/skytg24/it/mondo/video/2027/01/01/1150742_1798811704001_thumb_494.0000001_1798811831840.jpg",
+     "paywall": false,
+     "fulltext_allowed": true,
+     "excerpt": "Capodanno di sangue nella Striscia di Gaza. I bombardamenti delle forze israeliane hanno provocato almeno 20 vittime, secondo il bilancio diffuso da fonti palestinesi, aggiornato da Al Jazeera. Tra gli attacchi più drammatici, quello che ha colpito una casa nella zona orientale di Gaza City. Sette persone appartenenti alla stessa famiglia hanno perso la vita: tra loro anche un bambino di 4 anni,…"
+    },
+    {
+     "outlet": "skytg24",
+     "outlet_name": "Sky TG24",
+     "title": "Gaza, almeno 20 morti negli attacchi israeliani",
+     "summary": "È salito a venti morti, tra cui due bambini e sette membri della stessa famiglia, il bilancio degli attacchi sferrati nelle ultime ore dalle truppe israeliane sulla Striscia di Gaza, il numero più alto in un solo giorno da quando si è insediato al governo Gadi Eisenkot. Raid dell'esercito israeliano contro militanti palestinesi nella Striscia",
+     "url": "https://tg24.sky.it/mondo/video/2027/01/01/gaza-attacchi-israele-1150812",
+     "published": "2027-01-02T05:36:07.771628+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": "https://tg24.sky.it/assets/images/cefb6da6f96ce2992a8e1543f4602ae07519fc77/skytg24/it/mondo/video/2027/01/01/1150812_1798837774473_thumb_494.0000001_1798840217283.jpg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "rainews",
+     "outlet_name": "RaiNews",
+     "title": "Nuovi bombardamenti a Gaza: 20 morti nei raid israeliani",
+     "summary": "Inizio d'anno di sangue a Gaza: almeno 20 vittime nei raid dell'Idf, colpite anche abitazioni e bambini. L'esercito indaga",
+     "url": "https://www.rainews.it/video/2027/01/nuovi-bombardamenti-a-gaza-20-morti-nei-raid-israeliani-5214bd47-c4b2-49e0-b58c-1ebea6dac3e0.html",
+     "published": "2027-01-02T01:58:00+00:00",
+     "section": "esteri",
+     "categories": [
+      "Guerre",
+      "Guerra",
+      "vittime",
+      "Gaza",
+      "Medio Oriente",
+      "Israele"
+     ],
+     "image": "https://www.rainews.it/dl/img/2027/01/02/1798847623351_ranframe.jpeg",
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Capodanno di sangue a Gaza, 18 uccisi dai raid israeliani",
+     "summary": "Due bambini di 4 e 15 anni tra i 7 morti della stessa famiglia. Idf: 'Target terroristici'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+     "published": "2027-01-01T18:41:37+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    },
+    {
+     "outlet": "ansa",
+     "outlet_name": "ANSA",
+     "title": "Media, 7 membri di una famiglia tra le 14 vittime dei raid israeliani a Gaza",
+     "summary": "Attacchi sferrati in diverse zone della Striscia dall'alba di oggi",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-7-membri-di-una-famiglia-tra-le-14-vittime-dei-raid-israeliani-a-gaza_4dcc3c27-3ca8-4cf7-b261-3bfb7b0a80a0.html",
+     "published": "2027-01-01T09:59:00+00:00",
+     "section": "esteri",
+     "categories": [],
+     "image": null,
+     "paywall": false,
+     "fulltext_allowed": true
+    }
+   ],
+   "section": "esteri",
+   "score": 3.7211,
+   "headline": "Gaza, almeno 20 morti nei raid israeliani a Capodanno",
+   "teaser": "Bombardamenti dell'Idf su diverse località: tra le vittime anche 7 membri della stessa famiglia, compresi due minori. I miliziani della Striscia denunciano la violazione del cessate il fuoco e invoca l'intervento delle Nazioni Unite, mentre Israele sostiene di aver colpito obiettivi legati ad Hamas",
+   "body": "",
+   "why_it_matters": "",
+   "talking_point": "",
+   "ai_written": false,
+   "image": "https://tg24.sky.it/assets/images/b3bd19eb3cb2aa8d211ae827a1cfd36ba8a4688a/skytg24/it/mondo/video/2027/01/01/1150725_1798807748088_thumb_494.0000001_1798808690006.jpg",
+   "image_credit": "Sky TG24",
+   "reader_outlet": "Sky TG24",
+   "outlets": [
+    "Sky TG24",
+    "RaiNews",
+    "ANSA"
+   ]
+  }
+ ],
+ "markets": [],
+ "stats": {
+  "articles": 793,
+  "facts": 200,
+  "feeds_ok": 22,
+  "feeds_total": 23
+ },
+ "feed_report": {
+  "https://www.ansa.it/sito/notizie/politica/politica_rss.xml": "ok (13)",
+  "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml": "ok (36)",
+  "https://www.ansa.it/sito/notizie/economia/economia_rss.xml": "ok (8)",
+  "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml": "ok (10)",
+  "https://www.ansa.it/sito/notizie/tecnologia/tecnologia_rss.xml": "ok (43)",
+  "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml": "ok (88)",
+  "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml": "ok (108)",
+  "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml": "ok (36)",
+  "https://www.agi.it/estero/rss": "ok (20)",
+  "https://www.rainews.it/rss/tutti": "ok (40)",
+  "https://www.agi.it/politica/rss": "ok (20)",
+  "https://www.agi.it/economia/rss": "ok (20)",
+  "https://www.ansa.it/sito/notizie/sport/sport_rss.xml": "ok (22)",
+  "https://www.agi.it/cronaca/rss": "ok (20)",
+  "https://www.ansa.it/lazio/notizie/lazio_rss.xml": "ok (22)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (41)",
+  "https://tg24.sky.it/rss/tg24.xml": "ok (100)",
+  "https://www.adnkronos.com/RSS_Ultimora.xml": "ok (20)",
+  "https://www.repubblica.it/rss/homepage/rss2.0.xml": "ok (30)",
+  "https://www.ilpost.it/feed/": "errore: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ilpost.it/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
+  "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
+  "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
+ }
+}
