@@ -1,6 +1,6 @@
 {
  "edition": "mattino",
- "status": "draft",
+ "status": "final",
  "date": "2027-01-02",
  "generated_at": "2027-01-02T05:36:05.864329+00:00",
  "local_time": "06:36",
@@ -50,8 +50,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/335f34d2b6d9dc17fbb6c092429ae7424229fdbf/skytg24/it/economia/video/2027/01/01/1150718_1798804647529_thumb_494.0000001_1798806624710.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La storia dell'euro che usiamo da 25 anni\nEconomia"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -70,8 +69,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/01/1798828016628_.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Per chi è nato e cresciuto con l'euro, è difficile immaginare un'Europa in cui attraversare un confine significava anche cambiare valuta. Le nuove generazioni non hanno conosciuto lire e marchi e considerano ormai naturale utilizzare la stessa moneta in Paesi diversi.\nMa l'euro non è soltanto una comodità. È una valuta forte e stabile, che garantisce un potere d'acquisto superiore rispetto a…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -84,18 +82,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/4/2/189b10145ad766c5294380bdaa0a0d17.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un quarto di secolo nelle tasche degli europei a simboleggiare un'Unione che, sebbene bistrattata, esiste e resiste e in certi campi, economia per prima, è ormai molto più integrata ed indissolubile di quanto pensi il più sovranista dei cittadini e dei governi Ue. Perché, se la casa degli italiani si è rivalutata espressa in euro e se da Helsinki ad Atene, da Lisbona al Baltico si paga il conto…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 3.5377,
-   "headline": "La storia dell'euro che usiamo da 25 anni",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "L'euro compie 25 anni tra integrazione e nuove sfide",
+   "teaser": "Un quarto di secolo di moneta unica: per i più giovani è la normalità, per gli osservatori resta il pilastro più solido dell'integrazione europea.",
+   "body": "L'euro ha raggiunto i 25 anni di circolazione nelle tasche degli europei. Le testate dedicano all'anniversario ricostruzioni storiche e riflessioni sul ruolo della valuta comune.\n\nRaiNews dà voce a una generazione che non ha mai usato lire o marchi: per questi giovani viaggiare tra Paesi diversi con la stessa moneta è scontato. Tra i vantaggi citati ci sono la stabilità della valuta, un potere d'acquisto più elevato e maggiori opportunità. Sullo sfondo, ricorda la testata, c'è l'invito del presidente Mattarella a trasformare la paura in forza.\n\nANSA inquadra la ricorrenza in quello che definisce l'anno più pericoloso per il futuro comune dei Ventisette. Secondo l'agenzia, l'Unione, pur criticata, resiste, e in alcuni ambiti, a partire dall'economia, è molto più integrata di quanto immaginino cittadini e governi più scettici: dal nord al sud del continente si paga con la stessa moneta.\n\nSky TG24 propone a sua volta una ricostruzione della storia della moneta unica.",
+   "why_it_matters": "La moneta unica resta la base di prezzi, risparmi e commerci in Europa: il suo stato di salute pesa su mercati e imprese.",
+   "talking_point": "A 25 anni dall'euro, quali vantaggi concreti vede la tua azienda dalla moneta unica, e quali rischi per l'integrazione europea ti preoccupano di più?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/335f34d2b6d9dc17fbb6c092429ae7424229fdbf/skytg24/it/economia/video/2027/01/01/1150718_1798804647529_thumb_494.0000001_1798806624710.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -119,8 +116,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/4f6f453be22f93373f499101cfa0d2fbb78075e9/skytg24/it/motori/2025/12/30/autostrade-pedaggi-aumenti/autostrade_ansa.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Con l'arrivo del 2007 viene registrato anche un aumento, in media, dei pedaggi autostradali. Lo conferma il Ministero delle Infrastrutture e dei Trasporti in una nota. Il Mit, viene spiegato, conferma un \"adeguamento dei pedaggi autostradali contenuto al 2,10%, in linea con l’indice di inflazione programmata per il 2027, per le società concessionarie con contratto in vigore e con Piani…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -148,18 +144,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/ca55ce10b27c88d6395faae34c29435a.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Scatta da oggi l'adeguamento dei\npedaggi autostradali. Il rincaro stabilito dal ministero delle\nInfrastrutture e dei Trasporti, d'intesa con il ministero\ndell'Economia e delle Finanze è del 2,1%. Si stratta, sottolinea\nil Mit, di un aumento \"contenuto\" e in linea con l'indice di\ninflazione programmata per il 2027. La variazione riguarda le\nsocietà concessionarie con contratto in vigore e con…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 3.4377,
-   "headline": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
-   "teaser": "Mit, rincaro 'contenuto e in linea con l'inflazione programmata'",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Autostrade, dal primo gennaio pedaggi più cari del 2,1%",
+   "teaser": "Il ministero delle Infrastrutture ha confermato un rincaro medio del 2,1% dei pedaggi, allineato all'inflazione programmata per il 2027. Le opposizioni protestano.",
+   "body": "Dal primo gennaio è scattato l'aumento dei pedaggi autostradali. Secondo il ministero delle Infrastrutture e dei Trasporti, che ha deciso d'intesa con il ministero dell'Economia, l'adeguamento è del 2,1%.\n\nIl Mit lo definisce un rincaro \"contenuto\", in linea con l'indice di inflazione programmata per il 2027. La variazione si applica alle società concessionarie con contratto in vigore.\n\nla Repubblica segnala che su alcune tratte, come la Pedemontana, gli aumenti delle tariffe sono più alti della media, e riferisce delle proteste delle opposizioni.\n\nPer chi viaggia spesso in autostrada, pendolari e aziende di trasporto, il rincaro si aggiunge agli altri costi di inizio anno.",
+   "why_it_matters": "Il rincaro pesa su pendolari, logistica e autotrasporto, e quindi indirettamente sui costi delle merci.",
+   "talking_point": "Con pedaggi su del 2,1% e tratte come la Pedemontana ancora più care, quanto incide il costo autostradale sulla logistica e sulle trasferte aziendali?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/4f6f453be22f93373f499101cfa0d2fbb78075e9/skytg24/it/motori/2025/12/30/autostrade-pedaggi-aumenti/autostrade_ansa.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -183,8 +178,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/8004a868156f77331d49584658309e6b37df756c/skytg24/it/economia/2026/04/02/caro-carburanti-misure-ue/01_ipa_misure_ue_smart_working.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nI clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio. La sospensione, scattata alle 18 del 31 dicembre, è stata stabilita in via precauzionale per consentire la manutenzione straordinaria legata alle numerose offensive hacker del periodo…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -212,18 +206,17 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/56aa8f4d685f0fa33377594a75003212.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio.\nLa sospensione, scattata alle 18 del 31 dicembre, è stata decisa in via precauzionale per consentire la manutenzione straordinaria successiva ai numerose offensive hacker del periodo natalizio. Sui rischi e le…"
+     "fulltext_allowed": true
     }
    ],
    "section": "economia",
    "score": 3.4377,
-   "headline": "Home banking sospeso fino al 4 gennaio, cosa sta succedendo alle banche e perché",
-   "teaser": "I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non potranno accedere all'home banking e all'app del proprio istituto di credito fino alle 7 del 4 gennaio . La sospensione, scattata alle 18 del 31 dicembre, è stata stabilita in via precauzionale per consentire la manutenzione straordinaria legata alle numerose offensive hacker del periodo natalizio.",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Attacchi hacker alle banche, home banking sospeso fino al 4 gennaio",
+   "teaser": "Diverse banche collegate al Consorzio servizi bancari hanno sospeso home banking e app fino al 4 gennaio, per manutenzione dopo gli attacchi informatici delle feste.",
+   "body": "I clienti di diverse banche che si appoggiano al Consorzio servizi bancari (Cse) non possono accedere all'home banking né all'app del proprio istituto fino alle 7 del 4 gennaio. Non sono possibili bonifici e altre operazioni online.\n\nLa sospensione è scattata alle 18 del 31 dicembre ed è stata decisa in via precauzionale, spiegano ANSA e Sky TG24, per consentire una manutenzione straordinaria dopo le numerose offensive hacker del periodo natalizio.\n\nSecondo la Repubblica, l'allarme riguarda anche altri istituti: Mediolanum e Ifis avrebbero subito intrusioni e avvertito i clienti della sottrazione di dati personali, Poste sta verificando, mentre Mediobanca Premier ha bloccato i bonifici istantanei.\n\nLo stop dovrebbe terminare il 4 gennaio mattina; resta da capire la portata complessiva degli attacchi.",
+   "why_it_matters": "Lo stop blocca pagamenti e operazioni per famiglie e imprese e riaccende il tema della sicurezza informatica nel settore bancario.",
+   "talking_point": "Dopo lo stop all'home banking per attacchi hacker, quanto è pronta la nostra organizzazione a gestire un fermo prolungato dei servizi digitali di un fornitore critico?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/8004a868156f77331d49584658309e6b37df756c/skytg24/it/economia/2026/04/02/caro-carburanti-misure-ue/01_ipa_misure_ue_smart_working.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -247,8 +240,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/1270a8318d7139f83c83330cc25b367af7e433f7/skytg24/it/cronaca/2026/12/20/papa-leone-sergio-mattarella-parioli-roma/MXW6S123Z2TBFU45XKR.JPG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "In occasione della Giornata Mondiale della Pace, il Presidente della Repubblica, Sergio Mattarella, ha inviato un messaggio a Papa Leone XIV. \"Ai nostri giorni, i conflitti armati hanno raggiunto soglie di inusitata drammaticità. Il tributo pagato in termini di vittime, militari e civili, come di devastazioni materiali, è immane. A soffrirne le più brutali e intollerabili conseguenze sono…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -261,8 +253,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/ad7f8ac4d8eaee3efbc04cd29bb2ca65.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"L'ordine internazionale rischia di andare in frantumi\": bisogna tornare all'umanità, stemperare l'odio dilagante, ma soprattutto fermare chi rispolvera \"cannoniere\" per attaccare Stati più piccoli e minaccia l'uso del nucleare. Mezzi di distruzione di massa che sono per di più guidati da un'intelligenza artificiale senza coscienza e limiti etici. E' duro il monito del presidente della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -275,8 +266,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/1a1ef45fed4c41afcb82a35c21489e35.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "La politica italiana si congeda dal 2026 raccogliendosi con un plauso bipartisan attorno alle parole di Sergio Mattarella. Ma, sulla soglia dell'anno elettorale, nelle diverse sottolineature dei leader affiora già la trama del confronto destinato ad animare i prossimi mesi. A cominciare dal legame inscindibile che il capo dello Stato stabilisce tra la pace - da non confondere con il…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -310,12 +300,12 @@
    ],
    "section": "politica",
    "score": 3.5483,
-   "headline": "Mattarella al Papa: \"Conflitti di inusitata drammaticità e minacce nucleari\"",
-   "teaser": "Lo ha scritto il Presidente della Repubblica, in un messaggio inviato a Leone XIV, in occasione della Giornata Mondiale della Pace. \"A soffrirne le più brutali e intollerabili conseguenze sono anzitutto le categorie più fragili e meritevoli di protezione speciale\", ha sottolineato il Capo dello Stato",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Mattarella al Papa: conflitti drammatici, minacce nucleari e rischi dell'IA",
+   "teaser": "Nel messaggio a Leone XIV per la Giornata mondiale della pace, il Capo dello Stato denuncia guerre senza precedenti e un'intelligenza artificiale priva di limiti.",
+   "body": "Per la Giornata mondiale della pace il presidente della Repubblica Sergio Mattarella ha inviato un messaggio a papa Leone XIV. I conflitti armati, scrive, hanno raggiunto \"soglie di inusitata drammaticità\", con un tributo immane di vittime militari e civili e di distruzioni, pagato soprattutto dalle categorie più fragili.\n\nSecondo ANSA, il Capo dello Stato avverte che l'ordine internazionale rischia di andare in frantumi, critica chi torna alle \"cannoniere\" contro Stati più piccoli e minaccia il nucleare, e mette in guardia dall'illusione che un algoritmo possa governare le escalation. AGI sottolinea il richiamo alla centralità della persona, con la sua coscienza e responsabilità, contro un'intelligenza artificiale senza controlli. Il messaggio riprende i temi del discorso di fine anno, con un appello ai giovani e contro l'odio politico.\n\nLe reazioni sono state bipartisan. La premier Meloni ha risposto che il governo lavora a un ordine mondiale basato su pace e diritto. ANSA nota però che, all'inizio dell'anno elettorale, i leader hanno già messo l'accento su aspetti diversi del discorso.",
+   "why_it_matters": "Il richiamo del Quirinale su guerre e IA orienta il dibattito politico italiano all'avvio di un anno elettorale.",
+   "talking_point": "Mattarella lega pace e limiti etici dell'IA: nella nostra azienda chi decide come usare l'intelligenza artificiale, e con quali regole di controllo umano?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/1270a8318d7139f83c83330cc25b367af7e433f7/skytg24/it/cronaca/2026/12/20/papa-leone-sergio-mattarella-parioli-roma/MXW6S123Z2TBFU45XKR.JPG",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -339,8 +329,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/29584842d48c7e26c144bdd81beafa896b6be3a4/skytg24/it/cronaca/2027/01/01/ettore-salvini-morto/Screenshot_2027-01-01_121353.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Lutto nella famiglia del leader della Lega, Matteo Salvini. Si è spento ieri il padre Ettore, che avrebbe compiuto 82 anni il prossimo marzo. Lo stesso vicepremier ha lasciato un ultimo messaggio al padre sui social. \"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni\". E, poi, ancora: \"Grazie per la tua gentilezza, la tua…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -369,8 +358,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/103e1ea7bba7a7f3c7dce93f86265b50.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "\"Ciao papà. Ti voglio bene\". Matteo Salvini sceglie una fotografia che lo ritrae ancora bambino, tra le braccia del padre Ettore, per dirgli addio. Ad accompagnarla, parole di gratitudine per un affetto che le parole forse non sono mai riuscite a esprimere appieno \"in questi 53 anni\".\nNel congedo affidato ai social c'è il lessico familiare del vicepremier - dalla mamma Silvana alla sorella…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -388,12 +376,12 @@
    ],
    "section": "politica",
    "score": 3.5,
-   "headline": "E' morto Ettore, il padre del leader della Lega Matteo Salvini",
-   "teaser": "\"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni\", ha scritto il vicepremier sui social. Diversi i messaggi di vicinanza espressi dalle personalità politica, da Meloni a La Russa, da Fontana a Giuli",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morto Ettore Salvini, padre del leader della Lega",
+   "teaser": "È morto al Policlinico di Milano Ettore Salvini, padre del vicepremier Matteo. Messaggi di cordoglio da tutta la politica, a partire da Meloni.",
+   "body": "È morto Ettore Salvini, padre del vicepremier e leader della Lega Matteo Salvini. Secondo AGI aveva 81 anni e si è spento al Policlinico di Milano; Sky TG24 precisa che ne avrebbe compiuti 82 a marzo.\n\nMatteo Salvini lo ha salutato sui social con una foto che lo ritrae bambino in braccio al padre: \"Ciao papà. Ti voglio bene, più di quanto si possa esprimere con le parole e più di quanto ti abbia detto in questi 53 anni\". Nel messaggio ringrazia il padre per gentilezza, simpatia, coraggio e generosità.\n\nSono arrivati numerosi messaggi di vicinanza dal mondo politico, tra cui quelli della premier Meloni, che si è detta vicina a Matteo \"in queste ore di grande dolore\", del presidente del Senato La Russa, di Fontana e del ministro Giuli.",
+   "why_it_matters": "È un lutto privato per uno dei principali leader di governo, accompagnato da un cordoglio trasversale delle istituzioni.",
+   "talking_point": "Un lutto che ha unito la politica in un messaggio di vicinanza: in che modo la dimensione personale dei leader pesa sulla percezione pubblica?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/29584842d48c7e26c144bdd81beafa896b6be3a4/skytg24/it/cronaca/2027/01/01/ettore-salvini-morto/Screenshot_2027-01-01_121353.png",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -417,8 +405,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/72b13615d540c8a7fd80520a7496c90e10a594f6/skytg24/it/mondo/2026/04/04/guerra-iran-usa-israele-diretta/caccia_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nSecondo il New York Post, Donald Trump ha ordinato un nuovo attacco sull'Iran. Insieme agli Usa partecipa all'operazione, che è stata chiamata \"Vera alleanza\". Forti esplosioni sono state udite a est di Teheran e nella città di Mashhad, nel Nord Est dell'Iran, luogo di sepoltura di Alì Khamenei e di nascita del figlio Mojtaba, che stando ad al Arabiya sarebbe stato l'obiettivo del…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -431,8 +418,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/46f3e3cd0354bc2de4f1ec8bd3bd2d653966e7b4/skytg24/it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta/GettyImages-2310973841.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nGli Stati Uniti hanno lanciato insieme a Israele un nuovo attacco su larga scala contro l'Iran. Secondo quanto riferito dalla Cnn, l'operazione dovrebbe durare dai tre ai sette giorni. \"Questa sera gli Stati Uniti hanno colpito la Repubblica Islamica dell'Iran con un attacco missilistico, aereo e tramite droni, di una portata raramente riscontrabile nell'era militare moderna\", ha…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -445,8 +431,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/d5767e84b21302b112a9e27d37771758a7d83e89/skytg24/it/mondo/2027/01/02/attacco-alliran-le-foto-dei-missili-su-israele/GettyImages-2311924808.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Dopo l'attacco congiunto di Usa e Israele, Teheran ha risposto con almeno cinque ondate di missili che hanno raggiunto i cieli israeliani\nDal tuffo nel Tevere ai riti simili diffusi in molte parti del pianeta. Fare un bagno in acqua...\nÈ passato un anno dal rogo al Constellation dove morirono 41 persone e 115 rimasero ferite. Per...\nLa mezzanotte che ha aperto il 2027 è scattata già ieri nelle…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -860,12 +845,12 @@
    ],
    "section": "esteri",
    "score": 6.9211,
-   "headline": "Usa e Israele attaccano l'Iran, raid per uccidere Khamenei. Teheran lancia missili, esplosioni a Tel Aviv",
-   "teaser": "(Adnkronos) - Trump: \"Iran voleva disperdere fentanyl aerosolizzato su grandi città\"",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Usa e Israele lanciano nuovo attacco su larga scala contro l'Iran",
+   "teaser": "Nuova offensiva congiunta di Stati Uniti e Israele sull'Iran; Teheran risponde con ondate di missili su Israele e Golfo. Notizie non confermate sull'uccisione di Mojtaba Khamenei.",
+   "body": "Stati Uniti e Israele hanno lanciato nella notte un nuovo attacco su larga scala contro l'Iran, con missili, aerei e droni. Secondo il New York Post l'ordine è arrivato da Donald Trump; l'operazione sarebbe stata chiamata \"Vera alleanza\" e, secondo la Cnn, potrebbe durare da tre a sette giorni.\n\nEsplosioni sono state segnalate a est di Teheran e a Mashhad, nel nord-est, città dove è sepolto Ali Khamenei e dove è nato il figlio Mojtaba. Secondo al Arabiya sarebbe stato lui l'obiettivo; Axios e fonti israeliane parlano della sua uccisione, notizia che le fonti non riportano come confermata. La Mezzaluna Rossa iraniana segnala raid su almeno 27 province su 31.\n\nTeheran ha risposto con almeno cinque ondate di missili balistici verso Israele, con esplosioni a Tel Aviv e Gerusalemme; Israele ha dichiarato lo stato d'emergenza e invitato la popolazione nei rifugi. Missili anche verso i Paesi del Golfo: a Dubai un morto e due feriti per la caduta di detriti. Trump ha ribadito che Teheran \"non avrà mai un'arma nucleare\", mentre l'iraniano Rezaei promette una \"lezione indimenticabile\".",
+   "why_it_matters": "L'escalation mette a rischio la stabilità del Golfo, con possibili effetti su petrolio, rotte commerciali e mercati.",
+   "talking_point": "Con una nuova guerra tra Usa, Israele e Iran e rischi su Hormuz, quanto siamo esposti a shock su energia e catene di fornitura?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/72b13615d540c8a7fd80520a7496c90e10a594f6/skytg24/it/mondo/2026/04/04/guerra-iran-usa-israele-diretta/caccia_ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -892,8 +877,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a1c985e353ea2dc5b9f1441a3e92be77dae3d464/skytg24/it/mondo/video/2027/01/01/1150706_1798801176364_thumb_494.0000001_1798802768465.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Capodanno al fronte per i soldati ucraini, che hanno accolto il 2027 in un comando sotterraneo vicino a Izjum, lontani dai propri cari. La tregua festiva non ha fermato le accuse reciproche tra Kiev e Mosca: l'Ucraina riferisce di sei civili uccisi e 15 feriti dall'inizio del cessate il fuoco, mentre la Russia accusa le forze ucraine di aver violato l'accordo."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -906,8 +890,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0c59ff98b845c3b2db702cdd7134827511751c4d/skytg24/it/mondo/video/2027/01/01/1150784_1798818150401_thumb_494.0000001_1798818305072.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sei civili uccisi e quindici feriti durante la tregua di Capodanno, secondo Kiev. Mosca nega e accusa a sua volta gli ucraini. Per Trump \"Putin vuole la pace\". Zelensky: \"Non è così\""
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -920,8 +903,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/9c3d0e35d53f0da4c49e97af693cbb8d514e1d85/skytg24/it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta/kiev_ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "in evidenza\nSi è chiusa alle 22:01 italiane la tregua di Capodanno. E subito le sirene anti-missile sono tornate a suonare su Kiev e nell'Ucraina centrale e settentrionale.\nSarebbero 5.726 le violazioni del cessate il fuoco attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine, secondo quanto riferito…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1045,12 +1027,12 @@
    ],
    "section": "esteri",
    "score": 4.6755,
-   "headline": "Ucraina Russia, tregua di Capodanno conclusa. Sirene anti-missile suonano a Kiev",
-   "teaser": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - conclusasi alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe hanno spiegato, invece, che continuano a rispettare \"rigorosamente\" il cessate il fuoco di Capodanno e che rimangono nelle posizioni precedentemente occupate",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Ucraina, finita la tregua di Capodanno tra accuse incrociate",
+   "teaser": "La tregua di Capodanno si è chiusa con sirene a Kiev. Kiev denuncia 5.726 violazioni russe, sei civili uccisi e 15 feriti; Mosca respinge le accuse.",
+   "body": "Si è conclusa alle 22.01 italiane la tregua di Capodanno tra Russia e Ucraina, e subito le sirene antimissile sono tornate a suonare su Kiev e nell'Ucraina centrale e settentrionale.\n\nSecondo lo Stato maggiore delle forze armate ucraine, la Russia avrebbe violato il cessate il fuoco 5.726 volte, con un bilancio di sei civili uccisi e 15 feriti. ANSA parla di una tregua solo parziale: Kiev denuncia assalti russi nonostante lo stop ai missili. Mosca sostiene invece di aver rispettato \"rigorosamente\" l'accordo, restando sulle posizioni occupate, e accusa a sua volta le forze ucraine.\n\nLe valutazioni politiche divergono: per Trump \"Putin vuole la pace\", mentre Zelensky replica che non è così.\n\nSky TG24 racconta anche il Capodanno dei soldati ucraini, passato in un comando sotterraneo vicino a Izjum. Secondo Adnkronos il prossimo cessate il fuoco concordato è previsto per il Natale ortodosso, dal 6 all'8 gennaio.",
+   "why_it_matters": "La fragilità delle tregue indica che una soluzione negoziata resta lontana, con effetti su sicurezza europea ed energia.",
+   "talking_point": "La tregua di Capodanno è stata violata secondo entrambe le parti: quali segnali servirebbero per credere davvero in un negoziato di pace?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a1c985e353ea2dc5b9f1441a3e92be77dae3d464/skytg24/it/mondo/video/2027/01/01/1150706_1798801176364_thumb_494.0000001_1798802768465.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1075,8 +1057,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/086d5c5aeeb58b4a463fed4a9e2629262676793d/skytg24/it/mondo/video/2027/01/01/1150803_1798828389335_thumb_494.0000001_1798829574933.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Quattro giorni sotto la neve prima che arrivassero i soccorsi: è quanto emerge dalle testimonianze sulla valanga che ha travolto un villaggio del Kashmir. La situazione resta drammatica: il bilancio è salito a 72 morti e 10 dispersi, mentre il maltempo ostacola i soccorsi. La tragedia ha scatenato anche la rabbia degli abitanti"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1110,8 +1091,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/01/1798823128495_AFPERPTvHighResIndiaKashmirAvalanche.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "È salito ad almeno 72 morti accertati il bilancio delle valanghe che si sono abbattute sul Kashmir indiano, travolgendo due villaggi montani nelle zone di Gurez e Tulail. Secondo quanto riportato dal Times of India, sono numerosi i corpi recuperati dai soccorritori sotto la neve, mentre una decina di persone risulta ancora dispersa. Le condizioni meteorologiche avverse, le intense nevicate e le…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1129,12 +1109,12 @@
    ],
    "section": "esteri",
    "score": 4.6,
-   "headline": "Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir",
-   "teaser": "Riprendono le operazioni di soccorso. Il bilancio delle vittime potrebbe aumentare",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Valanghe nel Kashmir indiano: 72 morti e 10 dispersi",
+   "teaser": "Due villaggi montani del Kashmir indiano travolti dalle valanghe durante la peggiore tempesta invernale da decenni. Soccorsi ostacolati dal maltempo e rabbia degli abitanti.",
+   "body": "È salito a 72 morti e 10 dispersi il bilancio delle valanghe che hanno travolto due villaggi montani nel Kashmir indiano, nelle zone di Gurez e Tulail. Il giorno prima ANSA parlava di oltre 40 vittime, avvertendo che il conto poteva crescere.\n\nSecondo le autorità locali citate da AGI, la regione himalayana affronta la peggiore tempesta invernale degli ultimi cinquant'anni, con nevicate e piogge abbondanti da una settimana. I soccorritori continuano a cercare sopravvissuti, ma RaiNews riferisce che le operazioni sono state sospese a causa del maltempo; l'esercito indiano ha evacuato 120 civili.\n\nSky TG24 riporta testimonianze secondo cui i soccorsi sarebbero arrivati solo dopo quattro giorni sotto la neve: la tragedia ha scatenato la rabbia degli abitanti.",
+   "why_it_matters": "Il disastro evidenzia la vulnerabilità delle aree montane agli eventi meteo estremi e la difficoltà dei soccorsi.",
+   "talking_point": "In Kashmir i soccorsi sono arrivati dopo giorni: i nostri piani di continuità tengono conto di eventi climatici estremi che isolano siti o fornitori?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/086d5c5aeeb58b4a463fed4a9e2629262676793d/skytg24/it/mondo/video/2027/01/01/1150803_1798828389335_thumb_494.0000001_1798829574933.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "RaiNews",
@@ -1159,8 +1139,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/395b332bba3a245e765c156ea9264e4649630b20/skytg24/it/cronaca/2027/01/01/uomo-uccide-moglie-cagliari/polizia-cagliari-donna-uccisa-ansa.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Avrebbe ucciso la moglie 48enne all'interno della propria abitazione al culmine di una lite. È quanto ha raccontato un uomo, 48 anni di Cagliari, agli operatori del 112 in una telefonata alle 20.30 di questa sera. Le volanti della Polizia, giunte in via Madre Anna di Gesù nel quartiere Genneruxi, hanno rinvenuto il corpo della moglie. L'uomo è stato fermato e portato in questura. Sul posto, oltre…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1190,8 +1169,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/c17bf47aac46a5bf8412efd851e67226.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Avrebbe ucciso la moglie 48enne all'interno della propria abitazione al culmine di una lite. E' quanto ha raccontato un uomo, 48 anni di Cagliari, agli operatori del 112 in una telefonata alle 20.30 di questa sera. Le volanti della Polizia, giunte in via Madre Anna di Gesù nel quartiere Genneruxi, hanno rinvenuto il corpo della moglie. L'uomo è stato fermato e portato in questura.\nSul posto,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "adnkronos",
@@ -1228,12 +1206,12 @@
    ],
    "section": "cronaca",
    "score": 5.5483,
-   "headline": "Cagliari, uomo chiama il 112 e confessa di aver ucciso la moglie",
-   "teaser": "Le volanti della polizia sono intervenute in via Madre Anna di Gesù, nel quartiere Genneruxi, dove è stato rinvenuto il corpo della donna",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cagliari, uccide la moglie e poi chiama il 112",
+   "teaser": "Un uomo di 48 anni ha telefonato al 112 dicendo di aver ucciso la moglie durante una lite nella loro casa nel quartiere Genneruxi. È stato fermato.",
+   "body": "A Cagliari un uomo di 48 anni ha chiamato il 112 poco dopo le 20.30 del primo gennaio, raccontando di aver ucciso la moglie nella loro abitazione al culmine di una lite. Le volanti della polizia, arrivate in via Madre Anna di Gesù, nel quartiere Genneruxi, hanno trovato il corpo della donna. L'uomo è stato fermato e portato in questura.\n\nSecondo AGI, che cita Unione Sarda e Nuova Sardegna, l'uomo è un maresciallo dell'Aeronautica e avrebbe strangolato la moglie; la coppia non aveva figli. Sull'età della vittima le fonti divergono: 48 anni per ANSA e Sky TG24, 46 per AGI.\n\nAdnkronos precisa che non risultano denunce o querele precedenti a carico dell'uomo. Le indagini proseguono per ricostruire la dinamica.",
+   "why_it_matters": "Il primo femminicidio dell'anno riporta l'attenzione sulla violenza domestica e sugli strumenti di prevenzione.",
+   "talking_point": "Di fronte a un nuovo femminicidio senza denunce precedenti, cosa può fare un'azienda per riconoscere e sostenere chi vive violenza domestica?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/395b332bba3a245e765c156ea9264e4649630b20/skytg24/it/cronaca/2027/01/01/uomo-uccide-moglie-cagliari/polizia-cagliari-donna-uccisa-ansa.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1259,8 +1237,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Sono almeno due le vittime dei festeggiamenti per il nuovo anno in Germania a causa di incidenti legati ai fuochi d'artificio. Secondo quanto riportato dai media locali, che citano fonti della polizia, un uomo di 39 anni è deceduto a Saterland, nel nord della Germania, a causa di lesioni mortali alla testa mentre un altro giovane, di 31 anni, ha perso la vita a Karstaedt, nel nord-est del Paese.…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1273,8 +1250,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/0c38e6c0eb255b23ae1ebe89537a2c39d41d05f2/skytg24/it/cronaca/video/2027/01/01/1150785_1798818659891_thumb_494.0000001_1798818876548.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Anche quest'anno bilancio pesante per i feriti da botti di Capodanno. Quasi 300 in tutta Italia, 56 a Napoli"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1287,8 +1263,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/43d642298b7065c1bba87448b229fb76bfd51163/skytg24/it/cronaca/2026/12/31/botti-capodanno-sequestri/bombe_100.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Un uomo di 28 anni è morto a Pompei (Napoli) per l'esplosione di un petardo di Capodanno. La vittima si trovava nel proprio appezzamento di terreno, quando, secondo una prima ricostruzione dei fatti, ha fatto esplodere un artificio pirotecnico che gli è deflagrato tra le mani, provocandone il decesso. A intervenire, nel rione Fontanelle, la polizia.\nCirca 300 feriti in tutta Italia\nSecondo i dati…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "agi",
@@ -1337,12 +1312,12 @@
    ],
    "section": "cronaca",
    "score": 4.6877,
-   "headline": "Botti di Capodanno, un morto e 294 feriti in tutta Italia. Una bimba colpita da un proiett...",
-   "teaser": "AGI - Notte di festeggiamenti per il Capodanno , dal nord al sud Italia. Concerti, feste in piazza e una raffica di (immancabili) botti . Il bilancio conclusivo è di un morto e 294 feriti (283 lo scorso anno), di cui 9 raggiunte da colpi d’arma da fuoco (12 lo scorso anno) e 54 ricoverate . E’ quanto emerge dal report elaborato dal Dipartimento della pubblica sicurezza . In particolare, 263 sono state le persone che hanno riportato lesioni con prognosi inferiore o uguale a 40 giorni (237 lo scorso anno) e 31 quelle che hanno riportato lesioni con prognosi superiore a 40 giorni (46 lo scorso anno). I minori feriti sono 57 (68 lo scorso anno). La vittima è un uomo di 28 anni morto nel Napoletano per l'esplosione di un petardo . Il fatto è accaduto a Pompei. Nel pomeriggio di oggi, la polizia è intervenuta nel rione Fontanelle. Il ventottenne si trovava nel proprio appezzamento di terreno, quando, secondo una prima ricostruzione dei fatti, ha fatto esplodere un artificio pirotecnico che gli è deflagrato tra le mani, provocandone il decesso. Capodanno a Napoli, una 11enne ferita da un proiettile vagante Il primo bilancio arriva dal Napoletano , dove ci sono stati 56 feriti per lo scoppio dei fuochi di artificio. Tra i ricoveri una 18enne in prognosi riservata per le ustioni causate dallo scoppio di una batteria di fuochi di artificio e una bimba di 11 ann i colpita alla schiena da un proiettile vagante ma senza gravi conseguenze . A Bari un 17enne è im gravi condizioni E' un 17enne italiano ricoverato in pericolo di vita ad Acquaviva delle Fonti (Bari) la più grave delle vittime dei botti di Capodanno refertati con prognosi superiore a 40 giorni. Il ragazzo ha una profonda ferita alla testa , provocata verosimilmente da un colpo d’arma da fuoco: i primi accertamenti indicano che potrebbe essere rimasto ferito mentre si trovava in compagnia di alcuni coetanei nel cortile di casa, dove sono state rinvenute tracce di sangue e residui di esplosioni di fuochi pirotecnici . Il report del dipartimento di pubblica sicurezza Numerosi gli episodi gravi segnalati da Nord a Sud nel tradizionale report del Dipartimento della pubblica sicurezza. A Costiglione d'Ast i un 21enne egiziano, accendendo un artifizio pirotecnico, ha riportato gravi ferite alla mano destra, poi amputata in ospedale. A BRESCIA un 12enne ha subito una lacerazione inguinale nell'esplosione di un petardo. Un 35enne di Caserta ha riportato una ferita lacero contusa al volto e una lesione al bulbo oculare: è ricoverato in prognosi riservata all’ospedale \"Pellegrini\" di Napoli. Sempre a Caserta, un 42enne, a causa dell’esplosione di artifizi pirotecnici, ha riportato un trauma al volto e all’occhio sinistro: anche per lui ricovero e prognosi riservata. Presso l’arenile del lido di Fermo, un 20enne italiano e un 19enne albanese nel corso dei festeggiamenti sono rimasti feriti dall’esplosione di una bomba carta. L'albanese ha perso due dita della mano mentre l'italiano ha riportato ustioni alla gamba. Nessuno dei due versa in pericolo di vita. A Firenze un 12enne, a causa dell’esplosione di un petardo, ha riportato una grave lesione all’occhio destro ed è stato trasportato al \"Meyer\". Un 48enne di Macerata ha riportato la parziale amputazione della mano sinistra nello scoppio di un petardo. A Napoli nel quartiere Ponticelli, un 29enne italiano incensurato è stato denunciato dalla Polizia di Stato per il reato di lesioni e danneggiamento . L’uomo, durante la notte, ha fatto esplodere all’interno dell'androne di un palazzo un artifizio pirotecnico provocando l’accensione di trenta batterie di fuochi e provocando una forte esplosione. La deflagrazione ha danneggiato il palazzo, alcuni negozi limitrofi e due lampioni. In via Langella, una ragazzina di 11 anni, mentre si trovava sulla terrazza della propria abitazione, è stata raggiunta alla schiena da un proiettile vagante: trasportata in ospedale, non è in pericolo di vita. Indagini in corso. Ancora a Napoli una 18enne , a seguito dello scoppio di una batteria di fuochi di artificio, ha riportato gravi ustioni ed è ricoverata in prognosi riservata. Ustioni al collo e ferite lacero contuse alla mano destra anche per un bambino di 11 anni di Novara mentre un 61enne di Palermo è rimasto seriamente ferito ad una mano. A Roma , un 47enne, a seguito dell’esplosione di un petardo, ha riportato il distacco di tre falangi mentre un 22enne ha accusato un trauma alla mano destra con prognosi di 40 giorni. A Motefiore Conca ( Rimini ) ferite all'occhio e al volto per un 68enne italiano; a Cairo Montenotte (Savona), in zona Salita Sant’Anna, un 14enne è rimasto ustionato al volto e alla mano sinistra nella deflagrazione di più petardi che il giovane aveva unito in un unico blocco. Il ragazzo è stato trasportata presso l’ospedale di Genova in elisoccorso e in prognosi riservata, ma non versa in pericolo di vita. A Torino , infine, a causa dell’esplosione di alcuni artifici pirotecnici, due minori di 14 e 10 anni hanno riportato rispettivamente ferite ad un occhio e al volto In aumento gli interventi dei vigili del fuoco Sono stati 845 la scorsa notte gli interventi dei vigili del fuoco per incendi riconducibili ai festeggiamenti di Capodanno , il 9,7% in più rispetto ai 770 dello scorso anno. Il numero maggiore in Toscana (141). A seguire Emilia Romagna (124), Campania (102), Lombardia (99), Puglia (60), Veneto (51), Liguria (47), Piemonte (44), Marche (42), Sicilia (31), Sardegna (29), Friuli Venezia Giulia (24), Calabria (18), Abruzzo (13), Lazio (11), Basilicata (5), Molise (2) e Umbria (2)",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Botti di Capodanno: un morto e 294 feriti in Italia",
+   "teaser": "Il Viminale conta un morto a Pompei e 294 feriti, in aumento rispetto all'anno scorso. Tra i casi più gravi una dodicenne colpita da un proiettile vagante.",
+   "body": "Il report del Dipartimento della pubblica sicurezza sul Capodanno conta un morto e 294 feriti in tutta Italia, contro i 283 dell'anno scorso. Nove persone sono state raggiunte da colpi d'arma da fuoco (12 l'anno prima) e 54 sono state ricoverate; 263 hanno riportato lesioni con prognosi fino a 40 giorni.\n\nLa vittima è un uomo di 28 anni morto a Pompei, nel Napoletano: secondo una prima ricostruzione un petardo gli è esploso tra le mani nel suo terreno. Per la Questura di Napoli i feriti sono 21 in città e 35 in provincia, 11 dei quali minorenni. I casi più gravi riguardano una dodicenne colpita da un proiettile vagante mentre era sul balcone e una diciottenne gravemente ustionata dai petardi. A Roma un uomo ha perso tre falangi.\n\nAnche in Germania si contano almeno due morti per incidenti legati ai fuochi d'artificio, a Saterland e Karstaedt, secondo i media locali.",
+   "why_it_matters": "Il bilancio in crescita alimenta il dibattito su divieti locali, controlli sui botti illegali e costi sanitari.",
+   "talking_point": "Feriti da botti in aumento ogni anno: i divieti comunali funzionano, o servono controlli più severi sulla vendita di prodotti illegali?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1369,18 +1344,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ad-2272b4e1491d-c7fbe84de179-1000/format/medium/uomo_influenza_123rf.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Una ricerca della McMaster University, in Canada, spezza una lancia a favore di mariti e fidanzati 'devastati' da una lieve alterazione\n\"Ho 37.2 di febbre, sto malissimo\". Un uomo che si lamenta per una semplice alterazione potrebbe dire la verità. Almeno, secondo i ricercatori della McMaster University di Hamilton, in Canada, che hanno pubblicato un paper sul Journal of Infectious Diseases. Lo…"
+     "fulltext_allowed": true
     }
    ],
    "section": "scienza",
    "score": 0.7427,
-   "headline": "\"Ho 37.2 di febbre, sto malissimo\": l'uomo con l'influenza dice la verità, uno studio lo assolve",
-   "teaser": "(Adnkronos) - Una ricerca della McMaster University, in Canada, spezza una lancia a favore di mariti e fidanzati 'devastati' da una lieve alterazione",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Uno studio canadese: gli uomini con l'influenza non esagerano",
+   "teaser": "Secondo una ricerca della McMaster University, chi si lamenta molto per una lieve febbre potrebbe non esagerare affatto.",
+   "body": "Una ricerca della McMaster University di Hamilton, in Canada, pubblicata sul Journal of Infectious Diseases, prende le difese degli uomini che si dicono distrutti da una semplice alterazione febbrile.\n\nSecondo i ricercatori, citati da Adnkronos, chi lamenta di stare malissimo con una temperatura appena sopra la norma potrebbe dire la verità. Le fonti disponibili non riportano altri dettagli sul metodo o sui risultati dello studio.",
+   "why_it_matters": "In piena stagione influenzale, il tema tocca assenze dal lavoro e percezione dei sintomi.",
+   "talking_point": "In stagione influenzale, come bilanciamo in azienda produttività e invito a restare a casa quando si sta male?",
+   "ai_written": true,
    "image": "https://www.adnkronos.com/resources/02ad-2272b4e1491d-c7fbe84de179-1000/format/medium/uomo_influenza_123rf.jpeg",
    "image_credit": "Adnkronos",
    "reader_outlet": "Adnkronos",
@@ -1402,8 +1376,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/a15a29a6cd470bbaf1fa61baef380f3a77cea291/skytg24/it/spettacolo/cinema/2026/12/30/gennaio-film-cinema/film-cinema-gennaio-2027-webphoto-lucky-red1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Come sempre, la programmazione delle sale cinematografiche nazionali di gennaio vede tra i titoli proposti alcuni dei film chiave della stagione, importanti da vedere per arrivare pronti alla Awards Season che parte il 3 gennaio con i Critics Choice e prosegue con l'appuntamento con i Golden Globes (il 10). Molti i film d'autore, tra cui l'ultima opera di Eggers e di Martone. Arrivano in Italia…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1416,8 +1389,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/e3df38cd5f46985a90826d7bc7d7e4ad4428deba/skytg24/it/spettacolo/cinema/2027/01/01/werwulf-recensione/Webphoto_Werwulf_078298_11_1.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nCon Werwulf, al cinema dal 1° gennaio 2027, Robert Eggers riporta il lupo mannaro alle origini: Inghilterra, 1305, niente proiettili d'argento e niente morsi, soltanto un patto con il diavolo. Aaron Taylor-Johnson è il contadino che si trasforma a ogni luna piena, Lily-Rose Depp la donna che lo ama, Willem Dafoe il cacciatore mandato dal re a sterminare i lupi. In quello stesso anno,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1430,18 +1402,17 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/8993849e8d998103c0871c5e3bfbca800f24b64a/skytg24/it/spettacolo/2026/10/21/the-debut-la-grande-occasione-recensione-film-julianne-moore/moore_hero.png",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Introduzione\nUna commedia musicale che diventa progressivamente il ritratto irriverente di una donna pronta a stravolgere la propria esistenza pur di sentirsi finalmente protagonista. Jesse Eisenberg dirige Julianne Moore in una storia che alterna comicità, disagio e momenti surreali, mettendo al centro il bisogno di essere riconosciuti.\nThe Debut – La grande occasione arriva nelle sale italiane…"
+     "fulltext_allowed": true
     }
    ],
    "section": "cultura",
    "score": 1.2377,
-   "headline": "16 film da vedere al cinema a gennaio: da Werwulf a Elsinore e The Debut . FOTO",
-   "teaser": "Come sempre, la programmazione delle sale cinematografiche nazionali di gennaio vede tra i titoli proposti alcuni dei film chiave della stagione, importanti da vedere per arrivare pronti alla Awards Season che parte il 3 gennaio con i Critics Choice e prosegue con l'appuntamento con i Golden Globes (il 10). Molti i film d'autore, tra cui l'ultima opera di Eggers e di Martone. Arrivano in Italia anche gli acclamati \"La Bola Negra\", Elsinore\" e \"The Debut\" A cura di Vittoria Romagnuolo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Cinema di gennaio: i film da vedere prima della stagione dei premi",
+   "teaser": "Sky TG24 seleziona 16 film in sala a gennaio, tra cui Werwulf di Eggers e The Debut con Julianne Moore, in vista di Critics Choice e Golden Globes.",
+   "body": "Gennaio porta nelle sale italiane diversi titoli chiave della stagione, utili per arrivare preparati alla Awards Season, che parte il 3 gennaio con i Critics Choice e prosegue il 10 con i Golden Globes. Sky TG24 ne seleziona 16, con molto cinema d'autore, comprese le nuove opere di Robert Eggers e di Martone, e arrivi attesi come La Bola Negra, Elsinore e The Debut.\n\nWerwulf, in sala dal primo gennaio, riporta il lupo mannaro alle origini: Inghilterra, 1305, un patto con il diavolo al posto di morsi e proiettili d'argento. Nel cast Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe. La recensione di Sky TG24 è molto positiva.\n\nThe Debut – La grande occasione, anch'esso uscito il primo gennaio con I Wonder Pictures, è diretto da Jesse Eisenberg: una commedia musicale con Julianne Moore nei panni di una donna disposta a stravolgere la propria vita pur di sentirsi protagonista.",
+   "why_it_matters": "La stagione dei premi orienta gli incassi delle sale e l'offerta culturale dei prossimi mesi.",
+   "talking_point": "Hai già visto qualcosa in sala quest'anno? Werwulf di Eggers e The Debut con Julianne Moore sono tra i titoli più attesi di gennaio.",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/a15a29a6cd470bbaf1fa61baef380f3a77cea291/skytg24/it/spettacolo/cinema/2026/12/30/gennaio-film-cinema/film-cinema-gennaio-2027-webphoto-lucky-red1.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1463,8 +1434,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/bd318c84755fd9b027bed2fa5da9948455eba1b3/skytg24/it/sport/2027/01/01/sudafrica-calciatore-arthur-sales-morto/Arthur_Sales.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Non ce l'ha fatta Arthur Sales, il 24enne attaccante brasiliano della squadra sudafricana del Mamelodi Sundowns infortunatosi gravemente in allenamento il 19 dicembre scorso. Il giocatore, che aveva subito un grave trauma cranico ed era stato operato d'urgenza, è morto dopo due settimane di ricovero a Città del Capo. La sua ultima partita era stata la finale della Coppa Intercontinentale contro…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "ansa",
@@ -1477,8 +1447,7 @@
      "categories": [],
      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/12/432c4dfef391b4a1ff09ad63082edff0.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il nuovo anno si apre con un altro dramma nel mondo del calcio. A due giorni dal tragico incidente in mare che ha coinvolto il 25enne portiere del Santos Diógenes Vinícius - con lui hanno perso la vita la madre, il figlioletto e la sua baby sitter - e a meno di due mesi da quella dell'attaccante del Tenerife, Jesus de Miguel, vittima di uno scontro in campo col portiere avversario, dal Sudafrica…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1497,18 +1466,17 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/01/1798829546363_AtacanteArthurSales.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Il nuovo anno si apre con un altro dramma nel mondo del calcio. A due giorni dal tragico incidente in mare che ha coinvolto il 25enne portiere del Santos Diógenes Vinícius - con lui hanno perso la vita la madre, il figlioletto e la sua baby sitter - e a meno di due mesi da quella dell'attaccante del Tenerife, Jesus de Miguel, vittima di uno scontro in campo col portiere avversario, dal Sudafrica…"
+     "fulltext_allowed": true
     }
    ],
    "section": "sport",
    "score": 2.4764,
-   "headline": "Sudafrica, muore a 24 anni l'attaccante del Mamelodi Arthur Sales",
-   "teaser": "Il giocatore brasiliano si era infortunato gravemente in allenamento il 19 dicembre scorso. Il giovane, che aveva subito un grave trauma cranico ed era stato operato d'urgenza, è morto dopo due settimane di ricovero a Città del Capo",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Morto a 24 anni Arthur Sales, attaccante del Mamelodi Sundowns",
+   "teaser": "Il calciatore brasiliano era rimasto gravemente ferito in uno scontro in allenamento il 19 dicembre. È morto dopo due settimane di ricovero a Città del Capo.",
+   "body": "È morto a 24 anni Arthur Sales, attaccante brasiliano della squadra sudafricana del Mamelodi Sundowns. Il 19 dicembre era rimasto coinvolto in una collisione in allenamento, mentre la squadra preparava la partita di campionato contro lo Stellenbosch.\n\nIl giocatore aveva riportato un grave trauma cranico ed era stato operato d'urgenza; è morto dopo due settimane di ricovero a Città del Capo. La sua ultima partita era stata la finale della Coppa Intercontinentale contro il Psg.\n\nANSA e RaiNews ricordano che la notizia arriva dopo altri lutti nel calcio: due giorni prima l'incidente in mare costato la vita al portiere del Santos Diógenes Vinícius, 25 anni, e ad alcuni familiari, e meno di due mesi fa la morte dell'attaccante del Tenerife Jesus de Miguel dopo uno scontro in campo.",
+   "why_it_matters": "La serie di morti riapre il tema della sicurezza e dei protocolli medici per i traumi cranici nello sport.",
+   "talking_point": "Dopo diversi lutti nel calcio per traumi in campo, i protocolli di sicurezza negli sport di contatto sono adeguati?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/bd318c84755fd9b027bed2fa5da9948455eba1b3/skytg24/it/sport/2027/01/01/sudafrica-calciatore-arthur-sales-morto/Arthur_Sales.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "ANSA",
@@ -1532,8 +1500,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/97e812b3334c39dea484920c4c8ac6fd99f49648/skytg24/it/mondo/video/2027/01/02/1150834_1798865882634_thumb_494.0000001_1798866362696.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Si tratta della GBU-43 Massive Ordnance Air Blast su un'isola iraniana usata dal Corpo delle Guardie della Rivoluzione per minacciare i vicini e le navi comemrciali che transitano nello Streetto di Hormuz\"\n\"Durante le ore iniziali della ripresa delle operazioni, le forze americane hanno sganciato una GBU-43 Massive Ordnance Air Blast su un'isola iraniana usata dal Corpo delle Guardie della…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "rainews",
@@ -1553,8 +1520,7 @@
      ],
      "image": "https://www.rainews.it/dl/img/2027/01/02/1798865653811_Cattura.PNG",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Le forze statunitensi hanno sganciato un ordigno GBU-43/B, noto anche come \"madre di tutte le bombe\" (MOAB), su un'isola iraniana utilizzata dal Corpo delle Guardie della Rivoluzione Islamica (IRGC). Lo ha reso noto l'esercito statunitense in un post su X venerdì (1° gennaio), precisando che \"l'attacco ha preso di mira la presenza dell'IRGC sull'isola\".\nSecondo quanto riportato dai media…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "repubblica",
@@ -1584,18 +1550,17 @@
      ],
      "image": "https://www.adnkronos.com/resources/02ad-2273410731b8-6215a5b83d9b-1000/format/medium/c_130_usnavy.jpeg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Pesa quasi 10 tonnellate, esplode prima di toccare terra e provoca una devastante onda d'urto\nGli Stati Uniti hanno utilizzato la 'madre di tutte le bombe' nell'attacco contro l'Iran. Nell'offensiva scattata nella notte italiana tra l'1 e il 2 gennaio, come riferisce Axios, è stata utilizzata anche la Gbu-43 Massive Ordnance Air Blast (Moab). L'acronimo viene interpretato, vista la potenza della…"
+     "fulltext_allowed": true
     }
    ],
    "section": "esteri",
    "score": 4.3,
-   "headline": "Attacco Iran. Usa sganciano anche ' Madre di tutte le bombe'",
-   "teaser": "",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "headline": "Iran, gli Usa sganciano la GBU-43 \"madre di tutte le bombe\"",
+   "teaser": "Nell'attacco all'Iran le forze americane hanno usato la GBU-43, quasi 10 tonnellate, contro un'isola usata dai Pasdaran per minacciare le navi a Hormuz.",
+   "body": "Nelle prime ore della ripresa delle operazioni contro l'Iran, le forze statunitensi hanno sganciato una GBU-43 Massive Ordnance Air Blast, nota come \"madre di tutte le bombe\". Lo ha reso noto l'esercito americano in un post su X.\n\nL'obiettivo era un'isola iraniana, indicata da RaiNews come l'isola di Farsi, usata dal Corpo delle Guardie della Rivoluzione per minacciare i Paesi vicini e le navi commerciali che attraversano lo Stretto di Hormuz. Secondo RaiNews, immagini satellitari mostrano una gigantesca nube nera.\n\nAdnkronos, citando Axios, spiega che l'ordigno pesa quasi 10 tonnellate, esplode prima di toccare terra e genera un'onda d'urto devastante.\n\nPer la Repubblica l'obiettivo più ampio degli Usa è colpire il programma nucleare, ma l'emergenza immediata sono gli arsenali missilistici iraniani, da fermare prima che le rappresaglie colpiscano Israele e le monarchie del Golfo.",
+   "why_it_matters": "Colpire le basi che minacciano Hormuz tocca una delle rotte più importanti per il petrolio mondiale.",
+   "talking_point": "L'uso della GBU-43 vicino a Hormuz segnala quanto sia centrale quello stretto: che impatto può avere sui prezzi energetici dei prossimi mesi?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/97e812b3334c39dea484920c4c8ac6fd99f49648/skytg24/it/mondo/video/2027/01/02/1150834_1798865882634_thumb_494.0000001_1798866362696.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Adnkronos",
@@ -1620,8 +1585,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b3bd19eb3cb2aa8d211ae827a1cfd36ba8a4688a/skytg24/it/mondo/video/2027/01/01/1150725_1798807748088_thumb_494.0000001_1798808690006.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuovi raid israeliani sulla Striscia di Gaza all'alba del primo gennaio. Tra le zone colpite Nuseirat, dove un attacco contro un veicolo ha provocato vittime. Le operazioni militari proseguono nonostante il cessate il fuoco in vigore dall'ottobre 2025."
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1634,8 +1598,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b48565dc7ed03d88a324aaf5eceda5e7aa92d111/skytg24/it/mondo/video/2027/01/01/1150742_1798811704001_thumb_494.0000001_1798811831840.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Nuovo raid israeliano su Gaza, almeno 15 vittime\nMondo"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1648,8 +1611,7 @@
      "categories": [],
      "image": "https://tg24.sky.it/assets/images/b48565dc7ed03d88a324aaf5eceda5e7aa92d111/skytg24/it/mondo/video/2027/01/01/1150742_1798811704001_thumb_494.0000001_1798811831840.jpg",
      "paywall": false,
-     "fulltext_allowed": true,
-     "excerpt": "Capodanno di sangue nella Striscia di Gaza. I bombardamenti delle forze israeliane hanno provocato almeno 20 vittime, secondo il bilancio diffuso da fonti palestinesi, aggiornato da Al Jazeera. Tra gli attacchi più drammatici, quello che ha colpito una casa nella zona orientale di Gaza City. Sette persone appartenenti alla stessa famiglia hanno perso la vita: tra loro anche un bambino di 4 anni,…"
+     "fulltext_allowed": true
     },
     {
      "outlet": "skytg24",
@@ -1714,11 +1676,11 @@
    "section": "esteri",
    "score": 3.7211,
    "headline": "Gaza, almeno 20 morti nei raid israeliani a Capodanno",
-   "teaser": "Bombardamenti dell'Idf su diverse località: tra le vittime anche 7 membri della stessa famiglia, compresi due minori. I miliziani della Striscia denunciano la violazione del cessate il fuoco e invoca l'intervento delle Nazioni Unite, mentre Israele sostiene di aver colpito obiettivi legati ad Hamas",
-   "body": "",
-   "why_it_matters": "",
-   "talking_point": "",
-   "ai_written": false,
+   "teaser": "Nuovi bombardamenti israeliani sulla Striscia nonostante il cessate il fuoco dell'ottobre 2025: almeno 20 vittime, tra cui sette membri di una stessa famiglia.",
+   "body": "Inizio d'anno di sangue nella Striscia di Gaza. I raid israeliani del primo gennaio hanno provocato almeno 20 morti secondo fonti palestinesi citate da Al Jazeera; ANSA in precedenza parlava di 18 vittime.\n\nTra gli attacchi più gravi quello su una casa nella zona orientale di Gaza City, dove sono morti sette membri della stessa famiglia, tra cui due bambini di 4 e 15 anni. Colpita anche Nuseirat, dove un attacco contro un veicolo ha causato vittime.\n\nLe operazioni proseguono nonostante il cessate il fuoco in vigore dall'ottobre 2025. I gruppi armati della Striscia denunciano la violazione della tregua e chiedono l'intervento delle Nazioni Unite, mentre l'esercito israeliano sostiene di aver colpito \"target terroristici\" legati ad Hamas. RaiNews riferisce che l'esercito ha aperto un'indagine.\n\nSecondo Sky TG24 si tratta del bilancio più alto in un solo giorno da quando è al governo Gadi Eisenkot.",
+   "why_it_matters": "La tenuta della tregua a Gaza si intreccia con l'escalation regionale con l'Iran e pesa sulla stabilità del Medio Oriente.",
+   "talking_point": "Con la tregua a Gaza sempre più fragile e il fronte iraniano riaperto, quali scenari regionali dovremmo considerare nella pianificazione 2027?",
+   "ai_written": true,
    "image": "https://tg24.sky.it/assets/images/b3bd19eb3cb2aa8d211ae827a1cfd36ba8a4688a/skytg24/it/mondo/video/2027/01/01/1150725_1798807748088_thumb_494.0000001_1798808690006.jpg",
    "image_credit": "Sky TG24",
    "reader_outlet": "Sky TG24",
@@ -1760,5 +1722,6 @@
   "https://www.ecb.europa.eu/rss/press.html": "ok (15)",
   "https://www.ilsole24ore.com/rss/italia.xml": "ok (12)",
   "https://xml2.corriereobjects.it/rss/homepage.xml": "ok (69)"
- }
+ },
+ "written_at": "2027-01-02T05:38:24.157161+00:00"
 }
